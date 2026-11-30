@@ -1,0 +1,587 @@
+# Odpowiedzi czteroliterowe
+AKT|czyn
+AKT|część sztuki
+CAL|2,54 cm
+CEP|do młócenia
+DOK|basen portowy
+GAD|wąż lub jaszczurka
+GEN|nośnik cech
+GIL|zimowy ptak
+GUZ|guzik
+GUZ|siniak z obrzękiem
+HAK|haczyk
+HEL|gaz w balonikach
+HEL|półwysep
+KRA|bryła lodu
+MUR|ściana
+NOE|budowniczy arki
+RAZ|_, dwa, trzy
+UDO|część nogi
+ADAM|pierwszy człowiek
+ADAM|Mickiewicz
+ALPY|Mont Blanc
+AMOR|bożek miłości
+ANDY|Aconcagua
+ARES|grecki bóg wojny
+ARIA|utwór operowy
+ARKA|łódź Noego
+ATOL|wyspa koralowa
+ATOM|drobina
+ATUT|mocna karta
+AURA|klimat
+AURA|pogoda
+AUTO|samochód
+AZOT|N
+BACA|góral od owiec
+BAJT|osiem bitów
+BAKU|Azerbejdżan
+BALI|wyspa w Indonezji
+BANK|skarbiec
+BARK|ramię
+BEZA|deser z piany
+BEŻ|kolor latte
+BIEL|kolor śniegu
+BLOK|bryła
+BLOK|z wielkiej płyty
+BOJA|pława
+BOKS|ring i rękawice
+BRAT|syn rodziców
+BRDA|rzeka Bydgoszczy
+BRWI|nad oczami
+BUDA|psi dom
+BUTY|obuwie
+CEDR|drzewo z Libanu
+CENA|koszt
+CYDR|wino jabłkowe
+CYNA|Sn
+CYNK|Zn
+CYPR|wyspa Afrodyty
+CYRK|arena z klownem
+CZAD|tlenek węgla
+CZAS|pora
+DACH|nad poddaszem
+DAMA|kobieta
+DAMA|figura w kartach
+DART|rzutki
+DATA|termin
+DOBA|24 godziny
+DOHA|stolica Kataru
+DRON|latający robot
+DUDY|instrument dęty
+DUET|para śpiewaków
+DUMA|honor
+DYSK|krążek
+DZIK|odyniec
+ECHO|odbity dźwięk
+EDDA|nordyckie pieśni
+ETAP|odcinek
+ETNA|wulkan na Sycylii
+FAKT|zdarzenie
+FALA|bałwan morski
+FAUL|gwizdek sędziego
+FETA|grecki ser
+FIGA|nic
+FIGA|owoc z Azji
+FILC|sukno
+FILM|obraz kinowy
+FLET|instrument dęty
+FOKA|ssak płetwonogi
+FOSA|rów wokół zamku
+FUNT|waluta brytyjska
+GAMA|skala
+GEST|ruch ręki
+GIPS|na złamanie
+GLOB|kula ziemska
+GOBI|pustynia
+GOFR|wafel z cukrem
+GOLF|sport z dołkami
+GOLF|sweter
+GRAB|drzewo
+GRAD|lód z nieba
+GRAM|g
+GUMA|kauczuk
+GUMA|do żucia
+HALA|pastwisko w górach
+HALA|duża sala
+HERA|żona Zeusa
+HERC|Hz
+HYMN|pieśń narodowa
+IDOL|bożyszcze
+IMAM|duchowny islamu
+IRAK|Bagdad
+IRAN|Teheran
+IRYS|kosaciec
+JAMA|nora
+JARL|wódz wikingów
+JAWA|nie sen
+JAWA|wyspa Dżakarty
+JAZZ|swing i bebop
+JOGA|ćwiczenia z Indii
+JOJO|zabawka na sznurku
+JUDO|sport na tatami
+KAIR|nad Nilem
+KARO|kolor w kartach
+KARP|ryba wigilijna
+KASA|pieniądze (pot.)
+KASK|hełm
+KAWA|czarna
+KIER|kolor w kartach
+KILT|szkocka spódnica
+KINO|seans
+KIWI|owoc
+KIWI|owoc lub ptak
+KLAN|ród
+KLEJ|spoiwo
+KLIF|stromy brzeg
+KLON|drzewo
+KLON|kopia
+KLUB|_ dyskusyjny
+KOPA|60 sztuk
+KORA|skóra drzewa
+KORT|boisko tenisowe
+KOSA|do koszenia
+KOSZ|na śmieci
+KOZA|daje mleko
+KRAB|skorupiak
+KRAJ|państwo
+KRAN|kurek
+KRET|ślepy kopacz
+KREW|osocze i krwinki
+KRUK|biały _
+KRUK|czarny ptak
+KUBA|Hawana
+KULA|sfera
+KUNA|drapieżnik
+KURA|nioska
+KURS|kierunek
+KWAS|ocet lub cytrynowy
+KĄT|narożnik
+LAMA|pluje
+LAMA|mnich tybetański
+LAOS|Wientian
+LATO|pora roku
+LATO|babie _
+LAWA|płynna skała
+LECH|brat Czecha
+LIGA|zrzeszenie
+LIMA|stolica Peru
+LINA|sznur
+LIPA|drzewo
+LIPA|kicz (pot.)
+LIST|pismo
+LITR|l
+LOCH|podziemie zamku
+LODY|deser
+LOKI|bóg podstępu
+LUPA|powiększa
+LUTY|drugi miesiąc
+LYON|miasto we Francji
+LĄD|ziemia
+LĘK|strach
+MALI|kraj w Afryce
+MAPA|plan
+MARS|czerwona planeta
+MASA|ciężar
+MATE|herbata z Ameryki
+MECH|porasta pnie
+METR|m
+MEWA|ptak morski
+MILA|jednostka długości
+MOLO|pomost
+MORS|ssak z kłami
+MORS|alfabet kropek
+MSZA|nabożeństwo
+MYSZ|gryzoń
+MYSZ|do komputera
+NEON|reklama świetlna
+NERW|włókno czuciowe
+NICI|do szycia
+NOGA|kończyna
+NORA|jama
+NUTA|dźwięk
+NYSA|miasto i rzeka
+NÓW|faza Księżyca
+OAZA|źródło na pustyni
+ODRA|rzeka
+ODRA|choroba zakaźna
+ODYN|bóg Asów
+OKAP|nad kuchenką
+OKNO|szyba w ramie
+OLEJ|tłuszcz
+OMAN|Maskat
+OPIS|_ przyrody
+OPOS|torbacz
+ORKA|walenie zabójca
+ORKA|oranie pola
+OSET|kłujące zielsko
+OSLO|stolica Norwegii
+OWAL|elipsa
+OWOC|plon drzewa
+PAKT|umowa
+PANI|kobieta
+PARA|dwoje
+PARA|z czajnika
+PARK|zieleniec
+PERU|Lima
+PIEC|kaflowy
+PIEG|plamka na nosie
+PIES|czworonóg
+PITA|chlebek
+PIWO|browar
+PLAC|skwer
+PLAN|zamiar
+PLIK|dokument
+PLON|zbiór
+POLE|łan
+PORT|przystań
+POST|wielki _
+PROM|statek z autami
+PRUS|Bolesław
+PUMA|kuguar
+PYZY|kluski
+RABA|dopływ Wisły
+RADA|wskazówka
+RAJD|wyścig
+RAMA|oprawa obrazu
+REJS|podróż statkiem
+RING|arena boksera
+ROCK|gatunek muzyki
+ROLA|zadanie aktora
+ROMB|czworokąt
+ROPA|nafta
+ROSA|kropelki rano
+RUFA|tył statku
+RUNY|pismo wikingów
+RYDZ|grzyb
+RYFT|rów tektoniczny
+RYGA|stolica Łotwy
+RYSY|szczyt Tatr
+RYTM|takt
+RZUT|ciśnięcie
+RZYM|wieczne miasto
+SAGA|opowieść rodu
+SALA|izba
+SARI|strój Hinduski
+SAWA|rzeka Belgradu
+SEJM|izba poselska
+SEUL|stolica Korei
+SITO|przetak
+SKOK|sus
+SMAK|zmysł języka
+SMOK|wawelski
+SOJA|roślina strączkowa
+SOWA|nocny ptak
+STAL|stop żelaza
+STAW|zbiornik wodny
+STAW|połączenie kości
+STEK|befsztyk
+STEP|trawiasta równina
+STER|kierownica statku
+STOK|zbocze
+SUMA|wynik dodawania
+SUMO|zapasy grubasów
+SZOP|_ pracz
+SÓD|Na
+TACA|na kieliszki
+TAKT|rytm
+TAKT|savoir-vivre
+TAMA|zapora
+TARG|bazar
+TEST|sprawdzian
+THOR|bóg z młotem
+TIUL|tkanina
+TLEN|O
+TOGA|strój sędziego
+TOGO|Lomé
+TONA|t
+TORA|Pięcioksiąg
+TORF|paliwo z bagien
+TORT|ciasto na urodziny
+TOST|grzanka
+TREN|żałobna pieśń
+TRON|siedzisko króla
+TROP|ślad
+TUBA|instrument dęty
+TURA|kolejka
+UCHO|narząd słuchu
+ULGA|odprężenie
+UNIA|związek
+URAL|góry w Rosji
+URAN|U
+USTA|wargi
+WAGA|ciężar
+WAGA|znak zodiaku
+WALC|taniec
+WARS|syrenka i _
+WERS|wiersz
+WESZ|pasożyt
+WIDZ|oglądający
+WIEK|stulecie
+WILK|szary drapieżnik
+WINO|czerwone lub białe
+WIZA|w paszporcie
+WOLT|V
+WOSK|z ula
+YETI|człowiek śniegu
+ZERO|nic
+ZEUS|władca Olimpu
+ZIMA|pora roku
+ZNAK|symbol
+ZUPA|rosół
+ZYSK|dochód
+ŁZA|kropla z oka
+ŁAŃCUCH|ogniwa razem
+SZAL|chusta
+SZEF|kierownik
+SZYK|elegancja
+SZYK|szereg
+LAUR|wieniec
+LAUR|wawrzyn
+KOMA|śpiączka
+OKRES|czas
+ARAB|koń
+BAŚŃ|opowieść
+BICZ|bat
+BIES|diabeł
+BRAK|niedobór
+BRAMA|wrota
+BREW|nad okiem
+BRUK|kocie łby
+BRÓD|płycizna rzeki
+BUŁA|bułka
+BURA|nagana
+BURZA|piorun
+CHÓR|zespół śpiewaków
+CHAM|prostak
+CIAŁO|korpus
+CZAR|urok
+CZAR|zaklęcie
+CZOŁG|tank
+CZUB|wierzchołek
+DESKA|kawałek drewna
+DIVA|gwiazda opery
+DOLA|los
+DOŁEK|wgłębienie
+DRAŃ|łajdak
+DREN|odpływ
+DRUH|harcerz
+DRUK|tekst
+DRUT|kabel
+DUDA|kobza
+DWÓR|dworek
+DŻEM|konfitura
+DŻIN|duch z lampy
+EDEN|raj
+EMIR|władca arabski
+EPIK|prozaik
+ESEJ|szkic literacki
+ETAT|posada
+FAJA|fajka
+FALC|zakładka
+FIRMA|spółka
+FOKS|lis polarny
+FORT|twierdza
+FURA|wóz
+GALA|wielki bal
+GĘBA|twarz (pot.)
+GNÓJ|obornik
+GOŁY|nagi
+GORS|przód koszuli
+GRAF|hrabia
+GROM|piorun
+GROT|ostrze strzały
+GRÓB|mogiła
+GRUZ|rumowisko
+GRZYB|borowik
+GRYF|stwór z mitów
+HASŁO|zawołanie
+HIENA|śmieje się
+HOBBY|konik
+HUMOR|nastrój
+HURT|duża ilość
+IKONA|obraz święty
+IKRA|kawior
+INKA|Indianin z Peru
+IRYD|Ir
+JAMB|stopa wierszowa
+JAWOR|klon
+JAZ|tama na rzece
+JURA|dinozaury
+JURY|komisja
+KAJAK|łódka z wiosłem
+KANT|krawędź
+KANT|oszustwo (pot.)
+KARA|sankcja
+KARK|tył szyi
+KASZA|jaglana
+KAWAŁ|dowcip
+KIEŁ|ząb
+KIEŁ|ząb drapieżnika
+KISIEL|deser
+KLACZ|samica konia
+KLESZCZ|pajęczak
+KLON|drzewo z syropem
+KLUCZ|do zamka
+KŁOS|na końcu źdźbła
+KŁÓDKA|zamek wiszący
+KOCZ|powóz
+KODA|zakończenie utworu
+KOGUT|piejący ptak
+KOKS|paliwo
+KOLT|rewolwer
+KOŁO|krąg
+KOŁO|obręcz
+KOPEĆ|sadza
+KORAN|święta księga
+KORD|szabla
+KOSZT|cena
+KOZA|żelazny piecyk
+KRAM|stragan
+KRAWAT|zwis męski
+KREDA|do tablicy
+KROK|stąpnięcie
+KRÓL|monarcha
+KRÓL|figura szachowa
+KUBEŁ|wiadro
+KUCYK|mały koń
+KUFEL|naczynie na piwo
+KUNA|leśny drapieżnik
+KURZ|pył
+KUTER|łódź rybacka
+KWIZ|teleturniej
+LAGA|kij
+LAMA|wielbłąd andyjski
+LAMPA|źródło światła
+LANS|szpan
+LATA|wiek
+LEŃ|nierób
+LIGA|związek
+LILIA|kwiat
+LIRA|instrument
+LIRA|dawna waluta Włoch
+LOGO|znak firmowy
+LORD|par Anglii
+LOSY|koleje życia
+LOTOS|kwiat wodny
+ŁANIA|samica jelenia
+ŁĄKA|pastwisko
+ŁÓDŹ|kajak lub ponton
+ŁÓDŹ|miasto włókniarzy
+ŁÓŻKO|mebel do spania
+ŁYŻKA|sztuciec
+MAGIA|czary
+MAMUT|wymarły słoń
+MAZUR|taniec
+MEBEL|sprzęt domowy
+MENU|karta dań
+META|koniec wyścigu
+MINA|wyraz twarzy
+MINA|ładunek wybuchowy
+MISA|duże naczynie
+MNICH|zakonnik
+MODA|krzyk mody
+MOKKA|kawa
+MOTYL|kolorowy owad
+MOTŁOCH|tłum
+MÓZG|szare komórki
+MROK|ciemność
+MUCHA|owad
+MUCHA|muszka
+MUZA|natchnienie
+NAFTA|ropa
+NAWA|część kościoła
+NEPAL|Katmandu
+NIEBO|firmament
+NIWA|pole
+NURT|prąd
+OBOK|przy
+OBÓZ|biwak
+OCEAN|wielka woda
+ODŁAM|frakcja
+OGIEŃ|płomień
+OGON|kita
+OKOŃ|ryba
+OPERA|teatr muzyczny
+OPUS|dzieło
+ORZEŁ|ptak z godła
+OWIES|zboże
+PAKA|więzienie (pot.)
+PALMA|drzewo
+PAPA|tata
+PARAWAN|zasłona
+PASTA|makaron
+PASZA|karma
+PECH|brak szczęścia
+PERŁA|klejnot z muszli
+PĘTLA|węzeł
+PIEŚŃ|śpiew
+PIKA|włócznia
+PIRAT|korsarz
+PIÓRO|lotka ptaka
+PLAŻA|piasek nad morzem
+PLUS|zaleta
+POZA|postawa
+PUCH|puszek ptasi
+PUNK|muzyka
+RAJA|ryba
+RANA|skaleczenie
+RANO|o świcie
+RASA|odmiana
+RATA|część długu
+REJA|drzewce
+RIAL|waluta
+RÓŻA|kwiat z kolcami
+RURA|rurka
+SANIE|kulig
+SARNA|płochliwa
+SKAŁA|głaz
+SŁOMA|siano
+SMAR|olej
+SMOG|brudne powietrze
+SNOB|pozer
+SPAM|niechciana poczta
+SPÓR|kłótnia
+STADO|wataha
+STATEK|okręt
+STOPA|część nogi
+STÓŁ|mebel
+STRÓJ|ubiór
+SYTY|najedzony
+SZYJA|kark
+TAFLA|płyta
+TAJGA|las Syberii
+TALIA|pas
+TALIA|komplet kart
+TAPIR|ssak z trąbką
+TEMAT|motyw
+TENOR|głos męski
+TOKIO|stolica Japonii
+TRAWA|zieleń
+TRÓJA|miasto z koniem
+TUJA|żywopłot
+TYGRYS|pręgowany kot
+UCZTA|biesiada
+ULICA|droga w mieście
+URNA|naczynie wyborcze
+WADA|usterka
+WARTA|straż
+WARTA|rzeka Poznania
+WATA|bawełna
+WAZA|naczynie na zupę
+WĄŻ|gad
+WĄŻ|szlauch
+WEŁNA|z owcy
+WIDŁY|narzędzie rolnika
+WIOSNA|pora roku
+WÓDZ|przywódca
+ZAMEK|warownia
+ZĘBY|uzębienie
+ZIOŁO|roślina lecznicza
+ZORZA|świt
+ZUCH|dzielny chłopak
+ŻABA|płaz
+ŻAGIEL|płótno na maszcie
+ŻART|dowcip
+ŻUBR|król puszczy
+ŻYTO|zboże
+ŻURAW|dźwig

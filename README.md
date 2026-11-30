@@ -1,0 +1,36 @@
+# Krzyżak
+
+Skandynawka na kafelkach dla dwojga, na żywo w przeglądarce telefonu. Bez kont i instalacji.
+
+**Zagraj:** https://walczaq.github.io/Krzyzak/
+
+## Jak grać
+
+- Hasła stoją w niebieskich polach, strzałka pokazuje, gdzie wpisać odpowiedź. Hasła są krótkie: synonimy, skróty, symbole, uzupełnianki (`_` to brakujący kawałek, np. `_ALOG` → DI), frazeologizmy i obrazki.
+- Każdy ma 5 kafelków z brakującymi literami. Przeciągasz je na pola (albo dotykasz pola, a potem kafelka) i zatwierdzasz.
+- +1 za dobry kafelek, −1 za zły, premia za uzupełnione hasło (tyle punktów, ile liter), +10 za komplet: wszystkie 5 kafelków dobrze w jednym ruchu.
+- Wymiana kafelków, podpowiedź za 2 punkty, pas. Koniec, gdy plansza jest pełna albo przez 6 tur nikt nie położy kafelka.
+
+## Gra na żywo
+
+1. Wpisz imię i wybierz **Zagraj z kimś na żywo**.
+2. Wyślij link do pokoju (raz, np. na Instagramie). Druga osoba otwiera go w przeglądarce i dołącza.
+3. Ruchy pojawiają się u drugiej osoby od razu. W jednym pokoju można grać dowolnie wiele gier.
+
+Ruchy przesyła darmowy, publiczny serwer [ntfy.sh](https://ntfy.sh): każdy pokój to losowy temat `krzyzak-…`. Kto zna link, widzi grę. ntfy.sh trzyma wiadomości około 12 godzin, a darmowy limit to około 250 wiadomości dziennie na adres IP (jeden ruch to jedna wiadomość). Telefony pamiętają stan gry, więc po dłuższej przerwie wystarczy otworzyć grę: telefon wyśle stan ponownie.
+
+Inny serwer ntfy można podać w adresie: `?serwer=https://moj-ntfy.example`.
+
+## Budowanie
+
+Gra to jeden plik `index.html`, sklejany z `src/`:
+
+```
+python3 build.py              # src/index.src.html + src/core.js + src/bank/*.txt -> index.html
+node test/engine_test.js      # generator, zasady, kody gry
+python3 tools/check_bank.py   # kontrola bazy haseł
+```
+
+Testy na żywo (`test/live_test.py`, `test/restart_test.py`) używają Playwright i lokalnej atrapy ntfy (`test/mock_ntfy.py`).
+
+**Baza haseł** (`src/bank/*.txt`, format `ODPOWIEDŹ|hasło`): nowe hasła dopisuj tylko na końcu ostatniego pliku albo w nowym pliku o dalszym numerze. Kolejność wpisów jest częścią kodu gry, więc zmiana lub usunięcie istniejącej linii psuje trwające gry (gra pokaże wtedy prośbę o odświeżenie strony).

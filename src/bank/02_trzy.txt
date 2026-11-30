@@ -1,0 +1,385 @@
+# Odpowiedzi trzyliterowe
+KOT|mruczek
+KOT|łowca myszy
+LEW|król zwierząt
+LIS|rudy spryciarz
+LIS|Mikita
+JEŻ|kolczasty ssak
+ŁOŚ|olbrzymi jeleń
+KOŃ|rumak
+KOŃ|figura szachowa
+BYK|samiec krowy
+BYK|znak zodiaku
+WÓŁ|zwierzę pociągowe
+OSA|żądlący owad
+ŻUK|chrząszcz
+ŻUK|stary dostawczak
+MOL|szkodnik szafy
+SUM|wąsata ryba
+LIN|ryba stawowa
+JAŹ|ryba karpiowata
+JAK|wół z Tybetu
+JAK|w jaki sposób
+GNU|antylopa
+EMU|ptak nielot
+SĘP|kondor
+PAW|dumny ptak
+KOS|czarny śpiewak
+BĄK|trzmiel
+BĄK|zabawka wirująca
+MAK|czerwony kwiat
+MAK|nasiona do makowca
+BEZ|krzew lilak
+DĄB|daje żołędzie
+BUK|drzewo leśne
+LEN|roślina na płótno
+CIS|iglaste drzewo
+SER|gouda
+SER|nabiał
+SOK|napój z owoców
+RYŻ|zboże z Azji
+RYŻ|biały do sushi
+SÓL|przyprawa
+SÓL|NaCl
+RUM|trunek piratów
+GIN|jałowcówka
+MUS|deser
+MUS|przymus
+ŻUR|zupa na zakwasie
+OKO|narząd wzroku
+OKO|_ cyklonu
+NOS|narząd węchu
+NOS|_orożec
+ZĄB|kieł
+ZĄB|_ czasu
+BOK|flanka
+BOK|strona ciała
+PAS|talia
+PAS|nie licytuję
+DOM|chata
+DOM|_ino
+KOC|pled
+NOC|pora snu
+ROK|12 miesięcy
+MAJ|piąty miesiąc
+NIL|rzeka w Egipcie
+BUG|rzeka graniczna
+SAN|dopływ Wisły
+OKA|rzeka w Rosji
+REN|rzeka w Niemczech
+PAD|rzeka we Włoszech
+INN|rzeka w Austrii
+EWA|żona Adama
+ADA|_ Lovelace
+OLA|Aleksandra
+IGA|Świątek
+ALA|_ ma kota
+ELA|Elżbieta (zdr.)
+ULA|Urszula (zdr.)
+IZA|Izabela (zdr.)
+JAN|Kochanowski
+JAN|imię Pawła II
+PIĆ|gasić pragnienie
+BIĆ|uderzać
+LAĆ|polewać
+MYĆ|czyścić wodą
+WIĆ|splatać
+ŻYĆ|istnieć
+TYĆ|grubnąć
+RYĆ|kopać ryjem
+KUĆ|wbijać do głowy
+KUĆ|obrabiać żelazo
+IŚĆ|kroczyć
+BYĆ|istnieć
+DAĆ|ofiarować
+ZŁY|niedobry
+RAD|zadowolony
+RAD|pierwiastek Curie
+GRA|zabawa
+GRA|rozgrywka
+ZŁO|nie dobro
+DAR|prezent
+DAR|podarunek
+CUD|_ nad Wisłą
+BÓL|cierpienie
+ŁUK|broń Robin Hooda
+ŁUK|_ triumfalny
+LUK|właz na statku
+LOK|kędzior
+WAŁ|nasyp
+WAŁ|grobla
+PAL|słup
+KIJ|pałka
+LÓD|zamarznięta woda
+MIT|legenda
+RYM|kot-płot
+TON|dźwięk
+TON|brzmienie
+TOM|wolumin
+ŁOM|łomik
+ŁUP|zdobycz
+ŁUG|zasada sodowa
+WÓZ|furmanka
+TIR|ciężarówka
+BUS|mikrobus
+BAR|lokal
+BAR|bufet
+PUB|piwiarnia
+KAT|oprawca
+KAT|_alog
+PAN|jegomość
+PAN|_tera
+SAD|drzewa owocowe
+OGR|Shrek
+ELF|leśny duszek
+TUR|wymarły wół
+ŻAR|upał
+ŻAR|rozpalone węgle
+ZEW|wołanie
+ZEW|_ krwi
+KAC|ból po imprezie
+BAL|zabawa taneczna
+BAL|_kon
+RAJ|eden
+RAJ|niebo
+BIS|jeszcze raz!
+BÓR|las
+GAJ|lasek
+GAJ|małpi _
+JAR|wąwóz
+MUŁ|osioł z klaczą
+MUŁ|szlam
+PYŁ|kurz
+DYM|z komina
+GAZ|lotny stan
+GAZ|pedał w aucie
+LAK|wosk do pieczęci
+KIR|oznaka żałoby
+FAN|wielbiciel
+HIT|przebój
+SEN|marzenie nocne
+WIR|kłębowisko wody
+ŁÓJ|tłuszcz
+RÓG|narożnik
+RÓG|ostra kość u byka
+BÓG|stwórca
+ŁEB|głowa (pot.)
+PĘD|szybkość
+PĘD|kiełek
+STO|setka
+BÓJ|bitwa
+BAT|pejcz
+BAK|zbiornik paliwa
+KIL|stępka
+KIT|szpachla
+KOK|fryzura
+KOD|szyfr
+LOT|podróż samolotem
+MOP|do mycia podłóg
+RYJ|świński nos
+SOS|dodatek do mięsa
+TOR|szyny
+TOR|pierwiastek
+WĄS|nad wargą
+ZAD|tył zwierzęcia
+ZEZ|wada wzroku
+ŻAL|smutek
+BUT|obuwie
+BUT|trzewik
+PĄK|zawiązek kwiatu
+PIK|kolor w kartach
+ODA|utwór pochwalny
+ODA|_ do radości
+GOL|bramka
+GOL|trafienie
+MAT|koniec partii
+MAT|nie błyszczący
+PAT|remis w szachach
+WAT|jednostka mocy
+OPAŁ|paliwo
+ÓWCZESNY|dawny
+AUT|wyjście piłki
+SET|partia w tenisie
+TAK|owszem
+NIE|odmowa
+ILE|jak wiele?
+GDY|kiedy
+ABY|żeby
+ALBO|lub
+TEN|ów
+TAM|w tamtym miejscu
+TUŻ|blisko
+JUŻ|natychmiast
+NAD|ponad
+POD|nie nad
+BEZ|nie z
+DLA|przyimek
+PRZY|obok
+ARA|papuga
+ALE|piwo jasne
+ASY|mistrzowie
+EPO|doping
+TEK|drewno egzotyczne
+TIK|nerwowy ruch
+TIK|_ tak
+WIG|indeks giełdy
+BAN|blokada
+LOS|fortuna
+LOS|kupon loterii
+ŁAD|porządek
+ŁAD|_unek
+MIR|szacunek
+MIR|stacja kosmiczna
+NUR|ptak wodny
+ROD|pierwiastek
+RAK|skorupiak
+RAK|_ieta
+RAK|bu_
+TOP|szczyt (ang.)
+KOŁ|_dra
+FAZA|etap
+FRAK|strój wieczorowy
+IKS|niewiadoma
+IGO|jarzmo
+AGA|zarządca w Turcji
+OBY|żeby tak było
+EON|miliardy lat
+ERA|epoka
+ERA|_ lodowcowa
+ETAP|faza
+LAS|bór
+LAS|_ka
+SAS|z Saksonii
+MOR|zaraza
+MOR|_ze
+ŁAŃ|samica jelenia
+MAŚĆ|kolor sierści
+RUŃ|ozimina
+BÓB|roślina strączkowa
+WIC|dowcip
+ŁUT|szczęścia
+ŁUT|_ szczęścia
+CEL|tarcza
+CEL|zamiar
+CEL|_nik
+PIC|blef
+KAWA|kawusia
+SIC|tak!
+HUK|łoskot
+HUK|wystrzał
+BUM|wybuch
+BUM|hossa (ang.)
+ŁUP|zdobycz wojenna
+KOK|kucharz okrętowy
+BOA|wąż dusiciel
+BOA|szal z piór
+EPOS|poemat
+ŻAK|uczeń
+ŻAK|sieć na ryby
+RYŚ|dziki kot
+NÓŻ|ostrze
+NÓŻ|sztuciec
+LIK|krawędź żagla
+MAG|czarodziej
+MAG|_ia
+MOC|siła
+MOC|potęga
+MOST|przeprawa
+WAL|wieloryb
+SMS|esemes
+BYT|egzystencja
+LUD|naród
+LUD|społeczność
+ŁUSKA|pancerzyk ryby
+RUCH|_ drogowy
+SZAŁ|furia
+DUCH|zjawa
+SĄD|trybunał
+SĄD|wyrok
+POT|po wysiłku
+RUM|z Karaibów
+ŁAN|pole uprawne
+KĘS|kawałek
+KĘS|gryz
+FIS|nuta
+PER|przez (łac.)
+LEK|lekarstwo
+LEK|waluta Albanii
+LEW|waluta Bułgarii
+JEN|waluta Japonii
+WON|waluta Korei
+REAL|waluta Brazylii
+EURO|waluta
+RUPIA|waluta Indii
+GĘŚ|ptak domowy
+KUR|kogut
+SZOK|wstrząs
+OWO|to
+ONE|te
+ONA|ta pani
+ONO|to dziecko
+TOK|tokowisko
+TOK|przebieg
+TOK|_ rozumowania
+WYŻ|wysokie ciśnienie
+NIŻ|niskie ciśnienie
+WIR|kołowrót
+MRÓZ|zimno
+SZEW|ścieg
+RÓJ|pszczoły z królową
+RÓJ|chmara
+WÓR|worek
+KAŁ|odchody
+MAĆ|matka (daw.)
+OCET|kwas do marynat
+ZOO|zwierzyniec
+EKO|_logia
+EGO|alter _
+NET|internet
+NET|siatka
+KIC|zając
+ŁYK|haust
+ŁYK|łyczek
+SYN|potomek
+SYN|_ marnotrawny
+ZIĘĆ|mąż córki
+WUJ|brat matki
+STRYJ|brat ojca
+TATA|ojciec
+MAMA|matka
+BABA|kobieta
+DZIAD|starzec
+WNUK|wnuczek
+CIOCIA|ciotka
+BRAT|rodzeństwo
+SIOSTRA|rodzeństwo
+KUM|ojciec chrzestny
+DRAB|dryblas
+ŁOTR|łajdak
+KAT|siepacz
+BIS|na życzenie widzów
+TREL|śpiew ptaka
+CAP|kozioł
+OSA|_da
+OWCA|beczy
+BAR|_an
+MIŚ|pluszak
+MIŚ|_ Uszatek
+WÓŁ|_ roboczy
+IKRA|jaja ryb
+TOŃ|głębina
+TOŃ|wodna _
+DNO|spód
+DNO|głębia
+KOP|kopniak
+BAS|niski głos
+BAS|kontrabas
+ALT|głos
+ALT|klawisz
+DUO|duet
+TRIO|tercet
+SOLO|w pojedynkę
+OPAL|kamień szlachetny
+ETER|przestworza
+LIGA|rozgrywki
+MECZ|spotkanie

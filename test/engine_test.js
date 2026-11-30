@@ -1,0 +1,62 @@
+const K = require('../src/core.js');
+const bank = K.parseBank(require('../tools/bank_text.js')());
+console.log('bank', bank.length);
+let fails = 0, games = 0, rtFail = 0, maxCode = 0, genMs = { S: [], M: [], L: [] }, genFail = 0;
+const stats = { S: [], M: [], L: [] };
+for (const size of ['S', 'M', 'L']) {
+  for (let g = 0; g < 25; g++) {
+    const seed = (g * 2654435761 + size.charCodeAt(0)) >>> 0;
+    const t0 = Date.now();
+    const lay = K.generate(bank, size, seed);
+    genMs[size].push(Date.now() - t0);
+    if (!lay) { genFail++; continue; }
+    const puz = K.buildPuzzle(bank, lay);
+    const ones = puz.entries.filter(e => e.ans.length === 1).length, twos = puz.entries.filter(e => e.ans.length === 2).length;
+    stats[size].push({ words: puz.entries.length, ones, twos, letters: puz.letters.size, clues: puz.clues.size });
+    // every letter must belong to an entry; every clue cell has >= 1 clue
+    for (const k of puz.keys) { const x = puz.letters.get(k); if (!x.a && !x.d) { console.log('orphan letter', size, seed, k); fails++; } }
+    for (let np = 1; np <= 2; np++) {
+      const def = { seed, np, first: np === 2 ? g % 2 : 0, names: ['Filip', np === 2 ? 'Angie' : ''], lay };
+      const { st } = K.replay(bank, def, []);
+      const moves = [];
+      const rng = K.mulberry32(seed ^ 77);
+      let guard = 0;
+      while (!st.over && guard++ < 400) {
+        const p = K.toMove(st), rack = st.racks[p];
+        let mv;
+        const roll = rng();
+        if (roll < 0.08 && st.deck.length) mv = { t: 1, h: 0, mask: 1 + Math.floor(rng() * ((1 << Math.min(rack.length, st.deck.length)) - 1)) };
+        else if (roll < 0.12) mv = { t: 2, h: 0 };
+        else {
+          const pl = [], used = new Set();
+          for (let i = 0; i < rack.length && pl.length < 5; i++) {
+            const free = puz.keys.filter(k => !st.owner.has(k) && !used.has(k));
+            if (!free.length) break;
+            const good = free.filter(k => puz.letters.get(k).ch === rack[i]);
+            const k = (good.length && rng() < 0.85) ? good[Math.floor(rng() * good.length)] : free[Math.floor(rng() * free.length)];
+            used.add(k); pl.push([i, k]);
+          }
+          mv = pl.length ? { t: 0, h: rng() < 0.05 ? 1 : 0, pl } : { t: 2, h: 0 };
+        }
+        try { K.applyMove(puz, st, mv); moves.push(mv); } catch (e) { if (!e.badMove) throw e; }
+      }
+      if (!st.over) { console.log('not over', size, seed, np); fails++; }
+      games++;
+      const code = K.encodeGame(bank, def, moves);
+      maxCode = Math.max(maxCode, code.length);
+      const dec = K.decodeGame(bank, code);
+      const r2 = K.replay(bank, dec.def, dec.moves);
+      if (JSON.stringify(r2.st.scores) !== JSON.stringify(st.scores) || r2.st.owner.size !== st.owner.size || dec.def.first !== def.first) rtFail++;
+    }
+  }
+}
+// bank prefix compatibility: a longer bank (appended) still decodes old codes
+const lay = K.generate(bank, 'M', 123);
+const def = { seed: 123, np: 2, first: 0, names: ['', ''], lay };
+const code = K.encodeGame(bank, def, []);
+const bank2 = K.parseBank(require('../tools/bank_text.js')() + '\nZZZ|test appended');
+let prefixOk = true; try { K.decodeGame(bank2, code); } catch (e) { prefixOk = false; }
+let shrinkCaught = false; try { K.decodeGame(bank.slice(0, bank.length - 1), code); } catch (e) { shrinkCaught = !!e.bankMismatch; }
+const avg = a => (a.reduce((x, y) => x + y, 0) / Math.max(1, a.length)).toFixed(1);
+for (const s of ['S', 'M', 'L']) console.log(s, 'gen ms avg', avg(genMs[s]), 'max', Math.max(...genMs[s]), 'words', avg(stats[s].map(x => x.words)), 'ones', avg(stats[s].map(x => x.ones)), 'twos', avg(stats[s].map(x => x.twos)), 'letters', avg(stats[s].map(x => x.letters)));
+console.log({ games, fails, rtFail, genFail, maxCode, prefixOk, shrinkCaught });

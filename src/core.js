@@ -1,0 +1,478 @@
+/* Krzyżak core: word bank, Scandinavian crossword generator, tile-game rules and game codes. Pure functions, no DOM. */
+(function (root) {
+  'use strict';
+  const ANS_RE = /^[A-ZĄĆĘŁŃÓŚŹŻ]{1,12}$/;
+
+  // Bank lines: "ANSWER|clue". The order is part of the game-code format: only ever append.
+  function parseBank(text) {
+    const seen = new Set(), out = [];
+    for (const raw of String(text).split('\n')) {
+      if (!raw || raw[0] === '#') continue;
+      const i = raw.indexOf('|');
+      if (i < 0) continue;
+      const s = raw.slice(0, i).trim().toLocaleUpperCase('pl');
+      const c = raw.slice(i + 1).trim();
+      if (!ANS_RE.test(s) || !c) continue;
+      const key = s + '|' + c;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push({ s, c, i: out.length, w: s.length <= 2 ? 1 : c[0] === '_' || /^\S*_/.test(c) ? 2 : 3 });
+    }
+    return out;
+  }
+  function fnv16str(str) { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return (h ^ (h >>> 16)) & 0xffff; }
+  const sigCache = new WeakMap();
+  function bankSig(bank, n) {
+    let m = sigCache.get(bank); if (!m) { m = new Map(); sigCache.set(bank, m); }
+    if (!m.has(n)) { let s = ''; for (let i = 0; i < n; i++) s += bank[i].s + '|' + bank[i].c + '\n'; m.set(n, fnv16str(s)); }
+    return m.get(n);
+  }
+
+  function mulberry32(a) {
+    return function () {
+      a |= 0; a = (a + 0x6D2B79F5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function shuffle(arr, rng) {
+    for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); const t = arr[i]; arr[i] = arr[j]; arr[j] = t; }
+    return arr;
+  }
+
+  /* ---------- generator: dense grid, row 0 and column 0 hold clue cells ---------- */
+  const SIZES = {
+    S: { R: 8, C: 7, max1: 6, max2: 8, q: 0.14 },
+    M: { R: 10, C: 8, max1: 9, max2: 11, q: 0.15 },
+    L: { R: 10, C: 9, max1: 10, max2: 12, q: 0.15 }
+  };
+  const idxCache = new WeakMap();
+  function bankIndex(bank) {
+    if (idxCache.has(bank)) return idxCache.get(bank);
+    const mk = () => ({ ch: new Map(), end: null, mask: 0, n: 0 });
+    const rootN = mk(), single = new Map();
+    for (const w of bank) {
+      if (w.s.length === 1) { if (!single.has(w.s)) single.set(w.s, []); single.get(w.s).push(w.i); continue; }
+      let n = rootN;
+      for (const ch of w.s) { if (!n.ch.has(ch)) n.ch.set(ch, mk()); n = n.ch.get(ch); }
+      if (!n.end) n.end = [];
+      n.end.push(w.i);
+    }
+    (function rec(n) {
+      let m = n.end ? 1 : 0, cnt = n.end ? Math.max(...n.end.map(i => bank[i].w)) : 0;
+      for (const c of n.ch.values()) { const [cm, cc] = rec(c); m |= cm << 1; cnt += cc; }
+      n.mask = m; n.n = cnt; return [m, cnt];
+    })(rootN);
+    const idx = { root: rootN, single };
+    idxCache.set(bank, idx);
+    return idx;
+  }
+
+  function fillGrid(bank, idx, cfg, rng, budget) {
+    const R = cfg.R, C = cfg.C, root = idx.root;
+    const g = Array.from({ length: R }, (_, r) => Array.from({ length: C }, (_, c) => (r === 0 || c === 0 ? '#' : null)));
+    const usedNode = new Set(), usedSingle = new Set();
+    const hClued = Array.from({ length: R }, () => new Array(C).fill(false));
+    const qRight = Array.from({ length: R }, () => new Array(C).fill(null));
+    const words = [];
+    const vs = new Array(C).fill(1), vn = new Array(C).fill(null);
+    let steps = 0, qCount = 0, ones = 0, twos = 0;
+
+    const canCloseH = (r, pos) => r !== 1 && g[r - 1][pos] !== '#' && !(r === R - 1 && pos === C - 1);
+    const canCloseV = (c, pos) => c !== 1 && pos !== 1 && !(pos === R - 1 && c === C - 1);
+    function feasible(node, s, L, N, canClose) {
+      if (L === 1 && (s + 1 === N || canClose(s + 1))) return true;
+      if (!node) return false;
+      let m = node.mask;
+      for (let k = 0; m; k++, m >>>= 1) {
+        if (!(m & 1)) continue;
+        const tot = L + k;
+        if (tot < 2) continue;
+        const pos = s + tot;
+        if (pos > N) break;
+        if (pos === N || canClose(pos)) return true;
+      }
+      return false;
+    }
+    function closeRun(dir, r0, c0, L, node) {
+      if (L === 1) {
+        if (ones >= cfg.max1) return null;
+        const l = idx.single.get(g[r0][c0]);
+        const free = l ? l.filter(i => !usedSingle.has(i)) : [];
+        ones++;
+        if (!free.length) return () => { ones--; };
+        const si = free[Math.floor(rng() * free.length)];
+        usedSingle.add(si); words.push({ r: r0, c: c0, dir, len: 1, bi: si });
+        return () => { ones--; usedSingle.delete(si); words.pop(); };
+      }
+      if (L === 2 && twos >= cfg.max2) return null;
+      if (!node || !node.end || usedNode.has(node)) return null;
+      usedNode.add(node); if (L === 2) twos++;
+      const bi = node.end[Math.floor(rng() * node.end.length)];
+      words.push({ r: r0, c: c0, dir, len: L, bi });
+      return () => { usedNode.delete(node); if (L === 2) twos--; words.pop(); };
+    }
+    function closeH(r, cEnd, hs, hn) {
+      const before = words.length;
+      const u = closeRun('a', r, hs, cEnd - hs, hn);
+      if (!u) return null;
+      const clued = words.length > before, qc = hs - 1;
+      if (qc >= 1) { qRight[r][qc] = clued; if (r === R - 1 && !clued) { u(); return null; } }
+      else if (!clued) { u(); return null; }
+      if (clued) for (let c = hs; c < cEnd; c++) hClued[r][c] = true;
+      return () => { if (clued) for (let c = hs; c < cEnd; c++) hClued[r][c] = false; if (qc >= 1) qRight[r][qc] = null; u(); };
+    }
+    function closeV(c, rEnd, vsv, vnv) {
+      const before = words.length;
+      const u = closeRun('d', vsv, c, rEnd - vsv, vnv);
+      if (!u) return null;
+      const clued = words.length > before, qr = vsv - 1;
+      if (qr >= 1) { if (!clued && !(c === C - 1 ? false : qRight[qr][c])) { u(); return null; } }
+      else if (!clued) { u(); return null; }
+      if (!clued) for (let r = vsv; r < rEnd; r++) if (!hClued[r][c]) { u(); return null; }
+      return u;
+    }
+    function rec(r, c, hs, hn) {
+      if (++steps > budget) throw new Error('budget');
+      if (c === C) { r++; c = 1; hs = 1; hn = null; }
+      if (r === R) return true;
+      const qAllowed = r !== 1 && c !== 1 && g[r - 1][c] !== '#' && g[r][c - 1] !== '#' && !(r === R - 1 && c === C - 1);
+      const L = c - hs, vL = r - vs[c];
+      const hRoot = L === 0, vRoot = vL === 0;
+      const letters = [];
+      if ((hRoot || hn) && (vRoot || vn[c])) {
+        const cand = new Set();
+        if (hRoot && vRoot) { for (const k of root.ch.keys()) cand.add(k); for (const k of idx.single.keys()) cand.add(k); }
+        else if (hRoot) for (const k of vn[c].ch.keys()) cand.add(k);
+        else for (const k of hn.ch.keys()) cand.add(k);
+        for (const ch of cand) {
+          const nh = hRoot ? (root.ch.get(ch) || null) : hn.ch.get(ch);
+          const nv = vRoot ? (root.ch.get(ch) || null) : vn[c].ch.get(ch);
+          if (!hRoot && !nh) continue;
+          if (!vRoot && !nv) continue;
+          if (!feasible(nh, hs, L + 1, C, p => canCloseH(r, p))) continue;
+          if (!feasible(nv, vs[c], vL + 1, R, p => canCloseV(c, p))) continue;
+          const w = (nh ? Math.log2(2 + nh.n) : 1) * (nv ? Math.log2(2 + nv.n) : 1);
+          letters.push({ ch, nh, nv, key: w * (0.35 + rng()) });
+        }
+        letters.sort((a, b) => b.key - a.key);
+      }
+      let qFirst = false;
+      if (qAllowed) {
+        const done = (r - 1) * (C - 1) + (c - 1);
+        const dens = qCount / Math.max(1, done);
+        let p = L >= 3 ? 0.18 + 0.12 * (L - 3) : L === 2 ? 0.06 : 0.02;
+        if (vL >= 4) p += 0.08 * (vL - 3);
+        p *= dens < cfg.q ? 1.6 : 0.5;
+        qFirst = rng() < Math.min(0.9, p);
+      }
+      const tryQ = () => {
+        if (!qAllowed) return false;
+        const uh = closeH(r, c, hs, hn); if (!uh) return false;
+        const uv = closeV(c, r, vs[c], vn[c]); if (!uv) { uh(); return false; }
+        g[r][c] = '#'; qCount++;
+        const ovs = vs[c], ovn = vn[c];
+        vs[c] = r + 1; vn[c] = null;
+        if (rec(r, c + 1, c + 1, null)) return true;
+        vs[c] = ovs; vn[c] = ovn; g[r][c] = null; qCount--;
+        uv(); uh();
+        return false;
+      };
+      if (qFirst && tryQ()) return true;
+      for (const o of letters) {
+        g[r][c] = o.ch;
+        const ovn = vn[c];
+        vn[c] = o.nv;
+        let uh = null, uv = null, ok = true;
+        if (c === C - 1) { uh = closeH(r, C, hs, o.nh); if (!uh) ok = false; }
+        if (ok && r === R - 1) { uv = closeV(c, R, vs[c], o.nv); if (!uv) ok = false; }
+        if (ok && rec(r, c + 1, hs, o.nh)) return true;
+        if (uv) uv(); if (uh) uh();
+        vn[c] = ovn; g[r][c] = null;
+      }
+      if (!qFirst && tryQ()) return true;
+      return false;
+    }
+    try { if (!rec(1, 1, 1, null)) return null; } catch (e) { if (e.message === 'budget') return null; throw e; }
+    return { g, words: words.slice() };
+  }
+
+  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word and the clue cell keeps another clue.
+  function pruneSingles(words, C) {
+    const key = (r, c) => r * C + c;
+    const clueOf = w => (w.dir === 'a' ? key(w.r, w.c - 1) : key(w.r - 1, w.c));
+    const cellsOf = w => { const a = []; for (let i = 0; i < w.len; i++) a.push(w.dir === 'a' ? key(w.r, w.c + i) : key(w.r + i, w.c)); return a; };
+    const out = words.slice();
+    for (let changed = true; changed;) {
+      changed = false;
+      for (let i = 0; i < out.length; i++) {
+        const w = out[i]; if (w.len !== 1) continue;
+        const k = cellsOf(w)[0], q = clueOf(w);
+        const crossed = out.some((v, j) => j !== i && v.dir !== w.dir && v.len >= 2 && cellsOf(v).includes(k));
+        const shared = out.some((v, j) => j !== i && clueOf(v) === q);
+        if (crossed && shared) { out.splice(i, 1); changed = true; break; }
+      }
+    }
+    return out;
+  }
+
+  const ansCache = new WeakMap();
+  function answersIndex(bank) {
+    if (!ansCache.has(bank)) { const m = new Map(); for (const w of bank) { if (!m.has(w.s)) m.set(w.s, []); m.get(w.s).push(w.i); } ansCache.set(bank, m); }
+    return ansCache.get(bank);
+  }
+  const clueLen = c => [...c].length;
+  function generate(bank, size, seed) {
+    const cfg = SIZES[size] || SIZES.M, idx = bankIndex(bank);
+    let best = null, found = 0;
+    for (let att = 0; att < 240 && found < 5; att++) {
+      const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
+      const res = fillGrid(bank, idx, cfg, rng, 6000);
+      if (!res) continue;
+      const words = pruneSingles(res.words, cfg.C);
+      // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
+      const qOf = w => (w.dir === 'a' ? w.r * cfg.C + w.c - 1 : (w.r - 1) * cfg.C + w.c);
+      const perQ = new Map();
+      for (const w of words) perQ.set(qOf(w), (perQ.get(qOf(w)) || 0) + 1);
+      const byAns = answersIndex(bank);
+      const ents = words.map(w => {
+        let bi = w.bi;
+        if (perQ.get(qOf(w)) > 1) {
+          const alts = byAns.get(bank[bi].s) || [bi];
+          const best = Math.min(...alts.map(i => clueLen(bank[i].c)));
+          if (clueLen(bank[bi].c) > best) { const short = alts.filter(i => clueLen(bank[i].c) === best); bi = short[Math.floor(rng() * short.length)]; }
+        }
+        return { bi, r: w.r, c: w.c, dir: w.dir };
+      });
+      const lay = { rows: cfg.R, cols: cfg.C, ents };
+      const puz = buildPuzzle(bank, lay);
+      if (!puz) continue;
+      found++;
+      // prefer grids whose shared clue cells hold short clues and with few one-letter answers
+      let pen = 0;
+      for (const q of puz.clues.values()) if (q.a && q.d) for (const id of [q.a, q.d]) { const n = clueLen(puz.byId.get(id).clue); if (n > 12) pen += n - 12; }
+      pen += 2 * puz.entries.filter(e => e.ans.length === 1).length + Math.max(0, puz.entries.filter(e => e.ans.length === 2).length - 6);
+      if (!best || pen < best.pen) best = { pen, lay };
+      if (pen <= 3) break;
+    }
+    return best ? best.lay : null;
+  }
+
+  // Turns a layout into a playable puzzle. Cell index k = r * cols + c.
+  function buildPuzzle(bank, lay) {
+    const { rows, cols } = lay;
+    if (!(rows >= 3 && cols >= 3 && rows <= 16 && cols <= 16)) return null;
+    const letters = new Map(), clues = new Map(), entries = [], byId = new Map();
+    for (const en of lay.ents) {
+      const w = bank[en.bi];
+      if (!w) return null;
+      const dr = en.dir === 'd' ? 1 : 0, dc = en.dir === 'a' ? 1 : 0;
+      const qr = en.r - dr, qc = en.c - dc;
+      if (qr < 0 || qc < 0 || en.r + dr * (w.s.length - 1) >= rows || en.c + dc * (w.s.length - 1) >= cols) return null;
+      const cells = [];
+      for (let i = 0; i < w.s.length; i++) cells.push((en.r + dr * i) * cols + en.c + dc * i);
+      const id = en.dir + cells[0];
+      if (byId.has(id)) return null;
+      const q = qr * cols + qc;
+      const e = { id, dir: en.dir, r: en.r, c: en.c, ans: w.s, clue: w.c, cells, bi: en.bi, q };
+      for (let i = 0; i < cells.length; i++) {
+        const k = cells[i], x = letters.get(k) || { ch: w.s[i], a: null, d: null };
+        if (x.ch !== w.s[i] || x[en.dir]) return null;
+        x[en.dir] = id; letters.set(k, x);
+      }
+      if (!clues.has(q)) clues.set(q, { a: null, d: null });
+      const cq = clues.get(q);
+      if (cq[en.dir]) return null;
+      cq[en.dir] = id;
+      entries.push(e); byId.set(id, e);
+    }
+    for (const q of clues.keys()) if (letters.has(q)) return null;
+    // every letter cell must be reachable from a clue
+    entries.sort((x, y) => (x.dir === y.dir ? x.cells[0] - y.cells[0] : x.dir === 'a' ? -1 : 1));
+    return { rows, cols, entries, byId, letters, clues, keys: [...letters.keys()].sort((a, b) => a - b) };
+  }
+
+  /* ---------- tile game ---------- */
+  const RACK = 5, ALL_BONUS = 10, HINT_COST = 2, WRONG_COST = 1, REVEAL = 0.2;
+
+  function newState(puz, def) {
+    const rng = mulberry32((def.seed ^ 0x9e3779b9) >>> 0);
+    const cells = shuffle(puz.keys.slice(), rng);
+    const left = new Map(puz.entries.map(e => [e.id, e.cells.length]));
+    const want = Math.round(cells.length * REVEAL), owner = new Map();
+    for (const k of cells) {
+      if (owner.size >= want) break;
+      const x = puz.letters.get(k), ids = [x.a, x.d].filter(Boolean);
+      if (!ids.length || ids.some(id => left.get(id) <= 2)) continue;
+      owner.set(k, -1); ids.forEach(id => left.set(id, left.get(id) - 1));
+    }
+    const deck = shuffle(cells.filter(k => !owner.has(k)).map(k => puz.letters.get(k).ch), rng);
+    const np = def.np === 1 ? 1 : 2;
+    const st = { np, first: np === 2 && def.first === 1 ? 1 : 0, turn: 0, owner, racks: [], deck, scores: new Array(np).fill(0), dry: 0, over: false, end: '', last: null, history: [] };
+    for (let p = 0; p < np; p++) st.racks.push(st.deck.splice(0, RACK));
+    return st;
+  }
+
+  const toMove = st => (st.turn + (st.first || 0)) % st.np;
+  function bad(msg) { const e = new Error(msg); e.badMove = true; return e; }
+
+  // move: {t:0, h, pl:[[rackIndex, cell], ...]} place | {t:1, h, mask} swap | {t:2, h} pass
+  function applyMove(puz, st, mv) {
+    if (st.over) throw bad('game over');
+    const p = toMove(st), rack = st.racks[p];
+    const h = Math.max(0, Math.min(31, mv.h | 0));
+    const res = { p, t: mv.t, h, tiles: 0, miss: 0, words: [], all: false, pts: 0, cells: [], missCells: [], swapped: 0 };
+    if (mv.t === 0) {
+      const pl = Array.isArray(mv.pl) ? mv.pl : [];
+      if (!pl.length || pl.length > rack.length) throw bad('placement size');
+      const ri = new Set(), ks = new Set();
+      for (const [i, k] of pl) {
+        if (!(i >= 0 && i < rack.length) || ri.has(i) || ks.has(k) || !puz.letters.has(k) || st.owner.has(k)) throw bad('placement');
+        ri.add(i); ks.add(k);
+      }
+      const good = [];
+      for (const [i, k] of pl) {
+        if (rack[i] === puz.letters.get(k).ch) { good.push(i); st.owner.set(k, p); res.cells.push(k); res.tiles++; }
+        else { res.miss++; res.missCells.push(k); }
+      }
+      const touched = new Set();
+      for (const k of res.cells) { const x = puz.letters.get(k); if (x.a) touched.add(x.a); if (x.d) touched.add(x.d); }
+      for (const e of puz.entries) {
+        if (!touched.has(e.id)) continue;
+        if (e.cells.every(k => st.owner.has(k))) { res.words.push(e.id); res.pts += e.ans.length; }
+      }
+      res.pts += res.tiles - res.miss * WRONG_COST;
+      if (pl.length === RACK && res.miss === 0) { res.all = true; res.pts += ALL_BONUS; }
+      good.sort((a, b) => b - a).forEach(i => rack.splice(i, 1));
+    } else if (mv.t === 1) {
+      const idx = [];
+      for (let i = 0; i < RACK; i++) if ((mv.mask | 0) & (1 << i)) idx.push(i);
+      if (!idx.length || idx.some(i => i >= rack.length) || idx.length > st.deck.length) throw bad('swap');
+      const drawn = st.deck.splice(0, idx.length);
+      const back = idx.sort((a, b) => b - a).map(i => rack.splice(i, 1)[0]).reverse();
+      rack.push(...drawn); st.deck.push(...back);
+      res.swapped = idx.length;
+    } else if (mv.t !== 2) throw bad('type');
+    res.pts -= h * HINT_COST;
+    st.scores[p] += res.pts;
+    while (rack.length < RACK && st.deck.length) rack.push(st.deck.shift());
+    st.dry = res.tiles > 0 ? 0 : st.dry + 1;
+    st.turn++;
+    if (st.owner.size === puz.letters.size) { st.over = true; st.end = 'full'; }
+    else if (st.dry >= (st.np === 2 ? 6 : 3)) { st.over = true; st.end = 'stuck'; }
+    else if (st.np === 2 && !st.racks[toMove(st)].length) { st.turn++; res.skip = true; }
+    st.last = res; st.history.push(res);
+    return res;
+  }
+
+  function replay(bank, def, moves) {
+    const puz = buildPuzzle(bank, def.lay);
+    if (!puz) throw bad('layout');
+    const st = newState(puz, def);
+    for (const m of moves) applyMove(puz, st, m);
+    return { puz, st };
+  }
+
+  function findHint(puz, st, p, tentCells, tentTiles, focusId) {
+    const rack = st.racks[p];
+    let best = null;
+    const fill = id => { const e = puz.byId.get(id); return e.cells.filter(k => st.owner.has(k) || tentCells.has(k)).length / e.cells.length; };
+    for (const k of puz.keys) {
+      if (st.owner.has(k) || tentCells.has(k)) continue;
+      const x = puz.letters.get(k);
+      const ri = rack.findIndex((ch, i) => ch === x.ch && !tentTiles.has(i));
+      if (ri < 0) continue;
+      const ids = [x.a, x.d].filter(Boolean);
+      const score = (focusId && ids.includes(focusId) ? 100 : 0) + Math.max(...ids.map(fill)) * 10 + ids.length;
+      if (!best || score > best.score) best = { ri, k, score };
+    }
+    return best;
+  }
+
+  /* ---------- game codes ---------- */
+  const B62 = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+  const FMT = 3;
+  function fnv16(bytes) { let h = 0x811c9dc5; for (const b of bytes) { h ^= b; h = Math.imul(h, 16777619) >>> 0; } return (h ^ (h >>> 16)) & 0xffff; }
+  function toB62(bytes) { let n = 1n; for (const b of bytes) n = (n << 8n) | BigInt(b); let s = ''; while (n > 0n) { s = B62[Number(n % 62n)] + s; n /= 62n; } return s; }
+  function fromB62(s) {
+    let n = 0n;
+    for (const ch of s) { const v = B62.indexOf(ch); if (v < 0) throw bad('char'); n = n * 62n + BigInt(v); }
+    const out = [];
+    while (n > 1n) { out.unshift(Number(n & 255n)); n >>= 8n; }
+    if (n !== 1n) throw bad('sentinel');
+    return out;
+  }
+  function writer() {
+    const b = [];
+    const w = {
+      b, u8: x => b.push(x & 255),
+      uv: x => { x = Math.floor(x); while (x >= 128) { b.push((x % 128) | 128); x = Math.floor(x / 128); } b.push(x); },
+      str: s => { const cps = [...String(s || '')].slice(0, 40); w.uv(cps.length); for (const c of cps) w.uv(c.codePointAt(0)); }
+    };
+    return w;
+  }
+  function reader(b) {
+    let i = 0;
+    const r = {
+      left: () => b.length - i,
+      u8: () => { if (i >= b.length) throw bad('eof'); return b[i++]; },
+      uv: () => { let x = 0, m = 1, c; do { c = r.u8(); x += (c & 127) * m; m *= 128; if (m > 2 ** 42) throw bad('varint'); } while (c & 128); return x; },
+      str: () => { const n = r.uv(); if (n > 300) throw bad('str'); let s = ''; for (let j = 0; j < n; j++) { const cp = r.uv(); if (cp > 0x10ffff) throw bad('cp'); s += String.fromCodePoint(cp); } return s; }
+    };
+    return r;
+  }
+  function encodeGame(bank, def, moves) {
+    const w = writer(), n = bank.length, sig = bankSig(bank, n);
+    w.u8(FMT); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    w.uv(def.seed >>> 0); w.u8(def.np); if (def.np === 2) w.u8(def.first === 1 ? 1 : 0);
+    w.str(def.names[0]); if (def.np === 2) w.str(def.names[1]);
+    w.u8(def.lay.rows); w.u8(def.lay.cols); w.uv(def.lay.ents.length);
+    for (const e of def.lay.ents) { w.uv(e.bi); w.u8(e.r); w.u8(e.c); w.u8(e.dir === 'd' ? 1 : 0); }
+    w.uv(moves.length);
+    for (const m of moves) {
+      w.u8((m.t & 3) | (Math.min(31, m.h | 0) << 2));
+      if (m.t === 0) { w.u8(m.pl.length); for (const [ri, k] of m.pl) { w.u8(ri); w.u8(k); } }
+      else if (m.t === 1) w.u8(m.mask);
+    }
+    const sum = fnv16(w.b); w.u8(sum >> 8); w.u8(sum);
+    return toB62(w.b);
+  }
+  function decodeGame(bank, code) {
+    const bytes = fromB62(String(code || '').trim());
+    if (bytes.length < 12) throw bad('short');
+    const body = bytes.slice(0, -2), sum = (bytes[bytes.length - 2] << 8) | bytes[bytes.length - 1];
+    if (fnv16(body) !== sum) throw bad('checksum');
+    const r = reader(body);
+    if (r.u8() !== FMT) throw bad('format');
+    const n = r.uv(), sig = (r.u8() << 8) | r.u8();
+    if (n > bank.length || bankSig(bank, n) !== sig) { const e = bad('bank'); e.bankMismatch = true; throw e; }
+    const seed = r.uv() >>> 0, np = r.u8();
+    if (np !== 1 && np !== 2) throw bad('np');
+    const first = np === 2 ? r.u8() : 0;
+    if (first > 1) throw bad('first');
+    const names = [r.str(), np === 2 ? r.str() : ''];
+    const rows = r.u8(), cols = r.u8(), ne = r.uv();
+    if (ne > 80) throw bad('entries');
+    const ents = [];
+    for (let i = 0; i < ne; i++) { const bi = r.uv(); if (bi >= n) throw bad('bi'); ents.push({ bi, r: r.u8(), c: r.u8(), dir: r.u8() ? 'd' : 'a' }); }
+    const nm = r.uv();
+    if (nm > 400) throw bad('moves');
+    const moves = [];
+    for (let i = 0; i < nm; i++) {
+      const head = r.u8(), t = head & 3, h = head >> 2;
+      if (t === 0) { const k = r.u8(); if (k > 5) throw bad('pl'); const pl = []; for (let j = 0; j < k; j++) pl.push([r.u8(), r.u8()]); moves.push({ t, h, pl }); }
+      else if (t === 1) moves.push({ t, h, mask: r.u8() });
+      else if (t === 2) moves.push({ t, h });
+      else throw bad('type');
+    }
+    if (r.left() !== 0) throw bad('trailing');
+    return { def: { seed, np, first, names, lay: { rows, cols, ents } }, moves };
+  }
+  function sizeOf(lay) { for (const k of Object.keys(SIZES)) if (SIZES[k].R === lay.rows && SIZES[k].C === lay.cols) return k; return 'M'; }
+
+  const api = { parseBank, bankSig, mulberry32, generate, buildPuzzle, SIZES, RACK, ALL_BONUS, HINT_COST, WRONG_COST,
+    newState, applyMove, replay, findHint, encodeGame, decodeGame, toMove, sizeOf };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.KrzCore = api;
+})(this);

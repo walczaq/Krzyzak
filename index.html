@@ -1,0 +1,5351 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f0f10">
+<meta name="description" content="Krzyżak: skandynawka na kafelkach dla dwojga. Gracie na żywo, każdy na swoim telefonie.">
+<title>Krzyżak: skandynawka na żywo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f0f10'/%3E%3Crect x='10' y='10' width='21' height='21' fill='%23dfe8ff'/%3E%3Crect x='33' y='10' width='21' height='21' fill='%23fbefc8'/%3E%3Crect x='10' y='33' width='21' height='21' fill='%23fbefc8'/%3E%3Crect x='33' y='33' width='21' height='21' fill='%23fff27a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a lively newspaper puzzle corner where two people play the same Scandinavian crossword live
+   IDEA: the printed "skandynawka" page with clue text inside blue cells, plus a wooden tile rack
+   PICTURE: the live grid with soft blue clue cells, arrows into the answers, cream tiles; the lobby shows a mini grid with a cross spider
+   COLOUR and TYPE: paper white and black ink, highlighter yellow, cream tiles, blue and red player inks; Archivo 400 to 800, condensed for clues
+   LAYOUT: phone-first column (bar, scores, grid, rack, actions); lobby: band, picture, new game, list */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121317);--ink:light-dark(#141414,#f0efe9);--mut:light-dark(#62625e,#a5a59f);
+--paper:light-dark(#ffffff,#1c1d22);--line:light-dark(#141414,#686a73);--soft:light-dark(#f1f1ee,#23252b);--soft2:light-dark(#e4e4df,#2e3037);
+--hl:light-dark(#fff27a,#e9d33f);--hl2:light-dark(#ffcf1f,#ffb000);--band:#0f0f10;
+--qbg:light-dark(#dfe8ff,#233358);--qink:light-dark(#13245c,#dbe5ff);--arrow:light-dark(#13245c,#c9d7ff);
+--tile:#fbefc8;--tile2:#e2cf93;--tileink:#2a2110;
+--p0:light-dark(#1d4ed8,#8aa6ff);--p1:light-dark(#d1203a,#ff8092);--q0:#1d4ed8;--q1:#c41a33;
+--ok:light-dark(#178a3a,#58d68d);--warn:light-dark(#b36b00,#ffb547);
+--bad:light-dark(#c4141f,#ff6b6b);--f:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+--fc:'Archivo','Avenir Next Condensed','sans-serif-condensed','Roboto Condensed','Arial Narrow','Liberation Sans Narrow','DejaVu Sans Condensed',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--f);overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}
+button{touch-action:manipulation;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--hl2);outline-offset:2px}
+[hidden]{display:none!important}
+body.ingame{overflow:hidden}
+
+/* lobby */
+.band{background:var(--band);color:#fff;padding:26px max(5vw,18px) 84px}
+.band h1{margin:0;font-size:clamp(38px,9vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+.band p{margin:8px 0 0;color:#d6d6d0;max-width:34ch;font-size:17px;text-wrap:balance}
+.hero{position:relative;margin:-62px auto 0;width:max-content;max-width:calc(100% - 24px)}
+.hero .board{--cs:min(13vw,56px);pointer-events:none}
+.spider{position:absolute;right:calc(var(--cs,52px)*.15);top:-214px;width:56px;height:264px;transform-origin:28px 0;animation:swing 5s ease-in-out infinite;pointer-events:none}
+@keyframes swing{0%,100%{transform:rotate(3deg)}50%{transform:rotate(-4deg)}}
+.wrap{max-width:720px;margin:0 auto;padding:22px max(4vw,14px) 48px;display:grid;gap:18px}
+.card{background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:18px}
+.card h2{margin:0 0 12px;font-size:22px;line-height:1.1}
+.fld{display:grid;gap:4px;margin-bottom:14px}
+.fld span,.lbl{font-size:14px;font-weight:600;color:var(--mut)}
+.fld input,.sheetBody input{height:48px;border:2px solid var(--ink);border-radius:10px;padding:0 12px;background:var(--bg);font-size:16px;width:100%}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 14px}
+.seg button{min-height:54px;border:2px solid var(--ink);border-radius:10px;background:var(--bg);padding:6px 8px;display:grid;gap:1px;align-content:center;text-align:center;font-weight:700}
+.seg button small{font-weight:500;font-size:13px;color:var(--mut)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button[aria-pressed=true] small{color:inherit;opacity:.8}
+.primary{width:100%;height:54px;border:0;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:800;font-size:18px}
+.secondary{width:100%;height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);font-weight:800;font-size:16px;margin-top:10px}
+.primary:disabled,.secondary:disabled{opacity:.45;cursor:default}
+.note{margin:12px 0 0;font-size:14px;color:var(--mut)}
+.rowh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.link{border:0;background:none;padding:6px 0;font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.games{list-style:none;margin:0;padding:0;display:grid}
+.games li{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--soft2)}
+.games li:first-child{border-top:0}
+.games .gi{flex:1;display:grid;gap:2px}
+.games .gi b{font-size:16px;line-height:1.25}
+.games .gi span{font-size:14px;color:var(--mut)}
+.games .gi .st{color:var(--ink);font-weight:700}
+.games .gi .st.go{background:var(--hl);color:#141414;justify-self:start;padding:0 6px;border-radius:4px}
+.gbtn{height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--ink);background:var(--bg);font-weight:800;white-space:nowrap}
+.del{width:44px;height:44px;border:0;background:none;color:var(--mut);font-size:22px;border-radius:10px}
+.empty{color:var(--mut);margin:0;padding:6px 0}
+
+/* game */
+.game{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--bg);height:100dvh}
+.gbar{display:flex;align-items:center;gap:6px;padding:6px 8px;padding-top:max(6px,env(safe-area-inset-top));background:var(--band);color:#fff}
+.ib{min-width:44px;height:42px;border:0;border-radius:9px;background:transparent;font-size:24px;line-height:1;display:grid;place-items:center;color:inherit}
+.gtitle{flex:1;display:grid;line-height:1.15}
+.gtitle b{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gtitle span{font-size:12.5px;color:#cfcfc8;display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden}
+.gtitle span i{width:8px;height:8px;border-radius:50%;background:#8b8b86;flex:none}
+.gtitle span i.ok{background:#3fd27a}.gtitle span i.wait{background:#ffb547}.gtitle span i.off{background:#ff6b6b}
+.scores{display:flex;align-items:center;gap:8px;padding:6px 10px 2px}
+.pl{flex:1;display:flex;align-items:center;gap:8px;padding:5px 10px;border-radius:12px;background:var(--soft);border:2px solid transparent;min-width:0}
+.pl .dot{width:12px;height:12px;border-radius:50%;background:var(--pc);flex:none}
+.pl .nm{flex:1;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl b{font-variant-numeric:tabular-nums;font-size:20px;line-height:1}
+.pl.turn{border-color:var(--ink);background:var(--hl);color:#141414}
+.bag{flex:none;display:grid;justify-items:center;line-height:1.1;font-size:11px;color:var(--mut);padding:0 2px}
+.bag b{font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums}
+.status{display:flex;align-items:center;gap:8px;padding:2px 12px 4px;font-size:14px;min-height:34px}
+.status:empty{display:none}
+.status p{margin:0;flex:1;line-height:1.3}
+.btn{height:40px;padding:0 14px;border-radius:9px;border:2px solid var(--ink);background:var(--paper);font-weight:800;white-space:nowrap}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn:disabled{opacity:.4;cursor:default}
+.boardwrap{flex:1;min-height:0;overflow:auto;display:grid;place-items:center;padding:4px 6px;overscroll-behavior:contain}
+.board{display:grid;gap:1px;padding:1px;background:var(--line);--cs:44px;grid-auto-rows:var(--cs);border:2px solid var(--line);border-radius:3px}
+.board>div{position:relative;user-select:none;-webkit-user-select:none}
+.c{background:var(--paper);display:grid;place-items:center;line-height:1;font-weight:800;font-size:calc(var(--cs)*.56);cursor:pointer}
+.c span{pointer-events:none}
+.corner{background:var(--band);color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;font-size:calc(var(--cs)*.2);line-height:1.05;letter-spacing:.02em}
+.corner b{display:block;font-size:calc(var(--cs)*.34)}
+.x{background:var(--soft2)}
+.q{background:var(--qbg);color:var(--qink);display:grid;grid-template-rows:1fr;cursor:pointer;z-index:1}
+.q.two{grid-template-rows:1fr 1fr}
+.q.two .h+.h{border-top:1px solid color-mix(in srgb,var(--qink) 35%,transparent)}
+.h{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:1px 2px;min-height:0}
+.h .t{display:block;max-width:100%;max-height:100%;overflow:hidden;font-family:var(--fc);font-stretch:72%;font-weight:700;text-transform:uppercase;line-height:1.16;padding:.1em 0 .04em;font-size:var(--fs,9px);overflow-wrap:normal;word-break:normal;hyphens:manual}
+.h.brk .t{overflow-wrap:anywhere}
+.bl{display:inline-block;width:.95em;height:.75em;border-bottom:.13em solid currentColor;margin:0 .06em;vertical-align:baseline}
+.h.em .t{font-size:calc(var(--cs)*.56);line-height:1;text-transform:none;font-stretch:100%;overflow:visible}
+.q.two .h.em .t{font-size:calc(var(--cs)*.34)}
+.h.on{background:var(--hl);color:#141414}
+.h::after{content:'';position:absolute;width:0;height:0;border:calc(var(--cs)*.085 + 1px) solid transparent;z-index:3;pointer-events:none}
+.h.a::after{left:100%;top:50%;transform:translate(1px,-50%);border-left-color:var(--arrow);border-right-width:0}
+.h.d::after{top:100%;left:50%;transform:translate(-50%,1px);border-top-color:var(--arrow);border-bottom-width:0}
+.q.two .h.a::after{top:50%}
+.c.w{background:var(--hl)}
+.c.cur{background:var(--hl2)}
+.c.w,.c.cur{color:#141414}
+.c.R span{color:var(--ink)}
+.c.w.R span,.c.cur.R span{color:#141414}
+.c.P{background:color-mix(in srgb,var(--pc) 12%,var(--paper))}
+.c.P span{color:var(--pc)}
+.c.P.w,.c.P.cur{background:color-mix(in srgb,var(--pcd) 18%,var(--hl))}
+.c.P.w span,.c.P.cur span{color:var(--pcd)}
+.c.T span{display:grid;place-items:center;position:absolute;inset:2px;border-radius:5px;background:var(--tile);color:var(--tileink);box-shadow:inset 0 -3px 0 var(--tile2),0 1px 2px rgba(0,0,0,.35)}
+.c.drop{outline:3px solid var(--hl2);outline-offset:-3px}
+.c.hint{outline:3px dashed var(--bad);outline-offset:-4px}
+.c.last::after{content:'';position:absolute;left:3px;right:3px;bottom:2px;height:3px;border-radius:2px;background:var(--pc)}
+.c.miss{animation:shake .45s;background:color-mix(in srgb,var(--bad) 30%,var(--paper))}
+.c.pop span{animation:pop .55s}
+@keyframes shake{25%{transform:translateX(-3px)}50%{transform:translateX(3px)}75%{transform:translateX(-2px)}}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.3)}100%{transform:scale(1)}}
+.tray{background:var(--soft);padding:10px 8px calc(10px + env(safe-area-inset-bottom));display:grid;gap:10px;border-top:2px solid var(--ink)}
+.rack{display:flex;justify-content:center;gap:8px}
+.tl{width:min(16vw,60px);aspect-ratio:1;border:0;border-radius:10px;background:var(--tile);color:var(--tileink);font-weight:800;font-size:min(8.5vw,31px);box-shadow:inset 0 -5px 0 var(--tile2),0 2px 3px rgba(0,0,0,.3);transition:transform .12s;position:relative;padding:0;touch-action:none}
+.tl.sel{transform:translateY(-7px);box-shadow:inset 0 -5px 0 var(--tile2),0 0 0 3px var(--hl2),0 6px 10px rgba(0,0,0,.3)}
+.tl.gone{background:transparent;box-shadow:inset 0 0 0 2px var(--soft2);color:transparent;cursor:default}
+.tl.mark::after{content:'×';position:absolute;inset:0;display:grid;place-items:center;font-size:44px;color:var(--bad)}
+.tl.mark{opacity:.75}
+.tl.lift{opacity:.35}
+.tray.wait .tl{filter:saturate(.6);opacity:.8}
+.ghost{position:fixed;left:0;top:0;width:52px;height:52px;border-radius:10px;background:var(--tile);color:var(--tileink);font-weight:800;font-size:28px;display:grid;place-items:center;box-shadow:inset 0 -5px 0 var(--tile2),0 10px 22px rgba(0,0,0,.35);pointer-events:none;z-index:50;transform:translate(-50%,-70%)}
+.acts{display:grid;grid-template-columns:1fr 1.3fr 1fr 1.35fr;gap:6px}
+.scores,.status,.tray>*{width:100%;max-width:620px;margin-left:auto;margin-right:auto}
+.acts .btn{height:46px;padding:0 4px;font-size:13.5px;line-height:1.05;display:grid;place-content:center}
+.acts .btn small{font-size:11px;font-weight:600;opacity:.8}
+@media (max-height:700px){.tl{width:min(14vw,50px);font-size:25px}.acts .btn{height:40px}.tray{gap:8px;padding-top:8px}}
+/* sheets */
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center;z-index:20}
+.sheetIn{background:var(--bg);width:min(640px,100%);max-height:88dvh;border-radius:18px 18px 0 0;display:flex;flex-direction:column;border-top:3px solid var(--ink)}
+.sheetHead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border-bottom:1px solid var(--soft2)}
+.sheetHead h3{margin:0;font-size:20px;line-height:1.2}
+.sheetHead button{border:0;background:var(--soft);border-radius:9px;height:40px;padding:0 14px;font-weight:700}
+.sheetBody{overflow:auto;padding:10px 16px calc(22px + env(safe-area-inset-bottom))}
+.sheetBody p,.sheetBody li{line-height:1.5}
+.sheetBody ol,.sheetBody ul{padding-left:1.3em;margin:6px 0 12px}
+.sheetBody .stack{display:grid;gap:8px;margin-top:14px}
+.sheetBody .stack .btn{height:50px;font-size:16px;width:100%}
+.linkbox{display:block;width:100%;border:2px dashed var(--ink);border-radius:10px;padding:10px 12px;background:var(--soft);font-size:15px;word-break:break-all;user-select:all;-webkit-user-select:all}
+.small{font-size:13px;color:var(--mut)}
+.sheetBody .res{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}
+.res li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:17px}
+.res li.top{background:var(--hl);color:#141414}
+.res .dot{width:14px;height:14px;border-radius:50%;background:var(--pc);flex:none}
+.res b{margin-left:auto;font-variant-numeric:tabular-nums;font-size:20px}
+.big{font-size:clamp(28px,7vw,40px);line-height:1.05;margin:6px 0 4px;font-weight:800;text-wrap:balance}
+h4{margin:14px 0 6px;font-size:17px}
+@media (min-width:700px){.sheet{align-items:center}.sheetIn{border-radius:18px;border:3px solid var(--ink)}}
+.toast{position:fixed;left:50%;top:60px;transform:translate(-50%,-10px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:700;font-size:15px;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none;z-index:40;max-width:min(92vw,520px);text-align:center;line-height:1.3}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.spider,.c.miss,.c.pop span{animation:none}.toast,.tl{transition:none}}
+</style>
+</head>
+<body>
+<section id="lobby">
+  <header class="band">
+    <h1>Krzyżak</h1>
+    <p>Skandynawka na kafelkach dla dwojga. Gracie na żywo, każdy na swoim telefonie, bez kont.</p>
+  </header>
+  <div class="hero" aria-hidden="true">
+    <div class="board" id="mini"></div>
+    <svg class="spider" viewBox="0 0 70 330">
+      <defs><radialGradient id="ab" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#c88a4c"/><stop offset=".55" stop-color="#8a5526"/><stop offset="1" stop-color="#4e2c10"/></radialGradient></defs>
+      <line x1="35" y1="0" x2="35" y2="250" stroke="#9b9b95" stroke-width="1.6"/>
+      <g transform="translate(0 100)"><g fill="none" stroke="#3a2210" stroke-width="2.6" stroke-linecap="round">
+        <path d="M28 160 Q14 148 6 156"/><path d="M27 165 Q10 162 4 172"/><path d="M27 170 Q12 178 8 190"/><path d="M29 174 Q20 188 18 202"/>
+        <path d="M42 160 Q56 148 64 156"/><path d="M43 165 Q60 162 66 172"/><path d="M43 170 Q58 178 62 190"/><path d="M41 174 Q50 188 52 202"/>
+      </g>
+      <ellipse cx="35" cy="156" rx="7.5" ry="6.5" fill="#5a3416"/>
+      <ellipse cx="35" cy="178" rx="15" ry="17" fill="url(#ab)"/>
+      <g fill="#fff4dc"><rect x="33.6" y="166" width="2.8" height="18" rx="1.4"/><rect x="28" y="172.5" width="14" height="2.8" rx="1.4"/><circle cx="29" cy="183" r="1.4"/><circle cx="41" cy="183" r="1.4"/><circle cx="35" cy="188" r="1.3"/></g>
+      <circle cx="32.4" cy="153.5" r="1.3" fill="#fff"/><circle cx="37.6" cy="153.5" r="1.3" fill="#fff"/></g>
+    </svg>
+  </div>
+  <main class="wrap">
+    <section class="card" aria-labelledby="hNew">
+      <h2 id="hNew">Nowa gra</h2>
+      <label class="fld"><span>Twoje imię</span><input id="meName" maxlength="16" autocomplete="nickname" placeholder="np. Filip" enterkeyhint="done"></label>
+      <div class="lbl">Plansza</div>
+      <div class="seg" id="sizeSeg">
+        <button type="button" data-v="S">Mała<small>7 × 8</small></button>
+        <button type="button" data-v="M">Średnia<small>8 × 10</small></button>
+        <button type="button" data-v="L">Duża<small>9 × 10</small></button>
+      </div>
+      <button class="primary" id="duoBtn" type="button">Zagraj z kimś na żywo</button>
+      <button class="secondary" id="soloBtn" type="button">Trening solo</button>
+      <p class="note">Dostaniesz link do pokoju. Wyślij go raz, np. na Instagramie. Potem każdy ruch pojawia się u drugiej osoby od razu.</p>
+    </section>
+    <section class="card" aria-labelledby="hList">
+      <div class="rowh"><h2 id="hList">Twoje gry</h2><button class="link" id="helpBtn" type="button">Zasady</button></div>
+      <ul class="games" id="gameList"></ul>
+    </section>
+  </main>
+</section>
+
+<section id="game" class="game" hidden>
+  <header class="gbar">
+    <button class="ib" id="backBtn" type="button" aria-label="Wróć do listy gier">‹</button>
+    <div class="gtitle"><b id="gTitle">Krzyżak</b><span id="gSub"></span></div>
+    <button class="ib" id="menuBtn" type="button" aria-label="Więcej opcji">⋯</button>
+  </header>
+  <div class="scores" id="scores"></div>
+  <div class="status" id="status"></div>
+  <div class="boardwrap" id="boardWrap"><div class="board" id="board" aria-label="Plansza krzyżówki"></div></div>
+  <div class="tray" id="tray">
+    <div class="rack" id="rack"></div>
+    <div class="acts" id="acts"></div>
+  </div>
+</section>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheetIn" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheetHead"><h3 id="sheetTitle"></h3><button id="sheetClose" type="button">Zamknij</button></div>
+    <div class="sheetBody" id="sheetBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="text/plain" id="bank">
+# Krótkie odpowiedzi: litery, symbole, skróty, nuty. Format: ODPOWIEDŹ|hasło
+O|tlen
+N|azot
+H|wodór
+C|węgiel
+C|100 rzymskie
+S|siarka
+K|potas
+K|kelwin
+P|fosfor
+P|parking (znak)
+B|bor
+F|fluor
+I|jod
+I|oraz
+U|uran
+W|wolfram
+W|wat
+Y|itr
+V|wanad
+V|5 rzymskie
+X|10 rzymskie
+L|litr
+L|50 rzymskie
+D|500 rzymskie
+M|metr
+M|1000 rzymskie
+G|gram
+T|tona
+J|dżul
+A|pierwsza litera
+A|amper
+Ż|ostatnia litera
+Z|_ tobą
+E|witamina młodości
+W|_ domu
+U|_ cioci
+I|ty _ ja
+C|witamina z cytryny
+D|witamina słońca
+A|witamina wzroku
+R|promień (mat.)
+Ó|o kreskowane
+Ą|a z ogonkiem
+Ę|e z ogonkiem
+Ł|l z kreską
+Ś|s z kreską
+KM|kilometr
+KM|koń mechaniczny
+CM|centymetr
+MM|milimetr
+DM|decymetr
+KG|kilogram
+MG|miligram
+ML|mililitr
+HA|hektar
+AR|sto metrów kw.
+KW|kilowat
+HZ|herc
+KB|kilobajt
+MB|megabajt
+GB|gigabajt
+RF|radiofrekw.
+UE|Unia Europejska
+WC|toaleta
+TV|telewizja
+PC|pecet
+CD|płyta kompaktowa
+DJ|didżej
+SI|AI (pol.)
+PR|public relations
+PS|dopisek
+NP|na przykład
+TJ|to jest
+RP|nasze państwo
+ŚP|świętej pamięci
+PN|północ (skrót)
+PD|południe (skrót)
+OK|w porządku
+OK|zgoda!
+PL|Polska (skrót)
+DE|Niemcy (skrót)
+FR|Francja (skrót)
+GB|Wielka Brytania
+FE|żelazo
+AU|złoto
+AG|srebro
+CU|miedź
+NA|sód
+HE|hel
+NE|neon
+AR|argon
+ZN|cynk
+PB|ołów
+SN|cyna
+CA|wapń
+MG|magnez
+AL|glin
+SI|krzem
+LI|lit
+CL|chlor
+BR|brom
+SE|selen
+KR|krypton
+PT|platyna
+HG|rtęć
+NI|nikiel
+CO|kobalt
+MN|mangan
+CR|chrom
+TI|tytan
+BA|bar
+RA|rad
+DO|nuta C
+RE|nuta D
+MI|nuta E
+FA|nuta F
+LA|nuta A
+SI|nuta H
+PI|3,14...
+PI|grecka litera
+MI|grecka litera
+NI|grecka litera
+RO|grecka litera
+FI|grecka litera
+II|2 rzymskie
+IV|4 rzymskie
+VI|6 rzymskie
+IX|9 rzymskie
+XI|11 rzymskie
+XX|20 rzymskie
+ON|ten pan
+MY|ja i ty
+WY|ty i on
+TY|nie ja
+JA|ego
+NA|nie pod
+NA|przyimek
+ZA|nie przed
+OD|nie do
+PO|nie przed
+KU|w stronę
+ŻE|iż
+BO|ponieważ
+BY|żeby
+AŻ|dopóki nie
+NO|tak (pot.)
+TO|owo
+TU|w tym miejscu
+CO|cóż
+AJ|oj
+OJ|aj
+EJ|hej
+UF|ulga!
+AU|okrzyk bólu
+FE|fuj
+PA|cześć!
+HA|okrzyk triumfu
+BU|okrzyk strachu
+UL|dom pszczół
+OŚ|prosta obrotu
+OŚ|czasu lub symetrii
+AS|mistrz
+AS|karta
+IŁ|glina
+IŁ|samolot Iljuszyn
+JE|spożywa
+MA|posiada
+SĄ|istnieją
+DI|_alog
+DI|_ament
+IO|księżyc Jowisza
+OB|rzeka syberyjska
+PO|ital. rzeka (Pad)
+ZOO|menażeria
+ONZ|Nowy Jork, 1945
+PKP|kolej
+PKS|autobusy
+PKO|bank
+PZU|polisy
+ZUS|emerytury
+NFZ|zdrowie publiczne
+NBP|bank centralny
+PKB|produkt krajowy
+VAT|podatek
+PIT|zeznanie podatkowe
+NIP|numer podatnika
+BHP|bezpieczna praca
+AGD|pralki, lodówki
+RTV|radio i telewizja
+PIN|kod do karty
+SMS|wiadomość
+MMS|SMS ze zdjęciem
+GPS|nawigacja
+USB|złącze
+DVD|płyta z filmem
+LED|dioda
+LCD|ekran
+WWW|sieć
+DNA|kod genetyczny
+UFO|NLO
+SOS|ratunku!
+VIP|ważna osoba
+CEO|prezes (ang.)
+MSZ|dyplomacja
+MON|wojsko (resort)
+PRL|dawna Polska
+USA|Stany
+RFN|Niemcy (dawniej)
+NRD|wschodnie Niemcy
+LOT|nasze linie
+KSI|grecka litera
+PSI|grecka litera
+CHI|grecka litera
+TAU|grecka litera
+ETA|grecka litera
+SOL|nuta G
+EGO|ja
+ABC|podstawy
+ALE|lecz
+ALE|jasne piwo
+LUB|albo
+ANI|ni
+ACZ|choć
+NIC|zero
+NIC|żadna rzecz
+AHA|rozumiem!
+OHO|ojej!
+HEJ|cześć!
+HOP|skok!
+OCH|ach
+ACH|och
+ECH|szkoda!
+III|3 rzymskie
+VII|7 rzymskie
+XII|12 rzymskie
+XIV|14 rzymskie
+XXI|wiek obecny
+DAG|dekagram
+ITD|i tak dalej
+ITP|i tym podobne
+TZN|to znaczy
+TZW|tak zwany
+NATO|sojusz
+ZSRR|Związek Radziecki
+ALFA|grecka litera
+BETA|grecka litera
+ZETA|grecka litera
+JOTA|grecka litera
+JOTA|odrobina
+DELTA|grecka litera
+DELTA|ujście rzeki
+GAMMA|grecka litera
+KAPPA|grecka litera
+SIGMA|grecka litera
+OMEGA|grecka litera
+THETA|grecka litera
+LAMBDA|grecka litera
+# Odpowiedzi trzyliterowe
+KOT|mruczek
+KOT|łowca myszy
+LEW|król zwierząt
+LIS|rudy spryciarz
+LIS|Mikita
+JEŻ|kolczasty ssak
+ŁOŚ|olbrzymi jeleń
+KOŃ|rumak
+KOŃ|figura szachowa
+BYK|samiec krowy
+BYK|znak zodiaku
+WÓŁ|zwierzę pociągowe
+OSA|żądlący owad
+ŻUK|chrząszcz
+ŻUK|stary dostawczak
+MOL|szkodnik szafy
+SUM|wąsata ryba
+LIN|ryba stawowa
+JAŹ|ryba karpiowata
+JAK|wół z Tybetu
+JAK|w jaki sposób
+GNU|antylopa
+EMU|ptak nielot
+SĘP|kondor
+PAW|dumny ptak
+KOS|czarny śpiewak
+BĄK|trzmiel
+BĄK|zabawka wirująca
+MAK|czerwony kwiat
+MAK|nasiona do makowca
+BEZ|krzew lilak
+DĄB|daje żołędzie
+BUK|drzewo leśne
+LEN|roślina na płótno
+CIS|iglaste drzewo
+SER|gouda
+SER|nabiał
+SOK|napój z owoców
+RYŻ|zboże z Azji
+RYŻ|biały do sushi
+SÓL|przyprawa
+SÓL|NaCl
+RUM|trunek piratów
+GIN|jałowcówka
+MUS|deser
+MUS|przymus
+ŻUR|zupa na zakwasie
+OKO|narząd wzroku
+OKO|_ cyklonu
+NOS|narząd węchu
+NOS|_orożec
+ZĄB|kieł
+ZĄB|_ czasu
+BOK|flanka
+BOK|strona ciała
+PAS|talia
+PAS|nie licytuję
+DOM|chata
+DOM|_ino
+KOC|pled
+NOC|pora snu
+ROK|12 miesięcy
+MAJ|piąty miesiąc
+NIL|rzeka w Egipcie
+BUG|rzeka graniczna
+SAN|dopływ Wisły
+OKA|rzeka w Rosji
+REN|rzeka w Niemczech
+PAD|rzeka we Włoszech
+INN|rzeka w Austrii
+EWA|żona Adama
+ADA|_ Lovelace
+OLA|Aleksandra
+IGA|Świątek
+ALA|_ ma kota
+ELA|Elżbieta (zdr.)
+ULA|Urszula (zdr.)
+IZA|Izabela (zdr.)
+JAN|Kochanowski
+JAN|imię Pawła II
+PIĆ|gasić pragnienie
+BIĆ|uderzać
+LAĆ|polewać
+MYĆ|czyścić wodą
+WIĆ|splatać
+ŻYĆ|istnieć
+TYĆ|grubnąć
+RYĆ|kopać ryjem
+KUĆ|wbijać do głowy
+KUĆ|obrabiać żelazo
+IŚĆ|kroczyć
+BYĆ|istnieć
+DAĆ|ofiarować
+ZŁY|niedobry
+RAD|zadowolony
+RAD|pierwiastek Curie
+GRA|zabawa
+GRA|rozgrywka
+ZŁO|nie dobro
+DAR|prezent
+DAR|podarunek
+CUD|_ nad Wisłą
+BÓL|cierpienie
+ŁUK|broń Robin Hooda
+ŁUK|_ triumfalny
+LUK|właz na statku
+LOK|kędzior
+WAŁ|nasyp
+WAŁ|grobla
+PAL|słup
+KIJ|pałka
+LÓD|zamarznięta woda
+MIT|legenda
+RYM|kot-płot
+TON|dźwięk
+TON|brzmienie
+TOM|wolumin
+ŁOM|łomik
+ŁUP|zdobycz
+ŁUG|zasada sodowa
+WÓZ|furmanka
+TIR|ciężarówka
+BUS|mikrobus
+BAR|lokal
+BAR|bufet
+PUB|piwiarnia
+KAT|oprawca
+KAT|_alog
+PAN|jegomość
+PAN|_tera
+SAD|drzewa owocowe
+OGR|Shrek
+ELF|leśny duszek
+TUR|wymarły wół
+ŻAR|upał
+ŻAR|rozpalone węgle
+ZEW|wołanie
+ZEW|_ krwi
+KAC|ból po imprezie
+BAL|zabawa taneczna
+BAL|_kon
+RAJ|eden
+RAJ|niebo
+BIS|jeszcze raz!
+BÓR|las
+GAJ|lasek
+GAJ|małpi _
+JAR|wąwóz
+MUŁ|osioł z klaczą
+MUŁ|szlam
+PYŁ|kurz
+DYM|z komina
+GAZ|lotny stan
+GAZ|pedał w aucie
+LAK|wosk do pieczęci
+KIR|oznaka żałoby
+FAN|wielbiciel
+HIT|przebój
+SEN|marzenie nocne
+WIR|kłębowisko wody
+ŁÓJ|tłuszcz
+RÓG|narożnik
+RÓG|ostra kość u byka
+BÓG|stwórca
+ŁEB|głowa (pot.)
+PĘD|szybkość
+PĘD|kiełek
+STO|setka
+BÓJ|bitwa
+BAT|pejcz
+BAK|zbiornik paliwa
+KIL|stępka
+KIT|szpachla
+KOK|fryzura
+KOD|szyfr
+LOT|podróż samolotem
+MOP|do mycia podłóg
+RYJ|świński nos
+SOS|dodatek do mięsa
+TOR|szyny
+TOR|pierwiastek
+WĄS|nad wargą
+ZAD|tył zwierzęcia
+ZEZ|wada wzroku
+ŻAL|smutek
+BUT|obuwie
+BUT|trzewik
+PĄK|zawiązek kwiatu
+PIK|kolor w kartach
+ODA|utwór pochwalny
+ODA|_ do radości
+GOL|bramka
+GOL|trafienie
+MAT|koniec partii
+MAT|nie błyszczący
+PAT|remis w szachach
+WAT|jednostka mocy
+OPAŁ|paliwo
+ÓWCZESNY|dawny
+AUT|wyjście piłki
+SET|partia w tenisie
+TAK|owszem
+NIE|odmowa
+ILE|jak wiele?
+GDY|kiedy
+ABY|żeby
+ALBO|lub
+TEN|ów
+TAM|w tamtym miejscu
+TUŻ|blisko
+JUŻ|natychmiast
+NAD|ponad
+POD|nie nad
+BEZ|nie z
+DLA|przyimek
+PRZY|obok
+ARA|papuga
+ALE|piwo jasne
+ASY|mistrzowie
+EPO|doping
+TEK|drewno egzotyczne
+TIK|nerwowy ruch
+TIK|_ tak
+WIG|indeks giełdy
+BAN|blokada
+LOS|fortuna
+LOS|kupon loterii
+ŁAD|porządek
+ŁAD|_unek
+MIR|szacunek
+MIR|stacja kosmiczna
+NUR|ptak wodny
+ROD|pierwiastek
+RAK|skorupiak
+RAK|_ieta
+RAK|bu_
+TOP|szczyt (ang.)
+KOŁ|_dra
+FAZA|etap
+FRAK|strój wieczorowy
+IKS|niewiadoma
+IGO|jarzmo
+AGA|zarządca w Turcji
+OBY|żeby tak było
+EON|miliardy lat
+ERA|epoka
+ERA|_ lodowcowa
+ETAP|faza
+LAS|bór
+LAS|_ka
+SAS|z Saksonii
+MOR|zaraza
+MOR|_ze
+ŁAŃ|samica jelenia
+MAŚĆ|kolor sierści
+RUŃ|ozimina
+BÓB|roślina strączkowa
+WIC|dowcip
+ŁUT|szczęścia
+ŁUT|_ szczęścia
+CEL|tarcza
+CEL|zamiar
+CEL|_nik
+PIC|blef
+KAWA|kawusia
+SIC|tak!
+HUK|łoskot
+HUK|wystrzał
+BUM|wybuch
+BUM|hossa (ang.)
+ŁUP|zdobycz wojenna
+KOK|kucharz okrętowy
+BOA|wąż dusiciel
+BOA|szal z piór
+EPOS|poemat
+ŻAK|uczeń
+ŻAK|sieć na ryby
+RYŚ|dziki kot
+NÓŻ|ostrze
+NÓŻ|sztuciec
+LIK|krawędź żagla
+MAG|czarodziej
+MAG|_ia
+MOC|siła
+MOC|potęga
+MOST|przeprawa
+WAL|wieloryb
+SMS|esemes
+BYT|egzystencja
+LUD|naród
+LUD|społeczność
+ŁUSKA|pancerzyk ryby
+RUCH|_ drogowy
+SZAŁ|furia
+DUCH|zjawa
+SĄD|trybunał
+SĄD|wyrok
+POT|po wysiłku
+RUM|z Karaibów
+ŁAN|pole uprawne
+KĘS|kawałek
+KĘS|gryz
+FIS|nuta
+PER|przez (łac.)
+LEK|lekarstwo
+LEK|waluta Albanii
+LEW|waluta Bułgarii
+JEN|waluta Japonii
+WON|waluta Korei
+REAL|waluta Brazylii
+EURO|waluta
+RUPIA|waluta Indii
+GĘŚ|ptak domowy
+KUR|kogut
+SZOK|wstrząs
+OWO|to
+ONE|te
+ONA|ta pani
+ONO|to dziecko
+TOK|tokowisko
+TOK|przebieg
+TOK|_ rozumowania
+WYŻ|wysokie ciśnienie
+NIŻ|niskie ciśnienie
+WIR|kołowrót
+MRÓZ|zimno
+SZEW|ścieg
+RÓJ|pszczoły z królową
+RÓJ|chmara
+WÓR|worek
+KAŁ|odchody
+MAĆ|matka (daw.)
+OCET|kwas do marynat
+ZOO|zwierzyniec
+EKO|_logia
+EGO|alter _
+NET|internet
+NET|siatka
+KIC|zając
+ŁYK|haust
+ŁYK|łyczek
+SYN|potomek
+SYN|_ marnotrawny
+ZIĘĆ|mąż córki
+WUJ|brat matki
+STRYJ|brat ojca
+TATA|ojciec
+MAMA|matka
+BABA|kobieta
+DZIAD|starzec
+WNUK|wnuczek
+CIOCIA|ciotka
+BRAT|rodzeństwo
+SIOSTRA|rodzeństwo
+KUM|ojciec chrzestny
+DRAB|dryblas
+ŁOTR|łajdak
+KAT|siepacz
+BIS|na życzenie widzów
+TREL|śpiew ptaka
+CAP|kozioł
+OSA|_da
+OWCA|beczy
+BAR|_an
+MIŚ|pluszak
+MIŚ|_ Uszatek
+WÓŁ|_ roboczy
+IKRA|jaja ryb
+TOŃ|głębina
+TOŃ|wodna _
+DNO|spód
+DNO|głębia
+KOP|kopniak
+BAS|niski głos
+BAS|kontrabas
+ALT|głos
+ALT|klawisz
+DUO|duet
+TRIO|tercet
+SOLO|w pojedynkę
+OPAL|kamień szlachetny
+ETER|przestworza
+LIGA|rozgrywki
+MECZ|spotkanie
+# Odpowiedzi czteroliterowe
+AKT|czyn
+AKT|część sztuki
+CAL|2,54 cm
+CEP|do młócenia
+DOK|basen portowy
+GAD|wąż lub jaszczurka
+GEN|nośnik cech
+GIL|zimowy ptak
+GUZ|guzik
+GUZ|siniak z obrzękiem
+HAK|haczyk
+HEL|gaz w balonikach
+HEL|półwysep
+KRA|bryła lodu
+MUR|ściana
+NOE|budowniczy arki
+RAZ|_, dwa, trzy
+UDO|część nogi
+ADAM|pierwszy człowiek
+ADAM|Mickiewicz
+ALPY|Mont Blanc
+AMOR|bożek miłości
+ANDY|Aconcagua
+ARES|grecki bóg wojny
+ARIA|utwór operowy
+ARKA|łódź Noego
+ATOL|wyspa koralowa
+ATOM|drobina
+ATUT|mocna karta
+AURA|klimat
+AURA|pogoda
+AUTO|samochód
+AZOT|N
+BACA|góral od owiec
+BAJT|osiem bitów
+BAKU|Azerbejdżan
+BALI|wyspa w Indonezji
+BANK|skarbiec
+BARK|ramię
+BEZA|deser z piany
+BEŻ|kolor latte
+BIEL|kolor śniegu
+BLOK|bryła
+BLOK|z wielkiej płyty
+BOJA|pława
+BOKS|ring i rękawice
+BRAT|syn rodziców
+BRDA|rzeka Bydgoszczy
+BRWI|nad oczami
+BUDA|psi dom
+BUTY|obuwie
+CEDR|drzewo z Libanu
+CENA|koszt
+CYDR|wino jabłkowe
+CYNA|Sn
+CYNK|Zn
+CYPR|wyspa Afrodyty
+CYRK|arena z klownem
+CZAD|tlenek węgla
+CZAS|pora
+DACH|nad poddaszem
+DAMA|kobieta
+DAMA|figura w kartach
+DART|rzutki
+DATA|termin
+DOBA|24 godziny
+DOHA|stolica Kataru
+DRON|latający robot
+DUDY|instrument dęty
+DUET|para śpiewaków
+DUMA|honor
+DYSK|krążek
+DZIK|odyniec
+ECHO|odbity dźwięk
+EDDA|nordyckie pieśni
+ETAP|odcinek
+ETNA|wulkan na Sycylii
+FAKT|zdarzenie
+FALA|bałwan morski
+FAUL|gwizdek sędziego
+FETA|grecki ser
+FIGA|nic
+FIGA|owoc z Azji
+FILC|sukno
+FILM|obraz kinowy
+FLET|instrument dęty
+FOKA|ssak płetwonogi
+FOSA|rów wokół zamku
+FUNT|waluta brytyjska
+GAMA|skala
+GEST|ruch ręki
+GIPS|na złamanie
+GLOB|kula ziemska
+GOBI|pustynia
+GOFR|wafel z cukrem
+GOLF|sport z dołkami
+GOLF|sweter
+GRAB|drzewo
+GRAD|lód z nieba
+GRAM|g
+GUMA|kauczuk
+GUMA|do żucia
+HALA|pastwisko w górach
+HALA|duża sala
+HERA|żona Zeusa
+HERC|Hz
+HYMN|pieśń narodowa
+IDOL|bożyszcze
+IMAM|duchowny islamu
+IRAK|Bagdad
+IRAN|Teheran
+IRYS|kosaciec
+JAMA|nora
+JARL|wódz wikingów
+JAWA|nie sen
+JAWA|wyspa Dżakarty
+JAZZ|swing i bebop
+JOGA|ćwiczenia z Indii
+JOJO|zabawka na sznurku
+JUDO|sport na tatami
+KAIR|nad Nilem
+KARO|kolor w kartach
+KARP|ryba wigilijna
+KASA|pieniądze (pot.)
+KASK|hełm
+KAWA|czarna
+KIER|kolor w kartach
+KILT|szkocka spódnica
+KINO|seans
+KIWI|owoc
+KIWI|owoc lub ptak
+KLAN|ród
+KLEJ|spoiwo
+KLIF|stromy brzeg
+KLON|drzewo
+KLON|kopia
+KLUB|_ dyskusyjny
+KOPA|60 sztuk
+KORA|skóra drzewa
+KORT|boisko tenisowe
+KOSA|do koszenia
+KOSZ|na śmieci
+KOZA|daje mleko
+KRAB|skorupiak
+KRAJ|państwo
+KRAN|kurek
+KRET|ślepy kopacz
+KREW|osocze i krwinki
+KRUK|biały _
+KRUK|czarny ptak
+KUBA|Hawana
+KULA|sfera
+KUNA|drapieżnik
+KURA|nioska
+KURS|kierunek
+KWAS|ocet lub cytrynowy
+KĄT|narożnik
+LAMA|pluje
+LAMA|mnich tybetański
+LAOS|Wientian
+LATO|pora roku
+LATO|babie _
+LAWA|płynna skała
+LECH|brat Czecha
+LIGA|zrzeszenie
+LIMA|stolica Peru
+LINA|sznur
+LIPA|drzewo
+LIPA|kicz (pot.)
+LIST|pismo
+LITR|l
+LOCH|podziemie zamku
+LODY|deser
+LOKI|bóg podstępu
+LUPA|powiększa
+LUTY|drugi miesiąc
+LYON|miasto we Francji
+LĄD|ziemia
+LĘK|strach
+MALI|kraj w Afryce
+MAPA|plan
+MARS|czerwona planeta
+MASA|ciężar
+MATE|herbata z Ameryki
+MECH|porasta pnie
+METR|m
+MEWA|ptak morski
+MILA|jednostka długości
+MOLO|pomost
+MORS|ssak z kłami
+MORS|alfabet kropek
+MSZA|nabożeństwo
+MYSZ|gryzoń
+MYSZ|do komputera
+NEON|reklama świetlna
+NERW|włókno czuciowe
+NICI|do szycia
+NOGA|kończyna
+NORA|jama
+NUTA|dźwięk
+NYSA|miasto i rzeka
+NÓW|faza Księżyca
+OAZA|źródło na pustyni
+ODRA|rzeka
+ODRA|choroba zakaźna
+ODYN|bóg Asów
+OKAP|nad kuchenką
+OKNO|szyba w ramie
+OLEJ|tłuszcz
+OMAN|Maskat
+OPIS|_ przyrody
+OPOS|torbacz
+ORKA|walenie zabójca
+ORKA|oranie pola
+OSET|kłujące zielsko
+OSLO|stolica Norwegii
+OWAL|elipsa
+OWOC|plon drzewa
+PAKT|umowa
+PANI|kobieta
+PARA|dwoje
+PARA|z czajnika
+PARK|zieleniec
+PERU|Lima
+PIEC|kaflowy
+PIEG|plamka na nosie
+PIES|czworonóg
+PITA|chlebek
+PIWO|browar
+PLAC|skwer
+PLAN|zamiar
+PLIK|dokument
+PLON|zbiór
+POLE|łan
+PORT|przystań
+POST|wielki _
+PROM|statek z autami
+PRUS|Bolesław
+PUMA|kuguar
+PYZY|kluski
+RABA|dopływ Wisły
+RADA|wskazówka
+RAJD|wyścig
+RAMA|oprawa obrazu
+REJS|podróż statkiem
+RING|arena boksera
+ROCK|gatunek muzyki
+ROLA|zadanie aktora
+ROMB|czworokąt
+ROPA|nafta
+ROSA|kropelki rano
+RUFA|tył statku
+RUNY|pismo wikingów
+RYDZ|grzyb
+RYFT|rów tektoniczny
+RYGA|stolica Łotwy
+RYSY|szczyt Tatr
+RYTM|takt
+RZUT|ciśnięcie
+RZYM|wieczne miasto
+SAGA|opowieść rodu
+SALA|izba
+SARI|strój Hinduski
+SAWA|rzeka Belgradu
+SEJM|izba poselska
+SEUL|stolica Korei
+SITO|przetak
+SKOK|sus
+SMAK|zmysł języka
+SMOK|wawelski
+SOJA|roślina strączkowa
+SOWA|nocny ptak
+STAL|stop żelaza
+STAW|zbiornik wodny
+STAW|połączenie kości
+STEK|befsztyk
+STEP|trawiasta równina
+STER|kierownica statku
+STOK|zbocze
+SUMA|wynik dodawania
+SUMO|zapasy grubasów
+SZOP|_ pracz
+SÓD|Na
+TACA|na kieliszki
+TAKT|rytm
+TAKT|savoir-vivre
+TAMA|zapora
+TARG|bazar
+TEST|sprawdzian
+THOR|bóg z młotem
+TIUL|tkanina
+TLEN|O
+TOGA|strój sędziego
+TOGO|Lomé
+TONA|t
+TORA|Pięcioksiąg
+TORF|paliwo z bagien
+TORT|ciasto na urodziny
+TOST|grzanka
+TREN|żałobna pieśń
+TRON|siedzisko króla
+TROP|ślad
+TUBA|instrument dęty
+TURA|kolejka
+UCHO|narząd słuchu
+ULGA|odprężenie
+UNIA|związek
+URAL|góry w Rosji
+URAN|U
+USTA|wargi
+WAGA|ciężar
+WAGA|znak zodiaku
+WALC|taniec
+WARS|syrenka i _
+WERS|wiersz
+WESZ|pasożyt
+WIDZ|oglądający
+WIEK|stulecie
+WILK|szary drapieżnik
+WINO|czerwone lub białe
+WIZA|w paszporcie
+WOLT|V
+WOSK|z ula
+YETI|człowiek śniegu
+ZERO|nic
+ZEUS|władca Olimpu
+ZIMA|pora roku
+ZNAK|symbol
+ZUPA|rosół
+ZYSK|dochód
+ŁZA|kropla z oka
+ŁAŃCUCH|ogniwa razem
+SZAL|chusta
+SZEF|kierownik
+SZYK|elegancja
+SZYK|szereg
+LAUR|wieniec
+LAUR|wawrzyn
+KOMA|śpiączka
+OKRES|czas
+ARAB|koń
+BAŚŃ|opowieść
+BICZ|bat
+BIES|diabeł
+BRAK|niedobór
+BRAMA|wrota
+BREW|nad okiem
+BRUK|kocie łby
+BRÓD|płycizna rzeki
+BUŁA|bułka
+BURA|nagana
+BURZA|piorun
+CHÓR|zespół śpiewaków
+CHAM|prostak
+CIAŁO|korpus
+CZAR|urok
+CZAR|zaklęcie
+CZOŁG|tank
+CZUB|wierzchołek
+DESKA|kawałek drewna
+DIVA|gwiazda opery
+DOLA|los
+DOŁEK|wgłębienie
+DRAŃ|łajdak
+DREN|odpływ
+DRUH|harcerz
+DRUK|tekst
+DRUT|kabel
+DUDA|kobza
+DWÓR|dworek
+DŻEM|konfitura
+DŻIN|duch z lampy
+EDEN|raj
+EMIR|władca arabski
+EPIK|prozaik
+ESEJ|szkic literacki
+ETAT|posada
+FAJA|fajka
+FALC|zakładka
+FIRMA|spółka
+FOKS|lis polarny
+FORT|twierdza
+FURA|wóz
+GALA|wielki bal
+GĘBA|twarz (pot.)
+GNÓJ|obornik
+GOŁY|nagi
+GORS|przód koszuli
+GRAF|hrabia
+GROM|piorun
+GROT|ostrze strzały
+GRÓB|mogiła
+GRUZ|rumowisko
+GRZYB|borowik
+GRYF|stwór z mitów
+HASŁO|zawołanie
+HIENA|śmieje się
+HOBBY|konik
+HUMOR|nastrój
+HURT|duża ilość
+IKONA|obraz święty
+IKRA|kawior
+INKA|Indianin z Peru
+IRYD|Ir
+JAMB|stopa wierszowa
+JAWOR|klon
+JAZ|tama na rzece
+JURA|dinozaury
+JURY|komisja
+KAJAK|łódka z wiosłem
+KANT|krawędź
+KANT|oszustwo (pot.)
+KARA|sankcja
+KARK|tył szyi
+KASZA|jaglana
+KAWAŁ|dowcip
+KIEŁ|ząb
+KIEŁ|ząb drapieżnika
+KISIEL|deser
+KLACZ|samica konia
+KLESZCZ|pajęczak
+KLON|drzewo z syropem
+KLUCZ|do zamka
+KŁOS|na końcu źdźbła
+KŁÓDKA|zamek wiszący
+KOCZ|powóz
+KODA|zakończenie utworu
+KOGUT|piejący ptak
+KOKS|paliwo
+KOLT|rewolwer
+KOŁO|krąg
+KOŁO|obręcz
+KOPEĆ|sadza
+KORAN|święta księga
+KORD|szabla
+KOSZT|cena
+KOZA|żelazny piecyk
+KRAM|stragan
+KRAWAT|zwis męski
+KREDA|do tablicy
+KROK|stąpnięcie
+KRÓL|monarcha
+KRÓL|figura szachowa
+KUBEŁ|wiadro
+KUCYK|mały koń
+KUFEL|naczynie na piwo
+KUNA|leśny drapieżnik
+KURZ|pył
+KUTER|łódź rybacka
+KWIZ|teleturniej
+LAGA|kij
+LAMA|wielbłąd andyjski
+LAMPA|źródło światła
+LANS|szpan
+LATA|wiek
+LEŃ|nierób
+LIGA|związek
+LILIA|kwiat
+LIRA|instrument
+LIRA|dawna waluta Włoch
+LOGO|znak firmowy
+LORD|par Anglii
+LOSY|koleje życia
+LOTOS|kwiat wodny
+ŁANIA|samica jelenia
+ŁĄKA|pastwisko
+ŁÓDŹ|kajak lub ponton
+ŁÓDŹ|miasto włókniarzy
+ŁÓŻKO|mebel do spania
+ŁYŻKA|sztuciec
+MAGIA|czary
+MAMUT|wymarły słoń
+MAZUR|taniec
+MEBEL|sprzęt domowy
+MENU|karta dań
+META|koniec wyścigu
+MINA|wyraz twarzy
+MINA|ładunek wybuchowy
+MISA|duże naczynie
+MNICH|zakonnik
+MODA|krzyk mody
+MOKKA|kawa
+MOTYL|kolorowy owad
+MOTŁOCH|tłum
+MÓZG|szare komórki
+MROK|ciemność
+MUCHA|owad
+MUCHA|muszka
+MUZA|natchnienie
+NAFTA|ropa
+NAWA|część kościoła
+NEPAL|Katmandu
+NIEBO|firmament
+NIWA|pole
+NURT|prąd
+OBOK|przy
+OBÓZ|biwak
+OCEAN|wielka woda
+ODŁAM|frakcja
+OGIEŃ|płomień
+OGON|kita
+OKOŃ|ryba
+OPERA|teatr muzyczny
+OPUS|dzieło
+ORZEŁ|ptak z godła
+OWIES|zboże
+PAKA|więzienie (pot.)
+PALMA|drzewo
+PAPA|tata
+PARAWAN|zasłona
+PASTA|makaron
+PASZA|karma
+PECH|brak szczęścia
+PERŁA|klejnot z muszli
+PĘTLA|węzeł
+PIEŚŃ|śpiew
+PIKA|włócznia
+PIRAT|korsarz
+PIÓRO|lotka ptaka
+PLAŻA|piasek nad morzem
+PLUS|zaleta
+POZA|postawa
+PUCH|puszek ptasi
+PUNK|muzyka
+RAJA|ryba
+RANA|skaleczenie
+RANO|o świcie
+RASA|odmiana
+RATA|część długu
+REJA|drzewce
+RIAL|waluta
+RÓŻA|kwiat z kolcami
+RURA|rurka
+SANIE|kulig
+SARNA|płochliwa
+SKAŁA|głaz
+SŁOMA|siano
+SMAR|olej
+SMOG|brudne powietrze
+SNOB|pozer
+SPAM|niechciana poczta
+SPÓR|kłótnia
+STADO|wataha
+STATEK|okręt
+STOPA|część nogi
+STÓŁ|mebel
+STRÓJ|ubiór
+SYTY|najedzony
+SZYJA|kark
+TAFLA|płyta
+TAJGA|las Syberii
+TALIA|pas
+TALIA|komplet kart
+TAPIR|ssak z trąbką
+TEMAT|motyw
+TENOR|głos męski
+TOKIO|stolica Japonii
+TRAWA|zieleń
+TRÓJA|miasto z koniem
+TUJA|żywopłot
+TYGRYS|pręgowany kot
+UCZTA|biesiada
+ULICA|droga w mieście
+URNA|naczynie wyborcze
+WADA|usterka
+WARTA|straż
+WARTA|rzeka Poznania
+WATA|bawełna
+WAZA|naczynie na zupę
+WĄŻ|gad
+WĄŻ|szlauch
+WEŁNA|z owcy
+WIDŁY|narzędzie rolnika
+WIOSNA|pora roku
+WÓDZ|przywódca
+ZAMEK|warownia
+ZĘBY|uzębienie
+ZIOŁO|roślina lecznicza
+ZORZA|świt
+ZUCH|dzielny chłopak
+ŻABA|płaz
+ŻAGIEL|płótno na maszcie
+ŻART|dowcip
+ŻUBR|król puszczy
+ŻYTO|zboże
+ŻURAW|dźwig
+# Odpowiedzi pięcioliterowe
+AKCJA|działanie
+AKCJA|udział w spółce
+AKORD|C-dur
+AKTOR|odtwórca roli
+ALBUM|zbiór zdjęć
+ALEJA|droga z drzewami
+AMMAN|stolica Jordanii
+AMPER|A
+ARBUZ|kawon
+ARENA|plac boju
+ARGON|Ar
+ASTER|jesienny kwiat
+ATENA|bogini mądrości
+ATENY|Akropol
+ATLAS|zbiór map
+AUTOR|twórca
+AWANS|promocja
+BABKA|ciasto drożdżowe
+BABKA|babcia
+BAGNO|moczary
+BAJKA|baśń
+BALET|taniec na scenie
+BALON|aerostat
+BANAN|żółty owoc
+BARAN|samiec owcy
+BASEN|pływalnia
+BERET|czapka
+BERNO|stolica Szwajcarii
+BETON|cement z kruszywem
+BIGOS|danie z kapusty
+BILET|wejściówka
+BIZON|żubr amerykański
+BLUES|smutna muzyka
+BLUZA|górna część stroju
+BOLID|samochód wyścigowy
+BORDO|kolor wina
+BRAMA|wrota
+BRODA|zarost
+BRĄZ|stop miedzi i cyny
+BUDDA|Oświecony
+BURAK|ćwikła
+BURTA|bok statku
+BURZA|nawałnica
+BZURA|dopływ Wisły
+BÓBR|budowniczy tam
+CAPRI|wyspa koło Neapolu
+CEZAR|Juliusz
+CHATA|chałupa
+CHILE|Santiago
+CHINY|Pekin
+CHLEB|bochen
+CHLOR|Cl
+CHÓR|zespół śpiewaków
+CISZA|spokój
+CURRY|przyprawa z Indii
+CYFRA|znak liczby
+DAKAR|stolica Senegalu
+DALIA|georginia
+DANIA|Kopenhaga
+DESER|słodkie na koniec
+DINGO|dziki pies
+DISCO|muzyka taneczna
+DOLAR|waluta USA
+DORSZ|ryba bałtycka
+DRZWI|wejście
+DUDEK|ptak z czubem
+DUNAJ|rzeka Wiednia
+DYNIA|Halloween
+DYWAN|kobierzec
+DZWON|na wieży kościoła
+DŻEM|konfitura
+DŻUL|J
+EGIPT|piramidy
+EKLER|ptyś z kremem
+EKRAN|monitor
+EPOKA|era
+FAGOT|instrument dęty
+FARBA|lakier
+FARSA|komedia
+FAUST|bohater Goethego
+FENEK|lis pustynny
+FERIE|wolne od szkoły
+FIORD|zatoka w Norwegii
+FLAKI|zupa z żołądka
+FOLIA|cienka warstwa
+FORMA|kształt
+FOTEL|wygodne krzesło
+FUTRO|sierść
+GEKON|jaszczurka
+GHANA|Akra
+GLINA|ił
+GLINA|policjant (pot.)
+GNIEW|złość
+GORCE|pasmo górskie
+GORYL|wielka małpa
+GROCH|roślina strączkowa
+GROSZ|setna złotego
+GROTA|jaskinia
+GRYPA|infekcja
+GRZYB|kurka lub rydz
+GRÓD|osada obronna
+GUMKA|do mazania
+GUZIK|zapięcie
+GWARA|mowa regionu
+GÓRA|szczyt
+HADES|świat zmarłych
+HAMAK|wiszące łóżko
+HANOI|stolica Wietnamu
+HARFA|47 strun
+HEKLA|wulkan Islandii
+HIENA|śmieje się
+HOKEJ|gra z krążkiem
+HOMAR|skorupiak
+HOMER|autor Iliady
+HONOR|cześć
+HOTEL|zajazd
+HYDRA|wielogłowy potwór
+IGLOO|dom z lodu
+IGŁA|do szycia
+IKONA|obraz święty
+IMBIR|ostry korzeń
+INDIE|Delhi
+INDYK|gulgoczący ptak
+ISKRA|iskierka
+JACHT|łódź żaglowa
+JAJKO|pisanka
+JAWOR|klon górski
+JAZDA|podróż
+JEMEN|Sana
+JENOT|psowaty drapieżnik
+JOKER|dżoker
+JUHAS|pomocnik bacy
+JULIA|ukochana Romea
+KABEL|przewód
+KABUL|Afganistan
+KAJAK|łódka z wiosłem
+KAKAO|napój z ziaren
+KARAT|miara złota
+KARTA|as lub dama
+KASZA|jaglana
+KATAR|z nosa
+KATAR|Doha
+KCIUK|palec
+KEBAB|danie z rożna
+KEFIR|napój mleczny
+KENIA|Nairobi
+KHAKI|kolor munduru
+KIBIC|fan drużyny
+KILOF|oskard
+KLACZ|samica konia
+KLASA|grupa uczniów
+KLAUN|błazen
+KLEKS|plama atramentu
+KLOPS|pieczeń
+KLUCZ|do zamka
+KOALA|torbacz
+KOBRA|jadowity wąż
+KOGUT|kur
+KOJEC|dla niemowlaka
+KOJOT|wilk preriowy
+KOKOS|orzech palmy
+KOLEC|cierń
+KOLEJ|pociągi
+KOLOR|barwa
+KOMAR|bzyczący owad
+KOMIN|przewód dymowy
+KOPER|zielenina do zupy
+KORAL|rafa
+KORAN|księga islamu
+KOREA|Seul
+KORKI|zatory
+KOWAL|kuje w kuźni
+KRAUL|styl pływacki
+KREDA|do tablicy
+KRETA|grecka wyspa
+KROWA|mućka
+KRZEM|Si
+KRZYK|wrzask
+KUBEK|naczynie z uchem
+KUCYK|mały koń
+KURKA|grzyb
+KUSZA|broń z bełtem
+KUTER|łódź rybacka
+KUZYN|syn wujka
+KWARC|minerał
+KWIAT|bukiet
+LALKA|Barbie
+LAMPA|źródło światła
+LASER|wiązka światła
+LEMUR|król Julian
+LIBAN|Bejrut
+LIBIA|Trypolis
+LIDER|przywódca
+LILIA|kwiat herbowy
+LINIA|kreska
+LIPSK|miasto w Saksonii
+LISTA|spis
+LITWA|Wilno
+LIZAK|cukierek na patyku
+LOTOS|kwiat wodny
+MAGIK|iluzjonista
+MAGMA|stopiona skała
+MALTA|wyspa
+MAMRY|jezioro mazurskie
+MANGO|owoc
+MASZT|na nim żagiel
+MEDAL|nagroda
+MELON|kantalupa
+METRO|kolej podziemna
+MGŁA|opar
+MIARA|wymiar
+MIECZ|broń rycerza
+MISKA|naczynie
+MIÓD|z ula
+MLEKO|nabiał
+MNICH|zakonnik
+MORZE|Bałtyk
+MOTEL|hotel przy drodze
+MOTOR|silnik
+MOTTO|dewiza
+MRÓZ|zimno
+MUCHA|owad
+MUMIA|z piramidy
+MURAL|obraz na murze
+MUSLI|płatki z owocami
+MUZYK|gra w zespole
+MÓZG|szare komórki
+MĄKA|do pieczenia
+MĄŻ|małżonek
+MŁOT|narzędzie kowala
+NANDU|ptak nielot
+NARTY|deski na śnieg
+NAZWA|miano
+NEPAL|Katmandu
+NERKA|narząd
+NERON|cesarz podpalacz
+NIEBO|firmament
+NORKA|futerkowiec
+NORMA|reguła
+NOTES|notatnik
+NUMER|liczba
+NÓŻ|ostrze
+OBCAS|szpilka buta
+OBIAD|posiłek
+OBORA|dom krów
+OBRAZ|malowidło
+OBRUS|na stół
+OBÓJ|instrument dęty
+OCEAN|wielka woda
+OCENA|stopień
+OGIER|samiec konia
+OKOŃ|ryba z kolcami
+OKRES|czas
+OLCHA|drzewo nad wodą
+OLIMP|góra bogów
+OMLET|danie z jajek
+OPERA|teatr muzyczny
+OPOLE|miasto nad Odrą
+OPONA|guma na kole
+ORDER|odznaczenie
+ORKAN|wichura
+OSADA|wioska
+OSCAR|nagroda filmowa
+OSOBA|człowiek
+OWIES|zboże dla koni
+PALEC|kciuk
+PALMA|drzewo z daktylami
+PANDA|miś z Chin
+PARYS|uwodziciel Heleny
+PASTA|makaron
+PEGAZ|skrzydlaty koń
+PEKIN|stolica Chin
+PERON|przy torach
+PERUN|bóg piorunów
+PIAST|kołodziej
+PIEŃ|kłoda
+PILOT|lotnik
+PILOT|do telewizora
+PIRAT|korsarz
+PIZZA|z Neapolu
+PIŁA|do drewna
+PLECY|grzbiet
+POETA|wieszcz
+POKER|gra w karty
+POLKA|taniec
+POLKA|Polakówna
+PORTO|miasto i wino
+POTAS|K
+POTOK|strumień
+POTOP|powódź
+PRAGA|stolica Czech
+PRAWO|ustawa
+PROCA|broń Dawida
+PRĄD|nurt
+PTYŚ|ciastko z kremem
+PUNKT|kropka
+PUZON|instrument dęty
+PYTON|dusiciel
+PŁOT|ogrodzenie
+RABAT|zniżka
+RABIN|duchowny żydowski
+RADAR|wykrywa samoloty
+RADIO|odbiornik
+RADOM|miasto na Mazowszu
+RAMEN|japońska zupa
+RAPER|muzyk hip-hop
+REBUS|zagadka obrazkowa
+REKIN|drapieżna ryba
+REMIS|wynik 1:1
+ROBOT|automat
+ROGAL|z Poznania
+ROMEO|ukochany Julii
+RONDO|krąg na drodze
+ROSJA|Moskwa
+ROWER|jednoślad
+RUBIN|czerwony kamień
+RUGBY|gra z jajem
+RUMBA|taniec kubański
+RYBAK|łowi ryby
+RYNEK|plac targowy
+RZEKA|nurt wody
+RÓŻ|kolor
+RĘKA|dłoń
+SALON|pokój gościnny
+SALSA|taniec
+SAMBA|taniec z Brazylii
+SANKI|sanie dziecięce
+SARNA|płochliwa
+SCENA|estrada
+SCHAB|mięso na kotlet
+SEDES|muszla
+SELER|warzywo
+SENAT|izba wyższa
+SEPIA|brązowy barwnik
+SERCE|pompa krwi
+SESJA|egzaminy
+SIANO|na stogu
+SIERP|narzędzie żniwne
+SIEĆ|internet
+SIŁA|moc
+SKALA|podziałka
+SKALD|poeta wikingów
+SKARB|klejnoty
+SKLEP|market
+SMERF|niebieski skrzat
+SMYCZ|dla psa
+SOFIA|stolica Bułgarii
+SONET|14 wersów
+SOPOT|molo
+SOSNA|drzewo iglaste
+SPORT|aktywność fizyczna
+SPÓR|kłótnia
+SROKA|złodziejka
+STADO|wataha
+STOPA|część nogi
+STRUG|hebel
+STÓG|kopa siana
+SUDAN|Chartum
+SUFIT|pułap
+SUSHI|ryż z rybą
+SUSZA|brak deszczu
+SUWAK|zamek w kurtce
+SYRIA|Damaszek
+SYROP|na kaszel
+SZAFA|mebel na ubrania
+SZEPT|cichy głos
+SZEWC|naprawia buty
+SZKIC|rysunek
+SZLAK|trasa
+SZPAK|ptak naśladowca
+SZRON|biały nalot
+SZYJA|kark
+SZYNA|tor
+TAJGA|las Syberii
+TALIA|pas
+TANGO|taniec z Argentyny
+TARAN|belka oblężnicza
+TARKA|do jarzyn
+TASAK|nóż rzeźnicki
+TATAR|surowe mięso
+TATRY|Giewont
+TEATR|scena
+TEMAT|motyw
+TENIS|gra z rakietą
+TENOR|głos męski
+TESLA|Nikola
+TOKIO|stolica Japonii
+TORBA|siatka
+TRAKT|gościniec
+TRASA|droga
+TRAWA|murawa
+TREFL|kolor w kartach
+TROJA|Ilion
+TROLL|potwór z bajki
+TROLL|hejter z sieci
+TUKAN|wielki dziób
+TUNEL|pod górą
+TUNIS|stolica Tunezji
+TUWIM|Julian
+TUZIN|dwanaście sztuk
+TWARZ|oblicze
+TYBER|rzeka Rzymu
+TYTAN|Ti
+TYTAN|olbrzym
+ULICA|droga w mieście
+UPAŁ|skwar
+URLOP|wakacje
+USZKA|do barszczu
+UZNAM|wyspa nad Zalewem
+UŁAN|jeździec z lancą
+WAGON|część pociągu
+WALEC|maszyna drogowa
+WALET|karta
+WALIA|Cardiff
+WALKA|bój
+WANDA|nie chciała Niemca
+WANNA|do kąpieli
+WAPŃ|Ca
+WARAN|wielka jaszczurka
+WARGA|część ust
+WAWEL|wzgórze z zamkiem
+WAZON|na kwiaty
+WELES|bóg Słowian
+WELON|panny młodej
+WENUS|planeta
+WIARA|religia
+WIATR|zefir
+WIDOK|panorama
+WIEŚ|osada rolnicza
+WILLA|dom z ogrodem
+WILNO|stolica Litwy
+WINDA|dźwig osobowy
+WIRUS|zarazek
+WIĄZ|drzewo
+WOJNA|konflikt zbrojny
+WOLIN|wyspa
+WRONA|czarny ptak
+WRZOS|jesienna krzewinka
+WSTYD|hańba
+WUJEK|wuj
+WYDMA|górka z piasku
+WYDRA|ssak wodny
+WYNIK|rezultat
+WYSPA|ląd w morzu
+WÓJT|szef gminy
+WĄSY|zarost
+WŁOS|kosmyk
+ZEBRA|pasiasty koń
+ZEBRA|pasy na jezdni
+ZEGAR|czasomierz
+ZJAZD|spotkanie
+ZJAZD|droga w dół
+ZORZA|polarne światło
+ŁĘG|wilgotna łąka
+ŚLUB|wesele
+ŚWIT|brzask
+ŻONA|małżonka
+ŻUBR|król puszczy
+ŻYTO|zboże na chleb
+ŚWIAT|glob
+ZIEMIA|planeta
+SŁOWO|wyraz
+ZDANIE|opinia
+OKRĘT|statek
+KANAŁ|przekop
+ARMIA|wojsko
+ANIOŁ|stróż
+GWIAZDA|na niebie
+FALKA|mała fala
+CIĘŻAR|waga
+BÓBR|gryzoń
+TĘCZA|po deszczu
+ZEBRA|pasy
+OSTOJA|schronienie
+PIĘTRO|kondygnacja
+DŁUTO|do rzeźbienia
+SZAŁAS|bacówka
+WIDELEC|sztuciec
+ŁAWKA|w parku
+ŁYŻWA|na lód
+ŻYRAFA|długa szyja
+POKÓJ|zgoda
+OKNO|w ścianie
+SKRZAT|krasnal
+SREBRO|Ag
+MIEDŹ|Cu
+ZŁOTO|Au
+ŻELAZO|Fe
+OŁÓW|Pb
+RTĘĆ|Hg
+CYNK|metal
+HUMOR|nastrój
+HOBBY|zamiłowanie
+IKONA|obrazek
+KIOSK|budka z gazetami
+KOCIOŁ|duży garnek
+KRZAK|krzew
+KRZEW|krzak
+LATAWIEC|na wietrze
+LOTNIK|pilot
+MAPA|plan terenu
+MARKA|znak firmowy
+MASKA|przebranie
+MOTYKA|z _ na słońce
+MYDŁO|do mycia rąk
+NAWÓZ|obornik
+NIMFA|boginka
+NOCLEG|spanie
+OBŁOK|chmura
+OKULARY|szkła
+OPAŁ|drewno do pieca
+OSIOŁ|kłapouchy
+PAJĄK|tkacz sieci
+PAPUGA|ara
+PAWIAN|małpa
+PIANO|cicho (muz.)
+PIEKŁO|otchłań
+PIEROGI|ruskie
+PIKNIK|majówka
+PIŁKA|futbolówka
+PLAMA|kleks
+PŁASZCZ|okrycie
+POCZTA|listy
+PODAREK|prezent
+POTWÓR|monstrum
+PRASA|gazety
+PROSO|kasza jaglana
+PRÓG|przy drzwiach
+PRYSZNIC|natrysk
+PUDEŁKO|pudło
+PUSZCZA|knieja
+RAKIETA|pocisk
+RYCERZ|wojownik w zbroi
+SAMOLOT|maszyna latająca
+SAKWA|torba
+SKAŁA|głaz
+SKARPA|zbocze
+SŁOMA|źdźbła
+SŁOŃ|trąba
+SNOWBOARD|deska
+SOCZEWKA|szkiełko
+SOWA|puszczyk
+SPINKA|do włosów
+STRZAŁA|pocisk z łuku
+STRUNA|w gitarze
+SUKNIA|strój balowy
+SZAFIR|niebieski kamień
+SZCZUR|gryzoń
+SZKŁO|szyba
+SZPILKA|igła
+SZTUKA|dzieło
+ŚCIANA|mur
+ŚLIMAK|z domkiem
+ŚNIEG|biały puch
+TAKSÓWKA|taxi
+TALERZ|naczynie
+TCHÓRZ|strachajło
+TRĄBKA|instrument
+TRUMNA|sarkofag
+TULIPAN|kwiat z Holandii
+WACHTA|warta
+WAGA|kilogramy
+WĘGIEL|C
+WIADRO|kubeł
+WIEŻA|baszta
+WIOSŁO|pagaj
+WISŁA|królowa rzek
+WYDRA|ssak wodny
+ZAPACH|woń
+ZĄBEK|ząb
+ZAJĄC|szarak
+ZIARNO|nasiono
+ZŁODZIEJ|rabuś
+ŻAGIEL|płótno
+ŻÓŁW|w skorupie
+ŻÓŁTKO|w jajku
+# Odpowiedzi sześcioliterowe
+AGREST|kwaśny owoc
+AKACJA|drzewo sawanny
+AKCENT|nacisk
+ALASKA|Anchorage
+ANANAS|owoc z pióropuszem
+ANDORA|w Pirenejach
+ANGINA|zapalenie gardła
+ANGLIA|Londyn
+ANGOLA|Luanda
+ANKARA|stolica Turcji
+ANTENA|odbiera sygnał
+APARAT|kamera
+APOLLO|bóg słońca
+APTEKA|leki na receptę
+BABCIA|babunia
+BAGDAD|stolica Iraku
+BALKON|taras
+BAMBUS|dla pandy
+BAOBAB|drzewo z Afryki
+BARMAN|przy kontuarze
+BASZTA|wieża obronna
+BAZALT|skała wulkaniczna
+BEJRUT|stolica Libanu
+BELGIA|Bruksela
+BERLIN|stolica Niemiec
+BIBLIA|Pismo Święte
+BIEGUN|koniec osi Ziemi
+BIERKI|gra z patyczkami
+BIKINI|kostium kąpielowy
+BILARD|gra z kijem
+BIODRO|staw nogi
+BISKUP|pasterz diecezji
+BIURKO|stół do pracy
+BLACHA|arkusz metalu
+BLUZKA|koszula damska
+BOCIAN|bociek
+BOCZEK|bekon
+BOGOTA|stolica Kolumbii
+BOISKO|plac do gry
+BORSUK|ssak z norą
+BOSTON|miasto w USA
+BRAMKA|gol
+BRATEK|fiołek trójbarwny
+BRZOZA|białe drzewo
+BRZUCH|żołądek
+BUDYŃ|deser z mleka
+BUDZIK|zegar na rano
+BULWAR|promenada
+BĘBEN|werbel
+CEBULA|do płaczu
+CEGŁA|do budowy
+CEMENT|spoiwo
+CHABER|niebieski kwiat
+CHMIEL|do piwa
+CHMURA|obłok
+CHOMIK|pyzaty gryzoń
+CHOPIN|Fryderyk
+CHRUST|faworki
+CHRZAN|ostry korzeń
+CHUSTA|szal
+CIOCIA|siostra mamy
+CUKIER|słodzik
+CYKLOP|jednooki olbrzym
+CYPRYS|drzewo Toskanii
+CZAJKA|ptak z czubkiem
+CZAPKA|nakrycie głowy
+CZAPLA|ptak brodzący
+CZECHY|Praga
+CZIPSY|chrupki
+CZOŁO|nad brwiami
+CÓRKA|potomkini
+DAKTYL|owoc palmy
+DANIEL|jeleniowaty
+DARWIN|ewolucja
+DEKADA|dziesięć lat
+DEKARZ|kryje dachy
+DELFIN|morski ssak
+DEPTAK|promenada
+DESZCZ|ulewa
+DOLINA|kotlina
+DOMINO|gra z kostkami
+DRAMAT|sztuka
+DREWNO|budulec z lasu
+DREZNO|miasto nad Łabą
+DUBLIN|stolica Irlandii
+DYNGUS|śmigus
+DYPLOM|świadectwo
+DZIADY|Mickiewicza
+DZIÓB|ptasi pyszczek
+DŁOŃ|wnętrze ręki
+DŁUTO|do rzeźbienia
+DŹWIG|żuraw
+EDISON|wynalazca żarówki
+FARAON|władca Egiptu
+FASOLA|roślina strączkowa
+FENIKS|z popiołów
+FINAŁ|koniec
+FIOLET|kolor
+FOLDER|ulotka
+FOSFOR|P
+FRETKA|łasicowaty pupil
+FRYTKI|z ziemniaków
+FUDŻI|góra w Japonii
+FURTKA|mała brama
+GAJOWY|leśniczy
+GAMBIT|otwarcie szachowe
+GANGES|rzeka Indii
+GARAŻ|dla auta
+GARNEK|rondel
+GAZELA|antylopa
+GAZETA|dziennik
+GDYNIA|port Pomorza
+GEJZER|gorące źródło
+GENEWA|nad Lemanem
+GEPARD|najszybszy kot
+GITARA|sześć strun
+GLOBUS|model Ziemi
+GONIEC|figura szachowa
+GOPŁO|jezioro Popiela
+GRABIE|narzędzie do liści
+GRAFIK|plan
+GRANAT|owoc
+GRANAT|pocisk ręczny
+GRANIT|twarda skała
+GRECJA|Ateny
+GRUZJA|Tbilisi
+GRZMOT|grom
+GULASZ|danie węgierskie
+GÓRAL|z Podhala
+GĄBKA|do kąpieli
+GŁOWA|łeb
+GŁÓG|krzew z owocami
+HAMLET|duński książę
+HANGAR|dla samolotów
+HANTLE|ciężarki
+HASŁO|parol
+HAWAJE|wyspy na Pacyfiku
+HAWANA|stolica Kuby
+HEKTAR|ha
+HELENA|trojańska
+HERMES|posłaniec bogów
+HETMAN|figura szachowa
+HETMAN|wódz wojsk
+HUMMUS|pasta do pity
+HUSARZ|ze skrzydłami
+IGUANA|jaszczurka
+ILORAZ|wynik dzielenia
+INDEKS|spis
+INDYGO|kolor
+IZRAEL|Jerozolima
+JAGODA|borówka
+JAGUAR|kot z Ameryki
+JEDWAB|tkanina
+JELEŃ|z porożem
+JELITO|kiszka
+JESION|twarde drewno
+JODŁA|drzewo iglaste
+JOGURT|nabiał
+JOWISZ|gazowy olbrzym
+JĘZYK|mowa
+KACZKA|kwacze
+KAJUTA|kabina na statku
+KAKTUS|kłujący
+KALMAR|kałamarnica
+KAMERA|do filmowania
+KANADA|Ottawa
+KANAPA|sofa
+KANGUR|skacze z torbą
+KANION|wąwóz
+KANKAN|taniec
+KAPCIE|domowe obuwie
+KAPELA|zespół ludowy
+KAPTUR|na głowę
+KARATE|sztuka walki
+KARTKA|stronica
+KARTON|pudło
+KASJER|przy kasie
+KASZEL|krztusiec
+KAUKAZ|góry
+KAWIOR|ikra
+KECZUP|sos pomidorowy
+KELNER|podaje dania
+KELWIN|K
+KIELCE|scyzoryki
+KIJÓW|stolica Ukrainy
+KIMONO|szata japońska
+KISIEL|deser z mąki
+KLAMKA|w drzwiach
+KLATKA|dla ptaka
+KLOCKI|zabawka
+KLUSKI|makaron
+KMICIC|Andrzej
+KMINEK|przyprawa
+KNEDLE|ze śliwkami
+KOKPIT|kabina pilota
+KOLANO|staw
+KOLARZ|na rowerze
+KOLEGA|kumpel
+KOLUMB|Krzysztof
+KOMETA|z warkoczem
+KOMIKS|dymki i kadry
+KOMODA|mebel z szufladami
+KOMPAS|busola
+KOMPOT|z suszu
+KONDOR|sęp z Andów
+KONIAK|brandy
+KOPIEC|kurhan
+KORALE|naszyjnik
+KORNIK|szkodnik drzew
+KORONA|diadem
+KOSMOS|wszechświat
+KOSTKA|do gry
+KOSZYK|na zakupy
+KOTLET|schabowy
+KOZICA|z Tatr
+KOŚĆ|szkielet
+KOŚĆ|_ niezgody
+KRAKUS|legendarny władca
+KRATER|lej
+KREDKA|do rysowania
+KROKUS|wiosenny kwiat
+KROPKA|punkt
+KRTAŃ|narząd głosu
+KULISY|za sceną
+KURNIK|dom kur
+KURPIE|wycinanki
+KURTKA|okrycie
+KUSKUS|kasza
+KUWEJT|emirat
+LAGUNA|zalew
+LAPTOP|notebook
+LAWINA|śniegowa
+LEGION|oddział
+LEKARZ|doktor
+LEKCJA|zajęcia
+LESZCZ|ryba
+LICZBA|cyfra
+LIPIEC|miesiąc
+LITERA|znak alfabetu
+LIŚĆ|z drzewa
+LONDYN|Tamiza
+LUBLIN|miasto unii 1569
+LUNETA|teleskop
+LUSTRO|zwierciadło
+MADRYT|stolica Hiszpanii
+MAGNES|przyciąga
+MALARZ|artysta z pędzlem
+MALINA|czerwona jagoda
+MANDAT|kara
+MANILA|stolica Filipin
+MARMUR|kamień
+MAROKO|Rabat
+MARZEC|miesiąc
+MASŁO|do chleba
+MATURA|egzamin
+MAZURY|jeziora
+MAŁPA|szympans
+MAŁPA|@
+MAŁŻ|mięczak z muszlą
+MECZET|świątynia
+MEDUZA|parzy
+MEKSYK|kraj Azteków
+METEOR|spadająca gwiazda
+METODA|sposób
+MIASTO|metropolia
+MIEDŹ|Cu
+MIKSER|robot kuchenny
+MILION|sześć zer
+MINUTA|60 sekund
+MISTRZ|as
+MIĘTA|ziele
+MIŃSK|stolica Białorusi
+MONAKO|księstwo
+MORELA|owoc z pestką
+MOSKWA|stolica Rosji
+MOSTEK|kładka
+MOTYKA|narzędzie
+MUFLON|dzika owca
+MUNDUR|strój żołnierza
+MURARZ|budowlaniec
+MUSZKA|mały owad
+MUZEUM|Luwr
+MYDŁO|do mycia
+MYSZKA|Miki
+NAMIOT|na biwak
+NARCYZ|zakochany w sobie
+NARWAL|jednorożec morski
+NEAPOL|pizza i Wezuwiusz
+NEKTAR|dla pszczół
+NEPTUN|bóg mórz
+NEWTON|grawitacja
+NIANIA|opiekunka
+NIEMCY|Berlin
+NIKIEL|Ni
+NOTEĆ|dopływ Warty
+NOWELA|opowiadanie
+OBEREK|taniec
+OCELOT|cętkowany kot
+ODWAGA|męstwo
+OGIEŃ|płomień
+OGRÓD|sad i grządki
+OJCÓW|park narodowy
+OKAZJA|sposobność
+OKRĄG|koło
+OKRĘT|jednostka floty
+OLIWKA|do martini
+ORBITA|tor
+ORGANY|piszczałki
+ORZECH|włoski
+ORZEŁ|biały z godła
+OSIOŁ|kłapouchy
+OTTAWA|stolica Kanady
+OŁÓW|Pb
+PACZKA|przesyłka
+PAJĄK|tkacz
+PALETA|malarska
+PALUCH|gruby palec
+PANAMA|kanał
+PAPAJA|owoc tropikalny
+PAPIER|kartka
+PAPUGA|gaduła
+PARTER|piętro zero
+PARYŻ|wieża Eiffla
+PASAŻ|przejście
+PAWIAN|małpa
+PAŁAC|rezydencja
+PCHŁA|pasożyt psa
+PENSJA|pobory
+PERKOZ|ptak z czubem
+PIASEK|ziarnka na plaży
+PIEPRZ|przyprawa
+PIERŚ|biust
+PIKSEL|punkt
+PILICA|dopływ Wisły
+PILNIK|do paznokci
+PIORUN|błyskawica
+PISARZ|literat
+PIĘTA|część stopy
+PIŁKA|futbolówka
+PLATON|filozof
+PLAŻA|nad morzem
+PLECAK|tornister
+PLOTKA|pogłoska
+PLUTON|planeta karłowata
+POCZTA|listy i paczki
+POEMAT|epos
+POKÓJ|izba
+POLANA|łąka w lesie
+POLSKA|Warszawa
+POMELO|wielki cytrus
+POMNIK|monument
+PONCZO|peleryna
+PONTON|łódź
+POPIEL|król i myszy
+POPRAD|rzeka i miasto
+POSEŁ|z Wiejskiej
+PRALKA|AGD
+PRAWDA|fakt
+PRECEL|obwarzanek
+PREZES|szef
+PROTON|cząstka
+PUCHAR|trofeum
+PUMEKS|kamień
+PUSZKA|konserwa
+PUZZLE|układanka
+PYŁEK|kwiatowy
+PĘPEK|środek brzucha
+PŁOCK|Tumskie Wzgórze
+PŁUCA|oddychanie
+PŁYTA|winyl
+RAMIĘ|bark
+RATUSZ|magistrat
+REGAŁ|półki
+REGGAE|muzyka
+REKORD|wyczyn
+REKSIO|psiak z bajki
+RODZAJ|gatunek
+ROGACZ|jeleń
+ROLETA|żaluzja
+ROLNIK|gospodarz
+RTĘĆ|Hg
+RWANDA|Kigali
+RYCERZ|w zbroi
+RYZYKO|hazard
+RZEPKA|kolano
+RZĘSY|nad okiem
+RÓŻA|królowa kwiatów
+RĘKAW|część koszuli
+SAHARA|pustynia
+SATURN|ma pierścienie
+SCHODY|stopnie
+SERBIA|Belgrad
+SERIAL|tasiemiec
+SERNIK|ciasto
+SERWER|maszyna w sieci
+SFINKS|w Gizie
+SIARKA|S
+SIATKA|sieć
+SILNIK|motor
+SINIAK|siniec
+SKAŁA|opoka
+SKROŃ|bok czoła
+SKUTER|motorower
+SKÓRA|cera
+SLALOM|narciarski
+SMALEC|tłuszcz
+SMUTEK|żal
+SOBOTA|weekend
+SOBÓL|futerko
+SOLINA|zalew
+SONATA|księżycowa
+SOPRAN|głos
+SORBET|lody owocowe
+SPINKA|do mankietów
+SPODEK|talerzyk
+SPRINT|bieg
+SREBRO|Ag
+STACJA|dworzec
+STATEK|liniowiec
+STRACH|na wróble
+STRAŻ|pożarna
+STROFA|zwrotka
+STRUŚ|afrykański nielot
+STRYCH|poddasze
+STRÓJ|ubiór
+STÓŁ|mebel
+SUCHAR|żart
+SUDETY|góry
+SUDOKU|łamigłówka
+SUKCES|triumf
+SUSEŁ|śpi jak _
+SWETER|pulower
+SYNOWA|żona syna
+SYRENA|alarm
+SZABLA|broń husarza
+SZACHY|mat i pat
+SZAKAL|psowaty z Afryki
+SZALIK|na szyję
+SZAMAN|czarownik
+SZANSA|okazja
+SZCZUR|kanałowy gryzoń
+SZCZYT|wierzchołek
+SZKŁO|kryształ
+SZORTY|spodenki
+SZPADA|broń szermierza
+SZPIEG|agent
+SZTORM|burza
+SZYNKA|wędlina
+SŁAWA|rozgłos
+SŁOIK|weki
+SŁOMA|wiecheć
+SŁOŃ|z trąbą
+TABLET|ekran dotykowy
+TACZKA|wózek
+TAJWAN|wyspa
+TALERZ|naczynie
+TALLIN|stolica Estonii
+TAMIZA|rzeka Londynu
+TARCZA|osłona
+TEKSAS|stan kowbojów
+TERMIT|owad z kopca
+TIRANA|stolica Albanii
+TOPOLA|drzewo z puchem
+TOPÓR|siekiera
+TORUŃ|pierniki
+TOSTER|opiekacz
+TRAPEZ|czworokąt
+TRATWA|łódź
+TRENER|coach
+TUNDRA|bezdrzewna
+TURCJA|Ankara
+TURKUS|kamień
+TYCZKA|skok o _
+TYGRYS|pręgowany kot
+TĘCZA|łuk
+UCZEŃ|żak
+UGANDA|Kampala
+UKŁAD|system
+WAŁEK|do ciasta
+WAŻKA|owad nad wodą
+WESELE|ślub
+WEŁNA|runo
+WHISKY|szkocka
+WIADRO|kubeł
+WIEPRZ|knur
+WIERSZ|poezja
+WIEŻA|baszta
+WIKING|nordycki wojownik
+WIOSNA|pora roku
+WIRNIK|śmigło
+WISŁA|królowa rzek
+WODÓR|H
+WOMBAT|torbacz
+WOŁGA|rzeka Rosji
+WTOREK|drugi dzień
+WULKAN|krater
+WYBÓR|opcja
+WYKRES|diagram
+WÓDKA|czysta
+WÓZEK|dziecięcy
+WĘGRY|Budapeszt
+ZAJĄC|szarak
+ZAMBIA|Lusaka
+ZAPACH|woń
+ZAPASY|sport na macie
+ZATOKA|zalew
+ZAWIAS|w drzwiach
+ZBROJA|pancerz
+ZDANIE|opinia
+ZDRADA|Judasz
+ZEMSTA|odwet
+ZESZYT|kajet
+ZIEMIA|błękitna planeta
+ZIĘĆ|mąż córki
+ZMIANA|przemiana
+ZURYCH|miasto banków
+ZŁOTO|Au
+ZŁOTY|waluta
+ŁANIA|samica jelenia
+ŁAWKA|siedzisko w parku
+ŁOTWA|Ryga
+ŁUPEK|skała
+ŁYDKA|tył goleni
+ŁĄKA|pastwisko
+ŚNIEG|puch
+ŚRODA|popielcowa
+ŚRUBA|wkręt
+ŻABKA|styl pływacki
+ŻEBRO|kość
+ŻMIJA|wąż
+ŻUPAN|szata
+ŻURAW|dźwig budowlany
+ŻUREK|zupa
+ŻYCIE|byt
+ŻYŁA|naczynie z krwią
+# Odpowiedzi siedmioliterowe (i trochę dłuższych)
+ADWOKAT|obrońca w sądzie
+AKSAMIT|welwet
+ALBANIA|Tirana
+ALFABET|abecadło
+ANAGRAM|przestawka liter
+ARMENIA|Erywań
+AUSTRIA|Wiedeń
+AUTOBUS|linia miejska
+AWOKADO|do guacamole
+BALLADA|utwór Mickiewicza
+BANDAŻ|opatrunek
+BANGKOK|stolica Tajlandii
+BARSZCZ|czerwona zupa
+BARYTON|głos męski
+BATERIA|ogniwo
+BAWÓŁ|wół afrykański
+BAZYLIA|zioło do pesto
+BAŁTYK|nasze morze
+BAŻANT|ptak łowny
+BEJSBOL|gra z kijem
+BELGRAD|stolica Serbii
+BENZYNA|paliwo
+BESKIDY|pasmo Karpat
+BLUSZCZ|pnącze
+BOCHNIA|kopalnia soli
+BOHATER|heros
+BOLIWIA|La Paz
+BOROWIK|prawdziwek
+BROKUŁ|zielone różyczki
+BROSZKA|ozdobna szpilka
+BRYNDZA|owczy ser
+BRZYTWA|ostrze golibrody
+BUTELKA|flaszka
+BUŁAWA|symbol hetmana
+CARACAS|stolica Wenezueli
+CENTAUR|półkoń
+CERKIEW|z kopułami
+CHAŁKA|plecionka
+CHAŁWA|deser z sezamu
+CHICAGO|wietrzne miasto
+CHIRURG|operuje
+CHOCHLA|łyżka wazowa
+CHODNIK|trotuar
+CHOINKA|drzewko świąteczne
+CHROBRY|Bolesław
+CHRZEST|sakrament
+CIUPAGA|góralska siekierka
+CUKINIA|kabaczek
+CYNAMON|przyprawa z kory
+CYRKIEL|do kreślenia kół
+CYTRYNA|kwaśny cytrus
+CZAJNIK|do gotowania wody
+CZASZKA|kości głowy
+CZOSNEK|na wampiry
+DEMETER|bogini urodzaju
+DIABEŁ|czart
+DIALEKT|gwara
+DIAMENT|brylant
+DIDŻEJ|DJ
+DOPŁYW|rzeka wpadająca
+DRABINA|szczeble
+DRAKKAR|łódź wikingów
+DREZYNA|wózek kolejowy
+DUNAJEC|spływ tratwami
+DWORZEC|stacja kolejowa
+DZBANEK|dzban
+DZIADEK|ojciec taty
+DZIOBAK|ssak z dziobem
+DZWONEK|na przerwę
+DŻINSY|spodnie
+EKIERKA|trójkąt kreślarski
+EKWADOR|Quito
+ELBLĄG|kanał pochylni
+ENERGIA|siła
+EPOPEJA|epos
+ESTONIA|Tallin
+ETIOPIA|Addis Abeba
+EVEREST|najwyższy szczyt
+FABUŁA|treść
+FARTUCH|zapaska
+FAWORKI|chrust
+FIOŁEK|wiosenny kwiatek
+FIRANKA|zasłonka
+FLAMING|różowy ptak
+FLORYDA|Miami
+FLĄDRA|płaska ryba
+FRANCJA|Paryż
+FRASZKA|krótki wierszyk
+FRYZJER|strzyże
+GALERIA|wystawa
+GARDŁO|gardziel
+GDAŃSK|Neptun
+GIERMEK|pomocnik rycerza
+GIEWONT|śpiący rycerz
+GIEŁDA|akcje
+GNIAZDO|ptasi dom
+GNIEZNO|pierwsza stolica
+GODZINA|60 minut
+GOLONKA|udziec wieprzowy
+GONDOLA|łódź w Wenecji
+GOŁĄB|pocztowy
+GRUSZKA|owoc z ogonkiem
+GRUSZKA|_ na wierzbie
+GRZANKA|tost
+GRZYWKA|włosy na czole
+GWIAZDA|Syriusz
+GÓRNIK|w kopalni
+GĄSZCZ|chaszcze
+HAMBURG|port w Niemczech
+HAMULEC|zatrzymuje
+HAŃCZA|najgłębsze jezioro
+HEJNAŁ|z wieży Mariackiej
+HERBATA|czarna lub zielona
+HURAGAN|cyklon
+IGLIWIE|szpilki drzew
+ILOCZYN|wynik mnożenia
+IMADŁO|ściska
+JABŁKO|owoc Ewy
+JAMAJKA|wyspa reggae
+JANKIEL|cymbalista
+JANOSIK|zbójnik
+JAPONIA|Tokio
+JESIEŃ|pora roku
+JESIOTR|ryba z kawiorem
+JEZIORO|akwen
+KABANOS|cienka kiełbaska
+KABARET|scena satyryczna
+KALDERA|krater
+KALOSZE|gumowce
+KAMERUN|Jaunde
+KAMIEŃ|głaz
+KANAPKA|sandwicz
+KANAREK|żółty śpiewak
+KAPITAN|dowódca statku
+KAPLICA|mały kościół
+KAPUSTA|główka
+KARETKA|ambulans
+KARPACZ|pod Śnieżką
+KARPATY|łańcuch górski
+KASZTAN|jesienny owoc
+KASZUBY|region nad morzem
+KATEDRA|kościół biskupi
+KEMPING|obozowisko
+KLARNET|instrument dęty
+KLESZCZ|pajęczak
+KOLACJA|wieczerza
+KOLIBER|mały ptak
+KOLONIA|osada
+KOLĘDA|pieśń świąteczna
+KOMBAJN|maszyna żniwna
+KOMEDIA|śmieszna sztuka
+KOMINEK|palenisko
+KOMUNIA|sakrament
+KONCERT|występ
+KONEWKA|do podlewania
+KONTUSZ|strój szlachcica
+KOPARKA|maszyna do kopania
+KOPERTA|na list
+KOPYTKA|kluski
+KORDIAN|Słowackiego
+KORONKA|ażurowa tkanina
+KORSYKA|wyspa Napoleona
+KORZEŃ|pod ziemią
+KOSZULA|z mankietami
+KOTWICA|kotew
+KOŁDRA|pierzyna
+KRAKERS|ciasteczko
+KRAKÓW|Wawel
+KRASNAL|ogrodowy skrzat
+KRAWIEC|szyje ubrania
+KRUPNIK|zupa z kaszą
+KRYKIET|gra Anglików
+KRYNICA|zdrój
+KRÓLIK|kicający
+KRĘGLE|strącanie kul
+KSIĄDZ|duchowny
+KUCHARZ|szef kuchni
+KUCHNIA|kambuz
+KURTYNA|przed sceną
+KWADRAT|czworokąt
+KWARTET|czwórka muzyków
+LAMPART|cętkowany kot
+LASAGNE|włoska zapiekanka
+LATARKA|źródło światła
+LAWENDA|fioletowy krzew
+LEGENDA|podanie
+LEGIONY|Pierwsza Brygada
+LEGNICA|miasto bitwy 1241
+LEŚNIK|gajowy
+LIMONKA|zielony cytrus
+LINIJKA|do kreślenia
+LIZBONA|stolica Portugalii
+LOTERIA|losowanie
+LUBLANA|stolica Słowenii
+MAJONEZ|sos z jaj
+MAKARON|pasta
+MAKRELA|ryba wędzona
+MALBORK|zamek krzyżacki
+MALEZJA|Kuala Lumpur
+MARATON|bieg 42 km
+MARCHEW|karotka
+MATEJKO|Jan
+MAZUREK|płaskie ciasto
+MAŚLAK|śliski grzyb
+MELODIA|motyw muzyczny
+MERKURY|najbliżej Słońca
+MIDGARD|świat ludzi
+MIESZKO|chrzcił Polskę
+MIGDAŁ|orzech
+MIOTŁA|szczotka
+MIZERIA|sałatka z ogórków
+MNISZEK|mlecz
+MODRZEW|zrzuca igły
+MONOPOL|gra planszowa
+MOTYLEK|styl pływacki
+MRÓWKA|pracowity owad
+MUSICAL|widowisko
+MŁOTEK|do gwoździ
+NAGRODA|wyróżnienie
+NAIROBI|stolica Kenii
+NALEWKA|wiśniówka
+NAMIBIA|Windhuk
+NASIONO|ziarno
+NEUTRON|obojętna cząstka
+NIGERIA|Abudża
+NIKOZJA|stolica Cypru
+NOZDRZE|otwór nosa
+OBCĘGI|szczypce
+OBROŻA|dla psa
+ODCINEK|epizod
+ODPŁYW|po przypływie
+OGNISKO|kiełbaski na kiju
+OGÓREK|kiszony
+OKSFORD|uniwersytet
+OKULARY|szkła
+OLSZTYN|Warmia
+OREGANO|lebiodka
+OSCYPEK|ser z Zakopanego
+OSTRYGA|małż
+OSZCZEP|włócznia sportowa
+PAPIEŻ|biskup Rzymu
+PAPROĆ|kwiat w noc Kupały
+PAPRYKA|ostra przyprawa
+PARAPET|pod oknem
+PARASOL|na deszcz
+PARKING|postój
+PARODIA|kpina
+PASIEKA|ule
+PASJANS|gra w karty
+PASTERZ|owczarz
+PASZTET|z wątróbki
+PATISON|dynia talerzowa
+PELETON|kolarze
+PELIKAN|ptak z workiem
+PERFUMY|zapach
+PEŁNIA|faza Księżyca
+PIANINO|klawisze
+PIEKARZ|chleb i bułki
+PIEKŁO|otchłań
+PIENINY|Trzy Korony
+PIERNIK|z Torunia
+PIEROGI|ruskie
+PIJAWKA|krwiopijca
+PINGWIN|nielot
+PIRANIA|ryba z zębami
+PISANKA|malowane jajko
+PIWNICA|suterena
+PIWONIA|peonia
+PIĄTEK|przed sobotą
+PIĘTRO|kondygnacja
+PIŻAMA|do spania
+PLANETA|glob
+PLASTER|opatrunek
+PLASTIK|tworzywo
+PLATYNA|Pt
+POCIĄG|skład
+PODATEK|danina
+PODMIOT|część zdania
+POKŁAD|na statku
+POLONEZ|taniec
+POMIDOR|czerwone warzywo
+POMYSŁ|koncept
+PORTFEL|na pieniądze
+POTĘGA|moc
+POWIEKA|nad okiem
+POZNAŃ|koziołki
+PREZENT|podarunek
+PROCENT|%
+PROGRAM|plan
+PROSIĘ|świnka
+PRZERWA|pauza
+PSTRĄG|tęczowa ryba
+PUCHACZ|sowa
+PUSZCZA|knieja
+PÓŁKA|regał
+PĄCZEK|tłusty czwartek
+PĘDZEL|narzędzie malarza
+PŁATEK|śnieżynka
+PŁOTKI|ryby lub bieg
+RAKIETA|do tenisa
+RECEPTA|na leki
+RENIFER|ciągnie sanie
+REYMONT|Chłopi
+RISOTTO|danie z ryżu
+RODZINA|krewni
+ROPUCHA|płaz z brodawkami
+ROSZADA|ruch w szachach
+ROSÓŁ|niedzielna zupa
+RUMUNIA|Bukareszt
+RZEŹBA|posąg
+RÓWNIK|szerokość 0°
+SAMOLOT|odrzutowiec
+SANDACZ|drapieżna ryba
+SASANKA|wiosenny kwiat
+SAWANNA|step z akacjami
+SAŁATA|zielone liście
+SEKATOR|nożyce ogrodnika
+SEKUNDA|chwila
+SEKWANA|rzeka Paryża
+SEKWOJA|drzewo olbrzym
+SEMAFOR|sygnał kolejowy
+SENATOR|członek senatu
+SENEGAL|Dakar
+SEWILLA|miasto Carmen
+SIKORKA|bogatka
+SIOSTRA|_ miłosierdzia
+SITOWIE|trzcina
+SKOCZEK|figura szachowa
+SMOKING|strój wieczorowy
+SOKÓŁ|ptak łowczy
+SOMALIA|Mogadiszu
+SOPLICA|Pan Tadeusz
+SOŁTYS|szef wsi
+SPALONY|w piłce nożnej
+SPINACZ|do papieru
+SPODNIE|portki
+SPOKÓJ|cisza
+STADION|arena
+STAJNIA|dla koni
+STOLARZ|robi meble
+STOLICA|główne miasto
+STOŻEK|bryła jak lejek
+STUDENT|żak
+STUDNIA|żuraw z wiadrem
+SYBERIA|tajga
+SYCYLIA|Etna
+SYRENKA|warszawska
+SZAFRAN|droga przyprawa
+SZALUPA|łódź ratunkowa
+SZAMPAN|wino musujące
+SZAMPON|do włosów
+SZARADA|zagadka
+SZKOCJA|Edynburg
+SZKOŁA|podstawówka
+SZMINKA|pomadka
+SZNUREK|linka
+SZNYCEL|kotlet
+SZPADEL|łopata
+SZPARAG|wiosenne warzywo
+SZPILKI|buty na obcasie
+SZPINAK|siła Popeye'a
+SZPITAL|lecznica
+SZWECJA|Sztokholm
+SZYSZKA|z sosny
+SĄSIAD|za ścianą
+SĘDZIA|arbiter
+SŁOWIK|śpiewak
+TABLICA|kreda i gąbka
+TABORET|stołek
+TANCERZ|baletmistrz
+TAPICER|obija meble
+TARNINA|ciernisty krzew
+TARNÓW|biegun ciepła
+TATARAK|roślina nad wodą
+TBILISI|stolica Gruzji
+TCHÓRZ|strachajło
+TEHERAN|stolica Iranu
+TEKTURA|karton
+TELEFON|komórka
+TORNADO|trąba powietrzna
+TORONTO|miasto w Kanadzie
+TRAKTOR|ciągnik
+TRAMPKI|sportowe obuwie
+TRAMWAJ|na szynach
+TRASZKA|płaz z ogonem
+TRENING|ćwiczenia
+TRYBUNA|widownia
+TRZCINA|szuwar
+TRZMIEL|włochaty owad
+TRĄBKA|hejnał
+TSUNAMI|wielka fala
+TULIPAN|kwiat z Holandii
+TUNEZJA|Tunis
+TURNIEJ|zawody
+TWARÓG|biały ser
+TYSIĄC|dziesięć setek
+UCHATKA|lew morski
+UJŚCIE|koniec rzeki
+UKRAINA|Kijów
+UKULELE|gitarka
+URUGWAJ|Montevideo
+UTOPIEC|wodnik
+UŁAMEK|część
+WAKACJE|urlop
+WALIZKA|bagaż
+WANILIA|laska do deserów
+WAPIEŃ|skała osadowa
+WARCABY|damka
+WARKOCZ|włosy
+WATYKAN|Państwo Papieskie
+WENECJA|kanały
+WIDELEC|sztuciec
+WIEDEŃ|stolica Austrii
+WIERZBA|płacząca
+WIESZAK|na ubrania
+WIETNAM|Hanoi
+WIGILIA|wieczerza
+WIOSŁO|pagaj
+WIŚNIA|kwaśna czereśnia
+WRÓBEL|szary ptaszek
+WSCHÓD|strona świata
+WTYCZKA|do gniazdka
+WYKŁAD|prelekcja
+WĄWÓZ|jar
+WĘGIEL|C
+WĘGORZ|wężowata ryba
+WĘZEŁ|supeł
+WŁOCHY|Rzym
+ZABAWKA|lalka lub miś
+ZACHÓD|strona świata
+ZAGADKA|łamigłówka
+ZAGRZEB|stolica Chorwacji
+ZAKŁAD|fabryka
+ZAUŁEK|zakamarek
+ZEGAREK|czasomierz
+ZIELEŃ|kolor trawy
+ZNACZEK|na list
+ZWROTKA|strofa
+ŁASICA|mały drapieżnik
+ŁODYGA|źdźbło
+ŁOPATA|szufla
+ŁOSOŚ|różowa ryba
+ŁYŻKA|sztuciec
+ŁYŻWY|na lodowisko
+ŁÓDŹ|kajak
+ŚCIANA|mur
+ŚLEDŹ|w occie
+ŚLIMAK|z domkiem
+ŚLIWKA|węgierka
+ŚMIECH|chichot
+ŚWIECA|knot
+ŚWIERK|choinka
+ŚWINIA|maciora
+ŹREBAK|młody koń
+ŻAGIEL|płótno
+ŻELAZO|Fe
+ŻUŻEL|speedway
+ŻYRAFA|długa szyja
+ŻYWICA|bursztyn
+ŻÓŁW|w skorupie
+# Odpowiedzi ośmio- i dziewięcioliterowe
+ACHILLES|heros z piętą
+AFRODYTA|bogini miłości
+AKORDEON|harmonia
+AKROBATA|cyrkowiec
+AKWARIUM|dom rybek
+AKWEDUKT|rzymski wodociąg
+ALBATROS|ptak oceaniczny
+ALGIERIA|Algier
+ALIGATOR|krokodyl z Florydy
+AMAZONKA|rzeka w Brazylii
+AMAZONKA|wojowniczka
+ANTYLOPA|gazela
+ARTEMIDA|bogini łowów
+AUGUSTÓW|kanał i jeziora
+BAGAŻNIK|kufer auta
+BAGIETKA|francuski chleb
+BAKTERIA|mikrob
+BIATHLON|narty i strzelanie
+BOTSWANA|Gaborone
+BRAMKARZ|golkiper
+BRAZYLIA|samba i kawa
+BRUKSELA|stolica Belgii
+BRZECHWA|Jan, autor bajek
+BURSZTYN|złoto Bałtyku
+BUŁGARIA|Sofia
+CANBERRA|stolica Australii
+CHŁODNIK|zimna zupa
+CIEŚNINA|przesmyk morski
+CMENTARZ|nekropolia
+CZERWIEC|szósty miesiąc
+CZERWIEŃ|kolor krwi
+CZWARTEK|tłusty _
+DACHÓWKA|kryje dach
+DAMASZEK|stolica Syrii
+DENTYSTA|stomatolog
+DETEKTYW|śledczy
+DIONIZOS|bóg wina
+DOGRYWKA|dodatkowy czas
+DRATEWKA|nić szewska
+DRUKARKA|tusz i papier
+DURSZLAK|cedzak
+DYKTANDO|ortografia
+DYREKTOR|szef szkoły
+DYRYGENT|z batutą
+DŁUGOPIS|pisak
+EDYNBURG|stolica Szkocji
+EINSTEIN|E = mc²
+ELEKTRON|cząstka ujemna
+ELEKTRYK|monter instalacji
+ESPRESSO|mała czarna
+EWOLUCJA|Darwin
+FESTIWAL|święto muzyki
+FILIPINY|Manila
+FLAMENCO|taniec z Hiszpanii
+FONTANNA|wodotrysk
+FOTOGRAF|robi zdjęcia
+FUMAROLA|wyziew wulkanu
+GARNITUR|ubranie męskie
+GNIAZDKO|kontakt
+GORCZYCA|do musztardy
+GORĄCZKA|38 i więcej
+GRAFFITI|malunek na murze
+GRUDZIEŃ|ostatni miesiąc
+GRUNWALD|bitwa 1410
+GRZEBIEŃ|do włosów
+HELSINKI|stolica Finlandii
+HERKULES|siłacz z mitów
+HIMALAJE|Everest
+HOLANDIA|wiatraki
+HORYZONT|widnokrąg
+HUŚTAWKA|bujawka
+IMIENINY|święto imienia
+INTERNET|sieć
+IRLANDIA|Zielona Wyspa
+ISLANDIA|gejzery i lodowce
+JASKINIA|grota
+JASTRZĄB|drapieżny ptak
+JAŁOWIEC|krzew do ginu
+JORDANIA|Amman
+KAGANIEC|na pysk psa
+KALAFIOR|biała główka
+KAMBODŻA|Angkor
+KAMELEON|zmienia kolor
+KAPELUSZ|kanotier
+KARABELA|szabla szlachecka
+KARCZOCH|jadalny oset
+KARNAWAŁ|zapusty
+KASZALOT|wieloryb z zębami
+KASZANKA|kiszka
+KATOWICE|stolica Śląska
+KIEROWCA|szofer
+KIEŁBASA|krakowska
+KLASZTOR|opactwo
+KLASÓWKA|sprawdzian
+KOLCZYKI|w uszach
+KOLOSEUM|amfiteatr Rzymu
+KOLUMBIA|Bogota
+KOMPUTER|pecet
+KONWALIA|majowy kwiatek
+KOPERNIK|wstrzymał Słońce
+KORMORAN|czarny ptak wodny
+KORYTARZ|hol
+KOSIARKA|do trawy
+KOSYNIER|z kosą na sztorc
+KOZIOŁEK|fikołek
+KOŁNIERZ|przy szyi
+KRAWCOWA|szwaczka
+KREMÓWKA|papieska
+KREWETKA|owoc morza
+KROKODYL|gad z Nilu
+KRUCJATA|wyprawa krzyżowa
+KRYSZTAŁ|szkło ołowiowe
+KRZYŻACY|Grunwald 1410
+KSIĘGOWY|liczy rachunki
+KSYLOFON|cymbałki
+KUCHENKA|palniki
+KWADRANS|15 minut
+KWIECIEŃ|plecień
+KŁAMSTWO|łgarstwo
+LAJKONIK|krakowski konik
+LANGUSTA|skorupiak
+LATARNIA|morska wieża
+LATAWIEC|na wietrze
+LEGGINSY|getry
+LENIWIEC|wisi na drzewie
+LISTOPAD|jedenasty miesiąc
+LODOWIEC|lądolód
+LOTNISKO|port lotniczy
+MAGELLAN|żeglarz
+MAGNOLIA|drzewo z kwiatami
+MAKOWIEC|ciasto z makiem
+MARCEPAN|masa migdałowa
+MARSYLIA|port we Francji
+MARYNARZ|żeglarz
+MARZANNA|topiona kukła
+MARZENIE|sen na jawie
+MASKONUR|ptak z Islandii
+MECHANIK|naprawia auta
+MEDALION|wisiorek
+MEDIOLAN|stolica mody
+MIEDNICA|kość lub miska
+MIERZEJA|wąski pas lądu
+MIGDAŁKI|w gardle
+MIKROFON|do śpiewania
+MINISTER|członek rządu
+MINOTAUR|z labiryntu
+MODLITWA|pacierz
+MONGOLIA|Ułan Bator
+MONTREAL|miasto w Kanadzie
+MOTOCYKL|jednoślad
+MOZAMBIK|Maputo
+MOŁDAWIA|Kiszyniów
+MUCHOMOR|trujący grzyb
+NADZIEJA|wiara w lepsze
+NAGIETEK|kwiat do maści
+NALEŚNIK|plinc
+NAPOLEON|cesarz Francuzów
+NIEDZICA|zamek nad Dunajcem
+NORWEGIA|fiordy
+NOŻYCZKI|do papieru
+OBOJCZYK|kość barku
+OBRĄCZKA|ślubny pierścień
+OBSYDIAN|szkło wulkanu
+ODYSEUSZ|król Itaki
+OGRODNIK|sadownik
+OGÓRKOWA|zupa z kiszonych
+OKULISTA|lekarz od oczu
+OWSIANKA|płatki z mlekiem
+PAKISTAN|Islamabad
+PAMIĄTKA|suwenir
+PARAGWAJ|Asunción
+PARMEZAN|włoski ser
+PASZPORT|dokument podróży
+PATELNIA|do smażenia
+PELERYNA|płaszczyk
+PENELOPA|żona Odyseusza
+PERKUSJA|bębny
+PIANISTA|Chopin
+PIOSENKA|szlagier
+PIRAMIDA|grobowiec faraona
+PIRENEJE|góry Hiszpanii
+PISTACJA|zielony orzeszek
+PODLASIE|region żubrów
+PODUSZKA|jasiek
+POKRZYWA|parzy
+POLICZEK|część twarzy
+POSEJDON|bóg mórz
+POŁUDNIE|godzina 12
+POŁUDNIK|linia od bieguna
+PRALINKA|czekoladka
+PROFESOR|uczony
+PRYSZNIC|natrysk
+PRZYGODA|awantura
+PRZYPŁYW|wysoka woda
+PSZCZOŁA|robotnica z ula
+PSZENICA|zboże na chleb
+PUSTUŁKA|mały sokół
+PUSTYNIA|Sahara
+PŁYWANIE|sport w basenie
+RABARBAR|kwaśne łodygi
+RACHUNEK|faktura
+RAGNAROK|zmierzch bogów
+RATOWNIK|WOPR
+REDAKTOR|dziennikarz
+RODZYNEK|suszone winogrono
+ROZBIORY|1772, 1793, 1795
+ROZDZIAŁ|część książki
+ROZMARYN|igiełkowe zioło
+ROZTOCZE|region i pajęczaki
+RUMIANEK|ziółka
+RÓWNANIE|x + 2 = 5
+RĘKAWICE|na dłonie
+SAKSOFON|instrument jazzu
+SALCESON|wędlina
+SALZBURG|miasto Mozarta
+SANTIAGO|stolica Chile
+SARDYNIA|włoska wyspa
+SARDYNKA|w puszce
+SATELITA|na orbicie
+SERWETKA|chusteczka
+SIEKIERA|topór
+SIERPIEŃ|ósmy miesiąc
+SINGAPUR|miasto-państwo
+SIŁOWNIA|ciężary
+SKARPETY|na stopy
+SKOCZNIA|Wielka Krokiew
+SKORPION|jadowity pajęczak
+SKRZYDŁO|do latania
+SKRZYNKA|skrzynia
+SKRZYPCE|smyczkowe
+SKRZYPEK|grajek
+SMARTFON|komórka
+SOBIESKI|król pod Wiedniem
+SOCZEWKA|szkiełko
+SOKRATES|filozof
+SPÓDNICA|ubiór damski
+STORCZYK|orchidea
+SUKIENKA|kiecka
+SUSZARKA|do włosów
+SYMFONIA|dzieło orkiestry
+SYNAGOGA|bóżnica
+SZACUNEK|respekt
+SZCZECIN|port nad Odrą
+SZCZENIĘ|piesek
+SZCZOTKA|do zębów
+SZCZUPAK|ryba drapieżna
+SZEKSPIR|Hamlet
+SZERSZEŃ|wielka osa
+SZEŚCIAN|kostka
+SZKLANKA|do herbaty
+SZLACHTA|herbowi
+SZMARAGD|zielony kamień
+SZTAFETA|bieg z pałeczką
+SZUFLADA|w biurku
+SZWAGIER|brat żony
+SZYMPANS|małpa z Afryki
+SŁOWACJA|Bratysława
+SŁOWACKI|Juliusz
+SŁOWENIA|Lublana
+TABLETKA|pigułka
+TAKSÓWKA|taxi
+TAMBURYN|bęben z dzwonkami
+TANZANIA|Serengeti
+TASMANIA|Hobart
+TCHAWICA|rura oddechowa
+TELESKOP|luneta
+TELIMENA|z Pana Tadeusza
+TEŚCIOWA|matka żony
+TIRAMISU|deser z mascarpone
+TORTILLA|placek
+TRAGEDIA|dramat
+TRZUSTKA|insulina
+TWIERDZA|warownia
+TYMIANEK|macierzanka
+TĘSKNOTA|nostalgia
+UMYWALKA|zlew
+URODZINY|tort i świeczki
+URZĘDNIK|biurokrata
+WADOWICE|kremówki
+WALHALLA|raj wikingów
+WALKIRIA|córka Odyna
+WARSZAWA|stolica Polski
+WIELORYB|ssak morski
+WINOROŚL|krzew winny
+WODOSPAD|kaskada
+WOKULSKI|z Lalki
+WRZESIEŃ|dziewiąty miesiąc
+ZADUSZKI|święto zmarłych
+ZAKOPANE|zimowa stolica
+ZAKŁADKA|do książki
+ZAUFANIE|wiara
+ZAWODNIK|sportowiec
+ZIEMNIAK|kartofel
+ZMIERZCH|zachód słońca
+ZMYWARKA|myje naczynia
+ZSZYWACZ|zszywki
+ŁAZIENKA|wanna
+ŚNIARDWY|największe jezioro
+ŚREDNICA|przez środek koła
+ŚWIETLIK|robaczek
+ŻURAWINA|czerwone jagody
+ŻYRANDOL|lampa pod sufitem
+ALUMINIUM|glin
+AMBASADOR|dyplomata
+AMSTERDAM|stolica Holandii
+ANDRZEJKI|lanie wosku
+APLIKACJA|program
+ARCHITEKT|projektant domów
+ARGENTYNA|Buenos Aires
+ASTEROIDA|planetoida
+ATMOSFERA|powietrze
+AUSTRALIA|kangury
+BALLADYNA|Słowackiego
+BARCELONA|miasto Gaudiego
+BIEDRONKA|owad w kropki
+BUDAPESZT|stolica Węgier
+BUKARESZT|stolica Rumunii
+BURMISTRZ|szef miasta
+BYDGOSZCZ|miasto nad Brdą
+CHLOROFIL|zieleń liści
+CHORWACJA|Zagrzeb
+CUKIERNIK|robi ciastka
+CZEKOLADA|tabliczka kakao
+CZORSZTYN|zamek nad zalewem
+DYPLOMATA|ambasador
+DZIURKACZ|robi dziurki
+FINLANDIA|Helsinki
+FLAMASTER|pisak
+FLORENCJA|miasto Medyceuszy
+FORTEPIAN|instrument Chopina
+FRANKFURT|miasto nad Menem
+GALAKTYKA|Droga Mleczna
+GALARETKA|żelatyna
+GALILEUSZ|a jednak się kręci
+GLADIATOR|walczył na arenie
+GRAMATYKA|reguły języka
+GREJPFRUT|gorzki cytrus
+GRONOSTAJ|łasica w bieli
+HALLOWEEN|dynie 31.10
+HAMBURGER|bułka z kotletem
+HIPOPOTAM|koń rzeczny
+HISZPANIA|Madryt
+HOLLYWOOD|fabryka snów
+HULAJNOGA|deska z kierownicą
+HYDRAULIK|od rur
+INDONEZJA|Dżakarta
+JASTARNIA|Hel
+KALENDARZ|kartki z datami
+KALORYFER|grzejnik
+KAMIENICA|dom w mieście
+KAMIZELKA|bezrękawnik
+KASZTELAN|zarządca grodu
+KATAPULTA|machina miotająca
+KAZIMIERZ|Wielki
+KIELISZEK|na wino
+KOLARSTWO|sport rowerowy
+KONTRABAS|duże skrzypce
+KONTYNENT|ląd
+KOPENHAGA|stolica Danii
+KRAKOWIAK|taniec
+KUKURYDZA|kolby
+LEMONIADA|napój cytrynowy
+LESZCZYNA|krzew z orzechami
+LISTONOSZ|doręczyciel
+LIVERPOOL|miasto Beatlesów
+LODOWISKO|ślizgawka
+MAJERANEK|zioło do żurku
+MARYNARKA|żakiet
+MEDYTACJA|zen
+MIKROSKOP|szkło do mikrobów
+MISSISIPI|rzeka w USA
+MODLISZKA|owad drapieżny
+MONACHIUM|stolica Bawarii
+MUSZTARDA|do kiełbasy
+NAPASTNIK|strzelec goli
+NASZYJNIK|kolia
+NAUKOWIEC|badacz
+NAUSZNIKI|na uszy
+NAWIGACJA|GPS
+NIEDZIELA|dzień wolny
+NIETOPERZ|gacek
+NOTARIUSZ|rejent
+OBWODNICA|droga wokół miasta
+ODKURZACZ|ssie kurz
+OLIMPIADA|igrzyska
+ORANGUTAN|małpa z Borneo
+ORKIESTRA|filharmonia
+OTWIERACZ|do puszek
+PALINDROM|kajak lub oko
+PANCERNIK|okręt lub ssak
+PARTYTURA|nuty dyrygenta
+PENSJONAT|kwatera
+PIECZARKA|grzyb ze sklepu
+PIEKARNIK|do pieczenia
+POCZWARKA|przed motylem
+POLICJANT|stróż prawa
+POPIELICA|nocny gryzoń
+PORCELANA|serwis
+PORZECZKA|czerwone owoce
+POWSTANIE|insurekcja
+POZIOMICA|libella
+PRZECINEK|znak w zdaniu
+PRZYWILEJ|prawo wyłączne
+SNOWBOARD|deska na śnieg
+SOCZEWICA|strączkowe
+STEROWIEC|zeppelin
+STOKROTKA|kwiatek z trawnika
+SURYKATKA|stoi na straży
+SYLWESTER|31 grudnia
+SYPIALNIA|pokój z łóżkiem
+SZARLOTKA|jabłecznik
+SZTOKHOLM|stolica Szwecji
+SZYBOWIEC|bez silnika
+TAJEMNICA|sekret
+TAJLANDIA|Bangkok
+TANKOWIEC|statek z ropą
+TELEWIZOR|odbiornik
+TERMOMETR|mierzy ciepło
+TERRARIUM|dla węży
+TORNISTER|plecak ucznia
+TRUSKAWKA|czerwony owoc
+WENEZUELA|Caracas
+WEZUWIUSZ|zniszczył Pompeje
+WIELICZKA|kopalnia soli
+WIELKANOC|pisanki
+WIERTARKA|robi dziury
+WINOGRONO|grono
+WYCIECZKA|wypad
+YGGDRASIL|jesion świata
+ZAKONNICA|siostra zakonna
+# Hasła obrazkowe (emoji)
+KOALA|🐨
+KOT|🐱
+PIES|🐶
+MYSZ|🐭
+KRÓLIK|🐰
+LIS|🦊
+PANDA|🐼
+TYGRYS|🐯
+LEW|🦁
+KROWA|🐮
+ŚWINIA|🐷
+ŻABA|🐸
+MAŁPA|🐵
+KURA|🐔
+PINGWIN|🐧
+KACZKA|🦆
+SOWA|🦉
+NIETOPERZ|🦇
+WILK|🐺
+DZIK|🐗
+PSZCZOŁA|🐝
+MOTYL|🦋
+ŚLIMAK|🐌
+BIEDRONKA|🐞
+MRÓWKA|🐜
+PAJĄK|🕷
+SKORPION|🦂
+ŻÓŁW|🐢
+WĄŻ|🐍
+JASZCZURKA|🦎
+OŚMIORNICA|🐙
+KRAB|🦀
+RYBA|🐟
+DELFIN|🐬
+WIELORYB|🐳
+REKIN|🦈
+KROKODYL|🐊
+ZEBRA|🦓
+GORYL|🦍
+SŁOŃ|🐘
+NOSOROŻEC|🦏
+WIELBŁĄD|🐫
+ŻYRAFA|🦒
+KANGUR|🦘
+BYK|🐂
+KOŃ|🐎
+BARAN|🐏
+OWCA|🐑
+KOZA|🐐
+JELEŃ|🦌
+KOGUT|🐓
+INDYK|🦃
+PAW|🦚
+PAPUGA|🦜
+ŁABĘDŹ|🦢
+GOŁĄB|🕊
+SZCZUR|🐀
+WIEWIÓRKA|🐿
+JEŻ|🦔
+SMOK|🐉
+JEDNOROŻEC|🦄
+JABŁKO|🍎
+GRUSZKA|🍐
+CYTRYNA|🍋
+BANAN|🍌
+ARBUZ|🍉
+WINOGRONO|🍇
+TRUSKAWKA|🍓
+WIŚNIE|🍒
+BRZOSKWINIA|🍑
+ANANAS|🍍
+KOKOS|🥥
+KIWI|🥝
+POMIDOR|🍅
+BAKŁAŻAN|🍆
+AWOKADO|🥑
+BROKUŁ|🥦
+OGÓREK|🥒
+KUKURYDZA|🌽
+MARCHEW|🥕
+ZIEMNIAK|🥔
+ROGALIK|🥐
+CHLEB|🍞
+BAGIETKA|🥖
+SER|🧀
+JAJKO|🥚
+NALEŚNIKI|🥞
+HOTDOG|🌭
+BURGER|🍔
+FRYTKI|🍟
+PIZZA|🍕
+KANAPKA|🥪
+MAKARON|🍝
+SUSHI|🍣
+LODY|🍦
+PĄCZEK|🍩
+CIASTKO|🍪
+TORT|🎂
+CZEKOLADA|🍫
+CUKIEREK|🍬
+LIZAK|🍭
+MIÓD|🍯
+KAWA|☕
+HERBATA|🍵
+PIWO|🍺
+WINO|🍷
+MLEKO|🥛
+SÓL|🧂
+RYŻ|🍚
+SŁONECZNIK|🌻
+RÓŻA|🌹
+TULIPAN|🌷
+KAKTUS|🌵
+CHOINKA|🎄
+DRZEWO|🌳
+PALMA|🌴
+GRZYB|🍄
+LIŚĆ|🍁
+KONICZYNA|🍀
+KASZTAN|🌰
+GWIAZDA|⭐
+KSIĘŻYC|🌙
+SŁOŃCE|☀
+CHMURA|☁
+TĘCZA|🌈
+PIORUN|⚡
+OGIEŃ|🔥
+KROPLA|💧
+FALA|🌊
+WULKAN|🌋
+WYSPA|🏝
+DOM|🏠
+ZAMEK|🏰
+KOŚCIÓŁ|⛪
+NAMIOT|⛺
+AUTO|🚗
+TAKSÓWKA|🚕
+AUTOBUS|🚌
+KARETKA|🚑
+RADIOWÓZ|🚓
+TIR|🚚
+TRAKTOR|🚜
+ROWER|🚲
+HULAJNOGA|🛴
+MOTOR|🏍
+POCIĄG|🚆
+METRO|🚇
+RAKIETA|🚀
+SAMOLOT|✈
+KAJAK|🛶
+JACHT|⛵
+STATEK|🚢
+KOTWICA|⚓
+BALON|🎈
+PREZENT|🎁
+KLUCZ|🔑
+KŁÓDKA|🔒
+MŁOTEK|🔨
+NOŻYCZKI|✂
+SPINACZ|📎
+PINEZKA|📌
+OŁÓWEK|✏
+KSIĄŻKA|📖
+GAZETA|📰
+KOPERTA|✉
+PACZKA|📦
+KOSZ|🗑
+ŁÓŻKO|🛏
+WANNA|🛁
+PRYSZNIC|🚿
+MYDŁO|🧼
+GĄBKA|🧽
+MIOTŁA|🧹
+NICI|🧵
+WŁÓCZKA|🧶
+OKULARY|👓
+KORONA|👑
+PIERŚCIONEK|💍
+KAPELUSZ|👒
+CYLINDER|🎩
+CZAPKA|🧢
+SKARPETKI|🧦
+RĘKAWICZKI|🧤
+SZALIK|🧣
+SUKIENKA|👗
+KRAWAT|👔
+DŻINSY|👖
+TOREBKA|👜
+PLECAK|🎒
+PARASOL|☂
+ŻARÓWKA|💡
+ŚWIECA|🕯
+LATARKA|🔦
+BATERIA|🔋
+TELEFON|📱
+LAPTOP|💻
+ZEGAREK|⌚
+BUDZIK|⏰
+APARAT|📷
+KAMERA|🎥
+TELEWIZOR|📺
+RADIO|📻
+GITARA|🎸
+SKRZYPCE|🎻
+BĘBEN|🥁
+TRĄBKA|🎺
+PIANINO|🎹
+SAKSOFON|🎷
+KOSTKA|🎲
+PIONEK|♟
+UKŁADANKA|🧩
+LATAWIEC|🪁
+PIŁKA|⚽
+PUCHAR|🏆
+MEDAL|🥇
+TARCZA|🎯
+KRĘGLE|🎳
+ŁYŻWA|⛸
+NARTY|🎿
+SANKI|🛷
+ŁUK|🏹
+MIECZE|⚔
+TARCZA|🛡
+BOMBA|💣
+DIAMENT|💎
+WAGA|⚖
+MAGNES|🧲
+TELESKOP|🔭
+MIKROSKOP|🔬
+TABLETKA|💊
+STRZYKAWKA|💉
+MIŚ|🧸
+MASKI|🎭
+PALETA|🎨
+KOMPAS|🧭
+MAPA|🗺
+GLOB|🌍
+PLANETA|🪐
+KOMETA|☄
+OKO|👁
+UCHO|👂
+NOS|👃
+USTA|👄
+ZĄB|🦷
+JĘZYK|👅
+DŁOŃ|✋
+STOPA|🦶
+NOGA|🦵
+BICEPS|💪
+MÓZG|🧠
+SERCE|❤
+KOŚĆ|🦴
+CZASZKA|💀
+DUCH|👻
+ROBOT|🤖
+KOSMITA|👽
+DYNIA|🎃
+BAŁWAN|⛄
+MIKOŁAJ|🎅
+KSIĘŻNICZKA|👸
+CZARODZIEJ|🧙
+SYRENA|🧜
+WAMPIR|🧛
+WRÓŻKA|🧚
+LÓD|🧊
+POPCORN|🍿
+SOK|🧃
+SZTUĆCE|🍴
+ŁYŻKA|🥄
+NÓŻ|🔪
+TALERZ|🍽
+MISKA|🥣
+AMFORA|🏺
+KLEPSYDRA|⏳
+DZWON|🔔
+CEGŁA|🧱
+ZĘBATKA|⚙
+ŚRUBA|🔩
+PROBÓWKA|🧪
+DNA|🧬
+WIRUS|🦠
+TERMOMETR|🌡
+GAŚNICA|🧯
+STOP|🛑
+META|🏁
+FLAGA|🚩
+ATOM|⚛
+NUTA|🎵
+ŻAGLÓWKA|⛵
+SOPEL|🧊
+TRUMNA|⚰
+KRZYŻ|✝
+SNOWBOARD|🏂
+RUGBY|🏉
+TENIS|🎾
+KRĘGIEL|🎳
+# Frazeologizmy i uzupełnianki: _ oznacza brakujący wyraz lub jego część
+OWCA|czarna _
+KRUK|biały _
+ZAPAŁ|słomiany _
+OFIARNY|kozioł _
+KOŚĆ|_ niezgody
+PRACA|syzyfowa _
+PANDORY|puszka _
+ROBOTA|krecia _
+ROBOTA|mokra _
+UPÓR|ośli _
+CZĘŚĆ|lwia _
+MUZYKA|kocia _
+MĘTLIK|_ w głowie
+KŁODY|rzucać _ pod nogi
+WIERZBIE|gruszki na _
+GORĄCE|kuć żelazo póki _
+RĄCZKA|złota _
+ŚRODEK|złoty _
+DRAŃ|zimny _
+WOJNA|zimna _
+ZDROWIE|końskie _
+OBOWIĄZEK|psi _
+BILET|wilczy _
+APETYT|wilczy _
+ŚWIATŁO|zielone _
+KOŃ|czarny _
+HUMOR|czarny _
+RYNEK|czarny _
+KARTKA|żółta _
+FORTUNY|koło _
+STRÓŻ|anioł _
+ŚPIEW|łabędzi _
+LATO|babie _
+DŁONI|serce na _
+OBŁOKACH|bujać w _
+DRWA|nosić _ do lasu
+DESKA|ostatnia _ ratunku
+FAJKA|_ pokoju
+SPOKÓJ|święty _
+CZASU|ząb _
+BOŻY|palec _
+MLECZKO|ptasie _
+MOGEL|kogel-_
+SKÓRZE|wilk w owczej _
+KOT|_ w butach
+BUTACH|kot w _
+SKŁADZIE|słoń w _ porcelany
+KRWI|krew z _
+NOSA|wodzić za _
+KIJ|_ w mrowisko
+WODA|cicha _
+GROCH|_ z kapustą
+RAK|czerwony jak _
+MAKU|jak ziarnko _
+WÓDZ|_ indiański
+MYSZY|zjedzony przez _
+PAPIER|_ wszystko zniesie
+RUSKI|_ rok
+MIODEM|mlekiem i _ płynąca
+ŚLIWKA|jak _ w kompot
+KAMIEŃ|_ spadł z serca
+DZIURY|szukać _ w całym
+SITEM|czerpać wodę _
+ŻABĘ|zjeść _
+PALCA|wyssać z _
+ŁEB|na _, na szyję
+SZYJĘ|na łeb, na _
+PIECZENIE|upiec dwie _
+POLU|szukaj wiatru w _
+ŻUBR|_ w puszczy
+PIES|ni _, ni wydra
+WYDRA|ni pies, ni _
+OSIOŁ|_ Kłapouchy
+PUCHATEK|Kubuś _
+USZATEK|Miś _
+REKSIO|pies z bajki
+KOZIOŁEK|_ Matołek
+TADEUSZ|Pan _
+WOŁODYJOWSKI|Pan _
+FARAON|_ Prusa
+LALKA|_ Prusa
+POTOP|szwedzki _
+CHŁOPI|_ Reymonta
+KAMIZELKA|_ Prusa
+DZIADY|_ Mickiewicza
+WESELE|chocholi taniec
+TANGO|_ Mrożka
+QUO|_ vadis
+VADIS|Quo _
+FERDYDURKE|Gombrowicza
+LOGA|_rytm
+ALGO|_rytm
+KATA|_log
+DIA|_gnoza
+KOT|_let
+KOT|_wica
+MAK|_aron
+RAK|_ieta
+SER|_ce
+SER|_wis
+PAN|_da
+PAN|_cerz
+TOR|_ba
+TOR|_nado
+KAR|_ta
+KAR|_p
+BAL|_kon
+BAL|_et
+BAL|_on
+DOM|_ino
+LAS|_er
+OKO|_lica
+NOS|_orożec
+KAW|_ałek
+MAR|_chew
+MAR|_ka
+MAR|_zec
+PAS|_ta
+PAS|_ek
+PAS|_ieka
+SOK|_ół
+KOS|_mos
+KOS|_tka
+KOS|_z
+BAR|_an
+BAR|_ka
+BUK|_iet
+LAK|_ier
+MAT|_ka
+MAT|_ura
+KOC|_ioł
+LIS|_ta
+LIS|_tonosz
+PIES|_ek
+ROK|_ita
+SAD|_zawka
+ŻAR|_ówka
+ŻAR|_t
+WIR|_us
+LEW|_ar
+LEN|_iwiec
+SEN|_ator
+SEN|_at
+MUR|_arz
+ZEW|_nątrz
+PAL|_ma
+PAL|_ec
+PAL|_eta
+GAZ|_eta
+GAZ|_ela
+KIT|_ara
+MIT|_enka
+KOŃ|_czyna
+KUR|_ka
+KUR|_tka
+KUR|_s
+DYM|_ek
+LOT|_nisko
+LOT|_os
+WAL|_c
+WAL|_ka
+WAL|_izka
+RAJ|_d
+OSA|_da
+BÓB|_r
+GAJ|_owy
+MAJ|_onez
+MAJ|_ątek
+LOK|_aj
+LOK|_omotywa
+ROD|_zina
+CEL|_ownik
+PUCH|_ar
+NOC|_leg
+BIS|_kup
+BIS|_kwit
+TAR|_ka
+TAR|_cza
+SOS|_na
+ŁAD|_unek
+ŁUK|_asz
+BUT|_elka
+BUT|_ik
+WAR|_ga
+WAR|_ta
+LIM|_onka
+KAP|_usta
+KAP|_tur
+KAP|_ral
+GRA|_bie
+GRA|_nat
+GRA|_nit
+NIE|_bo
+DRZE|_wo
+KREW|_etka
+CYK|_lop
+ZĘBY|szczerzyć _
+UCHO|_ igielne
+NOS|zadzierać _
+JĘZYK|ugryźć się w _
+RĘKĘ|mieć złotą _
+SERCE|mieć _ na dłoni
+BRZUCH|_ jak bęben
+NOGI|wziąć _ za pas
+GŁOWA|_ do góry
+KARK|nadstawiać _
+DUCHA|podnieść na _
+SŁOWO|dać _ honoru
+SŁOMA|_ z butów
+SÓL|_ w oku
+SŁOŃ|_ nadepnął na ucho
+OGNIEM|igrać z _
+POTOP|po nas choćby _
+LOS|ślepy _
+CZARNO|_ na białym
+MOSTY|spalić za sobą _
+LÓD|przełamać _
+CHLEB|_ powszedni
+BIAŁYM|czarno na _
+DUSZA|bratnia _
+</script>
+<script>
+/* Krzyżak core: word bank, Scandinavian crossword generator, tile-game rules and game codes. Pure functions, no DOM. */
+(function (root) {
+  'use strict';
+  const ANS_RE = /^[A-ZĄĆĘŁŃÓŚŹŻ]{1,12}$/;
+
+  // Bank lines: "ANSWER|clue". The order is part of the game-code format: only ever append.
+  function parseBank(text) {
+    const seen = new Set(), out = [];
+    for (const raw of String(text).split('\n')) {
+      if (!raw || raw[0] === '#') continue;
+      const i = raw.indexOf('|');
+      if (i < 0) continue;
+      const s = raw.slice(0, i).trim().toLocaleUpperCase('pl');
+      const c = raw.slice(i + 1).trim();
+      if (!ANS_RE.test(s) || !c) continue;
+      const key = s + '|' + c;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push({ s, c, i: out.length, w: s.length <= 2 ? 1 : c[0] === '_' || /^\S*_/.test(c) ? 2 : 3 });
+    }
+    return out;
+  }
+  function fnv16str(str) { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return (h ^ (h >>> 16)) & 0xffff; }
+  const sigCache = new WeakMap();
+  function bankSig(bank, n) {
+    let m = sigCache.get(bank); if (!m) { m = new Map(); sigCache.set(bank, m); }
+    if (!m.has(n)) { let s = ''; for (let i = 0; i < n; i++) s += bank[i].s + '|' + bank[i].c + '\n'; m.set(n, fnv16str(s)); }
+    return m.get(n);
+  }
+
+  function mulberry32(a) {
+    return function () {
+      a |= 0; a = (a + 0x6D2B79F5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function shuffle(arr, rng) {
+    for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); const t = arr[i]; arr[i] = arr[j]; arr[j] = t; }
+    return arr;
+  }
+
+  /* ---------- generator: dense grid, row 0 and column 0 hold clue cells ---------- */
+  const SIZES = {
+    S: { R: 8, C: 7, max1: 6, max2: 8, q: 0.14 },
+    M: { R: 10, C: 8, max1: 9, max2: 11, q: 0.15 },
+    L: { R: 10, C: 9, max1: 10, max2: 12, q: 0.15 }
+  };
+  const idxCache = new WeakMap();
+  function bankIndex(bank) {
+    if (idxCache.has(bank)) return idxCache.get(bank);
+    const mk = () => ({ ch: new Map(), end: null, mask: 0, n: 0 });
+    const rootN = mk(), single = new Map();
+    for (const w of bank) {
+      if (w.s.length === 1) { if (!single.has(w.s)) single.set(w.s, []); single.get(w.s).push(w.i); continue; }
+      let n = rootN;
+      for (const ch of w.s) { if (!n.ch.has(ch)) n.ch.set(ch, mk()); n = n.ch.get(ch); }
+      if (!n.end) n.end = [];
+      n.end.push(w.i);
+    }
+    (function rec(n) {
+      let m = n.end ? 1 : 0, cnt = n.end ? Math.max(...n.end.map(i => bank[i].w)) : 0;
+      for (const c of n.ch.values()) { const [cm, cc] = rec(c); m |= cm << 1; cnt += cc; }
+      n.mask = m; n.n = cnt; return [m, cnt];
+    })(rootN);
+    const idx = { root: rootN, single };
+    idxCache.set(bank, idx);
+    return idx;
+  }
+
+  function fillGrid(bank, idx, cfg, rng, budget) {
+    const R = cfg.R, C = cfg.C, root = idx.root;
+    const g = Array.from({ length: R }, (_, r) => Array.from({ length: C }, (_, c) => (r === 0 || c === 0 ? '#' : null)));
+    const usedNode = new Set(), usedSingle = new Set();
+    const hClued = Array.from({ length: R }, () => new Array(C).fill(false));
+    const qRight = Array.from({ length: R }, () => new Array(C).fill(null));
+    const words = [];
+    const vs = new Array(C).fill(1), vn = new Array(C).fill(null);
+    let steps = 0, qCount = 0, ones = 0, twos = 0;
+
+    const canCloseH = (r, pos) => r !== 1 && g[r - 1][pos] !== '#' && !(r === R - 1 && pos === C - 1);
+    const canCloseV = (c, pos) => c !== 1 && pos !== 1 && !(pos === R - 1 && c === C - 1);
+    function feasible(node, s, L, N, canClose) {
+      if (L === 1 && (s + 1 === N || canClose(s + 1))) return true;
+      if (!node) return false;
+      let m = node.mask;
+      for (let k = 0; m; k++, m >>>= 1) {
+        if (!(m & 1)) continue;
+        const tot = L + k;
+        if (tot < 2) continue;
+        const pos = s + tot;
+        if (pos > N) break;
+        if (pos === N || canClose(pos)) return true;
+      }
+      return false;
+    }
+    function closeRun(dir, r0, c0, L, node) {
+      if (L === 1) {
+        if (ones >= cfg.max1) return null;
+        const l = idx.single.get(g[r0][c0]);
+        const free = l ? l.filter(i => !usedSingle.has(i)) : [];
+        ones++;
+        if (!free.length) return () => { ones--; };
+        const si = free[Math.floor(rng() * free.length)];
+        usedSingle.add(si); words.push({ r: r0, c: c0, dir, len: 1, bi: si });
+        return () => { ones--; usedSingle.delete(si); words.pop(); };
+      }
+      if (L === 2 && twos >= cfg.max2) return null;
+      if (!node || !node.end || usedNode.has(node)) return null;
+      usedNode.add(node); if (L === 2) twos++;
+      const bi = node.end[Math.floor(rng() * node.end.length)];
+      words.push({ r: r0, c: c0, dir, len: L, bi });
+      return () => { usedNode.delete(node); if (L === 2) twos--; words.pop(); };
+    }
+    function closeH(r, cEnd, hs, hn) {
+      const before = words.length;
+      const u = closeRun('a', r, hs, cEnd - hs, hn);
+      if (!u) return null;
+      const clued = words.length > before, qc = hs - 1;
+      if (qc >= 1) { qRight[r][qc] = clued; if (r === R - 1 && !clued) { u(); return null; } }
+      else if (!clued) { u(); return null; }
+      if (clued) for (let c = hs; c < cEnd; c++) hClued[r][c] = true;
+      return () => { if (clued) for (let c = hs; c < cEnd; c++) hClued[r][c] = false; if (qc >= 1) qRight[r][qc] = null; u(); };
+    }
+    function closeV(c, rEnd, vsv, vnv) {
+      const before = words.length;
+      const u = closeRun('d', vsv, c, rEnd - vsv, vnv);
+      if (!u) return null;
+      const clued = words.length > before, qr = vsv - 1;
+      if (qr >= 1) { if (!clued && !(c === C - 1 ? false : qRight[qr][c])) { u(); return null; } }
+      else if (!clued) { u(); return null; }
+      if (!clued) for (let r = vsv; r < rEnd; r++) if (!hClued[r][c]) { u(); return null; }
+      return u;
+    }
+    function rec(r, c, hs, hn) {
+      if (++steps > budget) throw new Error('budget');
+      if (c === C) { r++; c = 1; hs = 1; hn = null; }
+      if (r === R) return true;
+      const qAllowed = r !== 1 && c !== 1 && g[r - 1][c] !== '#' && g[r][c - 1] !== '#' && !(r === R - 1 && c === C - 1);
+      const L = c - hs, vL = r - vs[c];
+      const hRoot = L === 0, vRoot = vL === 0;
+      const letters = [];
+      if ((hRoot || hn) && (vRoot || vn[c])) {
+        const cand = new Set();
+        if (hRoot && vRoot) { for (const k of root.ch.keys()) cand.add(k); for (const k of idx.single.keys()) cand.add(k); }
+        else if (hRoot) for (const k of vn[c].ch.keys()) cand.add(k);
+        else for (const k of hn.ch.keys()) cand.add(k);
+        for (const ch of cand) {
+          const nh = hRoot ? (root.ch.get(ch) || null) : hn.ch.get(ch);
+          const nv = vRoot ? (root.ch.get(ch) || null) : vn[c].ch.get(ch);
+          if (!hRoot && !nh) continue;
+          if (!vRoot && !nv) continue;
+          if (!feasible(nh, hs, L + 1, C, p => canCloseH(r, p))) continue;
+          if (!feasible(nv, vs[c], vL + 1, R, p => canCloseV(c, p))) continue;
+          const w = (nh ? Math.log2(2 + nh.n) : 1) * (nv ? Math.log2(2 + nv.n) : 1);
+          letters.push({ ch, nh, nv, key: w * (0.35 + rng()) });
+        }
+        letters.sort((a, b) => b.key - a.key);
+      }
+      let qFirst = false;
+      if (qAllowed) {
+        const done = (r - 1) * (C - 1) + (c - 1);
+        const dens = qCount / Math.max(1, done);
+        let p = L >= 3 ? 0.18 + 0.12 * (L - 3) : L === 2 ? 0.06 : 0.02;
+        if (vL >= 4) p += 0.08 * (vL - 3);
+        p *= dens < cfg.q ? 1.6 : 0.5;
+        qFirst = rng() < Math.min(0.9, p);
+      }
+      const tryQ = () => {
+        if (!qAllowed) return false;
+        const uh = closeH(r, c, hs, hn); if (!uh) return false;
+        const uv = closeV(c, r, vs[c], vn[c]); if (!uv) { uh(); return false; }
+        g[r][c] = '#'; qCount++;
+        const ovs = vs[c], ovn = vn[c];
+        vs[c] = r + 1; vn[c] = null;
+        if (rec(r, c + 1, c + 1, null)) return true;
+        vs[c] = ovs; vn[c] = ovn; g[r][c] = null; qCount--;
+        uv(); uh();
+        return false;
+      };
+      if (qFirst && tryQ()) return true;
+      for (const o of letters) {
+        g[r][c] = o.ch;
+        const ovn = vn[c];
+        vn[c] = o.nv;
+        let uh = null, uv = null, ok = true;
+        if (c === C - 1) { uh = closeH(r, C, hs, o.nh); if (!uh) ok = false; }
+        if (ok && r === R - 1) { uv = closeV(c, R, vs[c], o.nv); if (!uv) ok = false; }
+        if (ok && rec(r, c + 1, hs, o.nh)) return true;
+        if (uv) uv(); if (uh) uh();
+        vn[c] = ovn; g[r][c] = null;
+      }
+      if (!qFirst && tryQ()) return true;
+      return false;
+    }
+    try { if (!rec(1, 1, 1, null)) return null; } catch (e) { if (e.message === 'budget') return null; throw e; }
+    return { g, words: words.slice() };
+  }
+
+  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word and the clue cell keeps another clue.
+  function pruneSingles(words, C) {
+    const key = (r, c) => r * C + c;
+    const clueOf = w => (w.dir === 'a' ? key(w.r, w.c - 1) : key(w.r - 1, w.c));
+    const cellsOf = w => { const a = []; for (let i = 0; i < w.len; i++) a.push(w.dir === 'a' ? key(w.r, w.c + i) : key(w.r + i, w.c)); return a; };
+    const out = words.slice();
+    for (let changed = true; changed;) {
+      changed = false;
+      for (let i = 0; i < out.length; i++) {
+        const w = out[i]; if (w.len !== 1) continue;
+        const k = cellsOf(w)[0], q = clueOf(w);
+        const crossed = out.some((v, j) => j !== i && v.dir !== w.dir && v.len >= 2 && cellsOf(v).includes(k));
+        const shared = out.some((v, j) => j !== i && clueOf(v) === q);
+        if (crossed && shared) { out.splice(i, 1); changed = true; break; }
+      }
+    }
+    return out;
+  }
+
+  const ansCache = new WeakMap();
+  function answersIndex(bank) {
+    if (!ansCache.has(bank)) { const m = new Map(); for (const w of bank) { if (!m.has(w.s)) m.set(w.s, []); m.get(w.s).push(w.i); } ansCache.set(bank, m); }
+    return ansCache.get(bank);
+  }
+  const clueLen = c => [...c].length;
+  function generate(bank, size, seed) {
+    const cfg = SIZES[size] || SIZES.M, idx = bankIndex(bank);
+    let best = null, found = 0;
+    for (let att = 0; att < 240 && found < 5; att++) {
+      const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
+      const res = fillGrid(bank, idx, cfg, rng, 6000);
+      if (!res) continue;
+      const words = pruneSingles(res.words, cfg.C);
+      // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
+      const qOf = w => (w.dir === 'a' ? w.r * cfg.C + w.c - 1 : (w.r - 1) * cfg.C + w.c);
+      const perQ = new Map();
+      for (const w of words) perQ.set(qOf(w), (perQ.get(qOf(w)) || 0) + 1);
+      const byAns = answersIndex(bank);
+      const ents = words.map(w => {
+        let bi = w.bi;
+        if (perQ.get(qOf(w)) > 1) {
+          const alts = byAns.get(bank[bi].s) || [bi];
+          const best = Math.min(...alts.map(i => clueLen(bank[i].c)));
+          if (clueLen(bank[bi].c) > best) { const short = alts.filter(i => clueLen(bank[i].c) === best); bi = short[Math.floor(rng() * short.length)]; }
+        }
+        return { bi, r: w.r, c: w.c, dir: w.dir };
+      });
+      const lay = { rows: cfg.R, cols: cfg.C, ents };
+      const puz = buildPuzzle(bank, lay);
+      if (!puz) continue;
+      found++;
+      // prefer grids whose shared clue cells hold short clues and with few one-letter answers
+      let pen = 0;
+      for (const q of puz.clues.values()) if (q.a && q.d) for (const id of [q.a, q.d]) { const n = clueLen(puz.byId.get(id).clue); if (n > 12) pen += n - 12; }
+      pen += 2 * puz.entries.filter(e => e.ans.length === 1).length + Math.max(0, puz.entries.filter(e => e.ans.length === 2).length - 6);
+      if (!best || pen < best.pen) best = { pen, lay };
+      if (pen <= 3) break;
+    }
+    return best ? best.lay : null;
+  }
+
+  // Turns a layout into a playable puzzle. Cell index k = r * cols + c.
+  function buildPuzzle(bank, lay) {
+    const { rows, cols } = lay;
+    if (!(rows >= 3 && cols >= 3 && rows <= 16 && cols <= 16)) return null;
+    const letters = new Map(), clues = new Map(), entries = [], byId = new Map();
+    for (const en of lay.ents) {
+      const w = bank[en.bi];
+      if (!w) return null;
+      const dr = en.dir === 'd' ? 1 : 0, dc = en.dir === 'a' ? 1 : 0;
+      const qr = en.r - dr, qc = en.c - dc;
+      if (qr < 0 || qc < 0 || en.r + dr * (w.s.length - 1) >= rows || en.c + dc * (w.s.length - 1) >= cols) return null;
+      const cells = [];
+      for (let i = 0; i < w.s.length; i++) cells.push((en.r + dr * i) * cols + en.c + dc * i);
+      const id = en.dir + cells[0];
+      if (byId.has(id)) return null;
+      const q = qr * cols + qc;
+      const e = { id, dir: en.dir, r: en.r, c: en.c, ans: w.s, clue: w.c, cells, bi: en.bi, q };
+      for (let i = 0; i < cells.length; i++) {
+        const k = cells[i], x = letters.get(k) || { ch: w.s[i], a: null, d: null };
+        if (x.ch !== w.s[i] || x[en.dir]) return null;
+        x[en.dir] = id; letters.set(k, x);
+      }
+      if (!clues.has(q)) clues.set(q, { a: null, d: null });
+      const cq = clues.get(q);
+      if (cq[en.dir]) return null;
+      cq[en.dir] = id;
+      entries.push(e); byId.set(id, e);
+    }
+    for (const q of clues.keys()) if (letters.has(q)) return null;
+    // every letter cell must be reachable from a clue
+    entries.sort((x, y) => (x.dir === y.dir ? x.cells[0] - y.cells[0] : x.dir === 'a' ? -1 : 1));
+    return { rows, cols, entries, byId, letters, clues, keys: [...letters.keys()].sort((a, b) => a - b) };
+  }
+
+  /* ---------- tile game ---------- */
+  const RACK = 5, ALL_BONUS = 10, HINT_COST = 2, WRONG_COST = 1, REVEAL = 0.2;
+
+  function newState(puz, def) {
+    const rng = mulberry32((def.seed ^ 0x9e3779b9) >>> 0);
+    const cells = shuffle(puz.keys.slice(), rng);
+    const left = new Map(puz.entries.map(e => [e.id, e.cells.length]));
+    const want = Math.round(cells.length * REVEAL), owner = new Map();
+    for (const k of cells) {
+      if (owner.size >= want) break;
+      const x = puz.letters.get(k), ids = [x.a, x.d].filter(Boolean);
+      if (!ids.length || ids.some(id => left.get(id) <= 2)) continue;
+      owner.set(k, -1); ids.forEach(id => left.set(id, left.get(id) - 1));
+    }
+    const deck = shuffle(cells.filter(k => !owner.has(k)).map(k => puz.letters.get(k).ch), rng);
+    const np = def.np === 1 ? 1 : 2;
+    const st = { np, first: np === 2 && def.first === 1 ? 1 : 0, turn: 0, owner, racks: [], deck, scores: new Array(np).fill(0), dry: 0, over: false, end: '', last: null, history: [] };
+    for (let p = 0; p < np; p++) st.racks.push(st.deck.splice(0, RACK));
+    return st;
+  }
+
+  const toMove = st => (st.turn + (st.first || 0)) % st.np;
+  function bad(msg) { const e = new Error(msg); e.badMove = true; return e; }
+
+  // move: {t:0, h, pl:[[rackIndex, cell], ...]} place | {t:1, h, mask} swap | {t:2, h} pass
+  function applyMove(puz, st, mv) {
+    if (st.over) throw bad('game over');
+    const p = toMove(st), rack = st.racks[p];
+    const h = Math.max(0, Math.min(31, mv.h | 0));
+    const res = { p, t: mv.t, h, tiles: 0, miss: 0, words: [], all: false, pts: 0, cells: [], missCells: [], swapped: 0 };
+    if (mv.t === 0) {
+      const pl = Array.isArray(mv.pl) ? mv.pl : [];
+      if (!pl.length || pl.length > rack.length) throw bad('placement size');
+      const ri = new Set(), ks = new Set();
+      for (const [i, k] of pl) {
+        if (!(i >= 0 && i < rack.length) || ri.has(i) || ks.has(k) || !puz.letters.has(k) || st.owner.has(k)) throw bad('placement');
+        ri.add(i); ks.add(k);
+      }
+      const good = [];
+      for (const [i, k] of pl) {
+        if (rack[i] === puz.letters.get(k).ch) { good.push(i); st.owner.set(k, p); res.cells.push(k); res.tiles++; }
+        else { res.miss++; res.missCells.push(k); }
+      }
+      const touched = new Set();
+      for (const k of res.cells) { const x = puz.letters.get(k); if (x.a) touched.add(x.a); if (x.d) touched.add(x.d); }
+      for (const e of puz.entries) {
+        if (!touched.has(e.id)) continue;
+        if (e.cells.every(k => st.owner.has(k))) { res.words.push(e.id); res.pts += e.ans.length; }
+      }
+      res.pts += res.tiles - res.miss * WRONG_COST;
+      if (pl.length === RACK && res.miss === 0) { res.all = true; res.pts += ALL_BONUS; }
+      good.sort((a, b) => b - a).forEach(i => rack.splice(i, 1));
+    } else if (mv.t === 1) {
+      const idx = [];
+      for (let i = 0; i < RACK; i++) if ((mv.mask | 0) & (1 << i)) idx.push(i);
+      if (!idx.length || idx.some(i => i >= rack.length) || idx.length > st.deck.length) throw bad('swap');
+      const drawn = st.deck.splice(0, idx.length);
+      const back = idx.sort((a, b) => b - a).map(i => rack.splice(i, 1)[0]).reverse();
+      rack.push(...drawn); st.deck.push(...back);
+      res.swapped = idx.length;
+    } else if (mv.t !== 2) throw bad('type');
+    res.pts -= h * HINT_COST;
+    st.scores[p] += res.pts;
+    while (rack.length < RACK && st.deck.length) rack.push(st.deck.shift());
+    st.dry = res.tiles > 0 ? 0 : st.dry + 1;
+    st.turn++;
+    if (st.owner.size === puz.letters.size) { st.over = true; st.end = 'full'; }
+    else if (st.dry >= (st.np === 2 ? 6 : 3)) { st.over = true; st.end = 'stuck'; }
+    else if (st.np === 2 && !st.racks[toMove(st)].length) { st.turn++; res.skip = true; }
+    st.last = res; st.history.push(res);
+    return res;
+  }
+
+  function replay(bank, def, moves) {
+    const puz = buildPuzzle(bank, def.lay);
+    if (!puz) throw bad('layout');
+    const st = newState(puz, def);
+    for (const m of moves) applyMove(puz, st, m);
+    return { puz, st };
+  }
+
+  function findHint(puz, st, p, tentCells, tentTiles, focusId) {
+    const rack = st.racks[p];
+    let best = null;
+    const fill = id => { const e = puz.byId.get(id); return e.cells.filter(k => st.owner.has(k) || tentCells.has(k)).length / e.cells.length; };
+    for (const k of puz.keys) {
+      if (st.owner.has(k) || tentCells.has(k)) continue;
+      const x = puz.letters.get(k);
+      const ri = rack.findIndex((ch, i) => ch === x.ch && !tentTiles.has(i));
+      if (ri < 0) continue;
+      const ids = [x.a, x.d].filter(Boolean);
+      const score = (focusId && ids.includes(focusId) ? 100 : 0) + Math.max(...ids.map(fill)) * 10 + ids.length;
+      if (!best || score > best.score) best = { ri, k, score };
+    }
+    return best;
+  }
+
+  /* ---------- game codes ---------- */
+  const B62 = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+  const FMT = 3;
+  function fnv16(bytes) { let h = 0x811c9dc5; for (const b of bytes) { h ^= b; h = Math.imul(h, 16777619) >>> 0; } return (h ^ (h >>> 16)) & 0xffff; }
+  function toB62(bytes) { let n = 1n; for (const b of bytes) n = (n << 8n) | BigInt(b); let s = ''; while (n > 0n) { s = B62[Number(n % 62n)] + s; n /= 62n; } return s; }
+  function fromB62(s) {
+    let n = 0n;
+    for (const ch of s) { const v = B62.indexOf(ch); if (v < 0) throw bad('char'); n = n * 62n + BigInt(v); }
+    const out = [];
+    while (n > 1n) { out.unshift(Number(n & 255n)); n >>= 8n; }
+    if (n !== 1n) throw bad('sentinel');
+    return out;
+  }
+  function writer() {
+    const b = [];
+    const w = {
+      b, u8: x => b.push(x & 255),
+      uv: x => { x = Math.floor(x); while (x >= 128) { b.push((x % 128) | 128); x = Math.floor(x / 128); } b.push(x); },
+      str: s => { const cps = [...String(s || '')].slice(0, 40); w.uv(cps.length); for (const c of cps) w.uv(c.codePointAt(0)); }
+    };
+    return w;
+  }
+  function reader(b) {
+    let i = 0;
+    const r = {
+      left: () => b.length - i,
+      u8: () => { if (i >= b.length) throw bad('eof'); return b[i++]; },
+      uv: () => { let x = 0, m = 1, c; do { c = r.u8(); x += (c & 127) * m; m *= 128; if (m > 2 ** 42) throw bad('varint'); } while (c & 128); return x; },
+      str: () => { const n = r.uv(); if (n > 300) throw bad('str'); let s = ''; for (let j = 0; j < n; j++) { const cp = r.uv(); if (cp > 0x10ffff) throw bad('cp'); s += String.fromCodePoint(cp); } return s; }
+    };
+    return r;
+  }
+  function encodeGame(bank, def, moves) {
+    const w = writer(), n = bank.length, sig = bankSig(bank, n);
+    w.u8(FMT); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    w.uv(def.seed >>> 0); w.u8(def.np); if (def.np === 2) w.u8(def.first === 1 ? 1 : 0);
+    w.str(def.names[0]); if (def.np === 2) w.str(def.names[1]);
+    w.u8(def.lay.rows); w.u8(def.lay.cols); w.uv(def.lay.ents.length);
+    for (const e of def.lay.ents) { w.uv(e.bi); w.u8(e.r); w.u8(e.c); w.u8(e.dir === 'd' ? 1 : 0); }
+    w.uv(moves.length);
+    for (const m of moves) {
+      w.u8((m.t & 3) | (Math.min(31, m.h | 0) << 2));
+      if (m.t === 0) { w.u8(m.pl.length); for (const [ri, k] of m.pl) { w.u8(ri); w.u8(k); } }
+      else if (m.t === 1) w.u8(m.mask);
+    }
+    const sum = fnv16(w.b); w.u8(sum >> 8); w.u8(sum);
+    return toB62(w.b);
+  }
+  function decodeGame(bank, code) {
+    const bytes = fromB62(String(code || '').trim());
+    if (bytes.length < 12) throw bad('short');
+    const body = bytes.slice(0, -2), sum = (bytes[bytes.length - 2] << 8) | bytes[bytes.length - 1];
+    if (fnv16(body) !== sum) throw bad('checksum');
+    const r = reader(body);
+    if (r.u8() !== FMT) throw bad('format');
+    const n = r.uv(), sig = (r.u8() << 8) | r.u8();
+    if (n > bank.length || bankSig(bank, n) !== sig) { const e = bad('bank'); e.bankMismatch = true; throw e; }
+    const seed = r.uv() >>> 0, np = r.u8();
+    if (np !== 1 && np !== 2) throw bad('np');
+    const first = np === 2 ? r.u8() : 0;
+    if (first > 1) throw bad('first');
+    const names = [r.str(), np === 2 ? r.str() : ''];
+    const rows = r.u8(), cols = r.u8(), ne = r.uv();
+    if (ne > 80) throw bad('entries');
+    const ents = [];
+    for (let i = 0; i < ne; i++) { const bi = r.uv(); if (bi >= n) throw bad('bi'); ents.push({ bi, r: r.u8(), c: r.u8(), dir: r.u8() ? 'd' : 'a' }); }
+    const nm = r.uv();
+    if (nm > 400) throw bad('moves');
+    const moves = [];
+    for (let i = 0; i < nm; i++) {
+      const head = r.u8(), t = head & 3, h = head >> 2;
+      if (t === 0) { const k = r.u8(); if (k > 5) throw bad('pl'); const pl = []; for (let j = 0; j < k; j++) pl.push([r.u8(), r.u8()]); moves.push({ t, h, pl }); }
+      else if (t === 1) moves.push({ t, h, mask: r.u8() });
+      else if (t === 2) moves.push({ t, h });
+      else throw bad('type');
+    }
+    if (r.left() !== 0) throw bad('trailing');
+    return { def: { seed, np, first, names, lay: { rows, cols, ents } }, moves };
+  }
+  function sizeOf(lay) { for (const k of Object.keys(SIZES)) if (SIZES[k].R === lay.rows && SIZES[k].C === lay.cols) return k; return 'M'; }
+
+  const api = { parseBank, bankSig, mulberry32, generate, buildPuzzle, SIZES, RACK, ALL_BONUS, HINT_COST, WRONG_COST,
+    newState, applyMove, replay, findHint, encodeGame, decodeGame, toMove, sizeOf };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.KrzCore = api;
+})(this);
+
+</script>
+<script>
+{
+'use strict';
+const K = window.KrzCore;
+const BANK = K.parseBank(document.getElementById('bank').textContent);
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
+const LS = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
+  del(k) { try { localStorage.removeItem(k); } catch (e) {} },
+  json(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
+};
+const SIZEL = { S: 'mała', M: 'średnia', L: 'duża' };
+const KEYRE = /^[a-ząćęłńóśźżqvx]$/i;
+const EMOJI_RE = /^(?:\p{Extended_Pictographic}|️|‍)+$/u;
+const isSeat = s => s === 0 || s === 1;
+const plural = (n, one, few, many) => n === 1 ? one : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? few : many;
+const cleanName = s => String(s || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, 16);
+const rid8 = n => { const a = crypto.getRandomValues(new Uint8Array(n)); return Array.from(a, b => 'abcdefghijkmnpqrstuvwxyz23456789'[b % 32]).join(''); };
+const CID = rid8(8);
+const SRV = (() => { try { const u = new URLSearchParams(location.search).get('serwer'); if (u && /^https?:\/\/[^\s"'<>]+$/.test(u)) return u.replace(/\/+$/, ''); } catch (e) {} return 'https://ntfy.sh'; })();
+const TOPIC = rid => 'krzyzak-' + rid;
+const me = {
+  name: cleanName(LS.get('krzk3:me')),
+  size: ['S', 'M', 'L'].includes(LS.get('krzk3:size')) ? LS.get('krzk3:size') : 'M'
+};
+
+/* ---------- toast & sheet ---------- */
+let toastT = 0;
+function toast(msg, ms) {
+  const t = $('toast'); t.textContent = msg;
+  t.style.top = !$('game').hidden ? Math.round($('scores').getBoundingClientRect().top + 2) + 'px' : '';
+  t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), ms || 2600);
+}
+let sheetOnClose = null;
+function openSheet(title, html, onClose) { $('sheetTitle').textContent = title; $('sheetBody').innerHTML = html; $('sheet').hidden = false; sheetOnClose = onClose || null; }
+function closeSheet() { if ($('sheet').hidden) return; $('sheet').hidden = true; const f = sheetOnClose; sheetOnClose = null; if (f) f(); }
+$('sheetClose').onclick = closeSheet;
+$('sheet').addEventListener('click', e => { if (e.target === $('sheet')) closeSheet(); });
+function ask(title, text, okLabel) {
+  return new Promise(res => {
+    openSheet(title, `<p>${esc(text)}</p><div class="stack"><button class="btn pri" data-a="ok" type="button">${esc(okLabel)}</button><button class="btn" data-a="no" type="button">Anuluj</button></div>`, () => res(false));
+    $('sheetBody').querySelector('[data-a=ok]').onclick = () => { sheetOnClose = null; closeSheet(); res(true); };
+    $('sheetBody').querySelector('[data-a=no]').onclick = () => closeSheet();
+  });
+}
+const HELP = `<h4>Jak grać</h4><ul>
+<li>To skandynawka: hasło stoi w niebieskim polu, a strzałka pokazuje, gdzie wpisać odpowiedź. Hasła są krótkie: synonimy, skróty, symbole, uzupełnianki (<b>_</b> to brakujący kawałek) i obrazki.</li>
+<li>Każdy ma <b>5 kafelków</b> z literami, których brakuje na planszy. W swojej turze przeciągasz kafelki na pola albo dotykasz pola, a potem kafelka. Potem <b>Zatwierdź</b>.</li>
+<li><b>+1</b> za każdy dobry kafelek, <b>−1</b> za zły (zły wraca na stojak). Kto uzupełni hasło, dostaje dodatkowo tyle punktów, ile ma ono liter.</li>
+<li><b>Komplet:</b> wszystkie 5 kafelków dobrze w jednym ruchu daje <b>+10</b>.</li>
+<li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
+<li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li></ul>
+<h4>Gra na żywo</h4><ul>
+<li>Utwórz grę i wyślij link raz. Druga osoba otwiera go w przeglądarce telefonu, bez konta i instalacji.</li>
+<li>Ruchy przesyła darmowy serwer ntfy.sh. Pokój pamięta grę przez około 12 godzin na serwerze, a Wasze telefony dłużej: gdy ktoś otworzy grę, telefon odświeży stan.</li>
+<li>W jednym pokoju możecie rozegrać dowolnie wiele gier: po końcu wybierz <b>Nowa gra</b>.</li></ul>`;
+$('helpBtn').onclick = () => openSheet('Zasady', HELP);
+
+/* ---------- saved games ---------- */
+const store = {
+  rooms() { const a = LS.json('krzk3:rooms', []); return Array.isArray(a) ? a.filter(x => typeof x === 'string' && /^[a-z0-9]{6,16}$/.test(x)) : []; },
+  room(rid) { const r = LS.json('krzk3:r:' + rid, null); return r && typeof r === 'object' ? r : null; },
+  saveRoom(rid, r) { r.upd = Date.now(); LS.set('krzk3:r:' + rid, JSON.stringify(r)); const a = store.rooms().filter(x => x !== rid); a.unshift(rid); LS.set('krzk3:rooms', JSON.stringify(a.slice(0, 30))); },
+  delRoom(rid) { LS.del('krzk3:r:' + rid); LS.set('krzk3:rooms', JSON.stringify(store.rooms().filter(x => x !== rid))); },
+  solo() { const s = LS.json('krzk3:solo', null); return s && typeof s.code === 'string' ? s : null; },
+  saveSolo(code) { LS.set('krzk3:solo', JSON.stringify({ code, upd: Date.now() })); }
+};
+function decodeSafe(code) {
+  try { const dec = K.decodeGame(BANK, code); const rep = K.replay(BANK, dec.def, dec.moves); return { def: dec.def, moves: dec.moves, puz: rep.puz, st: rep.st }; }
+  catch (e) { return e && e.bankMismatch ? { err: 'bank' } : null; }
+}
+
+/* ---------- lobby ---------- */
+function buildMini() {
+  // a real, tiny Scandinavian grid; letters partly placed as tiles
+  const lay = { rows: 4, cols: 6, ents: [] };
+  const words = [['PANDA', '🐼', 1, 1, 'a'], ['OBIAD', 'posiłek', 2, 1, 'a'], ['TY', 'nie ja', 3, 1, 'a'], ['RA', 'rad', 3, 4, 'a'], ['POT', 'po wysiłku', 1, 1, 'd'], ['ABY', 'żeby', 1, 2, 'd'], ['NI', 'nikiel', 1, 3, 'd'], ['DAR', 'prezent', 1, 4, 'd'], ['ADA', '_ Lovelace', 1, 5, 'd']];
+  const bank = words.map((w, i) => ({ s: w[0], c: w[1], i }));
+  words.forEach((w, i) => lay.ents.push({ bi: i, r: w[2], c: w[3], dir: w[4] }));
+  const puz = K.buildPuzzle(bank, lay);
+  const show = { 7: 'P', 8: 'A', 9: 'N', 13: 'O', 15: 'I', 20: 'Y', 22: 'R', 23: 'A', 11: 'A' };
+  const tiles = new Set([10, 16]);
+  const b = $('mini');
+  b.style.gridTemplateColumns = `repeat(${puz.cols}, var(--cs))`;
+  b.innerHTML = boardHTML(puz, k => (tiles.has(k) ? `<div class="c T"><span>${puz.letters.get(k).ch}</span></div>` : `<div class="c${show[k] ? ' P' : ''}" style="--pc:var(--p${k % 3 ? 0 : 1})"><span>${show[k] || ''}</span></div>`), 'KRZY<br>ŻAK');
+  requestAnimationFrame(() => fitClues(b));
+}
+function ago(t) {
+  const s = (Date.now() - t) / 1000;
+  if (s < 90) return 'przed chwilą';
+  if (s < 3600) return Math.round(s / 60) + ' min temu';
+  if (s < 86400) return Math.round(s / 3600) + ' godz. temu';
+  if (s < 172800) return 'wczoraj';
+  return new Date(t).toLocaleDateString('pl-PL', { day: 'numeric', month: 'short' });
+}
+function roomSummary(r) {
+  const g = r && r.code ? decodeSafe(r.code) : null;
+  if (!g || g.err) return null;
+  const st = g.st, seat = r.seat;
+  return { st, size: K.sizeOf(g.def.lay), mine: isSeat(seat) && !st.over && K.toMove(st) === seat };
+}
+function renderLobby() {
+  for (const b of $('sizeSeg').children) b.setAttribute('aria-pressed', String(b.dataset.v === me.size));
+  if (document.activeElement !== $('meName')) $('meName').value = me.name;
+  const items = [];
+  const solo = store.solo();
+  if (solo) { const g = decodeSafe(solo.code); if (g && !g.err) items.push({ kind: 'solo', upd: solo.upd || 0, g }); }
+  for (const rid of store.rooms()) { const r = store.room(rid); if (r) items.push({ kind: 'room', rid, r, upd: r.upd || 0, sum: roomSummary(r) }); }
+  items.sort((a, b) => b.upd - a.upd);
+  if (!items.length) { $('gameList').innerHTML = '<li><p class="empty">Nie masz jeszcze żadnej gry. Zacznij nową albo otwórz link od znajomego.</p></li>'; return; }
+  $('gameList').innerHTML = items.map(it => {
+    if (it.kind === 'solo') {
+      const st = it.g.st;
+      return `<li><div class="gi"><b>Trening solo</b><span class="st${st.over ? '' : ' go'}">${st.over ? `Koniec: ${st.scores[0]} pkt` : 'W toku'}</span><span>${SIZEL[K.sizeOf(it.g.def.lay)]} · ${ago(it.upd)}</span></div>
+        <button class="gbtn" data-open="solo" type="button">Otwórz</button><button class="del" data-del="solo" type="button" aria-label="Usuń trening">×</button></li>`;
+    }
+    const r = it.r, s = it.sum, names = r.names || [], seat = r.seat;
+    const other = seat === 0 ? names[1] : seat === 1 ? names[0] : '';
+    let st = 'Pokój czeka na grę', go = false;
+    if (s) {
+      if (s.st.over) st = isSeat(seat) ? `Koniec: ${s.st.scores[seat]} : ${s.st.scores[1 - seat]}` : 'Koniec gry';
+      else if (s.mine) { st = 'Twój ruch'; go = true; }
+      else st = `Ruch: ${names[K.toMove(s.st)] || (seat === 0 ? 'czeka na gościa' : 'rywal')}`;
+    }
+    return `<li><div class="gi"><b>${other ? 'Z ' + esc(other) : seat === 0 ? 'Pokój (czeka na gościa)' : 'Pokój'}</b><span class="st${go ? ' go' : ''}">${esc(st)}</span><span>${s ? SIZEL[s.size] + ' · ' : ''}${ago(it.upd)}</span></div>
+      <button class="gbtn" data-open="${esc(it.rid)}" type="button">Otwórz</button><button class="del" data-del="${esc(it.rid)}" type="button" aria-label="Usuń grę z listy">×</button></li>`;
+  }).join('');
+}
+$('gameList').addEventListener('click', async e => {
+  const o = e.target.closest('[data-open]'), d = e.target.closest('[data-del]');
+  if (o) { if (o.dataset.open === 'solo') location.hash = '#trening'; else location.hash = '#pokoj-' + o.dataset.open; }
+  if (d && await ask('Usunąć grę z listy?', d.dataset.del === 'solo' ? 'Trening zniknie z tego urządzenia.' : 'Zniknie tylko z tego urządzenia. Link do pokoju nadal działa.', 'Usuń')) {
+    if (d.dataset.del === 'solo') LS.del('krzk3:solo'); else store.delRoom(d.dataset.del);
+    renderLobby();
+  }
+});
+$('sizeSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.size = b.dataset.v; LS.set('krzk3:size', me.size); renderLobby(); };
+$('meName').addEventListener('input', () => { me.name = cleanName($('meName').value); LS.set('krzk3:me', me.name); });
+$('duoBtn').onclick = () => createRoom();
+$('soloBtn').onclick = () => createSolo();
+
+async function makeDef(np, first, names, size) {
+  toast('Układam krzyżówkę…', 8000);
+  await new Promise(r => setTimeout(r, 30));
+  for (let i = 0; i < 6; i++) {
+    const seed = crypto.getRandomValues(new Uint32Array(1))[0];
+    const lay = K.generate(BANK, size, seed);
+    if (lay) { $('toast').classList.remove('on'); return { seed, np, first, names, lay }; }
+  }
+  toast('Nie udało się ułożyć planszy. Spróbuj jeszcze raz.', 4000);
+  return null;
+}
+async function createSolo() {
+  $('duoBtn').disabled = $('soloBtn').disabled = true;
+  const def = await makeDef(1, 0, [me.name || 'Ty', ''], me.size);
+  $('duoBtn').disabled = $('soloBtn').disabled = false;
+  if (!def) return;
+  store.saveSolo(K.encodeGame(BANK, def, []));
+  if (location.hash === '#trening') openSolo(true); else location.hash = '#trening';
+}
+async function createRoom() {
+  if (!me.name) { toast('Wpisz najpierw swoje imię.'); $('meName').focus(); return; }
+  $('duoBtn').disabled = $('soloBtn').disabled = true;
+  const def = await makeDef(2, 0, [me.name, ''], me.size);
+  $('duoBtn').disabled = $('soloBtn').disabled = false;
+  if (!def) return;
+  const rid = rid8(10);
+  const r = { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: [me.name, ''], seat: 0, fresh: true };
+  store.saveRoom(rid, r);
+  location.hash = '#pokoj-' + rid;
+}
+
+/* ---------- live room transport (ntfy.sh) ---------- */
+let NET = null;
+function netStatus(s, detail) { if (!NET) return; NET.status = s; NET.detail = detail || ''; if (G && G.kind === 'room') paintSub(); }
+function openNet(rid) {
+  closeNet();
+  const n = { rid, topic: TOPIC(rid), lastId: null, seen: new Set(), es: null, timer: 0, backoff: 1500, status: 'wait', detail: '', pending: null, sending: false, alive: true, polled: false, pollT: 0 };
+  NET = n;
+  (async () => {
+    await poll(n, true);
+    if (!n.alive) return;
+    afterFirstPoll(n);
+    connect(n);
+  })();
+  n.pollT = setInterval(() => { if (n.alive && document.visibilityState === 'visible' && n.status !== 'ok') poll(n, false); }, 20000);
+  return n;
+}
+function closeNet() {
+  if (!NET) return;
+  NET.alive = false;
+  if (NET.es) NET.es.close();
+  clearTimeout(NET.timer); clearInterval(NET.pollT);
+  NET = null;
+}
+async function poll(n, first) {
+  try {
+    const r = await fetch(`${SRV}/${n.topic}/json?poll=1&since=${n.lastId ? encodeURIComponent(n.lastId) : 'all'}`, { cache: 'no-store' });
+    if (!r.ok) throw new Error('http ' + r.status);
+    const txt = await r.text();
+    if (!n.alive) return;
+    for (const line of txt.split('\n')) { if (!line.trim()) continue; let m; try { m = JSON.parse(line); } catch (e) { continue; } try { onRaw(n, m, true); } catch (e) { console.error('room message', e); } }
+    n.polled = true;
+    if (first) netStatus('wait');
+  } catch (e) {
+    if (n.alive) netStatus('off');
+  }
+}
+function connect(n) {
+  if (!n.alive) return;
+  if (n.es) { n.es.close(); n.es = null; }
+  let es;
+  try { es = new EventSource(`${SRV}/${n.topic}/sse${n.lastId ? '?since=' + encodeURIComponent(n.lastId) : ''}`); }
+  catch (e) { retry(n); return; }
+  n.es = es;
+  es.onopen = () => { n.backoff = 1500; netStatus('ok'); flushPending(n); };
+  es.onmessage = ev => { let m; try { m = JSON.parse(ev.data); } catch (e) { return; } try { onRaw(n, m, false); } catch (e) { console.error('room message', e); } };
+  es.onerror = () => { if (n.es !== es) return; es.close(); n.es = null; netStatus(navigator.onLine === false ? 'off' : 'wait'); retry(n); };
+}
+function retry(n) {
+  clearTimeout(n.timer);
+  n.timer = setTimeout(async () => { if (!n.alive) return; await poll(n, false); connect(n); }, n.backoff);
+  n.backoff = Math.min(30000, n.backoff * 2);
+}
+function onRaw(n, m, fromPoll) {
+  if (!m || m.event !== 'message' || typeof m.id !== 'string' || typeof m.message !== 'string') return;
+  if (n.seen.has(m.id)) return;
+  n.seen.add(m.id); n.lastId = m.id;
+  let d; try { d = JSON.parse(m.message); } catch (e) { return; }
+  if (!d || d.v !== 1 || typeof d.t !== 'string') return;
+  roomMessage(n.rid, d, fromPoll);
+}
+function publish(n, obj, latestOnly) {
+  if (latestOnly) n.pending = obj; else (n.extra = n.extra || []).push(obj);
+  flushPending(n);
+}
+async function flushPending(n) {
+  if (!n || n.sending || !n.alive) return;
+  const next = (n.extra && n.extra.length) ? n.extra[0] : n.pending;
+  if (!next) { if (G && G.kind === 'room') paintSub(); return; }
+  n.sending = true; if (G && G.kind === 'room') paintSub();
+  let ok = false, wait = 4000;
+  try {
+    const r = await fetch(`${SRV}/${n.topic}`, { method: 'POST', body: JSON.stringify(next) });
+    ok = r.ok;
+    if (r.status === 429) { const ra = +r.headers.get('Retry-After'); wait = ra > 0 ? Math.min(120, ra) * 1000 : 15000; }
+  } catch (e) { ok = false; }
+  n.sending = false;
+  if (!n.alive) return;
+  if (ok) {
+    if (n.extra && n.extra[0] === next) n.extra.shift(); else if (n.pending === next) n.pending = null;
+    flushPending(n);
+  } else {
+    netStatus(navigator.onLine === false ? 'off' : 'wait', 'send');
+    clearTimeout(n.sendT); n.sendT = setTimeout(() => flushPending(n), wait);
+  }
+  if (G && G.kind === 'room') paintSub();
+}
+function stMsg(rid, r) { return { v: 1, t: 'st', g: r.code, at: r.at, n: r.n, nm: r.names, s: r.seat, cid: CID }; }
+function afterFirstPoll(n) {
+  const r = store.room(n.rid);
+  if (!r) return;
+  // the server may have lost the room (12 h cache) or be behind this device: send our latest state
+  if (r.code && !(n.serverAt > r.at || (n.serverAt === r.at && n.serverN >= r.n))) publish(n, stMsg(n.rid, r), true);
+  if (isSeat(r.seat) && r.names && r.names[r.seat] && (!r.lastHi || Date.now() - r.lastHi > 30 * 60000)) {
+    publish(n, { v: 1, t: 'hi', s: r.seat, nm: r.names[r.seat], cid: CID });
+    r.lastHi = Date.now(); store.saveRoom(n.rid, r);
+  }
+  if (G && G.kind === 'room' && G.rid === n.rid) roomReady();
+}
+function roomMessage(rid, d, fromPoll) {
+  const r = store.room(rid) || { code: '', at: 0, n: -1, names: ['', ''], seat: null };
+  if (!Array.isArray(r.names)) r.names = ['', ''];
+  let dirty = false, namesChanged = false, adopted = null, prev = null;
+  const setName = (s, nm) => { nm = cleanName(nm); if ((s === 0 || s === 1) && nm && r.names[s] !== nm) { r.names[s] = nm; namesChanged = dirty = true; } };
+  if (d.t === 'st' && typeof d.g === 'string' && typeof d.at === 'number' && typeof d.n === 'number') {
+    if (NET && NET.rid === rid && (d.at > (NET.serverAt || 0) || (d.at === NET.serverAt && d.n > NET.serverN))) { NET.serverAt = d.at; NET.serverN = d.n; }
+    if (Array.isArray(d.nm)) d.nm.forEach((nm, s) => { if (s !== r.seat || !r.names[s]) setName(s, nm); });
+    if (d.at > (r.at || 0) || (d.at === r.at && d.n > r.n)) {
+      const g = decodeSafe(d.g);
+      if (g && g.err === 'bank') { if (!fromPoll || !r.code) toast('Ta gra jest z nowszej wersji Krzyżaka. Odśwież stronę.', 5000); }
+      else if (g && g.moves.length === d.n) { prev = { at: r.at, n: r.n }; r.code = d.g; r.at = d.at; r.n = d.n; adopted = g; dirty = true; }
+    }
+  } else if (d.t === 'hi' && d.cid !== CID) setName(d.s, d.nm);
+  if (dirty) store.saveRoom(rid, r);
+  if (!(G && G.kind === 'room' && G.rid === rid)) return;
+  if (namesChanged) { G.names = r.names.slice(); if (d.t === 'hi' && !fromPoll) toast(`${cleanName(d.nm)} jest w grze!`, 3000); }
+  if (adopted) remoteState(adopted, prev, d, fromPoll);
+  else if (namesChanged) paint();
+}
+
+/* ---------- game view ---------- */
+let G = null;
+function show(view) { $('lobby').hidden = view !== 'lobby'; $('game').hidden = view !== 'game'; document.body.classList.toggle('ingame', view === 'game'); }
+function leaveGame() { closeNet(); G = null; closeSheet(); $('toast').classList.remove('on'); show('lobby'); if (location.hash) history.replaceState(null, '', location.pathname + location.search); renderLobby(); document.title = TITLE; }
+const TITLE = document.title;
+
+function setGame(g, extra) {
+  const keep = G && G.def && g.def && G.def.seed === g.def.seed && G.puz && G.at === (extra.at ?? G.at);
+  const base = { def: g.def, moves: g.moves, puz: g.puz, st: g.st, sel: null, dirPref: 'a', selCell: null, selTile: null,
+    tent: new Map(), swap: false, swapSel: new Set(), hints: 0, hintK: null, flash: { pop: new Set(), miss: new Set(), last: new Set(), until: 0 } };
+  if (keep) { Object.assign(G, { def: g.def, moves: g.moves, puz: g.puz, st: g.st }, extra); G.tent.clear(); G.swap = false; G.swapSel.clear(); G.hints = 0; G.hintK = null; G.selTile = null; return false; }
+  const carry = G ? { kind: G.kind, rid: G.rid, seat: G.seat, names: G.names, readyDone: G.readyDone } : {};
+  G = Object.assign(base, carry, extra);
+  buildBoard();
+  return true;
+}
+const myP = () => (G.st.np === 1 ? 0 : G.seat);
+const myTurn = () => !G.st.over && (G.st.np === 1 || (isSeat(G.seat) && K.toMove(G.st) === G.seat));
+const nameOfP = p => (G.kind === 'room' ? (G.names && G.names[p]) : '') || G.def.names[p] || (p ? 'Gość' : 'Gracz 1');
+const rivalName = () => nameOfP(1 - (isSeat(G.seat) ? G.seat : 0));
+
+function openSolo(fresh) {
+  closeNet();
+  const s = store.solo();
+  const g = s && decodeSafe(s.code);
+  if (!g || g.err) { toast('Nie ma zapisanego treningu.'); leaveGame(); return; }
+  closeSheet(); show('game');
+  G = null;
+  setGame(g, { kind: 'solo', seat: 0, code: s.code });
+  paint();
+  if (fresh) toast('Przeciągnij kafelek na pole albo dotknij pola, a potem kafelka.', 3600);
+  if (G.st.over) setTimeout(() => G && G.kind === 'solo' && $('sheet').hidden && showResults(), 600);
+}
+function openRoom(rid) {
+  const r = store.room(rid);
+  closeSheet(); show('game');
+  G = null;
+  const g = r && r.code ? decodeSafe(r.code) : null;
+  if (g && !g.err) {
+    setGame(g, { kind: 'room', rid, seat: r.seat ?? null, names: r.names || ['', ''], code: r.code, at: r.at, n: r.n, openedN: r.n, openedAt: r.at });
+    paint();
+  } else {
+    G = { kind: 'room', rid, seat: r ? r.seat : null, names: r ? r.names : ['', ''], def: null, puz: null, st: null, empty: true };
+    $('board').innerHTML = ''; $('rack').innerHTML = ''; $('acts').innerHTML = ''; $('scores').innerHTML = '';
+    $('gTitle').textContent = 'Pokój gry';
+    $('status').innerHTML = '<p>Łączę z pokojem…</p>';
+  }
+  openNet(rid);
+  paintSub();
+  if (r && r.fresh) { delete r.fresh; store.saveRoom(rid, r); publish(NET, stMsg(rid, r), true); setTimeout(() => G && G.rid === rid && inviteSheet(true), 300); }
+}
+// first poll finished: decide who this device is
+function roomReady() {
+  G.readyDone = true;
+  if (G.empty) { $('status').innerHTML = `<p>Ten pokój jest pusty albo wygasł. Poproś osobę, która Cię zaprosiła, żeby otworzyła grę u siebie: stan wróci sam.</p>`; return; }
+  if (G.seat == null) { seatSheet(); return; }
+  // tell what happened while this device was away
+  const last = G.st.last;
+  if (G.at !== G.openedAt && G.openedAt) toast(`Nowa gra! ${myTurn() ? 'Twój ruch.' : 'Ruch: ' + nameOfP(K.toMove(G.st)) + '.'}`, 3600);
+  else if (G.n > (G.openedN ?? -1) && last && last.p !== G.seat) { flash(last.cells, last.missCells, last.cells); toast(summary(last), 4200); paint(); }
+  if (G.st.over && G.n > (G.openedN ?? -1)) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1600);
+}
+function seatSheet() {
+  const r = store.room(G.rid) || {}, names = r.names || ['', ''];
+  if (!names[1]) {
+    openSheet(names[0] ? `${names[0]} zaprasza Cię do gry` : 'Dołącz do gry', `
+      <p>To Krzyżak: skandynawka na kafelkach dla dwojga. Gracie na żywo, każdy na swoim telefonie.</p>
+      <label class="fld"><span>Twoje imię</span><input id="joinName" maxlength="16" autocomplete="nickname" value="${esc(me.name && me.name !== names[0] ? me.name : '')}" placeholder="np. Angie"></label>
+      <div class="stack"><button class="btn pri" data-a="join" type="button">Dołącz do gry</button>
+      ${names[0] ? `<button class="btn" data-a="me0" type="button">To ja, ${esc(names[0])} (inne urządzenie)</button>` : ''}
+      <button class="btn" data-a="watch" type="button">Tylko oglądam</button></div>`, () => { if (G && G.seat == null) { G.seat = -1; paint(); } });
+    const body = $('sheetBody');
+    body.querySelector('[data-a=join]').onclick = () => {
+      const nm = cleanName(body.querySelector('#joinName').value);
+      if (!nm) { toast('Wpisz swoje imię.'); return; }
+      if (!me.name) { me.name = nm; LS.set('krzk3:me', nm); }
+      takeSeat(1, nm);
+    };
+    const b0 = body.querySelector('[data-a=me0]'); if (b0) b0.onclick = () => takeSeat(0, names[0]);
+    body.querySelector('[data-a=watch]').onclick = () => { G.seat = -1; sheetOnClose = null; closeSheet(); paint(); };
+  } else {
+    openSheet('Kim jesteś w tej grze?', `<div class="stack">
+      <button class="btn pri" data-s="0" type="button">${esc(names[0] || 'Gracz 1')}</button>
+      <button class="btn pri" data-s="1" type="button">${esc(names[1])}</button>
+      <button class="btn" data-s="-1" type="button">Tylko oglądam</button></div>`, () => { if (G && G.seat == null) { G.seat = -1; paint(); } });
+    $('sheetBody').querySelectorAll('[data-s]').forEach(b => b.onclick = () => { const s = +b.dataset.s; if (s < 0) { G.seat = -1; sheetOnClose = null; closeSheet(); paint(); } else takeSeat(s, names[s]); });
+  }
+}
+function takeSeat(s, nm) {
+  const r = store.room(G.rid) || { code: '', at: 0, n: -1, names: ['', ''] };
+  r.seat = s; r.names = r.names || ['', '']; r.names[s] = nm; r.lastHi = Date.now();
+  store.saveRoom(G.rid, r);
+  G.seat = s; G.names = r.names;
+  sheetOnClose = null; closeSheet();
+  if (NET) publish(NET, { v: 1, t: 'hi', s, nm, cid: CID });
+  if (!G.st) { paint(); return; }
+  G.tent.clear(); G.swap = false;
+  paint();
+  toast(myTurn() ? `Grasz jako ${nm}. Twój ruch!` : `Grasz jako ${nm}. Teraz ruch: ${nameOfP(K.toMove(G.st))}.`, 3600);
+}
+function remoteState(g, prev, d, fromPoll) {
+  const sameGame = G.def && G.at === d.at;
+  const mineSent = d.cid === CID;
+  if (G.empty) {
+    const rid = G.rid, r = store.room(rid) || {};
+    const ready = G.readyDone;
+    G = null;
+    setGame(g, { kind: 'room', rid, seat: r.seat ?? null, names: (r.names || ['', '']).slice(), code: d.g, at: d.at, n: d.n, readyDone: ready });
+    paint();
+    if (ready && G.seat == null) seatSheet();
+    return;
+  }
+  if (!sameGame) {
+    const firstLoad = !G.def;
+    setGame(g, { code: d.g, at: d.at, n: d.n });
+    G.at = d.at; G.n = d.n; G.code = d.g;
+    paint();
+    if (!firstLoad && !mineSent && !fromPoll) { closeSheet(); toast(`Nowa gra! ${myTurn() ? 'Zaczynasz Ty.' : 'Zaczyna: ' + nameOfP(K.toMove(G.st)) + '.'}`, 3600); }
+    return;
+  }
+  if (d.n <= G.n) return;
+  const tent = new Map(G.tent);
+  setGame(g, { code: d.g, at: d.at, n: d.n });
+  // keep tiles the player was arranging if they still fit
+  if (myTurn()) for (const [ri, k] of tent) if (ri < G.st.racks[myP()].length && !G.st.owner.has(k)) G.tent.set(ri, k);
+  const r = G.st.last;
+  if (r && !mineSent && !fromPoll) {
+    flash(r.cells, r.missCells, r.cells);
+    toast(summary(r), 4200);
+    if (myTurn()) { notifyTurn(); if (navigator.vibrate) try { navigator.vibrate(60); } catch (e) {} }
+  }
+  if (G.sel) G.selCell = G.puz.byId.get(G.sel).cells.find(isEmpty) ?? null;
+  paint();
+  if (G.st.over && !mineSent && !fromPoll) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1600);
+}
+function notifyTurn() { if (document.visibilityState !== 'visible') document.title = '● Twój ruch · Krzyżak'; }
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible') {
+    document.title = TITLE;
+    if (NET && NET.alive) { poll(NET, false); if (!NET.es) connect(NET); flushPending(NET); }
+  }
+});
+addEventListener('online', () => { if (NET && NET.alive) { poll(NET, false); connect(NET); flushPending(NET); } });
+
+/* ---------- board ---------- */
+function boardHTML(puz, letterCell, cornerTxt) {
+  let h = '';
+  for (let k = 0; k < puz.rows * puz.cols; k++) {
+    if (puz.letters.has(k)) h += letterCell(k);
+    else if (puz.clues.has(k)) {
+      const q = puz.clues.get(k), parts = [];
+      for (const dir of ['a', 'd']) {
+        const id = q[dir]; if (!id) continue;
+        const e = puz.byId.get(id), em = EMOJI_RE.test(e.clue);
+        const txt = em ? esc(e.clue.includes('️') ? e.clue : e.clue + '️') : esc(e.clue).replace(/_/g, '<span class="bl"></span>');
+        parts.push(`<div class="h ${dir}${em ? ' em' : ''}" data-id="${id}"><span class="t">${txt}</span></div>`);
+      }
+      h += `<div class="q${parts.length > 1 ? ' two' : ''}" data-q="${k}">${parts.join('')}</div>`;
+    } else if (k === 0) h += `<div class="corner">${cornerTxt || ''}</div>`;
+    else h += '<div class="x"></div>';
+  }
+  return h;
+}
+function buildBoard() {
+  const p = G.puz, b = $('board');
+  b.style.gridTemplateColumns = `repeat(${p.cols}, var(--cs))`;
+  b.innerHTML = boardHTML(p, k => `<div class="c" data-k="${k}"><span></span></div>`, cornerLabel());
+  G.els = new Map();
+  for (const el of b.querySelectorAll('[data-k]')) G.els.set(+el.dataset.k, { el, sp: el.firstChild });
+  G.hels = new Map();
+  for (const el of b.querySelectorAll('.h')) G.hels.set(el.dataset.id, el);
+  G.cs = 0;
+  sizeBoard();
+}
+function cornerLabel() { return G && G.st && G.st.np === 2 ? 'KRZY<br>ŻAK' : 'TRE<br>NING'; }
+function sizeBoard() {
+  if (!G || !G.puz) return;
+  const w = $('boardWrap'), p = G.puz;
+  const fitW = Math.floor((w.clientWidth - 16 - p.cols) / p.cols), fitH = Math.floor((w.clientHeight - 12 - p.rows) / p.rows);
+  const cs = Math.max(30, Math.min(66, Math.min(fitW, Math.max(fitH, 36))));
+  if (G.cs !== cs) { G.cs = cs; $('board').style.setProperty('--cs', cs + 'px'); fitClues($('board')); }
+}
+new ResizeObserver(() => sizeBoard()).observe($('boardWrap'));
+// shrinks clue text until it fits its half of the cell
+function fitClues(root) {
+  const hs = [...root.querySelectorAll('.h:not(.em)')];
+  if (!hs.length) return;
+  const cs = (root.querySelector('.q') || {}).clientWidth || 44;
+  const fs = hs.map(h => { const two = h.parentNode.classList.contains('two'), n = h.textContent.length; return cs * (two ? (n <= 4 ? .26 : n <= 9 ? .21 : .19) : (n <= 4 ? .3 : n <= 9 ? .25 : .22)); });
+  hs.forEach((h, i) => h.style.setProperty('--fs', fs[i].toFixed(1) + 'px'));
+  hs.forEach(h => h.classList.remove('brk'));
+  const MIN = Math.max(6.5, cs * .15);
+  for (let pass = 0; pass < 2; pass++) {
+    for (let round = 0; round < 16; round++) {
+      const over = hs.map(h => { const t = h.firstChild; return t.scrollHeight > t.clientHeight + 0.5 || t.scrollWidth > t.clientWidth + 0.5; });
+      let any = false;
+      hs.forEach((h, i) => { if (over[i] && fs[i] > MIN) { fs[i] = Math.max(MIN, fs[i] - (fs[i] > 9 ? 0.7 : 0.35)); h.style.setProperty('--fs', fs[i].toFixed(2) + 'px'); any = true; } });
+      if (!any) break;
+    }
+    // words that still do not fit at the smallest size may break mid-word
+    const still = hs.filter(h => { const t = h.firstChild; return t.scrollWidth > t.clientWidth + 0.5 || t.scrollHeight > t.clientHeight + 0.5; });
+    if (!still.length) break;
+    still.forEach(h => h.classList.add('brk'));
+  }
+}
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (G && G.puz) fitClues($('board')); fitClues($('mini')); });
+
+const tentAt = k => { for (const [ri, kk] of G.tent) if (kk === k) return ri; return null; };
+const isEmpty = k => G.puz.letters.has(k) && !G.st.owner.has(k) && tentAt(k) === null;
+function select(id, k) {
+  const e = G.puz.byId.get(id); if (!e) return;
+  G.sel = id; G.dirPref = e.dir;
+  G.selCell = k != null && e.cells.includes(k) ? k : (e.cells.find(isEmpty) ?? null);
+  paint();
+}
+function advance() {
+  const e = G.puz.byId.get(G.sel);
+  const at = e.cells.indexOf(G.selCell);
+  G.selCell = e.cells.slice(at + 1).find(isEmpty) ?? e.cells.find(isEmpty) ?? null;
+}
+function placeTile(ri, k) {
+  G.tent.set(ri, k); G.selTile = null; G.hintK = null;
+  if (G.sel && G.puz.byId.get(G.sel).cells.includes(k)) { G.selCell = k; advance(); }
+  else { const x = G.puz.letters.get(k); G.sel = x[G.dirPref] || x.a || x.d; G.selCell = k; advance(); }
+}
+function tapCell(k) {
+  const x = G.puz.letters.get(k); if (!x) return;
+  const canPlay = myTurn() && !G.swap;
+  const t = tentAt(k);
+  if (canPlay && t !== null) { G.tent.delete(t); G.selTile = null; G.selCell = k; paint(); return; }
+  if (canPlay && isEmpty(k) && G.selTile !== null) { placeTile(G.selTile, k); paint(); return; }
+  const cur = G.sel && G.puz.byId.get(G.sel);
+  let id;
+  if (cur && cur.cells.includes(k) && G.selCell === k && x.a && x.d) id = cur.dir === 'a' ? x.d : x.a;
+  else if (cur && cur.cells.includes(k)) id = cur.id;
+  else id = x[G.dirPref] || x.a || x.d;
+  G.sel = id; G.dirPref = G.puz.byId.get(id).dir;
+  G.selCell = isEmpty(k) ? k : (G.puz.byId.get(id).cells.find(isEmpty) ?? null);
+  paint();
+}
+$('board').addEventListener('click', e => {
+  if (!G || !G.puz) return;
+  const h = e.target.closest('.h');
+  if (h) { select(h.dataset.id, null); return; }
+  const el = e.target.closest('[data-k]'); if (el) tapCell(+el.dataset.k);
+});
+function tapTile(ri) {
+  if (!G || !G.st || G.st.over) return;
+  if (!myTurn()) { toast(G.seat === -1 ? 'Oglądasz tę grę.' : `Teraz ruch: ${nameOfP(K.toMove(G.st))}. Kafelki możesz tylko oglądać.`); return; }
+  const rack = G.st.racks[myP()];
+  if (ri >= rack.length) return;
+  if (G.swap) { G.swapSel.has(ri) ? G.swapSel.delete(ri) : G.swapSel.add(ri); paint(); return; }
+  if (G.tent.has(ri)) return;
+  if (G.selCell != null && isEmpty(G.selCell)) { placeTile(ri, G.selCell); paint(); return; }
+  G.selTile = G.selTile === ri ? null : ri; paint();
+}
+/* drag a tile from the rack onto the board */
+let drag = null;
+$('rack').addEventListener('pointerdown', e => {
+  const b = e.target.closest('[data-ri]'); if (!b || !G || !G.st) return;
+  const ri = +b.dataset.ri;
+  if (G.tent.has(ri)) return;
+  drag = { ri, b, x: e.clientX, y: e.clientY, on: false, id: e.pointerId, ghost: null, over: null };
+});
+addEventListener('pointermove', e => {
+  if (!drag || e.pointerId !== drag.id) return;
+  if (!drag.on) {
+    if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 8) return;
+    if (!myTurn() || G.swap) { drag = null; return; }
+    drag.on = true;
+    const g = document.createElement('div'); g.className = 'ghost'; g.textContent = G.st.racks[myP()][drag.ri];
+    document.body.appendChild(g); drag.ghost = g; drag.b.classList.add('lift');
+    G.selTile = null;
+  }
+  e.preventDefault();
+  drag.ghost.style.left = e.clientX + 'px'; drag.ghost.style.top = e.clientY + 'px';
+  const el = document.elementFromPoint(e.clientX, e.clientY - 26);
+  const c = el && el.closest && el.closest('[data-k]');
+  const k = c ? +c.dataset.k : null;
+  if (drag.over !== k) {
+    if (drag.over != null && G.els.get(drag.over)) G.els.get(drag.over).el.classList.remove('drop');
+    drag.over = k != null && isEmpty(k) ? k : null;
+    if (drag.over != null) G.els.get(drag.over).el.classList.add('drop');
+  }
+}, { passive: false });
+function endDrag(e, cancel) {
+  if (!drag || (e && e.pointerId !== drag.id)) return;
+  const d = drag; drag = null;
+  if (!d.on) { if (!cancel) tapTile(d.ri); return; }
+  d.ghost.remove(); d.b.classList.remove('lift');
+  if (d.over != null) { G.els.get(d.over).el.classList.remove('drop'); if (!cancel && myTurn() && isEmpty(d.over)) placeTile(d.ri, d.over); }
+  paint();
+}
+addEventListener('pointerup', e => endDrag(e, false));
+addEventListener('pointercancel', e => endDrag(e, true));
+$('rack').addEventListener('click', e => { if (e.detail === 0) { const b = e.target.closest('[data-ri]'); if (b) tapTile(+b.dataset.ri); } });
+
+function flash(pop, miss, last) {
+  G.flash = { pop: new Set(pop), miss: new Set(miss), last: new Set(last || []), until: Date.now() + 900, lastUntil: Date.now() + 6000 };
+  const mine = G;
+  setTimeout(() => G === mine && paint(), 950); setTimeout(() => G === mine && paint(), 6100);
+}
+function summary(r) {
+  const who = G.st.np === 1 ? 'Ruch' : r.p === myP() ? 'Twój ruch' : nameOfP(r.p);
+  if (r.t === 1) return `${who}: wymiana ${r.swapped} ${plural(r.swapped, 'kafelka', 'kafelków', 'kafelków')}${r.h ? `, podpowiedź −${r.h * K.HINT_COST}` : ''}`;
+  if (r.t === 2) return `${who}: pas${r.h ? `, podpowiedź −${r.h * K.HINT_COST}` : ''}`;
+  const parts = [`${r.tiles} ${plural(r.tiles, 'kafelek', 'kafelki', 'kafelków')}`];
+  if (r.miss) parts.push(`${r.miss} ${plural(r.miss, 'pudło', 'pudła', 'pudeł')}`);
+  if (r.words.length) parts.push((r.words.length > 1 ? 'hasła ' : 'hasło ') + r.words.map(id => G.puz.byId.get(id).ans).join(', '));
+  if (r.all) parts.push(`komplet +${K.ALL_BONUS}`);
+  if (r.h) parts.push(`podpowiedź −${r.h * K.HINT_COST}`);
+  return `${who}: ${r.pts >= 0 ? '+' : ''}${r.pts} (${parts.join(', ')})`;
+}
+function commit(mv) {
+  let res;
+  try { res = K.applyMove(G.puz, G.st, mv); } catch (e) { toast('Ten ruch jest niemożliwy.'); return; }
+  G.moves.push(mv);
+  G.code = K.encodeGame(BANK, G.def, G.moves);
+  G.tent.clear(); G.swap = false; G.swapSel.clear(); G.hints = 0; G.hintK = null; G.selTile = null;
+  if (G.kind === 'solo') store.saveSolo(G.code);
+  else {
+    G.n = G.moves.length;
+    const r = store.room(G.rid) || {};
+    Object.assign(r, { code: G.code, at: G.at, n: G.n, names: G.names, seat: G.seat });
+    store.saveRoom(G.rid, r);
+    if (NET) publish(NET, stMsg(G.rid, r), true);
+  }
+  flash(res.cells, res.missCells, []);
+  if (G.sel) G.selCell = G.puz.byId.get(G.sel).cells.find(isEmpty) ?? null;
+  paint();
+  toast((res.all ? 'KOMPLET! ' : '') + summary(res), 3600);
+  const mine = G, n = G.moves.length;
+  const same = () => G === mine && G.moves.length === n;
+  if (G.st.over) setTimeout(() => same() && showResults(), 1400);
+  else if (G.st.np === 2 && myTurn()) setTimeout(() => same() && toast(`${rivalName()} nie ma już kafelków, grasz dalej.`, 3600), 3700);
+}
+function submit() {
+  if (!G || !G.st || !myTurn()) return;
+  if (!G.tent.size) { pass(); return; }
+  commit({ t: 0, h: G.hints, pl: [...G.tent.entries()] });
+}
+function undo() { if (!G || !G.st) return; G.tent.clear(); G.selTile = null; if (G.sel) G.selCell = G.puz.byId.get(G.sel).cells.find(isEmpty) ?? null; paint(); }
+function toggleSwap() {
+  if (!G || !myTurn()) return;
+  if (!G.swap) {
+    if (!G.st.deck.length) { toast('Worek jest pusty, nie ma czego wymienić.'); return; }
+    G.tent.clear(); G.swap = true; G.swapSel.clear(); G.selTile = null; paint(); return;
+  }
+  G.swap = false; G.swapSel.clear(); paint();
+}
+function doSwap() {
+  if (!G.swapSel.size) { toast('Zaznacz kafelki do wymiany.'); return; }
+  if (G.swapSel.size > G.st.deck.length) { toast(`W worku są tylko ${G.st.deck.length}.`); return; }
+  let mask = 0; for (const i of G.swapSel) mask |= 1 << i;
+  commit({ t: 1, h: G.hints, mask });
+}
+async function pass() {
+  if (!G || !myTurn()) return;
+  if (!await ask('Spasować?', 'Oddajesz ruch bez kładzenia kafelków.', 'Pas')) return;
+  commit({ t: 2, h: G.hints });
+}
+function hint() {
+  if (!G || !myTurn() || G.swap) return;
+  const h = K.findHint(G.puz, G.st, myP(), new Set(G.tent.values()), new Set(G.tent.keys()), G.sel);
+  if (!h) { toast('Brak podpowiedzi dla tych kafelków.'); return; }
+  if (G.hints >= 31) return;
+  G.hints++; G.hintK = h.k; G.selTile = h.ri;
+  const x = G.puz.letters.get(h.k);
+  G.sel = (G.sel && (x.a === G.sel || x.d === G.sel)) ? G.sel : (x.a || x.d); G.selCell = h.k;
+  paint();
+  toast(`Ten kafelek pasuje w zaznaczone pole (−${K.HINT_COST} pkt).`);
+}
+
+/* ---------- paint ---------- */
+function paintSub() {
+  if (!G) return;
+  const sub = $('gSub');
+  if (G.kind === 'solo') { sub.innerHTML = `Trening · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}`; return; }
+  const n = NET;
+  let dot = 'wait', txt = 'Łączenie…';
+  if (n && n.status === 'ok') { dot = 'ok'; txt = 'Na żywo'; }
+  else if (n && n.status === 'off') { dot = 'off'; txt = 'Brak połączenia'; }
+  if (n && (n.pending || (n.extra && n.extra.length))) txt += n.status === 'ok' ? ' · wysyłam…' : ' · ruch czeka na wysłanie';
+  const filled = G.st ? ` · ${G.st.owner.size}/${G.puz.letters.size} liter` : '';
+  sub.innerHTML = `<i class="${dot}"></i>${esc(txt)}${esc(filled)}`;
+}
+function scoresHTML() {
+  const st = G.st;
+  if (st.np === 1) return `<div class="pl turn" style="--pc:var(--p0)"><span class="dot"></span><span class="nm">${esc(nameOfP(0))}</span><b>${st.scores[0]}</b></div><div class="bag">worek<b>${st.deck.length}</b></div>`;
+  const order = G.seat === 1 ? [1, 0] : [0, 1];
+  return order.map(p => {
+    const turn = !st.over && K.toMove(st) === p;
+    const label = esc(nameOfP(p)) + (p === G.seat ? ' (Ty)' : '');
+    return `<div class="pl${turn ? ' turn' : ''}" style="--pc:var(--${turn ? 'q' : 'p'}${p})"><span class="dot"></span><span class="nm">${label}</span><b>${st.scores[p]}</b></div>`;
+  }).join('') + `<div class="bag">worek<b>${st.deck.length}</b></div>`;
+}
+function statusHTML() {
+  const st = G.st;
+  if (st.over) return `<p>${st.end === 'full' ? 'Plansza pełna, koniec gry.' : 'Koniec gry: od 6 tur nikt nie położył kafelka.'}</p><button class="btn pri" data-act="res" type="button">Wyniki</button>`;
+  if (G.swap) return `<p>Zaznacz kafelki do wymiany. W worku: ${st.deck.length}.</p>`;
+  if (st.np === 1) return G.tent.size || G.moves.length ? '' : '<p>Przeciągnij kafelek na pole, gdzie pasuje.</p>';
+  if (myTurn() && (G.tent.size || G.moves.length > 1)) return '';
+  if (G.seat === -1) return `<p>Oglądasz grę. Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>.</p><button class="btn" data-act="seat" type="button">Dołącz</button>`;
+  if (G.seat == null) return '<p>Wybierz, kim jesteś w tej grze.</p><button class="btn pri" data-act="seat" type="button">Wybierz</button>';
+  if (myTurn()) return G.tent.size ? '' : `<p><b>Twój ruch.</b>${G.moves.length > 1 ? '' : ' Przeciągnij kafelek na pole, gdzie pasuje.'}</p>`;
+  const waitingGuest = G.seat === 0 && !(G.names && G.names[1]);
+  return `<p>Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>. ${waitingGuest ? 'Gość jeszcze nie dołączył.' : 'Zobaczysz go od razu.'}</p>${waitingGuest ? '<button class="btn" data-act="invite" type="button">Link</button>' : ''}`;
+}
+function paint() {
+  if (!G || !G.puz) { paintSub(); return; }
+  const st = G.st, puz = G.puz, now = Date.now(), fl = G.flash;
+  $('gTitle').textContent = st.np === 1 ? 'Trening solo' : `${nameOfP(0)} i ${nameOfP(1)}`;
+  paintSub();
+  const e = G.sel ? puz.byId.get(G.sel) : null, selCells = new Set(e ? e.cells : []);
+  for (const [k, { el, sp }] of G.els) {
+    const own = st.owner.get(k), t = tentAt(k);
+    let cls = 'c', txt = '';
+    if (own === -1) { cls += ' R'; txt = puz.letters.get(k).ch; }
+    else if (own !== undefined) { cls += ' P'; txt = puz.letters.get(k).ch; el.style.setProperty('--pc', `var(--p${own})`); el.style.setProperty('--pcd', `var(--q${own})`); }
+    else if (t !== null) { cls += ' T'; txt = st.racks[myP()][t]; }
+    if (selCells.has(k)) cls += k === G.selCell ? ' cur' : ' w';
+    else if (k === G.selCell) cls += ' cur';
+    if (G.hintK === k) cls += ' hint';
+    if (now < fl.until && fl.pop.has(k)) cls += ' pop';
+    if (now < fl.until && fl.miss.has(k)) cls += ' miss';
+    if (now < (fl.lastUntil || 0) && fl.last.has(k)) cls += ' last';
+    if (el.className !== cls) el.className = cls;
+    if (sp.textContent !== txt) sp.textContent = txt;
+  }
+  for (const [id, el] of G.hels) el.classList.toggle('on', id === G.sel);
+  $('scores').innerHTML = scoresHTML();
+  $('status').innerHTML = statusHTML();
+  const rack = st.racks[isSeat(myP()) ? myP() : 0], mine = myTurn(), hide = st.np === 2 && !isSeat(G.seat);
+  let rh = '';
+  for (let i = 0; i < K.RACK; i++) {
+    if (hide || i >= rack.length) { rh += '<button class="tl gone" type="button" disabled aria-hidden="true"></button>'; continue; }
+    const gone = G.tent.has(i), cls = ['tl'];
+    if (gone) cls.push('gone');
+    if (G.selTile === i) cls.push('sel');
+    if (G.swap && G.swapSel.has(i)) cls.push('mark');
+    rh += `<button class="${cls.join(' ')}" type="button" data-ri="${i}" aria-label="Kafelek ${esc(rack[i])}">${gone ? '' : esc(rack[i])}</button>`;
+  }
+  $('rack').innerHTML = rh;
+  $('tray').classList.toggle('wait', !mine);
+  let ah;
+  if (st.over) ah = `<button class="btn pri" data-act="res" type="button" style="grid-column:1/-1">Wyniki</button>`;
+  else if (G.swap) ah = `<button class="btn" data-act="swapx" type="button" style="grid-column:span 2">Anuluj</button><button class="btn pri" data-act="swapgo" type="button" style="grid-column:span 2"${G.swapSel.size ? '' : ' disabled'}>Wymień (${G.swapSel.size})</button>`;
+  else ah = `<button class="btn" data-act="swap" type="button"${mine && st.deck.length ? '' : ' disabled'}>Wymień</button>
+    <button class="btn" data-act="hint" type="button"${mine ? '' : ' disabled'}>Podpowiedź<small>−${K.HINT_COST} pkt</small></button>
+    <button class="btn" data-act="undo" type="button"${mine && G.tent.size ? '' : ' disabled'}>Cofnij</button>
+    <button class="btn${G.tent.size ? ' pri' : ''}" data-act="ok" type="button"${mine ? '' : ' disabled'}>${G.tent.size ? `Zatwierdź (${G.tent.size})` : 'Pas'}</button>`;
+  $('acts').innerHTML = ah;
+  sizeBoard();
+}
+
+/* ---------- sheets in game ---------- */
+function roomLink() { return location.href.split('#')[0] + '#pokoj-' + G.rid; }
+function inviteSheet(fresh) {
+  const link = roomLink(), canShare = !!navigator.share;
+  openSheet(fresh ? 'Pokój gotowy! Zaproś drugą osobę' : 'Link do pokoju', `
+    <p>Wyślij ten link osobie, z którą grasz. Otworzy grę w przeglądarce telefonu, bez konta i instalacji. Wysyłasz go tylko raz.</p>
+    <span class="linkbox" id="lnk">${esc(link)}</span>
+    <div class="stack">${canShare ? '<button class="btn pri" data-act="share" type="button">Udostępnij link</button>' : ''}
+    <button class="btn${canShare ? '' : ' pri'}" data-act="copy" type="button">Kopiuj link</button>
+    <button class="btn" data-act="close" type="button">${fresh ? 'Zaczynam grę' : 'Gotowe'}</button></div>
+    <p class="small">${fresh ? 'Zaczynasz Ty: możesz od razu zrobić pierwszy ruch. Druga osoba zobaczy go po dołączeniu.' : 'Ten sam link działa przez cały czas: kolejne gry rozgrywacie w tym samym pokoju.'}</p>`);
+}
+async function copyLink() {
+  const text = roomLink();
+  try { await navigator.clipboard.writeText(text); toast('Skopiowano link!'); return; } catch (e) {}
+  try { const r = document.createRange(); r.selectNodeContents($('lnk')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); if (document.execCommand('copy')) { toast('Skopiowano link!'); return; } } catch (e) {}
+  toast('Zaznacz link i skopiuj go ręcznie.', 4000);
+}
+async function shareLink() {
+  try { await navigator.share({ title: 'Krzyżak', text: `${nameOfP(0)} zaprasza Cię do gry w Krzyżaka!`, url: roomLink() }); } catch (e) {}
+}
+function showResults() {
+  if (!G || !G.st) return;
+  const st = G.st, ps = [...Array(st.np).keys()].sort((a, b) => st.scores[b] - st.scores[a]);
+  let title;
+  if (st.np === 1) title = `Koniec treningu: ${st.scores[0]} pkt`;
+  else if (st.scores[0] === st.scores[1]) title = 'Remis!';
+  else title = ps[0] === G.seat ? 'Wygrywasz!' : `Wygrywa ${nameOfP(ps[0])}!`;
+  openSheet('Wyniki', `<p class="big">${esc(title)}</p>
+    <p>${st.end === 'full' ? 'Plansza jest pełna.' : 'Przez 6 tur nikt nie położył kafelka.'}</p>
+    <ol class="res">${ps.map((p, i) => `<li class="${i === 0 && (st.np === 1 || st.scores[0] !== st.scores[1]) ? 'top' : ''}" style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${st.np === 2 && p === G.seat ? ' (Ty)' : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
+    <div class="stack">${G.kind === 'solo' || isSeat(G.seat) ? `<button class="btn pri" data-act="again" type="button">${st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowy trening'}</button>` : ''}
+    <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
+}
+async function newRoomGame() {
+  if (!G || G.kind !== 'room' || !isSeat(G.seat)) return;
+  closeSheet();
+  const size = G.def ? K.sizeOf(G.def.lay) : me.size;
+  const first = G.def ? 1 - (G.def.first || 0) : 0;
+  const def = await makeDef(2, first, [G.names[0] || '', G.names[1] || ''], size);
+  if (!def || !G || G.kind !== 'room') return;
+  const r = store.room(G.rid) || {};
+  Object.assign(r, { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: G.names, seat: G.seat });
+  store.saveRoom(G.rid, r);
+  const g = decodeSafe(r.code);
+  G.def = null;
+  setGame(g, { code: r.code, at: r.at, n: 0 });
+  paint();
+  if (NET) publish(NET, stMsg(G.rid, r), true);
+  toast(myTurn() ? 'Nowa gra! Zaczynasz Ty.' : `Nowa gra! Zaczyna ${nameOfP(K.toMove(G.st))}.`, 3200);
+}
+$('backBtn').onclick = leaveGame;
+$('menuBtn').onclick = () => {
+  if (!G) return;
+  const room = G.kind === 'room', playing = G.st && !G.st.over;
+  openSheet('Więcej', `<div class="stack">
+    ${room ? '<button class="btn" data-act="invite" type="button">Link do pokoju</button>' : ''}
+    ${G.st && myTurn() ? '<button class="btn" data-act="pass" type="button">Pas (oddaj ruch)</button>' : ''}
+    ${room && isSeat(G.seat) && G.st ? `<button class="btn" data-act="again" type="button">${playing ? 'Zakończ i zacznij nową grę' : 'Nowa gra w tym pokoju'}</button>` : ''}
+    ${!room ? '<button class="btn" data-act="again" type="button">Nowy trening</button>' : ''}
+    ${room && G.st ? '<button class="btn" data-act="seat" type="button">Zmień gracza na tym urządzeniu</button>' : ''}
+    <button class="btn" data-act="rules" type="button">Zasady</button>
+    <button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
+};
+document.addEventListener('click', async e => {
+  const a = e.target.closest('[data-act]'); if (!a || !G) return;
+  const act = a.dataset.act;
+  if (act === 'ok') submit();
+  else if (act === 'undo') undo();
+  else if (act === 'swap' || act === 'swapx') toggleSwap();
+  else if (act === 'swapgo') doSwap();
+  else if (act === 'hint') hint();
+  else if (act === 'pass') { closeSheet(); pass(); }
+  else if (act === 'res') showResults();
+  else if (act === 'invite') inviteSheet(false);
+  else if (act === 'copy') copyLink();
+  else if (act === 'share') shareLink();
+  else if (act === 'close') closeSheet();
+  else if (act === 'rules') openSheet('Zasady', HELP);
+  else if (act === 'lobby') leaveGame();
+  else if (act === 'seat') { closeSheet(); G.seat = null; seatSheet(); }
+  else if (act === 'again') {
+    if (G.kind === 'solo') { closeSheet(); me.size = K.sizeOf(G.def.lay); createSolo(); }
+    else if (G.st && !G.st.over) { closeSheet(); if (await ask('Nowa gra?', 'Ta gra się zakończy, a obie osoby dostaną nową planszę.', 'Nowa gra')) newRoomGame(); }
+    else newRoomGame();
+  }
+});
+
+/* physical keyboard: letter places a matching tile, Backspace takes one back, Enter confirms */
+document.addEventListener('keydown', e => {
+  if (!G || !G.puz || $('game').hidden) return;
+  if (!$('sheet').hidden) { if (e.key === 'Escape') closeSheet(); return; }
+  if (e.target && e.target.tagName === 'INPUT') return;
+  const k = e.key;
+  if (k.length === 1 && KEYRE.test(k) && !e.metaKey && !(e.ctrlKey && !e.altKey)) {
+    e.preventDefault();
+    if (!myTurn() || G.swap || G.selCell == null || !isEmpty(G.selCell)) return;
+    const L = k.toLocaleUpperCase('pl'), rack = G.st.racks[myP()];
+    const ri = rack.findIndex((ch, i) => ch === L && !G.tent.has(i));
+    if (ri < 0) { toast(`Nie masz kafelka ${L}.`); return; }
+    placeTile(ri, G.selCell); paint();
+  } else if (k === 'Backspace') {
+    e.preventDefault();
+    const last = [...G.tent.keys()].pop(); if (last === undefined) return;
+    const cell = G.tent.get(last); G.tent.delete(last); G.selCell = cell; paint();
+  } else if (k === 'Enter') { e.preventDefault(); if (G.tent.size) submit(); }
+  else if (k === 'Escape') undo();
+});
+
+/* routing */
+function route() {
+  const h = location.hash;
+  const m = h.match(/^#pokoj-([a-z0-9]{6,16})$/);
+  if (m) { if (!G || G.rid !== m[1]) openRoom(m[1]); return; }
+  if (h === '#trening') { if (!G || G.kind !== 'solo') openSolo(false); return; }
+  if (G) leaveGame();
+}
+addEventListener('hashchange', route);
+buildMini(); renderLobby(); route();
+setInterval(() => { if (!G) renderLobby(); }, 60000);
+window.__krz = { get G() { return G; }, get NET() { return NET; }, BANK, K };
+}
+</script>
+</body>
+</html>

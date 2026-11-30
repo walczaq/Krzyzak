@@ -1,0 +1,577 @@
+# Odpowiedzi pięcioliterowe
+AKCJA|działanie
+AKCJA|udział w spółce
+AKORD|C-dur
+AKTOR|odtwórca roli
+ALBUM|zbiór zdjęć
+ALEJA|droga z drzewami
+AMMAN|stolica Jordanii
+AMPER|A
+ARBUZ|kawon
+ARENA|plac boju
+ARGON|Ar
+ASTER|jesienny kwiat
+ATENA|bogini mądrości
+ATENY|Akropol
+ATLAS|zbiór map
+AUTOR|twórca
+AWANS|promocja
+BABKA|ciasto drożdżowe
+BABKA|babcia
+BAGNO|moczary
+BAJKA|baśń
+BALET|taniec na scenie
+BALON|aerostat
+BANAN|żółty owoc
+BARAN|samiec owcy
+BASEN|pływalnia
+BERET|czapka
+BERNO|stolica Szwajcarii
+BETON|cement z kruszywem
+BIGOS|danie z kapusty
+BILET|wejściówka
+BIZON|żubr amerykański
+BLUES|smutna muzyka
+BLUZA|górna część stroju
+BOLID|samochód wyścigowy
+BORDO|kolor wina
+BRAMA|wrota
+BRODA|zarost
+BRĄZ|stop miedzi i cyny
+BUDDA|Oświecony
+BURAK|ćwikła
+BURTA|bok statku
+BURZA|nawałnica
+BZURA|dopływ Wisły
+BÓBR|budowniczy tam
+CAPRI|wyspa koło Neapolu
+CEZAR|Juliusz
+CHATA|chałupa
+CHILE|Santiago
+CHINY|Pekin
+CHLEB|bochen
+CHLOR|Cl
+CHÓR|zespół śpiewaków
+CISZA|spokój
+CURRY|przyprawa z Indii
+CYFRA|znak liczby
+DAKAR|stolica Senegalu
+DALIA|georginia
+DANIA|Kopenhaga
+DESER|słodkie na koniec
+DINGO|dziki pies
+DISCO|muzyka taneczna
+DOLAR|waluta USA
+DORSZ|ryba bałtycka
+DRZWI|wejście
+DUDEK|ptak z czubem
+DUNAJ|rzeka Wiednia
+DYNIA|Halloween
+DYWAN|kobierzec
+DZWON|na wieży kościoła
+DŻEM|konfitura
+DŻUL|J
+EGIPT|piramidy
+EKLER|ptyś z kremem
+EKRAN|monitor
+EPOKA|era
+FAGOT|instrument dęty
+FARBA|lakier
+FARSA|komedia
+FAUST|bohater Goethego
+FENEK|lis pustynny
+FERIE|wolne od szkoły
+FIORD|zatoka w Norwegii
+FLAKI|zupa z żołądka
+FOLIA|cienka warstwa
+FORMA|kształt
+FOTEL|wygodne krzesło
+FUTRO|sierść
+GEKON|jaszczurka
+GHANA|Akra
+GLINA|ił
+GLINA|policjant (pot.)
+GNIEW|złość
+GORCE|pasmo górskie
+GORYL|wielka małpa
+GROCH|roślina strączkowa
+GROSZ|setna złotego
+GROTA|jaskinia
+GRYPA|infekcja
+GRZYB|kurka lub rydz
+GRÓD|osada obronna
+GUMKA|do mazania
+GUZIK|zapięcie
+GWARA|mowa regionu
+GÓRA|szczyt
+HADES|świat zmarłych
+HAMAK|wiszące łóżko
+HANOI|stolica Wietnamu
+HARFA|47 strun
+HEKLA|wulkan Islandii
+HIENA|śmieje się
+HOKEJ|gra z krążkiem
+HOMAR|skorupiak
+HOMER|autor Iliady
+HONOR|cześć
+HOTEL|zajazd
+HYDRA|wielogłowy potwór
+IGLOO|dom z lodu
+IGŁA|do szycia
+IKONA|obraz święty
+IMBIR|ostry korzeń
+INDIE|Delhi
+INDYK|gulgoczący ptak
+ISKRA|iskierka
+JACHT|łódź żaglowa
+JAJKO|pisanka
+JAWOR|klon górski
+JAZDA|podróż
+JEMEN|Sana
+JENOT|psowaty drapieżnik
+JOKER|dżoker
+JUHAS|pomocnik bacy
+JULIA|ukochana Romea
+KABEL|przewód
+KABUL|Afganistan
+KAJAK|łódka z wiosłem
+KAKAO|napój z ziaren
+KARAT|miara złota
+KARTA|as lub dama
+KASZA|jaglana
+KATAR|z nosa
+KATAR|Doha
+KCIUK|palec
+KEBAB|danie z rożna
+KEFIR|napój mleczny
+KENIA|Nairobi
+KHAKI|kolor munduru
+KIBIC|fan drużyny
+KILOF|oskard
+KLACZ|samica konia
+KLASA|grupa uczniów
+KLAUN|błazen
+KLEKS|plama atramentu
+KLOPS|pieczeń
+KLUCZ|do zamka
+KOALA|torbacz
+KOBRA|jadowity wąż
+KOGUT|kur
+KOJEC|dla niemowlaka
+KOJOT|wilk preriowy
+KOKOS|orzech palmy
+KOLEC|cierń
+KOLEJ|pociągi
+KOLOR|barwa
+KOMAR|bzyczący owad
+KOMIN|przewód dymowy
+KOPER|zielenina do zupy
+KORAL|rafa
+KORAN|księga islamu
+KOREA|Seul
+KORKI|zatory
+KOWAL|kuje w kuźni
+KRAUL|styl pływacki
+KREDA|do tablicy
+KRETA|grecka wyspa
+KROWA|mućka
+KRZEM|Si
+KRZYK|wrzask
+KUBEK|naczynie z uchem
+KUCYK|mały koń
+KURKA|grzyb
+KUSZA|broń z bełtem
+KUTER|łódź rybacka
+KUZYN|syn wujka
+KWARC|minerał
+KWIAT|bukiet
+LALKA|Barbie
+LAMPA|źródło światła
+LASER|wiązka światła
+LEMUR|król Julian
+LIBAN|Bejrut
+LIBIA|Trypolis
+LIDER|przywódca
+LILIA|kwiat herbowy
+LINIA|kreska
+LIPSK|miasto w Saksonii
+LISTA|spis
+LITWA|Wilno
+LIZAK|cukierek na patyku
+LOTOS|kwiat wodny
+MAGIK|iluzjonista
+MAGMA|stopiona skała
+MALTA|wyspa
+MAMRY|jezioro mazurskie
+MANGO|owoc
+MASZT|na nim żagiel
+MEDAL|nagroda
+MELON|kantalupa
+METRO|kolej podziemna
+MGŁA|opar
+MIARA|wymiar
+MIECZ|broń rycerza
+MISKA|naczynie
+MIÓD|z ula
+MLEKO|nabiał
+MNICH|zakonnik
+MORZE|Bałtyk
+MOTEL|hotel przy drodze
+MOTOR|silnik
+MOTTO|dewiza
+MRÓZ|zimno
+MUCHA|owad
+MUMIA|z piramidy
+MURAL|obraz na murze
+MUSLI|płatki z owocami
+MUZYK|gra w zespole
+MÓZG|szare komórki
+MĄKA|do pieczenia
+MĄŻ|małżonek
+MŁOT|narzędzie kowala
+NANDU|ptak nielot
+NARTY|deski na śnieg
+NAZWA|miano
+NEPAL|Katmandu
+NERKA|narząd
+NERON|cesarz podpalacz
+NIEBO|firmament
+NORKA|futerkowiec
+NORMA|reguła
+NOTES|notatnik
+NUMER|liczba
+NÓŻ|ostrze
+OBCAS|szpilka buta
+OBIAD|posiłek
+OBORA|dom krów
+OBRAZ|malowidło
+OBRUS|na stół
+OBÓJ|instrument dęty
+OCEAN|wielka woda
+OCENA|stopień
+OGIER|samiec konia
+OKOŃ|ryba z kolcami
+OKRES|czas
+OLCHA|drzewo nad wodą
+OLIMP|góra bogów
+OMLET|danie z jajek
+OPERA|teatr muzyczny
+OPOLE|miasto nad Odrą
+OPONA|guma na kole
+ORDER|odznaczenie
+ORKAN|wichura
+OSADA|wioska
+OSCAR|nagroda filmowa
+OSOBA|człowiek
+OWIES|zboże dla koni
+PALEC|kciuk
+PALMA|drzewo z daktylami
+PANDA|miś z Chin
+PARYS|uwodziciel Heleny
+PASTA|makaron
+PEGAZ|skrzydlaty koń
+PEKIN|stolica Chin
+PERON|przy torach
+PERUN|bóg piorunów
+PIAST|kołodziej
+PIEŃ|kłoda
+PILOT|lotnik
+PILOT|do telewizora
+PIRAT|korsarz
+PIZZA|z Neapolu
+PIŁA|do drewna
+PLECY|grzbiet
+POETA|wieszcz
+POKER|gra w karty
+POLKA|taniec
+POLKA|Polakówna
+PORTO|miasto i wino
+POTAS|K
+POTOK|strumień
+POTOP|powódź
+PRAGA|stolica Czech
+PRAWO|ustawa
+PROCA|broń Dawida
+PRĄD|nurt
+PTYŚ|ciastko z kremem
+PUNKT|kropka
+PUZON|instrument dęty
+PYTON|dusiciel
+PŁOT|ogrodzenie
+RABAT|zniżka
+RABIN|duchowny żydowski
+RADAR|wykrywa samoloty
+RADIO|odbiornik
+RADOM|miasto na Mazowszu
+RAMEN|japońska zupa
+RAPER|muzyk hip-hop
+REBUS|zagadka obrazkowa
+REKIN|drapieżna ryba
+REMIS|wynik 1:1
+ROBOT|automat
+ROGAL|z Poznania
+ROMEO|ukochany Julii
+RONDO|krąg na drodze
+ROSJA|Moskwa
+ROWER|jednoślad
+RUBIN|czerwony kamień
+RUGBY|gra z jajem
+RUMBA|taniec kubański
+RYBAK|łowi ryby
+RYNEK|plac targowy
+RZEKA|nurt wody
+RÓŻ|kolor
+RĘKA|dłoń
+SALON|pokój gościnny
+SALSA|taniec
+SAMBA|taniec z Brazylii
+SANKI|sanie dziecięce
+SARNA|płochliwa
+SCENA|estrada
+SCHAB|mięso na kotlet
+SEDES|muszla
+SELER|warzywo
+SENAT|izba wyższa
+SEPIA|brązowy barwnik
+SERCE|pompa krwi
+SESJA|egzaminy
+SIANO|na stogu
+SIERP|narzędzie żniwne
+SIEĆ|internet
+SIŁA|moc
+SKALA|podziałka
+SKALD|poeta wikingów
+SKARB|klejnoty
+SKLEP|market
+SMERF|niebieski skrzat
+SMYCZ|dla psa
+SOFIA|stolica Bułgarii
+SONET|14 wersów
+SOPOT|molo
+SOSNA|drzewo iglaste
+SPORT|aktywność fizyczna
+SPÓR|kłótnia
+SROKA|złodziejka
+STADO|wataha
+STOPA|część nogi
+STRUG|hebel
+STÓG|kopa siana
+SUDAN|Chartum
+SUFIT|pułap
+SUSHI|ryż z rybą
+SUSZA|brak deszczu
+SUWAK|zamek w kurtce
+SYRIA|Damaszek
+SYROP|na kaszel
+SZAFA|mebel na ubrania
+SZEPT|cichy głos
+SZEWC|naprawia buty
+SZKIC|rysunek
+SZLAK|trasa
+SZPAK|ptak naśladowca
+SZRON|biały nalot
+SZYJA|kark
+SZYNA|tor
+TAJGA|las Syberii
+TALIA|pas
+TANGO|taniec z Argentyny
+TARAN|belka oblężnicza
+TARKA|do jarzyn
+TASAK|nóż rzeźnicki
+TATAR|surowe mięso
+TATRY|Giewont
+TEATR|scena
+TEMAT|motyw
+TENIS|gra z rakietą
+TENOR|głos męski
+TESLA|Nikola
+TOKIO|stolica Japonii
+TORBA|siatka
+TRAKT|gościniec
+TRASA|droga
+TRAWA|murawa
+TREFL|kolor w kartach
+TROJA|Ilion
+TROLL|potwór z bajki
+TROLL|hejter z sieci
+TUKAN|wielki dziób
+TUNEL|pod górą
+TUNIS|stolica Tunezji
+TUWIM|Julian
+TUZIN|dwanaście sztuk
+TWARZ|oblicze
+TYBER|rzeka Rzymu
+TYTAN|Ti
+TYTAN|olbrzym
+ULICA|droga w mieście
+UPAŁ|skwar
+URLOP|wakacje
+USZKA|do barszczu
+UZNAM|wyspa nad Zalewem
+UŁAN|jeździec z lancą
+WAGON|część pociągu
+WALEC|maszyna drogowa
+WALET|karta
+WALIA|Cardiff
+WALKA|bój
+WANDA|nie chciała Niemca
+WANNA|do kąpieli
+WAPŃ|Ca
+WARAN|wielka jaszczurka
+WARGA|część ust
+WAWEL|wzgórze z zamkiem
+WAZON|na kwiaty
+WELES|bóg Słowian
+WELON|panny młodej
+WENUS|planeta
+WIARA|religia
+WIATR|zefir
+WIDOK|panorama
+WIEŚ|osada rolnicza
+WILLA|dom z ogrodem
+WILNO|stolica Litwy
+WINDA|dźwig osobowy
+WIRUS|zarazek
+WIĄZ|drzewo
+WOJNA|konflikt zbrojny
+WOLIN|wyspa
+WRONA|czarny ptak
+WRZOS|jesienna krzewinka
+WSTYD|hańba
+WUJEK|wuj
+WYDMA|górka z piasku
+WYDRA|ssak wodny
+WYNIK|rezultat
+WYSPA|ląd w morzu
+WÓJT|szef gminy
+WĄSY|zarost
+WŁOS|kosmyk
+ZEBRA|pasiasty koń
+ZEBRA|pasy na jezdni
+ZEGAR|czasomierz
+ZJAZD|spotkanie
+ZJAZD|droga w dół
+ZORZA|polarne światło
+ŁĘG|wilgotna łąka
+ŚLUB|wesele
+ŚWIT|brzask
+ŻONA|małżonka
+ŻUBR|król puszczy
+ŻYTO|zboże na chleb
+ŚWIAT|glob
+ZIEMIA|planeta
+SŁOWO|wyraz
+ZDANIE|opinia
+OKRĘT|statek
+KANAŁ|przekop
+ARMIA|wojsko
+ANIOŁ|stróż
+GWIAZDA|na niebie
+FALKA|mała fala
+CIĘŻAR|waga
+BÓBR|gryzoń
+TĘCZA|po deszczu
+ZEBRA|pasy
+OSTOJA|schronienie
+PIĘTRO|kondygnacja
+DŁUTO|do rzeźbienia
+SZAŁAS|bacówka
+WIDELEC|sztuciec
+ŁAWKA|w parku
+ŁYŻWA|na lód
+ŻYRAFA|długa szyja
+POKÓJ|zgoda
+OKNO|w ścianie
+SKRZAT|krasnal
+SREBRO|Ag
+MIEDŹ|Cu
+ZŁOTO|Au
+ŻELAZO|Fe
+OŁÓW|Pb
+RTĘĆ|Hg
+CYNK|metal
+HUMOR|nastrój
+HOBBY|zamiłowanie
+IKONA|obrazek
+KIOSK|budka z gazetami
+KOCIOŁ|duży garnek
+KRZAK|krzew
+KRZEW|krzak
+LATAWIEC|na wietrze
+LOTNIK|pilot
+MAPA|plan terenu
+MARKA|znak firmowy
+MASKA|przebranie
+MOTYKA|z _ na słońce
+MYDŁO|do mycia rąk
+NAWÓZ|obornik
+NIMFA|boginka
+NOCLEG|spanie
+OBŁOK|chmura
+OKULARY|szkła
+OPAŁ|drewno do pieca
+OSIOŁ|kłapouchy
+PAJĄK|tkacz sieci
+PAPUGA|ara
+PAWIAN|małpa
+PIANO|cicho (muz.)
+PIEKŁO|otchłań
+PIEROGI|ruskie
+PIKNIK|majówka
+PIŁKA|futbolówka
+PLAMA|kleks
+PŁASZCZ|okrycie
+POCZTA|listy
+PODAREK|prezent
+POTWÓR|monstrum
+PRASA|gazety
+PROSO|kasza jaglana
+PRÓG|przy drzwiach
+PRYSZNIC|natrysk
+PUDEŁKO|pudło
+PUSZCZA|knieja
+RAKIETA|pocisk
+RYCERZ|wojownik w zbroi
+SAMOLOT|maszyna latająca
+SAKWA|torba
+SKAŁA|głaz
+SKARPA|zbocze
+SŁOMA|źdźbła
+SŁOŃ|trąba
+SNOWBOARD|deska
+SOCZEWKA|szkiełko
+SOWA|puszczyk
+SPINKA|do włosów
+STRZAŁA|pocisk z łuku
+STRUNA|w gitarze
+SUKNIA|strój balowy
+SZAFIR|niebieski kamień
+SZCZUR|gryzoń
+SZKŁO|szyba
+SZPILKA|igła
+SZTUKA|dzieło
+ŚCIANA|mur
+ŚLIMAK|z domkiem
+ŚNIEG|biały puch
+TAKSÓWKA|taxi
+TALERZ|naczynie
+TCHÓRZ|strachajło
+TRĄBKA|instrument
+TRUMNA|sarkofag
+TULIPAN|kwiat z Holandii
+WACHTA|warta
+WAGA|kilogramy
+WĘGIEL|C
+WIADRO|kubeł
+WIEŻA|baszta
+WIOSŁO|pagaj
+WISŁA|królowa rzek
+WYDRA|ssak wodny
+ZAPACH|woń
+ZĄBEK|ząb
+ZAJĄC|szarak
+ZIARNO|nasiono
+ZŁODZIEJ|rabuś
+ŻAGIEL|płótno
+ŻÓŁW|w skorupie
+ŻÓŁTKO|w jajku

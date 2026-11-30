@@ -1,0 +1,431 @@
+# Odpowiedzi ośmio- i dziewięcioliterowe
+ACHILLES|heros z piętą
+AFRODYTA|bogini miłości
+AKORDEON|harmonia
+AKROBATA|cyrkowiec
+AKWARIUM|dom rybek
+AKWEDUKT|rzymski wodociąg
+ALBATROS|ptak oceaniczny
+ALGIERIA|Algier
+ALIGATOR|krokodyl z Florydy
+AMAZONKA|rzeka w Brazylii
+AMAZONKA|wojowniczka
+ANTYLOPA|gazela
+ARTEMIDA|bogini łowów
+AUGUSTÓW|kanał i jeziora
+BAGAŻNIK|kufer auta
+BAGIETKA|francuski chleb
+BAKTERIA|mikrob
+BIATHLON|narty i strzelanie
+BOTSWANA|Gaborone
+BRAMKARZ|golkiper
+BRAZYLIA|samba i kawa
+BRUKSELA|stolica Belgii
+BRZECHWA|Jan, autor bajek
+BURSZTYN|złoto Bałtyku
+BUŁGARIA|Sofia
+CANBERRA|stolica Australii
+CHŁODNIK|zimna zupa
+CIEŚNINA|przesmyk morski
+CMENTARZ|nekropolia
+CZERWIEC|szósty miesiąc
+CZERWIEŃ|kolor krwi
+CZWARTEK|tłusty _
+DACHÓWKA|kryje dach
+DAMASZEK|stolica Syrii
+DENTYSTA|stomatolog
+DETEKTYW|śledczy
+DIONIZOS|bóg wina
+DOGRYWKA|dodatkowy czas
+DRATEWKA|nić szewska
+DRUKARKA|tusz i papier
+DURSZLAK|cedzak
+DYKTANDO|ortografia
+DYREKTOR|szef szkoły
+DYRYGENT|z batutą
+DŁUGOPIS|pisak
+EDYNBURG|stolica Szkocji
+EINSTEIN|E = mc²
+ELEKTRON|cząstka ujemna
+ELEKTRYK|monter instalacji
+ESPRESSO|mała czarna
+EWOLUCJA|Darwin
+FESTIWAL|święto muzyki
+FILIPINY|Manila
+FLAMENCO|taniec z Hiszpanii
+FONTANNA|wodotrysk
+FOTOGRAF|robi zdjęcia
+FUMAROLA|wyziew wulkanu
+GARNITUR|ubranie męskie
+GNIAZDKO|kontakt
+GORCZYCA|do musztardy
+GORĄCZKA|38 i więcej
+GRAFFITI|malunek na murze
+GRUDZIEŃ|ostatni miesiąc
+GRUNWALD|bitwa 1410
+GRZEBIEŃ|do włosów
+HELSINKI|stolica Finlandii
+HERKULES|siłacz z mitów
+HIMALAJE|Everest
+HOLANDIA|wiatraki
+HORYZONT|widnokrąg
+HUŚTAWKA|bujawka
+IMIENINY|święto imienia
+INTERNET|sieć
+IRLANDIA|Zielona Wyspa
+ISLANDIA|gejzery i lodowce
+JASKINIA|grota
+JASTRZĄB|drapieżny ptak
+JAŁOWIEC|krzew do ginu
+JORDANIA|Amman
+KAGANIEC|na pysk psa
+KALAFIOR|biała główka
+KAMBODŻA|Angkor
+KAMELEON|zmienia kolor
+KAPELUSZ|kanotier
+KARABELA|szabla szlachecka
+KARCZOCH|jadalny oset
+KARNAWAŁ|zapusty
+KASZALOT|wieloryb z zębami
+KASZANKA|kiszka
+KATOWICE|stolica Śląska
+KIEROWCA|szofer
+KIEŁBASA|krakowska
+KLASZTOR|opactwo
+KLASÓWKA|sprawdzian
+KOLCZYKI|w uszach
+KOLOSEUM|amfiteatr Rzymu
+KOLUMBIA|Bogota
+KOMPUTER|pecet
+KONWALIA|majowy kwiatek
+KOPERNIK|wstrzymał Słońce
+KORMORAN|czarny ptak wodny
+KORYTARZ|hol
+KOSIARKA|do trawy
+KOSYNIER|z kosą na sztorc
+KOZIOŁEK|fikołek
+KOŁNIERZ|przy szyi
+KRAWCOWA|szwaczka
+KREMÓWKA|papieska
+KREWETKA|owoc morza
+KROKODYL|gad z Nilu
+KRUCJATA|wyprawa krzyżowa
+KRYSZTAŁ|szkło ołowiowe
+KRZYŻACY|Grunwald 1410
+KSIĘGOWY|liczy rachunki
+KSYLOFON|cymbałki
+KUCHENKA|palniki
+KWADRANS|15 minut
+KWIECIEŃ|plecień
+KŁAMSTWO|łgarstwo
+LAJKONIK|krakowski konik
+LANGUSTA|skorupiak
+LATARNIA|morska wieża
+LATAWIEC|na wietrze
+LEGGINSY|getry
+LENIWIEC|wisi na drzewie
+LISTOPAD|jedenasty miesiąc
+LODOWIEC|lądolód
+LOTNISKO|port lotniczy
+MAGELLAN|żeglarz
+MAGNOLIA|drzewo z kwiatami
+MAKOWIEC|ciasto z makiem
+MARCEPAN|masa migdałowa
+MARSYLIA|port we Francji
+MARYNARZ|żeglarz
+MARZANNA|topiona kukła
+MARZENIE|sen na jawie
+MASKONUR|ptak z Islandii
+MECHANIK|naprawia auta
+MEDALION|wisiorek
+MEDIOLAN|stolica mody
+MIEDNICA|kość lub miska
+MIERZEJA|wąski pas lądu
+MIGDAŁKI|w gardle
+MIKROFON|do śpiewania
+MINISTER|członek rządu
+MINOTAUR|z labiryntu
+MODLITWA|pacierz
+MONGOLIA|Ułan Bator
+MONTREAL|miasto w Kanadzie
+MOTOCYKL|jednoślad
+MOZAMBIK|Maputo
+MOŁDAWIA|Kiszyniów
+MUCHOMOR|trujący grzyb
+NADZIEJA|wiara w lepsze
+NAGIETEK|kwiat do maści
+NALEŚNIK|plinc
+NAPOLEON|cesarz Francuzów
+NIEDZICA|zamek nad Dunajcem
+NORWEGIA|fiordy
+NOŻYCZKI|do papieru
+OBOJCZYK|kość barku
+OBRĄCZKA|ślubny pierścień
+OBSYDIAN|szkło wulkanu
+ODYSEUSZ|król Itaki
+OGRODNIK|sadownik
+OGÓRKOWA|zupa z kiszonych
+OKULISTA|lekarz od oczu
+OWSIANKA|płatki z mlekiem
+PAKISTAN|Islamabad
+PAMIĄTKA|suwenir
+PARAGWAJ|Asunción
+PARMEZAN|włoski ser
+PASZPORT|dokument podróży
+PATELNIA|do smażenia
+PELERYNA|płaszczyk
+PENELOPA|żona Odyseusza
+PERKUSJA|bębny
+PIANISTA|Chopin
+PIOSENKA|szlagier
+PIRAMIDA|grobowiec faraona
+PIRENEJE|góry Hiszpanii
+PISTACJA|zielony orzeszek
+PODLASIE|region żubrów
+PODUSZKA|jasiek
+POKRZYWA|parzy
+POLICZEK|część twarzy
+POSEJDON|bóg mórz
+POŁUDNIE|godzina 12
+POŁUDNIK|linia od bieguna
+PRALINKA|czekoladka
+PROFESOR|uczony
+PRYSZNIC|natrysk
+PRZYGODA|awantura
+PRZYPŁYW|wysoka woda
+PSZCZOŁA|robotnica z ula
+PSZENICA|zboże na chleb
+PUSTUŁKA|mały sokół
+PUSTYNIA|Sahara
+PŁYWANIE|sport w basenie
+RABARBAR|kwaśne łodygi
+RACHUNEK|faktura
+RAGNAROK|zmierzch bogów
+RATOWNIK|WOPR
+REDAKTOR|dziennikarz
+RODZYNEK|suszone winogrono
+ROZBIORY|1772, 1793, 1795
+ROZDZIAŁ|część książki
+ROZMARYN|igiełkowe zioło
+ROZTOCZE|region i pajęczaki
+RUMIANEK|ziółka
+RÓWNANIE|x + 2 = 5
+RĘKAWICE|na dłonie
+SAKSOFON|instrument jazzu
+SALCESON|wędlina
+SALZBURG|miasto Mozarta
+SANTIAGO|stolica Chile
+SARDYNIA|włoska wyspa
+SARDYNKA|w puszce
+SATELITA|na orbicie
+SERWETKA|chusteczka
+SIEKIERA|topór
+SIERPIEŃ|ósmy miesiąc
+SINGAPUR|miasto-państwo
+SIŁOWNIA|ciężary
+SKARPETY|na stopy
+SKOCZNIA|Wielka Krokiew
+SKORPION|jadowity pajęczak
+SKRZYDŁO|do latania
+SKRZYNKA|skrzynia
+SKRZYPCE|smyczkowe
+SKRZYPEK|grajek
+SMARTFON|komórka
+SOBIESKI|król pod Wiedniem
+SOCZEWKA|szkiełko
+SOKRATES|filozof
+SPÓDNICA|ubiór damski
+STORCZYK|orchidea
+SUKIENKA|kiecka
+SUSZARKA|do włosów
+SYMFONIA|dzieło orkiestry
+SYNAGOGA|bóżnica
+SZACUNEK|respekt
+SZCZECIN|port nad Odrą
+SZCZENIĘ|piesek
+SZCZOTKA|do zębów
+SZCZUPAK|ryba drapieżna
+SZEKSPIR|Hamlet
+SZERSZEŃ|wielka osa
+SZEŚCIAN|kostka
+SZKLANKA|do herbaty
+SZLACHTA|herbowi
+SZMARAGD|zielony kamień
+SZTAFETA|bieg z pałeczką
+SZUFLADA|w biurku
+SZWAGIER|brat żony
+SZYMPANS|małpa z Afryki
+SŁOWACJA|Bratysława
+SŁOWACKI|Juliusz
+SŁOWENIA|Lublana
+TABLETKA|pigułka
+TAKSÓWKA|taxi
+TAMBURYN|bęben z dzwonkami
+TANZANIA|Serengeti
+TASMANIA|Hobart
+TCHAWICA|rura oddechowa
+TELESKOP|luneta
+TELIMENA|z Pana Tadeusza
+TEŚCIOWA|matka żony
+TIRAMISU|deser z mascarpone
+TORTILLA|placek
+TRAGEDIA|dramat
+TRZUSTKA|insulina
+TWIERDZA|warownia
+TYMIANEK|macierzanka
+TĘSKNOTA|nostalgia
+UMYWALKA|zlew
+URODZINY|tort i świeczki
+URZĘDNIK|biurokrata
+WADOWICE|kremówki
+WALHALLA|raj wikingów
+WALKIRIA|córka Odyna
+WARSZAWA|stolica Polski
+WIELORYB|ssak morski
+WINOROŚL|krzew winny
+WODOSPAD|kaskada
+WOKULSKI|z Lalki
+WRZESIEŃ|dziewiąty miesiąc
+ZADUSZKI|święto zmarłych
+ZAKOPANE|zimowa stolica
+ZAKŁADKA|do książki
+ZAUFANIE|wiara
+ZAWODNIK|sportowiec
+ZIEMNIAK|kartofel
+ZMIERZCH|zachód słońca
+ZMYWARKA|myje naczynia
+ZSZYWACZ|zszywki
+ŁAZIENKA|wanna
+ŚNIARDWY|największe jezioro
+ŚREDNICA|przez środek koła
+ŚWIETLIK|robaczek
+ŻURAWINA|czerwone jagody
+ŻYRANDOL|lampa pod sufitem
+ALUMINIUM|glin
+AMBASADOR|dyplomata
+AMSTERDAM|stolica Holandii
+ANDRZEJKI|lanie wosku
+APLIKACJA|program
+ARCHITEKT|projektant domów
+ARGENTYNA|Buenos Aires
+ASTEROIDA|planetoida
+ATMOSFERA|powietrze
+AUSTRALIA|kangury
+BALLADYNA|Słowackiego
+BARCELONA|miasto Gaudiego
+BIEDRONKA|owad w kropki
+BUDAPESZT|stolica Węgier
+BUKARESZT|stolica Rumunii
+BURMISTRZ|szef miasta
+BYDGOSZCZ|miasto nad Brdą
+CHLOROFIL|zieleń liści
+CHORWACJA|Zagrzeb
+CUKIERNIK|robi ciastka
+CZEKOLADA|tabliczka kakao
+CZORSZTYN|zamek nad zalewem
+DYPLOMATA|ambasador
+DZIURKACZ|robi dziurki
+FINLANDIA|Helsinki
+FLAMASTER|pisak
+FLORENCJA|miasto Medyceuszy
+FORTEPIAN|instrument Chopina
+FRANKFURT|miasto nad Menem
+GALAKTYKA|Droga Mleczna
+GALARETKA|żelatyna
+GALILEUSZ|a jednak się kręci
+GLADIATOR|walczył na arenie
+GRAMATYKA|reguły języka
+GREJPFRUT|gorzki cytrus
+GRONOSTAJ|łasica w bieli
+HALLOWEEN|dynie 31.10
+HAMBURGER|bułka z kotletem
+HIPOPOTAM|koń rzeczny
+HISZPANIA|Madryt
+HOLLYWOOD|fabryka snów
+HULAJNOGA|deska z kierownicą
+HYDRAULIK|od rur
+INDONEZJA|Dżakarta
+JASTARNIA|Hel
+KALENDARZ|kartki z datami
+KALORYFER|grzejnik
+KAMIENICA|dom w mieście
+KAMIZELKA|bezrękawnik
+KASZTELAN|zarządca grodu
+KATAPULTA|machina miotająca
+KAZIMIERZ|Wielki
+KIELISZEK|na wino
+KOLARSTWO|sport rowerowy
+KONTRABAS|duże skrzypce
+KONTYNENT|ląd
+KOPENHAGA|stolica Danii
+KRAKOWIAK|taniec
+KUKURYDZA|kolby
+LEMONIADA|napój cytrynowy
+LESZCZYNA|krzew z orzechami
+LISTONOSZ|doręczyciel
+LIVERPOOL|miasto Beatlesów
+LODOWISKO|ślizgawka
+MAJERANEK|zioło do żurku
+MARYNARKA|żakiet
+MEDYTACJA|zen
+MIKROSKOP|szkło do mikrobów
+MISSISIPI|rzeka w USA
+MODLISZKA|owad drapieżny
+MONACHIUM|stolica Bawarii
+MUSZTARDA|do kiełbasy
+NAPASTNIK|strzelec goli
+NASZYJNIK|kolia
+NAUKOWIEC|badacz
+NAUSZNIKI|na uszy
+NAWIGACJA|GPS
+NIEDZIELA|dzień wolny
+NIETOPERZ|gacek
+NOTARIUSZ|rejent
+OBWODNICA|droga wokół miasta
+ODKURZACZ|ssie kurz
+OLIMPIADA|igrzyska
+ORANGUTAN|małpa z Borneo
+ORKIESTRA|filharmonia
+OTWIERACZ|do puszek
+PALINDROM|kajak lub oko
+PANCERNIK|okręt lub ssak
+PARTYTURA|nuty dyrygenta
+PENSJONAT|kwatera
+PIECZARKA|grzyb ze sklepu
+PIEKARNIK|do pieczenia
+POCZWARKA|przed motylem
+POLICJANT|stróż prawa
+POPIELICA|nocny gryzoń
+PORCELANA|serwis
+PORZECZKA|czerwone owoce
+POWSTANIE|insurekcja
+POZIOMICA|libella
+PRZECINEK|znak w zdaniu
+PRZYWILEJ|prawo wyłączne
+SNOWBOARD|deska na śnieg
+SOCZEWICA|strączkowe
+STEROWIEC|zeppelin
+STOKROTKA|kwiatek z trawnika
+SURYKATKA|stoi na straży
+SYLWESTER|31 grudnia
+SYPIALNIA|pokój z łóżkiem
+SZARLOTKA|jabłecznik
+SZTOKHOLM|stolica Szwecji
+SZYBOWIEC|bez silnika
+TAJEMNICA|sekret
+TAJLANDIA|Bangkok
+TANKOWIEC|statek z ropą
+TELEWIZOR|odbiornik
+TERMOMETR|mierzy ciepło
+TERRARIUM|dla węży
+TORNISTER|plecak ucznia
+TRUSKAWKA|czerwony owoc
+WENEZUELA|Caracas
+WEZUWIUSZ|zniszczył Pompeje
+WIELICZKA|kopalnia soli
+WIELKANOC|pisanki
+WIERTARKA|robi dziury
+WINOGRONO|grono
+WYCIECZKA|wypad
+YGGDRASIL|jesion świata
+ZAKONNICA|siostra zakonna

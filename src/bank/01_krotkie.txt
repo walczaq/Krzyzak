@@ -1,0 +1,258 @@
+# Krótkie odpowiedzi: litery, symbole, skróty, nuty. Format: ODPOWIEDŹ|hasło
+O|tlen
+N|azot
+H|wodór
+C|węgiel
+C|100 rzymskie
+S|siarka
+K|potas
+K|kelwin
+P|fosfor
+P|parking (znak)
+B|bor
+F|fluor
+I|jod
+I|oraz
+U|uran
+W|wolfram
+W|wat
+Y|itr
+V|wanad
+V|5 rzymskie
+X|10 rzymskie
+L|litr
+L|50 rzymskie
+D|500 rzymskie
+M|metr
+M|1000 rzymskie
+G|gram
+T|tona
+J|dżul
+A|pierwsza litera
+A|amper
+Ż|ostatnia litera
+Z|_ tobą
+E|witamina młodości
+W|_ domu
+U|_ cioci
+I|ty _ ja
+C|witamina z cytryny
+D|witamina słońca
+A|witamina wzroku
+R|promień (mat.)
+Ó|o kreskowane
+Ą|a z ogonkiem
+Ę|e z ogonkiem
+Ł|l z kreską
+Ś|s z kreską
+KM|kilometr
+KM|koń mechaniczny
+CM|centymetr
+MM|milimetr
+DM|decymetr
+KG|kilogram
+MG|miligram
+ML|mililitr
+HA|hektar
+AR|sto metrów kw.
+KW|kilowat
+HZ|herc
+KB|kilobajt
+MB|megabajt
+GB|gigabajt
+RF|radiofrekw.
+UE|Unia Europejska
+WC|toaleta
+TV|telewizja
+PC|pecet
+CD|płyta kompaktowa
+DJ|didżej
+SI|AI (pol.)
+PR|public relations
+PS|dopisek
+NP|na przykład
+TJ|to jest
+RP|nasze państwo
+ŚP|świętej pamięci
+PN|północ (skrót)
+PD|południe (skrót)
+OK|w porządku
+OK|zgoda!
+PL|Polska (skrót)
+DE|Niemcy (skrót)
+FR|Francja (skrót)
+GB|Wielka Brytania
+FE|żelazo
+AU|złoto
+AG|srebro
+CU|miedź
+NA|sód
+HE|hel
+NE|neon
+AR|argon
+ZN|cynk
+PB|ołów
+SN|cyna
+CA|wapń
+MG|magnez
+AL|glin
+SI|krzem
+LI|lit
+CL|chlor
+BR|brom
+SE|selen
+KR|krypton
+PT|platyna
+HG|rtęć
+NI|nikiel
+CO|kobalt
+MN|mangan
+CR|chrom
+TI|tytan
+BA|bar
+RA|rad
+DO|nuta C
+RE|nuta D
+MI|nuta E
+FA|nuta F
+LA|nuta A
+SI|nuta H
+PI|3,14...
+PI|grecka litera
+MI|grecka litera
+NI|grecka litera
+RO|grecka litera
+FI|grecka litera
+II|2 rzymskie
+IV|4 rzymskie
+VI|6 rzymskie
+IX|9 rzymskie
+XI|11 rzymskie
+XX|20 rzymskie
+ON|ten pan
+MY|ja i ty
+WY|ty i on
+TY|nie ja
+JA|ego
+NA|nie pod
+NA|przyimek
+ZA|nie przed
+OD|nie do
+PO|nie przed
+KU|w stronę
+ŻE|iż
+BO|ponieważ
+BY|żeby
+AŻ|dopóki nie
+NO|tak (pot.)
+TO|owo
+TU|w tym miejscu
+CO|cóż
+AJ|oj
+OJ|aj
+EJ|hej
+UF|ulga!
+AU|okrzyk bólu
+FE|fuj
+PA|cześć!
+HA|okrzyk triumfu
+BU|okrzyk strachu
+UL|dom pszczół
+OŚ|prosta obrotu
+OŚ|czasu lub symetrii
+AS|mistrz
+AS|karta
+IŁ|glina
+IŁ|samolot Iljuszyn
+JE|spożywa
+MA|posiada
+SĄ|istnieją
+DI|_alog
+DI|_ament
+IO|księżyc Jowisza
+OB|rzeka syberyjska
+PO|ital. rzeka (Pad)
+ZOO|menażeria
+ONZ|Nowy Jork, 1945
+PKP|kolej
+PKS|autobusy
+PKO|bank
+PZU|polisy
+ZUS|emerytury
+NFZ|zdrowie publiczne
+NBP|bank centralny
+PKB|produkt krajowy
+VAT|podatek
+PIT|zeznanie podatkowe
+NIP|numer podatnika
+BHP|bezpieczna praca
+AGD|pralki, lodówki
+RTV|radio i telewizja
+PIN|kod do karty
+SMS|wiadomość
+MMS|SMS ze zdjęciem
+GPS|nawigacja
+USB|złącze
+DVD|płyta z filmem
+LED|dioda
+LCD|ekran
+WWW|sieć
+DNA|kod genetyczny
+UFO|NLO
+SOS|ratunku!
+VIP|ważna osoba
+CEO|prezes (ang.)
+MSZ|dyplomacja
+MON|wojsko (resort)
+PRL|dawna Polska
+USA|Stany
+RFN|Niemcy (dawniej)
+NRD|wschodnie Niemcy
+LOT|nasze linie
+KSI|grecka litera
+PSI|grecka litera
+CHI|grecka litera
+TAU|grecka litera
+ETA|grecka litera
+SOL|nuta G
+EGO|ja
+ABC|podstawy
+ALE|lecz
+ALE|jasne piwo
+LUB|albo
+ANI|ni
+ACZ|choć
+NIC|zero
+NIC|żadna rzecz
+AHA|rozumiem!
+OHO|ojej!
+HEJ|cześć!
+HOP|skok!
+OCH|ach
+ACH|och
+ECH|szkoda!
+III|3 rzymskie
+VII|7 rzymskie
+XII|12 rzymskie
+XIV|14 rzymskie
+XXI|wiek obecny
+DAG|dekagram
+ITD|i tak dalej
+ITP|i tym podobne
+TZN|to znaczy
+TZW|tak zwany
+NATO|sojusz
+ZSRR|Związek Radziecki
+ALFA|grecka litera
+BETA|grecka litera
+ZETA|grecka litera
+JOTA|grecka litera
+JOTA|odrobina
+DELTA|grecka litera
+DELTA|ujście rzeki
+GAMMA|grecka litera
+KAPPA|grecka litera
+SIGMA|grecka litera
+OMEGA|grecka litera
+THETA|grecka litera
+LAMBDA|grecka litera

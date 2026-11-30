@@ -1,0 +1,461 @@
+# Odpowiedzi siedmioliterowe (i trochę dłuższych)
+ADWOKAT|obrońca w sądzie
+AKSAMIT|welwet
+ALBANIA|Tirana
+ALFABET|abecadło
+ANAGRAM|przestawka liter
+ARMENIA|Erywań
+AUSTRIA|Wiedeń
+AUTOBUS|linia miejska
+AWOKADO|do guacamole
+BALLADA|utwór Mickiewicza
+BANDAŻ|opatrunek
+BANGKOK|stolica Tajlandii
+BARSZCZ|czerwona zupa
+BARYTON|głos męski
+BATERIA|ogniwo
+BAWÓŁ|wół afrykański
+BAZYLIA|zioło do pesto
+BAŁTYK|nasze morze
+BAŻANT|ptak łowny
+BEJSBOL|gra z kijem
+BELGRAD|stolica Serbii
+BENZYNA|paliwo
+BESKIDY|pasmo Karpat
+BLUSZCZ|pnącze
+BOCHNIA|kopalnia soli
+BOHATER|heros
+BOLIWIA|La Paz
+BOROWIK|prawdziwek
+BROKUŁ|zielone różyczki
+BROSZKA|ozdobna szpilka
+BRYNDZA|owczy ser
+BRZYTWA|ostrze golibrody
+BUTELKA|flaszka
+BUŁAWA|symbol hetmana
+CARACAS|stolica Wenezueli
+CENTAUR|półkoń
+CERKIEW|z kopułami
+CHAŁKA|plecionka
+CHAŁWA|deser z sezamu
+CHICAGO|wietrzne miasto
+CHIRURG|operuje
+CHOCHLA|łyżka wazowa
+CHODNIK|trotuar
+CHOINKA|drzewko świąteczne
+CHROBRY|Bolesław
+CHRZEST|sakrament
+CIUPAGA|góralska siekierka
+CUKINIA|kabaczek
+CYNAMON|przyprawa z kory
+CYRKIEL|do kreślenia kół
+CYTRYNA|kwaśny cytrus
+CZAJNIK|do gotowania wody
+CZASZKA|kości głowy
+CZOSNEK|na wampiry
+DEMETER|bogini urodzaju
+DIABEŁ|czart
+DIALEKT|gwara
+DIAMENT|brylant
+DIDŻEJ|DJ
+DOPŁYW|rzeka wpadająca
+DRABINA|szczeble
+DRAKKAR|łódź wikingów
+DREZYNA|wózek kolejowy
+DUNAJEC|spływ tratwami
+DWORZEC|stacja kolejowa
+DZBANEK|dzban
+DZIADEK|ojciec taty
+DZIOBAK|ssak z dziobem
+DZWONEK|na przerwę
+DŻINSY|spodnie
+EKIERKA|trójkąt kreślarski
+EKWADOR|Quito
+ELBLĄG|kanał pochylni
+ENERGIA|siła
+EPOPEJA|epos
+ESTONIA|Tallin
+ETIOPIA|Addis Abeba
+EVEREST|najwyższy szczyt
+FABUŁA|treść
+FARTUCH|zapaska
+FAWORKI|chrust
+FIOŁEK|wiosenny kwiatek
+FIRANKA|zasłonka
+FLAMING|różowy ptak
+FLORYDA|Miami
+FLĄDRA|płaska ryba
+FRANCJA|Paryż
+FRASZKA|krótki wierszyk
+FRYZJER|strzyże
+GALERIA|wystawa
+GARDŁO|gardziel
+GDAŃSK|Neptun
+GIERMEK|pomocnik rycerza
+GIEWONT|śpiący rycerz
+GIEŁDA|akcje
+GNIAZDO|ptasi dom
+GNIEZNO|pierwsza stolica
+GODZINA|60 minut
+GOLONKA|udziec wieprzowy
+GONDOLA|łódź w Wenecji
+GOŁĄB|pocztowy
+GRUSZKA|owoc z ogonkiem
+GRUSZKA|_ na wierzbie
+GRZANKA|tost
+GRZYWKA|włosy na czole
+GWIAZDA|Syriusz
+GÓRNIK|w kopalni
+GĄSZCZ|chaszcze
+HAMBURG|port w Niemczech
+HAMULEC|zatrzymuje
+HAŃCZA|najgłębsze jezioro
+HEJNAŁ|z wieży Mariackiej
+HERBATA|czarna lub zielona
+HURAGAN|cyklon
+IGLIWIE|szpilki drzew
+ILOCZYN|wynik mnożenia
+IMADŁO|ściska
+JABŁKO|owoc Ewy
+JAMAJKA|wyspa reggae
+JANKIEL|cymbalista
+JANOSIK|zbójnik
+JAPONIA|Tokio
+JESIEŃ|pora roku
+JESIOTR|ryba z kawiorem
+JEZIORO|akwen
+KABANOS|cienka kiełbaska
+KABARET|scena satyryczna
+KALDERA|krater
+KALOSZE|gumowce
+KAMERUN|Jaunde
+KAMIEŃ|głaz
+KANAPKA|sandwicz
+KANAREK|żółty śpiewak
+KAPITAN|dowódca statku
+KAPLICA|mały kościół
+KAPUSTA|główka
+KARETKA|ambulans
+KARPACZ|pod Śnieżką
+KARPATY|łańcuch górski
+KASZTAN|jesienny owoc
+KASZUBY|region nad morzem
+KATEDRA|kościół biskupi
+KEMPING|obozowisko
+KLARNET|instrument dęty
+KLESZCZ|pajęczak
+KOLACJA|wieczerza
+KOLIBER|mały ptak
+KOLONIA|osada
+KOLĘDA|pieśń świąteczna
+KOMBAJN|maszyna żniwna
+KOMEDIA|śmieszna sztuka
+KOMINEK|palenisko
+KOMUNIA|sakrament
+KONCERT|występ
+KONEWKA|do podlewania
+KONTUSZ|strój szlachcica
+KOPARKA|maszyna do kopania
+KOPERTA|na list
+KOPYTKA|kluski
+KORDIAN|Słowackiego
+KORONKA|ażurowa tkanina
+KORSYKA|wyspa Napoleona
+KORZEŃ|pod ziemią
+KOSZULA|z mankietami
+KOTWICA|kotew
+KOŁDRA|pierzyna
+KRAKERS|ciasteczko
+KRAKÓW|Wawel
+KRASNAL|ogrodowy skrzat
+KRAWIEC|szyje ubrania
+KRUPNIK|zupa z kaszą
+KRYKIET|gra Anglików
+KRYNICA|zdrój
+KRÓLIK|kicający
+KRĘGLE|strącanie kul
+KSIĄDZ|duchowny
+KUCHARZ|szef kuchni
+KUCHNIA|kambuz
+KURTYNA|przed sceną
+KWADRAT|czworokąt
+KWARTET|czwórka muzyków
+LAMPART|cętkowany kot
+LASAGNE|włoska zapiekanka
+LATARKA|źródło światła
+LAWENDA|fioletowy krzew
+LEGENDA|podanie
+LEGIONY|Pierwsza Brygada
+LEGNICA|miasto bitwy 1241
+LEŚNIK|gajowy
+LIMONKA|zielony cytrus
+LINIJKA|do kreślenia
+LIZBONA|stolica Portugalii
+LOTERIA|losowanie
+LUBLANA|stolica Słowenii
+MAJONEZ|sos z jaj
+MAKARON|pasta
+MAKRELA|ryba wędzona
+MALBORK|zamek krzyżacki
+MALEZJA|Kuala Lumpur
+MARATON|bieg 42 km
+MARCHEW|karotka
+MATEJKO|Jan
+MAZUREK|płaskie ciasto
+MAŚLAK|śliski grzyb
+MELODIA|motyw muzyczny
+MERKURY|najbliżej Słońca
+MIDGARD|świat ludzi
+MIESZKO|chrzcił Polskę
+MIGDAŁ|orzech
+MIOTŁA|szczotka
+MIZERIA|sałatka z ogórków
+MNISZEK|mlecz
+MODRZEW|zrzuca igły
+MONOPOL|gra planszowa
+MOTYLEK|styl pływacki
+MRÓWKA|pracowity owad
+MUSICAL|widowisko
+MŁOTEK|do gwoździ
+NAGRODA|wyróżnienie
+NAIROBI|stolica Kenii
+NALEWKA|wiśniówka
+NAMIBIA|Windhuk
+NASIONO|ziarno
+NEUTRON|obojętna cząstka
+NIGERIA|Abudża
+NIKOZJA|stolica Cypru
+NOZDRZE|otwór nosa
+OBCĘGI|szczypce
+OBROŻA|dla psa
+ODCINEK|epizod
+ODPŁYW|po przypływie
+OGNISKO|kiełbaski na kiju
+OGÓREK|kiszony
+OKSFORD|uniwersytet
+OKULARY|szkła
+OLSZTYN|Warmia
+OREGANO|lebiodka
+OSCYPEK|ser z Zakopanego
+OSTRYGA|małż
+OSZCZEP|włócznia sportowa
+PAPIEŻ|biskup Rzymu
+PAPROĆ|kwiat w noc Kupały
+PAPRYKA|ostra przyprawa
+PARAPET|pod oknem
+PARASOL|na deszcz
+PARKING|postój
+PARODIA|kpina
+PASIEKA|ule
+PASJANS|gra w karty
+PASTERZ|owczarz
+PASZTET|z wątróbki
+PATISON|dynia talerzowa
+PELETON|kolarze
+PELIKAN|ptak z workiem
+PERFUMY|zapach
+PEŁNIA|faza Księżyca
+PIANINO|klawisze
+PIEKARZ|chleb i bułki
+PIEKŁO|otchłań
+PIENINY|Trzy Korony
+PIERNIK|z Torunia
+PIEROGI|ruskie
+PIJAWKA|krwiopijca
+PINGWIN|nielot
+PIRANIA|ryba z zębami
+PISANKA|malowane jajko
+PIWNICA|suterena
+PIWONIA|peonia
+PIĄTEK|przed sobotą
+PIĘTRO|kondygnacja
+PIŻAMA|do spania
+PLANETA|glob
+PLASTER|opatrunek
+PLASTIK|tworzywo
+PLATYNA|Pt
+POCIĄG|skład
+PODATEK|danina
+PODMIOT|część zdania
+POKŁAD|na statku
+POLONEZ|taniec
+POMIDOR|czerwone warzywo
+POMYSŁ|koncept
+PORTFEL|na pieniądze
+POTĘGA|moc
+POWIEKA|nad okiem
+POZNAŃ|koziołki
+PREZENT|podarunek
+PROCENT|%
+PROGRAM|plan
+PROSIĘ|świnka
+PRZERWA|pauza
+PSTRĄG|tęczowa ryba
+PUCHACZ|sowa
+PUSZCZA|knieja
+PÓŁKA|regał
+PĄCZEK|tłusty czwartek
+PĘDZEL|narzędzie malarza
+PŁATEK|śnieżynka
+PŁOTKI|ryby lub bieg
+RAKIETA|do tenisa
+RECEPTA|na leki
+RENIFER|ciągnie sanie
+REYMONT|Chłopi
+RISOTTO|danie z ryżu
+RODZINA|krewni
+ROPUCHA|płaz z brodawkami
+ROSZADA|ruch w szachach
+ROSÓŁ|niedzielna zupa
+RUMUNIA|Bukareszt
+RZEŹBA|posąg
+RÓWNIK|szerokość 0°
+SAMOLOT|odrzutowiec
+SANDACZ|drapieżna ryba
+SASANKA|wiosenny kwiat
+SAWANNA|step z akacjami
+SAŁATA|zielone liście
+SEKATOR|nożyce ogrodnika
+SEKUNDA|chwila
+SEKWANA|rzeka Paryża
+SEKWOJA|drzewo olbrzym
+SEMAFOR|sygnał kolejowy
+SENATOR|członek senatu
+SENEGAL|Dakar
+SEWILLA|miasto Carmen
+SIKORKA|bogatka
+SIOSTRA|_ miłosierdzia
+SITOWIE|trzcina
+SKOCZEK|figura szachowa
+SMOKING|strój wieczorowy
+SOKÓŁ|ptak łowczy
+SOMALIA|Mogadiszu
+SOPLICA|Pan Tadeusz
+SOŁTYS|szef wsi
+SPALONY|w piłce nożnej
+SPINACZ|do papieru
+SPODNIE|portki
+SPOKÓJ|cisza
+STADION|arena
+STAJNIA|dla koni
+STOLARZ|robi meble
+STOLICA|główne miasto
+STOŻEK|bryła jak lejek
+STUDENT|żak
+STUDNIA|żuraw z wiadrem
+SYBERIA|tajga
+SYCYLIA|Etna
+SYRENKA|warszawska
+SZAFRAN|droga przyprawa
+SZALUPA|łódź ratunkowa
+SZAMPAN|wino musujące
+SZAMPON|do włosów
+SZARADA|zagadka
+SZKOCJA|Edynburg
+SZKOŁA|podstawówka
+SZMINKA|pomadka
+SZNUREK|linka
+SZNYCEL|kotlet
+SZPADEL|łopata
+SZPARAG|wiosenne warzywo
+SZPILKI|buty na obcasie
+SZPINAK|siła Popeye'a
+SZPITAL|lecznica
+SZWECJA|Sztokholm
+SZYSZKA|z sosny
+SĄSIAD|za ścianą
+SĘDZIA|arbiter
+SŁOWIK|śpiewak
+TABLICA|kreda i gąbka
+TABORET|stołek
+TANCERZ|baletmistrz
+TAPICER|obija meble
+TARNINA|ciernisty krzew
+TARNÓW|biegun ciepła
+TATARAK|roślina nad wodą
+TBILISI|stolica Gruzji
+TCHÓRZ|strachajło
+TEHERAN|stolica Iranu
+TEKTURA|karton
+TELEFON|komórka
+TORNADO|trąba powietrzna
+TORONTO|miasto w Kanadzie
+TRAKTOR|ciągnik
+TRAMPKI|sportowe obuwie
+TRAMWAJ|na szynach
+TRASZKA|płaz z ogonem
+TRENING|ćwiczenia
+TRYBUNA|widownia
+TRZCINA|szuwar
+TRZMIEL|włochaty owad
+TRĄBKA|hejnał
+TSUNAMI|wielka fala
+TULIPAN|kwiat z Holandii
+TUNEZJA|Tunis
+TURNIEJ|zawody
+TWARÓG|biały ser
+TYSIĄC|dziesięć setek
+UCHATKA|lew morski
+UJŚCIE|koniec rzeki
+UKRAINA|Kijów
+UKULELE|gitarka
+URUGWAJ|Montevideo
+UTOPIEC|wodnik
+UŁAMEK|część
+WAKACJE|urlop
+WALIZKA|bagaż
+WANILIA|laska do deserów
+WAPIEŃ|skała osadowa
+WARCABY|damka
+WARKOCZ|włosy
+WATYKAN|Państwo Papieskie
+WENECJA|kanały
+WIDELEC|sztuciec
+WIEDEŃ|stolica Austrii
+WIERZBA|płacząca
+WIESZAK|na ubrania
+WIETNAM|Hanoi
+WIGILIA|wieczerza
+WIOSŁO|pagaj
+WIŚNIA|kwaśna czereśnia
+WRÓBEL|szary ptaszek
+WSCHÓD|strona świata
+WTYCZKA|do gniazdka
+WYKŁAD|prelekcja
+WĄWÓZ|jar
+WĘGIEL|C
+WĘGORZ|wężowata ryba
+WĘZEŁ|supeł
+WŁOCHY|Rzym
+ZABAWKA|lalka lub miś
+ZACHÓD|strona świata
+ZAGADKA|łamigłówka
+ZAGRZEB|stolica Chorwacji
+ZAKŁAD|fabryka
+ZAUŁEK|zakamarek
+ZEGAREK|czasomierz
+ZIELEŃ|kolor trawy
+ZNACZEK|na list
+ZWROTKA|strofa
+ŁASICA|mały drapieżnik
+ŁODYGA|źdźbło
+ŁOPATA|szufla
+ŁOSOŚ|różowa ryba
+ŁYŻKA|sztuciec
+ŁYŻWY|na lodowisko
+ŁÓDŹ|kajak
+ŚCIANA|mur
+ŚLEDŹ|w occie
+ŚLIMAK|z domkiem
+ŚLIWKA|węgierka
+ŚMIECH|chichot
+ŚWIECA|knot
+ŚWIERK|choinka
+ŚWINIA|maciora
+ŹREBAK|młody koń
+ŻAGIEL|płótno
+ŻELAZO|Fe
+ŻUŻEL|speedway
+ŻYRAFA|długa szyja
+ŻYWICA|bursztyn
+ŻÓŁW|w skorupie
