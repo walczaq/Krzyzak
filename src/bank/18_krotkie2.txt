@@ -1,0 +1,295 @@
+# Więcej krótkich odpowiedzi (dopisane 2026-11-30)
+AS|w rękawie
+AS|pikowy
+UL|pszczeli
+UL|miodny dom
+OŚ|ziemska
+OŚ|koła
+IŁ|glinka
+NA|wierzchu
+ZA|plecami
+PO|wszystkim
+OD|rana
+DO|widzenia
+KU|chwale
+ON|i ona
+MY|razem
+WY|i oni
+TY|i ja
+JA|we własnej osobie
+TO|i owo
+TU|i tam
+OK|dobra
+NO|jasne!
+OJ|ojej
+AJ|boli
+HA|aha!
+EJ|ty!
+PA|na razie!
+BU|płacz
+UF|ulga
+FE|be
+BO|tak!
+ŻE|że też
+BY|gdyby
+AŻ|do skutku
+MA|ma rację
+JE|zupę
+SĄ|tu i tam
+DO|re mi
+RE|mi fa
+MI|fa sol
+FA|sol la
+LA|si do
+SI|do re
+KM|na liczniku
+CM|na linijce
+MM|na suwmiarce
+KG|na wadze
+TV|szklany ekran
+WC|klozet
+PC|komputer
+CD|kompakt
+DJ|na imprezie
+UE|Bruksela
+RP|biało-czerwoni
+PS|na końcu listu
+NP|przykładowo
+OKO|puszczone
+NOS|do interesów
+UCHO|od śledzia
+RAJ|na ziemi
+ROK|szkolny
+DZIEŃ|dobry
+NOC|polarna
+SEN|o Warszawie
+LAS|rąk
+LIS|w kurniku
+KOT|w worku
+PIES|ogrodnika
+LEW|salonowy
+ŻUK|gnojarek
+OSA|w ulu
+MOL|książkowy
+RAK|nieborak
+SUM|z wąsami
+KOŃ|trojański
+WÓŁ|roboczy
+BYK|na rodeo
+OWCA|zabłąkana
+KOZA|piec
+MYSZ|kościelna
+MYSZ|biedna jak _
+SER|szwajcarski
+SOK|z buraka
+MIÓD|na serce
+RYŻ|z jabłkami
+SÓL|ziemi
+MAK|do kutii
+DĄB|Bartek
+BUK|brzeg
+LIPA|lipiec
+CEL|uświęca środki
+GRA|wstępna
+GRA|warta świeczki
+ŁUK|tęczy
+ŁUK|na skrzypce
+TOR|przeszkód
+TOR|wyścigowy
+BAL|przebierańców
+BAL|maturalny
+BAR|mleczny
+BAR|szybkiej obsługi
+PUB|irlandzki
+SAD|wiśniowy
+GAJ|oliwny
+JAR|parów
+WIR|walki
+WIR|wydarzeń
+ŻAR|tropików
+ŻAL|ściska serce
+ZŁO|konieczne
+ZEW|natury
+ZEW|wolności
+KIR|żałobny
+MIT|o Syzyfie
+HIT|lata
+FAN|piłki
+TON|wyższy
+TOM|pierwszy
+DAR|z niebios
+DAR|przekonywania
+CUD|świata
+KAC|gigant
+GAZ|do dechy
+LOT|nad kukułczym gniazdem
+LOT|czarter
+LÓD|w drinku
+LUD|boży
+KOD|pocztowy
+KOD|da Vinci
+BAT|na konia
+SET|w siatkówce
+MAT|pat i _
+PAT|w szachach
+GOL|samobójczy
+AUT|piłka poza boiskiem
+GEN|sukcesu
+WAT|żarówka 60 _
+ERA|nowa
+ODA|na cześć
+PAN|młody
+PAN|i władca
+SYN|pierworodny
+WUJ|dobra rada
+ŻAK|student
+ZAD|konia
+WĄS|kota
+ŁEB|na karku
+RÓG|obfitości
+RÓG|ulicy
+BÓG|wie
+BÓJ|ostatni
+LOS|na loterii
+ŁAD|i porządek
+MIR|domowy
+NUR|dał _a
+KĘS|łakomy
+ŁYK|świeżego powietrza
+TIK|nerwowy
+TAK|i nie
+NIE|i tak
+ILE|kosztuje?
+ALE|piwo jasne
+LUB|ewentualnie
+GDY|jeśli
+ABY|byle
+OBY|tak dalej
+NAD|morzem
+POD|stołem
+BEZ|cukru
+DLA|ciebie
+TEN|tamten
+TAM|daleko
+TUŻ|obok
+JUŻ|teraz!
+ZOO|z małpami
+EGO|wielkie
+ABC|kucharza
+ITD|i tak dalej
+ITP|itd.
+TZW|tak zwany
+ONZ|Nowy Jork
+NBP|złotówki
+PKP|InterCity
+PKS|autobus
+ZUS|składki
+NFZ|kolejki
+VAT|23 procent
+PIT|zeznanie
+NIP|firma
+BHP|szkolenie
+AGD|pralka
+RTV|telewizor
+PIN|cztery cyfry
+SMS|krótka wiadomość
+GPS|mapa w telefonie
+USB|pendrive
+DVD|film na płycie
+LED|lampka
+WWW|strona
+DNA|helisa
+UFO|kosmici
+SOS|na pomoc
+VIP|ważniak
+CEO|szef firmy
+LOL|haha
+ALFA|i omega
+BETA|wersja testowa
+DELTA|Nilu
+SIGMA|suma
+PI|liczba
+ZERO|okrągłe
+EURO|wspólna waluta
+JEN|Japonia
+FUNT|szterling
+DOLAR|zielony
+ZŁOTY|polski
+GROSZ|moneta
+CENT|grosz w euro
+KORONA|czeska waluta
+KORONA|islandzka waluta
+RUBEL|rosyjski
+FRANK|szwajcarski
+LIRA|turecka
+EŁK|miasto na Mazurach
+NYSA|Kłodzka
+HEL|Jastarnia
+RABA|rzeka
+SAN|bieszczadzka rzeka
+BUG|wschodnia rzeka
+NUR|nad Bugiem
+OKA|rzeka w Rosji
+REN|niemiecka rzeka
+NIL|afrykańska rzeka
+PAD|włoska rzeka
+EBRO|hiszpańska rzeka
+OB|syberyjska
+IRAN|Teheran
+IRAK|Bagdad
+OMAN|sułtanat
+KUBA|rum i cygara
+PERU|Inkowie
+MALI|Timbuktu
+TOGO|Afryka
+LAOS|Azja
+CZAD|kraj lub tlenek
+FIDŻI|wyspy
+SAMOA|wyspy
+TONGA|wyspy
+BALI|wyspa
+JAWA|wyspa
+KRETA|wyspa
+RODOS|wyspa
+CAPRI|wyspa
+ELBA|wyspa Napoleona
+MALTA|wyspa
+CYPR|wyspa
+SYCYLIA|wyspa
+SARDYNIA|wyspa
+KORSYKA|wyspa
+IBIZA|imprezowa wyspa
+TENERYFA|wyspa
+MADERA|wyspa
+WOLIN|wyspa
+UZNAM|wyspa
+ADA|imię
+OLA|imię
+EWA|imię
+IGA|imię
+ALA|imię
+ELA|imię
+ULA|imię
+IZA|imię
+JAN|imię
+OLO|Aleksander
+EMIL|z Lönnebergi
+IGOR|imię
+IWO|imię
+OLEK|Aleksander
+ADAM|i Ewa
+EWA|i Adam
+ANIA|z Zielonego Wzgórza
+ASIA|Joanna
+KASIA|Katarzyna
+BASIA|Barbara
+ZOSIA|Zofia
+MAJA|pszczółka
+GUCIO|kolega Mai
+FILIP|z konopi
+MAREK|nocny
+TOMEK|i przyjaciele
+JAŚ|i Małgosia
+MAŁGOSIA|i Jaś
+JACEK|i Placek
+PLACEK|i Jacek

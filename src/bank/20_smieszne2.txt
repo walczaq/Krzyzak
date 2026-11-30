@@ -1,0 +1,228 @@
+# Śmieszne, część 2 (dopisane 2026-11-30)
+AUTO|zawsze w serwisie
+AUTO|kredyt na 10 lat
+SAMOCHÓD|druga żona
+GARAŻ|męska jaskinia
+PILOT|władza w domu
+KANAPA|tron taty
+TELEWIZOR|ołtarz w salonie
+MECZ|mąż znika
+PIWO|przyjaciel kibica
+GRILL|męskie gotowanie
+KIEŁBASA|król grilla
+MUSZTARDA|po obiedzie
+SZTUĆCE|do pizzy? nigdy
+PIZZA|z ananasem? skandal
+ANANAS|na pizzy? zbrodnia
+SAŁATA|jedzenie jedzenia
+WEGANIN|powie ci sam
+KOTLET|z kapustą
+KAPUSTA|zasmażana
+FASOLA|muzyczna
+CEBULA|i łzy
+TEŚCIOWA|uwielbia rady
+SYNOWA|nie umie gotować
+SZWAGIER|pożyczy wiertarkę
+WIERTARKA|niedziela, 8 rano
+REMONT|zaczęty, nieskończony
+IKEA|klucz imbusowy
+IMBUS|z IKEI
+INSTRUKCJA|czyta się na końcu
+ŚRUBKA|zawsze zbywa
+TAŚMA|naprawi wszystko
+SPRAY|WD-40
+SZNUREK|się przyda
+SŁOIK|po ogórkach
+REKLAMÓWKA|w reklamówce
+SZAFKA|na reklamówki
+MAMA|gdzie jest...?
+MAMA|mówiłam!
+TATA|zapytaj mamę
+TATA|a dla kogo?
+DZIECKO|ma gorączkę w weekend
+PIELUCHA|niespodzianka
+SMOCZEK|uspokajacz
+WÓZEK|z przyczepą
+KLOCKI|na boso
+LEGO|boli w stopę
+MIŚ|przytulanka
+BAJKA|jeszcze jedna
+DOBRANOC|po raz piąty
+PRZEDSZKOLE|katar
+KATAR|z przedszkola
+SZCZEPIONKA|w ramię
+LEKARZ|proszę powiedzieć A
+APTEKA|witamina C
+WITAMINA|C na wszystko
+CZOSNEK|na grypę
+SYROP|z cebuli
+MIÓD|na przeziębienie
+HERBATA|z sokiem malinowym
+SAUNA|wypocić grypę
+KOC|i serial
+PIŻAMA|cały dzień
+NIEDZIELA|w piżamie
+DRZEMKA|po obiedzie
+SJESTA|drzemka po hiszpańsku
+POBUDKA|o szóstej
+KAWA|bez kawy nie gadam
+POCHMURNO|jak zawsze
+DESZCZ|na urlopie
+SŁOŃCE|w poniedziałek
+URLOP|pada deszcz
+LATO|trwa tydzień
+ZIMA|zaskakuje drogowców
+DROGOWCY|zaskoczeni
+SÓL|na drogach
+ŚNIEG|w kwietniu
+WIATR|islandzki
+ISLANDIA|wiatr w poziomie
+WULKAN|islandzki budzik
+TURYSTA|z kijkami
+KIJKI|nordic walking
+EMERYT|z kijkami
+BABCIA|na rowerze
+DZIADEK|na działce
+DZIAŁKA|pomidory
+POMIDORY|z działki
+OGÓRKI|małosolne
+SŁOIKI|od mamy
+CHUSTECZKA|higieniczna
+SANDAŁY|i skarpety
+SKARPETY|do sandałów
+PARAWAN|i grill na plaży
+PLAŻA|parawanowa
+MORZE|w Polsce zimne
+GOFR|nad morzem
+RYBA|smażona nad morzem
+KOMAR|wakacyjny wampir
+NAMIOT|cieknie
+DMUCHANY|materac z dziurą
+WAKACJE|wyjazd dla relaksu
+RELAKS|na leżaku
+LEŻAK|zajęty ręcznikiem
+RĘCZNIK|rezerwacja leżaka
+WALIZKA|nie dopina się
+BAGAŻ|zgubiony
+LOTNISKO|kolejka
+KONTROLA|bezpieczeństwa
+PASZPORT|gdzie jest?
+SAMOLOT|dziecko kopie w fotel
+FOTEL|przy oknie
+TAKSÓWKARZ|zna skrót
+SKRÓT|dłuższy
+NAWIGACJA|zawróć gdy możliwe
+KORKI|w piątek
+PONIEDZIAŁEK|korki
+SZEF|na urlopie
+BIURO|kawa i plotki
+KAWIARKA|w biurze
+KUBEK|szefa
+DRUKARKA|brak papieru
+PAPIER|zaciął się
+EXCEL|tabelki
+PREZENTACJA|slajdy
+SLAJD|nudny
+SPÓŹNIENIE|korki
+WYMÓWKA|pies zjadł
+PIES|zjadł zadanie
+ZADANIE|domowe
+ŚCIĄGA|w rękawie
+NAUCZYCIEL|kartkówka
+KARTKÓWKA|zaskoczenie
+JEDYNKA|w dzienniku
+DZIENNIK|elektroniczny
+WAGARY|do kina
+DYREKTOR|wzywa rodziców
+RODZICE|wywiadówka
+WYWIADÓWKA|stres
+PIĄTKA|z plusem
+PLUS|i minus
+ZERO|z matematyki
+MATEMATYKA|po co mi to?
+FIZYKA|jabłko Newtona
+NEWTON|jabłko
+JABŁKO|na głowę
+GRAWITACJA|ciągnie w dół
+LENIWIEC|patron weekendów
+KANAPOWIEC|leń
+OBŻARSTWO|święta
+ŚWIĘTA|plus pięć kilo
+PIĘĆ|kilo po świętach
+KILO|po świętach
+WAGA|kłamie
+LUSTRO|kłamie
+DIETA|od jutra
+JUTRO|zacznę
+SIŁOWNIA|selfie
+KARNET|na siłownię
+BIEGANIE|od poniedziałku
+SMOOTHIE|zielony
+JARMUŻ|super żywność
+AWOKADO|na tosta
+TOST|z awokado
+HUMMUS|hipsterski
+HIPSTER|z brodą
+BRODA|drwala
+DRWAL|z brodą
+FLANELA|koszula drwala
+KOSZULA|w kratę
+TATUAŻ|na całe życie
+KOLCZYK|w nosie
+GRZYWKA|ścięta w domu
+FRYZJER|mamy
+NOŻYCZKI|mamy
+ZUPA|z wczoraj
+WCZORAJ|smakowało lepiej
+KOMPOT|do obiadu
+DESER|najpierw
+LODY|zawsze jest miejsce
+CZEKOLADA|lek na smutek
+PIZZA|lek na wszystko
+NOCNY|głód
+GŁÓD|o północy
+LODÓWKA|o północy
+KANAPKA|o trzeciej w nocy
+BUDZIK|nastawiony na 5
+DRZEMKA|jeszcze jedna
+JESZCZE|pięć minut
+MINUTA|jeszcze jedna
+SPÓŹNIALSKI|zawsze 5 minut
+TERMIN|wczoraj
+DEADLINE|termin na wczoraj
+STRES|biurowy
+KAWA|piąta dzisiaj
+KOFEINA|paliwo
+ENERGETYK|w puszce
+NIEDOSPANIE|cienie pod oczami
+WORKI|pod oczami
+KONCEALER|na worki
+MAKIJAŻ|na zebranie
+SZMINKA|na zębach
+PIETRUSZKA|w zębach
+ZĘBY|z pietruszką
+UŚMIECH|z pietruszką
+SELFIE|z pietruszką
+FILTR|na selfie
+INSTAGRAM|filtry
+LAJKI|liczone
+OBSERWUJĄCY|followersi
+ZASIĘGI|influencera
+HASZTAG|nofilter
+WIFI|hasło?
+HASŁO|na routerze
+ROUTER|restart
+RESTART|naprawi
+INFORMATYK|wyłącz i włącz
+SYN|naprawi komputer
+WNUCZEK|ustawi telefon
+BABCIA|na Facebooku
+FACEBOOK|dla rodziców
+TIKTOK|dla dzieci
+MEM|od cioci
+ŁAŃCUSZEK|od cioci
+CIOCIA|wysyła łańcuszki
+DZIADEK|wysyła kropki
+KROPKI|wiadomość od dziadka
+EMOTKA|zła
+KCIUK|od taty

@@ -1,0 +1,288 @@
+# Czasowniki, przymiotniki, rzeczy (dopisane 2026-11-30)
+JEŚĆ|konsumować
+PIĆ|łykać
+SPAĆ|drzemać
+BIEC|pędzić
+IŚĆ|maszerować
+LEŻEĆ|wylegiwać się
+SIEDZIEĆ|na krześle
+STAĆ|w kolejce
+SKAKAĆ|podskakiwać
+PŁYWAĆ|w basenie
+LATAĆ|w powietrzu
+TAŃCZYĆ|na parkiecie
+ŚPIEWAĆ|pod prysznicem
+GRAĆ|na gitarze
+CZYTAĆ|książkę
+PISAĆ|długopisem
+LICZYĆ|do dziesięciu
+MYŚLEĆ|główkować
+MÓWIĆ|gadać
+KRZYCZEĆ|wrzeszczeć
+SZEPTAĆ|cicho mówić
+SŁUCHAĆ|nadstawiać ucha
+PATRZEĆ|spoglądać
+WIDZIEĆ|dostrzegać
+SZUKAĆ|poszukiwać
+ZNALEŹĆ|odszukać
+GUBIĆ|tracić
+KUPIĆ|nabyć
+SPRZEDAĆ|zbyć
+PŁACIĆ|regulować rachunek
+DAWAĆ|ofiarowywać
+BRAĆ|chwytać
+NIEŚĆ|dźwigać
+CIĄGNĄĆ|wlec
+PCHAĆ|popychać
+RZUCAĆ|ciskać
+ŁAPAĆ|chwytać
+KOPAĆ|łopatą
+SADZIĆ|kwiaty
+ZBIERAĆ|grzyby
+GOTOWAĆ|pichcić
+PIEC|ciasto
+SMAŻYĆ|na patelni
+KROIĆ|nożem
+MYĆ|naczynia
+PRAĆ|w pralce
+SPRZĄTAĆ|porządkować
+PRASOWAĆ|żelazkiem
+SZYĆ|igłą
+NAPRAWIAĆ|reperować
+BUDOWAĆ|stawiać dom
+MALOWAĆ|pędzlem
+RYSOWAĆ|ołówkiem
+FOTOGRAFOWAĆ|pstrykać
+DZWONIĆ|telefonować
+CZEKAĆ|wyczekiwać
+SPIESZYĆ|się
+ODPOCZYWAĆ|relaksować się
+PRACOWAĆ|harować
+HAROWAĆ|ciężko pracować
+UCZYĆ|nauczać
+UCZYĆ|się
+ZDAWAĆ|egzamin
+WYGRAĆ|zwyciężyć
+PRZEGRAĆ|ponieść porażkę
+KOCHAĆ|darzyć uczuciem
+LUBIĆ|darzyć sympatią
+NIENAWIDZIĆ|czuć wstręt
+CAŁOWAĆ|cmokać
+PRZYTULAĆ|tulić
+ŚMIAĆ|się
+PŁAKAĆ|łkać
+ZIEWAĆ|z nudów
+KICHAĆ|apsik
+KASZLEĆ|z przeziębienia
+CHRAPAĆ|przez sen
+MARZYĆ|śnić na jawie
+PODRÓŻOWAĆ|zwiedzać świat
+ZWIEDZAĆ|turystycznie
+JECHAĆ|autem
+LECIEĆ|samolotem
+PŁYNĄĆ|statkiem
+WRACAĆ|do domu
+WYCHODZIĆ|z domu
+OTWIERAĆ|drzwi
+ZAMYKAĆ|na klucz
+WŁĄCZAĆ|światło
+GASIĆ|ogień
+ROSNĄĆ|przybywać
+MALEĆ|kurczyć się
+TOPNIEĆ|lód
+MARZNĄĆ|z zimna
+PALIĆ|ogień lub papierosa
+DUSZNO|parno
+ZIMNO|chłodno
+CIEPŁO|przyjemnie
+GORĄCO|upalnie
+DUŻY|wielki
+MAŁY|drobny
+WYSOKI|rosły
+NISKI|niewysoki
+GRUBY|tęgi
+CHUDY|szczupły
+SZCZUPŁY|smukły
+SILNY|mocny
+SŁABY|wątły
+SZYBKI|prędki
+WOLNY|powolny
+STARY|wiekowy
+MŁODY|nie stary
+NOWY|świeży
+ŁADNY|piękny
+PIĘKNY|uroczy
+BRZYDKI|szpetny
+MĄDRY|inteligentny
+GŁUPI|niemądry
+DOBRY|życzliwy
+ZŁY|niegrzeczny
+MIŁY|sympatyczny
+WESOŁY|radosny
+SMUTNY|przygnębiony
+ZŁOŚLIWY|uszczypliwy
+LENIWY|ospały
+PRACOWITY|pilny
+PILNY|sumienny
+ODWAŻNY|dzielny
+DZIELNY|mężny
+TCHÓRZLIWY|strachliwy
+NIEŚMIAŁY|wstydliwy
+GŁOŚNY|hałaśliwy
+CICHY|spokojny
+JASNY|świetlisty
+CIEMNY|mroczny
+CZYSTY|schludny
+BRUDNY|zabrudzony
+MOKRY|wilgotny
+SUCHY|wysuszony
+TWARDY|sztywny
+MIĘKKI|puszysty
+CIĘŻKI|ważki
+LEKKI|piórko
+OSTRY|pikantny
+SŁODKI|cukrowy
+KWAŚNY|cytrynowy
+GORZKI|piołun
+SŁONY|morski
+TŁUSTY|oleisty
+DŁUGI|rozwlekły
+KRÓTKI|zwięzły
+SZEROKI|rozległy
+WĄSKI|ciasny
+GŁĘBOKI|bezdenny
+PŁYTKI|niegłęboki
+PEŁNY|napełniony
+PUSTY|opróżniony
+BOGATY|zamożny
+BIEDNY|ubogi
+DROGI|kosztowny
+TANI|niedrogi
+ŁATWY|prosty
+TRUDNY|skomplikowany
+PROSTY|nieskomplikowany
+KRZYWY|wygięty
+OKRĄGŁY|kulisty
+KWADRATOWY|kanciasty
+CZERWONY|jak burak
+ZIELONY|jak trawa
+NIEBIESKI|jak niebo
+ŻÓŁTY|jak cytryna
+BIAŁY|jak śnieg
+CZARNY|jak smoła
+SZARY|jak mysz
+RÓŻOWY|jak prosiak
+FIOLETOWY|jak śliwka
+BRĄZOWY|jak czekolada
+POMARAŃCZOWY|jak marchew
+ZŁOTY|jak medal
+SREBRNY|jak łyżeczka
+KOLOROWY|barwny
+TĘCZOWY|wielobarwny
+KRZESŁO|siedzisko
+STOŁEK|taboret
+LAMPKA|nocna
+ZEGAR|tyka
+BUDZIK|dzwoni rano
+KALENDARZ|ścienny
+NOTES|zapiski
+ZESZYT|w kratkę
+KSIĄŻKA|lektura
+GAZETA|codzienna
+CZASOPISMO|magazyn
+LIST|polecony
+POCZTÓWKA|z wakacji
+ZNACZEK|pocztowy
+KOPERTA|na list
+PACZKA|kurier
+PIÓRO|wieczne
+DŁUGOPIS|pisze
+OŁÓWEK|grafit
+GUMKA|ściera
+LINIJKA|mierzy
+CYRKIEL|koła
+NOŻYCZKI|tną
+KLEJ|klei
+TAŚMA|klejąca
+SPINACZ|biurowy
+ZSZYWACZ|zszywki
+TORBA|na zakupy
+PLECAK|szkolny
+WALIZKA|na kółkach
+PORTFEL|pieniądze
+PORTMONETKA|drobne
+PARASOL|deszcz
+KAPELUSZ|słomkowy
+CZAPKA|zimowa
+SZALIK|wełniany
+RĘKAWICZKI|na dłonie
+KURTKA|puchowa
+PŁASZCZ|zimowy
+SWETER|wełniany
+KOSZULA|w kratę
+BLUZKA|damska
+SUKIENKA|letnia
+SPÓDNICA|mini
+SPODNIE|długie
+DŻINSY|niebieskie
+SZORTY|krótkie
+GARNITUR|elegancki
+KRAWAT|pod szyją
+PASEK|do spodni
+BUTY|na nogach
+KOZAKI|wysokie buty
+KALOSZE|na deszcz
+SANDAŁY|letnie
+KAPCIE|domowe
+SKARPETY|para
+RAJSTOPY|cienkie
+PIŻAMA|nocna
+SZLAFROK|kąpielowy
+OKULARY|słoneczne
+ZEGAREK|na rękę
+PIERŚCIONEK|zaręczynowy
+OBRĄCZKA|ślubna
+NASZYJNIK|perły
+KOLCZYKI|w uszach
+BRANSOLETKA|na rękę
+BROSZKA|przypinka
+TELEFON|komórkowy
+KOMPUTER|osobisty
+LAPTOP|przenośny
+TABLET|dotykowy
+EKRAN|wyświetlacz
+KLAWIATURA|klawisze
+MYSZKA|komputerowa
+DRUKARKA|atramentowa
+GŁOŚNIK|dźwięk
+SŁUCHAWKI|na uszy
+MIKROFON|do mówienia
+KAMERA|nagrywa
+APARAT|fotograficzny
+TELEWIZOR|ekran
+PILOT|do telewizora
+RADIO|fale
+BATERIA|zasilanie
+ŁADOWARKA|do telefonu
+KABEL|przewód
+WTYCZKA|do gniazdka
+GNIAZDKO|prąd
+ŻARÓWKA|światło
+LATARKA|w ciemności
+ŚWIECZKA|płomyk
+ZAPAŁKI|pudełko
+ZAPALNICZKA|ogień
+MŁOTEK|gwoździe
+GWÓŹDŹ|wbijany
+ŚRUBOKRĘT|wkrętak
+WKRĘTAK|śrubokręt
+KLUCZ|francuski
+PIŁA|tnie drewno
+SIEKIERA|rąbie
+ŁOPATA|kopie
+GRABIE|liście
+KONEWKA|podlewa
+TACZKA|wozi
+DRABINA|wysoko
+WĄŻ|ogrodowy
+KOSIARKA|trawnik

@@ -1,0 +1,392 @@
+# Jedzenie i dom (dopisane 2026-11-30)
+CHLEB|bochenek
+BUŁKA|kajzerka
+KAJZERKA|bułka
+BAGIETKA|paryska
+ROGAL|maślany
+PRECEL|z solą
+OBWARZANEK|krakowski
+SUCHAR|twardy chleb
+GRZANKA|z masłem
+TOST|z serem
+KANAPKA|do pracy
+PIEROGI|z mięsem
+USZKA|z grzybami
+KOPYTKA|kluski ziemniaczane
+PYZY|z mięsem
+KNEDLE|ze śliwkami
+KLUSKI|śląskie
+ŁAZANKI|z kapustą
+NALEŚNIKI|z dżemem
+PLACKI|ziemniaczane
+RACUCHY|z jabłkami
+GOŁĄBKI|w kapuście
+BIGOS|myśliwski
+GULASZ|węgierski
+ZRAZY|zawijane
+KOTLET|mielony
+MIELONY|kotlet
+SCHAB|pieczony
+KARKÓWKA|z grilla
+BOCZEK|wędzony
+SZYNKA|parmeńska
+KIEŁBASA|śląska
+PARÓWKA|w bułce
+KABANOS|cienki
+SALAMI|na pizzę
+PASZTET|z pieczywem
+SALCESON|wędlina
+KASZANKA|z cebulką
+GOLONKA|z piwem
+ŻEBERKA|w miodzie
+UDKO|z kurczaka
+SKRZYDEŁKA|pikantne
+KURCZAK|pieczony
+INDYK|filet
+KACZKA|z jabłkami
+GĘŚ|świętomarcińska
+STEK|krwisty
+BEFSZTYK|stek
+TATAR|surowa wołowina
+ROSÓŁ|z makaronem
+BARSZCZ|czerwony
+ŻUREK|z jajkiem
+KAPUŚNIAK|z kiszonej
+GROCHÓWKA|wojskowa
+POMIDOROWA|z ryżem
+OGÓRKOWA|kwaśna
+KRUPNIK|z kaszą
+FLAKI|z majerankiem
+CHŁODNIK|litewski
+ZUPA|krem
+RYŻ|biały
+KASZA|gryczana
+MAKARON|spaghetti
+SPAGHETTI|bolognese
+PIZZA|margherita
+LASAGNE|warstwowa
+RISOTTO|włoski ryż
+SUSHI|z łososiem
+KEBAB|w bułce
+BURGER|z frytkami
+HOTDOG|parówka w bułce
+FRYTKI|z solą
+CHIPSY|chrupiące
+POPCORN|w kinie
+NACHOS|z serem
+TACO|meksykańskie
+TORTILLA|placek
+CURRY|indyjskie
+SAŁATKA|grecka
+SURÓWKA|do obiadu
+MIZERIA|z ogórków
+OMLET|z jajek
+JAJECZNICA|na boczku
+JAJKO|na twardo
+JAJO|kurze
+TWARÓG|biały ser
+SER|żółty
+OSCYPEK|góralski
+BRYNDZA|owcza
+MASŁO|do chleba
+MARGARYNA|zamiast masła
+ŚMIETANA|do zupy
+JOGURT|naturalny
+KEFIR|na kaca
+MAŚLANKA|napój
+MLEKO|krowie
+KAKAO|na śniadanie
+KAWA|czarna
+ESPRESSO|małe
+CAPPUCCINO|z pianką
+LATTE|z mlekiem
+HERBATA|z cytryną
+NAPAR|z ziół
+SOK|pomarańczowy
+KOMPOT|z owoców
+LEMONIADA|z cytryną
+WODA|mineralna
+COLA|gazowana
+PIWO|jasne
+WINO|czerwone
+WÓDKA|czysta
+NALEWKA|wiśniówka
+MIÓD|pitny
+RUM|piracki
+GIN|z tonikiem
+TONIK|do ginu
+WHISKY|szkocka
+KONIAK|brandy
+SZAMPAN|musujące
+GRZANIEC|grzane wino
+KOKTAJL|drink
+DRINK|z palemką
+LODY|w rożku
+GOFR|z bitą śmietaną
+SERNIK|z rodzynkami
+MAKOWIEC|świąteczny
+PIERNIK|toruński
+SZARLOTKA|z jabłkami
+BABKA|wielkanocna
+MAZUREK|wielkanocny
+KREMÓWKA|papieska
+EKLER|z kremem
+BEZA|chrupiąca
+TIRAMISU|włoski deser
+BUDYŃ|waniliowy
+KISIEL|truskawkowy
+GALARETKA|owocowa
+CZEKOLADA|gorzka
+PRALINKA|czekoladka
+CUKIEREK|słodycz
+LIZAK|na patyku
+ŻELKI|misie
+KRÓWKA|ciągnąca
+CIASTKO|do kawy
+HERBATNIK|maślany
+WAFEL|kakaowy
+DŻEM|truskawkowy
+KONFITURA|wiśniowa
+POWIDŁA|śliwkowe
+MIÓD|lipowy
+CUKIER|kryształ
+SÓL|kuchenna
+PIEPRZ|czarny
+PAPRYKA|słodka
+CYNAMON|do szarlotki
+WANILIA|laska
+GOŹDZIKI|do grzańca
+IMBIR|do herbaty
+KURKUMA|żółta przyprawa
+OREGANO|do pizzy
+BAZYLIA|do pomidorów
+KOPER|do ziemniaków
+PIETRUSZKA|natka
+SZCZYPIOREK|na twarożek
+MAJERANEK|do żurku
+LIŚĆ|laurowy
+ZIELE|angielskie
+MUSZTARDA|sarepska
+KETCHUP|pomidorowy
+MAJONEZ|kielecki
+CHRZAN|do jajek
+OCET|jabłkowy
+OLEJ|rzepakowy
+OLIWA|sprawiedliwa
+SMALEC|do chleba
+DROŻDŻE|do ciasta
+MĄKA|pszenna
+KASZA|manna
+PŁATKI|owsiane
+MUSLI|na śniadanie
+JABŁKO|antonówka
+GRUSZKA|klapsa
+ŚLIWKA|węgierka
+WIŚNIA|kwaśna
+CZEREŚNIA|słodka
+MALINA|leśna
+JEŻYNA|czarna
+BORÓWKA|amerykańska
+POZIOMKA|leśna
+TRUSKAWKA|z cukrem
+PORZECZKA|czarna
+AGREST|kwaśny
+ŻURAWINA|do mięsa
+WINOGRONO|kiść
+POMARAŃCZA|cytrus
+MANDARYNKA|na święta
+CYTRYNA|kwaśna
+LIMONKA|do mojito
+GREJPFRUT|gorzki
+BANAN|żółty
+ANANAS|z puszki
+MANGO|tropikalne
+KIWI|zielone w środku
+ARBUZ|czerwony w środku
+MELON|słodki
+BRZOSKWINIA|meszek
+MORELA|suszona
+FIGA|suszona
+DAKTYL|z palmy
+RODZYNKI|w serniku
+ORZECH|laskowy
+MIGDAŁ|płatki
+PISTACJA|zielona
+KOKOS|wiórki
+KASZTAN|jadalny
+ZIEMNIAK|kartofel
+MARCHEW|pomarańczowa
+BURAK|czerwony
+SELER|korzeń
+PIETRUSZKA|korzeń
+PASTERNAK|biały korzeń
+RZODKIEWKA|czerwona
+CHRZAN|ostry
+CEBULA|szalotka
+CZOSNEK|ząbek
+POR|do zupy
+KAPUSTA|kiszona
+KALAFIOR|biały
+BROKUŁ|zielony
+BRUKSELKA|mała kapusta
+JARMUŻ|modny liść
+SAŁATA|lodowa
+SZPINAK|liście
+RUKOLA|ostra sałata
+POMIDOR|malinowy
+OGÓREK|kiszony
+PAPRYKA|czerwona
+CUKINIA|zielona
+DYNIA|Halloween
+BAKŁAŻAN|fioletowy
+FASOLA|jaś
+GROCH|z kapustą
+SOCZEWICA|czerwona
+CIECIERZYCA|hummus
+SOJA|tofu
+TOFU|z soi
+KUKURYDZA|z puszki
+OLIWKA|zielona
+KAPARY|pąki
+GRZYBY|suszone
+GARNEK|na zupę
+RONDEL|z rączką
+PATELNIA|do smażenia
+CZAJNIK|gwiżdże
+DZBANEK|na herbatę
+KUBEK|z uchem
+FILIŻANKA|ze spodkiem
+SPODEK|pod filiżankę
+TALERZ|głęboki
+MISKA|na sałatkę
+SALATERKA|na sałatkę
+SZKLANKA|na wodę
+KIELISZEK|do wina
+KUFEL|do piwa
+WIDELEC|sztuciec
+NÓŻ|do chleba
+ŁYŻKA|stołowa
+ŁYŻECZKA|do herbaty
+CHOCHLA|do zupy
+DESKA|do krojenia
+TARKA|do sera
+SITKO|do herbaty
+DURSZLAK|do makaronu
+WAŁEK|do ciasta
+TRZEPACZKA|do piany
+MIKSER|do ciasta
+BLENDER|do koktajli
+TOSTER|do chleba
+CZAJNIK|elektryczny
+MIKROFALA|odgrzewa
+PIEKARNIK|piecze
+KUCHENKA|gazowa
+LODÓWKA|chłodzi
+ZAMRAŻARKA|mrozi
+ZMYWARKA|myje
+ZLEW|w kuchni
+KRAN|kapie
+SPIŻARNIA|zapasy
+KUCHNIA|gotowanie
+SALON|pokój dzienny
+SYPIALNIA|łóżko
+ŁAZIENKA|wanna
+TOALETA|ubikacja
+PRZEDPOKÓJ|wieszak
+KORYTARZ|hol
+BALKON|z kwiatami
+TARAS|na dachu
+PIWNICA|słoiki
+STRYCH|graty
+GARAŻ|auto
+OGRÓD|kwiaty
+OGRÓDEK|działka
+DZIAŁKA|altana
+ALTANA|w ogrodzie
+PŁOT|sztachety
+FURTKA|w płocie
+BRAMA|wjazdowa
+DRZWI|wejściowe
+OKNO|na świat
+PARAPET|kwiatki
+FIRANKA|w oknie
+ZASŁONA|gruba
+ROLETA|opuszczana
+ŻALUZJE|listewki
+DYWAN|perski
+CHODNIK|w przedpokoju
+WYCIERACZKA|przed drzwiami
+KANAPA|sofa
+FOTEL|bujany
+KRZESŁO|przy stole
+TABORET|stołek
+STÓŁ|dębowy
+STOLIK|kawowy
+ŁÓŻKO|małżeńskie
+MATERAC|sprężynowy
+PODUSZKA|puchowa
+KOŁDRA|ciepła
+KOC|wełniany
+PLED|na kanapę
+PRZEŚCIERADŁO|na materac
+POŚCIEL|w kwiatki
+SZAFA|na ubrania
+KOMODA|szuflady
+REGAŁ|na książki
+PÓŁKA|wisząca
+BIURKO|do pracy
+LAMPA|stojąca
+ŻYRANDOL|pod sufitem
+ŻARÓWKA|ledowa
+KONTAKT|gniazdko
+KALORYFER|grzeje
+KOMINEK|ogień
+PIEC|kaflowy
+WANNA|kąpiel
+PRYSZNIC|natrysk
+UMYWALKA|zlew w łazience
+SEDES|muszla
+LUSTRO|w łazience
+RĘCZNIK|frotte
+MYDŁO|w kostce
+SZAMPON|do włosów
+PASTA|do zębów
+SZCZOTKA|do zębów
+GRZEBIEŃ|do włosów
+SUSZARKA|do włosów
+GĄBKA|do mycia
+MIOTŁA|zamiata
+SZUFELKA|do śmieci
+MOP|do podłogi
+WIADRO|z wodą
+ŚCIERKA|do kurzu
+ODKURZACZ|ssie
+PRALKA|pierze
+SUSZARKA|na pranie
+ŻELAZKO|prasuje
+DESKA|do prasowania
+WIESZAK|na ubrania
+KLAMERKA|do bielizny
+KOSZ|na śmieci
+WORKI|na śmieci
+ŚMIECI|wynieść
+KLUCZ|do drzwi
+ZAMEK|w drzwiach
+DZWONEK|do drzwi
+WIZJER|w drzwiach
+SKRZYNKA|na listy
+SCHODY|na piętro
+WINDA|w bloku
+PIĘTRO|w bloku
+PARTER|na dole
+DACH|nad głową
+KOMIN|na dachu
+RYNNA|deszczówka
+ŚCIANA|tapeta
+TAPETA|na ścianie
+SUFIT|nad nami
+PODŁOGA|parkiet
+PARKIET|podłoga
+PANELE|podłogowe
+KAFELKI|w łazience
+FUGA|między kafelkami

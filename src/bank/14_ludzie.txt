@@ -1,0 +1,301 @@
+# Ludzie, zawody, ciało, uczucia (dopisane 2026-11-30)
+LEKARZ|w kitlu
+PIELĘGNIARKA|zastrzyki
+CHIRURG|skalpel
+DENTYSTA|borowanie
+OKULISTA|wzrok
+WETERYNARZ|leczy zwierzęta
+APTEKARZ|farmaceuta
+FARMACEUTA|w aptece
+RATOWNIK|na plaży
+STRAŻAK|gasi
+POLICJANT|mundurowy
+ŻOŁNIERZ|w armii
+GENERAŁ|dowódca
+KAPRAL|podoficer
+SIERŻANT|podoficer
+PILOT|za sterami
+STEWARDESA|w samolocie
+KIEROWCA|za kółkiem
+TAKSÓWKARZ|wozi za opłatą
+MASZYNISTA|w lokomotywie
+MARYNARZ|na statku
+KAPITAN|na mostku
+RYBAK|sieci
+ROLNIK|traktor
+OGRODNIK|grządki
+LEŚNIK|las
+MYŚLIWY|strzelba
+PASTERZ|owce
+BACA|owce w górach
+JUHAS|pomocnik bacy
+KOWAL|podkowy
+STOLARZ|drewno
+CIEŚLA|więźba dachowa
+MURARZ|cegły
+TYNKARZ|ściany
+MALARZ|pędzel
+ELEKTRYK|prąd
+HYDRAULIK|rury
+MECHANIK|auta
+SPAWACZ|spawa
+ŚLUSARZ|klucze
+ZEGARMISTRZ|zegarki
+JUBILER|biżuteria
+KRAWIEC|garnitury
+SZEWC|buty
+FRYZJER|nożyczki
+KOSMETYCZKA|makijaż
+FOTOGRAF|zdjęcia
+DZIENNIKARZ|news
+REDAKTOR|gazeta
+PISARZ|książki
+POETA|wiersze
+MALARZ|obrazy
+RZEŹBIARZ|posągi
+MUZYK|nuty
+ŚPIEWAK|opera
+AKTOR|rola
+AKTORKA|rola
+REŻYSER|film
+TANCERZ|taniec
+BALETNICA|puenty
+KUCHARZ|kuchnia
+KELNER|tacka
+BARMAN|drinki
+PIEKARZ|chleb
+CUKIERNIK|ciastka
+RZEŹNIK|mięso
+SPRZEDAWCA|sklep
+KASJER|kasa
+KSIĘGOWY|faktury
+BANKIER|kredyt
+PRAWNIK|paragrafy
+ADWOKAT|obrońca
+SĘDZIA|wyrok
+PROKURATOR|oskarża
+NOTARIUSZ|pieczęć
+NAUCZYCIEL|szkoła
+PROFESOR|uczelnia
+STUDENT|indeks
+UCZEŃ|klasa
+DYREKTOR|szef
+KIEROWNIK|szef zmiany
+PREZES|zarząd
+SEKRETARKA|biuro
+INFORMATYK|komputery
+PROGRAMISTA|kod
+INŻYNIER|projekt
+ARCHITEKT|plany
+NAUKOWIEC|laboratorium
+ASTRONAUTA|kosmos
+KOSMONAUTA|kosmos
+ODKRYWCA|nowe lądy
+PODRÓŻNIK|świat
+PRZEWODNIK|wycieczka
+TURYSTA|plecak
+KSIĄDZ|parafia
+ZAKONNIK|klasztor
+PAPIEŻ|Watykan
+KRÓL|korona
+KRÓLOWA|korona
+KSIĄŻĘ|syn króla
+KSIĘŻNICZKA|córka króla
+RYCERZ|zbroja
+GIERMEK|pomocnik rycerza
+ŁUCZNIK|łuk
+PIRAT|papuga na ramieniu
+ZBÓJNIK|Janosik
+ZŁODZIEJ|kradnie
+DETEKTYW|śledztwo
+SZPIEG|tajny agent
+AGENT|tajny
+BOKSER|ring
+PIŁKARZ|boisko
+BRAMKARZ|bramka
+KOLARZ|rower
+BIEGACZ|bieżnia
+PŁYWAK|basen
+NARCIARZ|stok
+SKOCZEK|skocznia
+ZAPAŚNIK|mata
+SZACHISTA|szachownica
+KIBIC|trybuny
+TRENER|gwizdek
+MAMA|rodzicielka
+TATA|rodziciel
+SYN|potomek
+CÓRKA|potomkini
+BRAT|rodzeństwo
+SIOSTRA|rodzeństwo
+DZIADEK|staruszek
+BABCIA|staruszka
+WNUK|wnuczek
+WNUCZKA|wnusia
+WUJEK|brat mamy
+CIOCIA|siostra mamy
+STRYJEK|brat taty
+KUZYN|syn wujka
+KUZYNKA|kuzyn
+TEŚĆ|ojciec żony
+TEŚCIOWA|matka żony
+ZIĘĆ|mąż córki
+SYNOWA|żona syna
+SZWAGIER|brat żony
+SZWAGIERKA|siostra żony
+MĄŻ|małżonek
+ŻONA|małżonka
+NARZECZONY|przed ślubem
+NARZECZONA|przed ślubem
+PANNA|młoda
+KAWALER|nieżonaty
+WDOWA|po mężu
+SIEROTA|bez rodziców
+BLIŹNIAK|para
+BLIŹNIĘTA|znak zodiaku
+NIEMOWLĘ|bobas
+BOBAS|niemowlę
+DZIECKO|maluch
+MALUCH|dzieciak
+CHŁOPIEC|chłopak
+DZIEWCZYNA|panna
+NASTOLATEK|młodzieniec
+DOROSŁY|pełnoletni
+SENIOR|starszy pan
+EMERYT|po pracy na zawsze
+SĄSIAD|zza płotu
+KOLEGA|kumpel
+KUMPEL|kolega
+PRZYJACIEL|druh
+WRÓG|nieprzyjaciel
+GOŚĆ|przybysz
+GOSPODARZ|pan domu
+GŁOWA|myśli
+TWARZ|oblicze
+CZOŁO|nad oczami
+BRWI|nad oczami
+RZĘSY|na powiekach
+OKO|widzi
+UCHO|słyszy
+NOS|wącha
+USTA|mówią
+WARGA|górna
+JĘZYK|smakuje
+ZĄB|mleczny
+KIEŁ|ząb wampira
+DZIĄSŁO|przy zębach
+PODBRÓDEK|broda
+POLICZEK|lico
+SZYJA|kark
+GARDŁO|krtań
+KARK|tył szyi
+RAMIĘ|bark
+ŁOKIEĆ|zgięcie ręki
+NADGARSTEK|zegarek na nim
+DŁOŃ|ręka
+PALEC|wskazujący
+KCIUK|w górę
+PAZNOKIEĆ|lakier
+PIĘŚĆ|zaciśnięta
+PLECY|grzbiet
+KRĘGOSŁUP|kręgi
+ŻEBRO|Adama
+PIERŚ|klatka
+BRZUCH|pępek
+PĘPEK|brzuch
+BIODRO|staw
+KOLANO|rzepka
+ŁYDKA|nogi
+KOSTKA|u nogi
+STOPA|podeszwa
+PIĘTA|achillesowa
+SERCE|bije
+PŁUCA|oddech
+WĄTROBA|filtr
+NERKA|para
+ŻOŁĄDEK|trawi
+JELITO|kiszka
+MÓZG|myśli
+KREW|czerwona
+KOŚĆ|szkielet
+SZKIELET|kości
+MIĘSIEŃ|siła
+SKÓRA|cera
+WŁOSY|fryzura
+WĄSY|nad wargą
+BRODA|zarost
+ZAROST|broda
+PIEG|plamka od słońca
+PRYSZCZ|wyprysk
+BLIZNA|po ranie
+SINIAK|siniec
+GUZ|na czole
+KATAR|nos
+KASZEL|gardło
+GORĄCZKA|temperatura
+GRYPA|choroba
+ANGINA|gardło
+ALERGIA|uczulenie
+MIGRENA|ból głowy
+CZKAWKA|hik
+KICHNIĘCIE|apsik
+ZIEWANIE|senność
+CHRAPANIE|w nocy
+SEN|marzenie
+SENNOŚĆ|ziewanie
+RADOŚĆ|szczęście
+SMUTEK|żal
+ZŁOŚĆ|gniew
+GNIEW|złość
+STRACH|lęk
+LĘK|strach
+WSTYD|rumieniec
+DUMA|honor
+NADZIEJA|wiara
+TĘSKNOTA|za domem
+NUDA|ziewanie
+ZAZDROŚĆ|zawiść
+ZAWIŚĆ|zazdrość
+LITOŚĆ|współczucie
+ULGA|po stresie
+STRES|nerwy
+NERWY|ze stali
+SPOKÓJ|cisza
+CIERPLIWOŚĆ|anielska
+ODWAGA|męstwo
+TCHÓRZOSTWO|strach
+UPÓR|ośli
+LENISTWO|grzech
+CHCIWOŚĆ|grzech
+PYCHA|grzech
+ŁAKOMSTWO|grzech
+GRZECH|przewinienie
+CNOTA|zaleta
+ZALETA|plus
+WADA|minus
+HUMOR|dobry
+NASTRÓJ|humor
+ŚMIECH|radość
+PŁACZ|łzy
+UŚMIECH|od ucha do ucha
+GRYMAS|mina
+MINA|wyraz twarzy
+PRZYJAŹŃ|na zawsze
+MIŁOŚĆ|uczucie
+UCZUCIE|emocja
+EMOCJA|uczucie
+SZACUNEK|respekt
+ZAUFANIE|wiara
+KŁAMSTWO|ma krótkie nogi
+PRAWDA|w oczy kole
+OBIETNICA|słowo
+PRZYSIĘGA|ślubna
+PRZEPROSINY|wybacz
+WYBACZENIE|przebaczenie
+POMOC|ratunek
+RADA|wskazówka
+PROŚBA|błaganie
+PODZIĘKOWANIE|dzięki
+GRATULACJE|brawo
+BRAWO|oklaski
+OKLASKI|brawa

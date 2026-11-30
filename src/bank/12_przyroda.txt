@@ -1,0 +1,460 @@
+# Przyroda: zwierzęta, rośliny, pogoda (dopisane 2026-11-30)
+SZPAK|ptak naśladowca
+KAWKA|mała wrona
+GAWRON|czarny ptak polny
+SIKORA|bogatka
+ZIĘBA|ptak z pieśnią
+CZYŻ|zielonkawy ptaszek
+DROZD|śpiewak leśny
+KOS|czarny z żółtym dziobem
+DZIĘCIOŁ|stuka w drzewo
+DZIĘCIOŁ|leśny cieśla
+KUKUŁKA|podrzuca jaja
+KUKUŁKA|z zegara
+JASKÓŁKA|wiosny nie czyni
+BOCIAN|klekoce
+CZAPLA|stoi na jednej nodze
+ŻURAW|klangor
+ŁABĘDŹ|biały na jeziorze
+MEWA|kradnie frytki
+MEWA|nad portem
+PELIKAN|z workiem pod dziobem
+KORMORAN|nurkujący rybak
+PERKOZ|dwuczuby
+EDREDON|kaczka puchowa
+MASKONUR|papuga morza
+ALKA|ptak z Islandii
+NURZYK|ptak klifów
+FULMAR|ptak morski
+RYBITWA|ptak nad morzem
+KRUK|ptak Odyna
+SZPONY|pazury orła
+ORZEŁ|bielik
+BIELIK|orzeł z godła
+JASTRZĄB|polujący ptak
+SOKÓŁ|wędrowny
+SĘP|płowy
+KONDOR|z Andów
+PUSZCZYK|sowa leśna
+PŁOMYKÓWKA|sowa ze stodoły
+PUCHACZ|wielka sowa
+DUDEK|z czubem
+KRZYŻODZIÓB|dziób na krzyż
+GIL|czerwony brzuszek
+PAPUGA|ara
+KAKADU|papuga z czubem
+ARA|kolorowa papuga
+TUKAN|z bananowym dziobem
+KOLIBER|maleńki ptak
+FLAMING|stoi na jednej nodze
+STRUŚ|najszybszy nielot
+PINGWIN|w fraku
+PINGWIN|nie lata
+KIWI|ptak z antypodów
+EMU|nielot z Australii
+INDYK|gulgocze
+PERLICZKA|ptak w kropki
+BAŻANT|kogut w kolorach
+PRZEPIÓRKA|małe jajka
+KURA|grzebie
+KOGUT|pieje o świcie
+KACZOR|Donald
+GĄSIOR|samiec gęsi
+GĘŚ|gęgawa
+KACZKA|krzyżówka
+KRZYŻÓWKA|dzika kaczka
+KOŃ|kopyto i grzywa
+KLACZ|matka źrebaka
+ŹREBIĘ|młody konik
+KUC|mały koń
+OSIOŁ|kłapouchy
+MUŁ|syn osła
+ZEBRA|w paski
+ŻYRAFA|wysoka szyja
+SŁOŃ|ma trąbę
+NOSOROŻEC|z rogiem
+HIPOPOTAM|koń rzeczny
+BAWÓŁ|wół afrykański
+ANTYLOPA|szybka z sawanny
+GAZELA|płochliwa
+GNU|wędruje stadami
+LEW|grzywa i ryk
+LWICA|poluje za lwa
+TYGRYS|bengalski
+LAMPART|cętkowany
+GEPARD|najszybszy
+PUMA|kuguar
+RYŚ|z pędzelkami
+JAGUAR|kot z Amazonii
+PANTERA|czarna
+OCELOT|kot z dżungli
+SERWAL|długonogi kot
+KARAKAL|kot z pustyni
+WILK|szary
+LIS|rudy
+FENEK|lis z uszami
+SZAKAL|pustynny psowaty
+KOJOT|wyje w prerii
+HIENA|chichocze
+NIEDŹWIEDŹ|brunatny
+NIEDŹWIEDŹ|polarny
+GRIZZLY|niedźwiedź z Ameryki
+PANDA|bambus
+KOALA|eukaliptus
+KANGUR|torba na brzuchu
+WOMBAT|torbacz z norą
+OPOS|udaje martwego
+DZIOBAK|ssak z dziobem
+KOLCZATKA|kolczasty stekowiec
+JEŻ|kolce
+JEŻOZWIERZ|długie kolce
+BÓBR|tamy
+WYDRA|pływa na plecach
+NORKA|futerko
+KUNA|leśna
+ŁASICA|mały drapieżnik
+GRONOSTAJ|biały zimą
+TCHÓRZ|śmierdzący łasicowaty
+BORSUK|pasiasty pyszczek
+SZOP|pracz
+SKUNKS|śmierdzi
+WIEWIÓRKA|ruda z kitą
+SUSEŁ|śpi zimą
+ŚWISTAK|gwiżdże w Tatrach
+CHOMIK|zapasy w policzkach
+MYSZ|polna
+SZCZUR|kanałowy
+NUTRIA|gryzoń wodny
+KAPIBARA|największy gryzoń
+KRÓLIK|uszaty
+ZAJĄC|szarak
+NIETOPERZ|wisi głową w dół
+KRET|kopiec
+RYJÓWKA|mały owadożerca
+ŁOŚ|łopaty
+JELEŃ|poroże
+SARNA|płochliwa
+DANIEL|łopaty i cętki
+RENIFER|ciągnie sanie
+KOZICA|tatrzańska
+MUFLON|dzika owca
+ŻUBR|Białowieża
+BIZON|preria
+DZIK|ryje
+WARCHLAK|młody dzik
+LOCHA|samica dzika
+KNUR|samiec świni
+PROSIAK|mała świnka
+KOZA|mleko i ser
+KOZIOŁ|z brodą
+OWCA|wełna
+JAGNIĘ|baranek
+CIELĘ|młoda krowa
+JAŁÓWKA|młoda krowa
+WÓŁ|zaprzęg
+KRÓWKA|cukierek
+SZYMPANS|najbliższy krewny
+GORYL|srebrnogrzbiety
+ORANGUTAN|rudy z Borneo
+GIBON|długie ręce
+PAWIAN|czerwony tyłek
+MAKAK|małpa z Japonii
+LEMUR|Madagaskar
+MARMOZETA|mała małpka
+DELFIN|butlonos
+ORKA|zabójca
+WALEŃ|wieloryb
+KASZALOT|Moby Dick
+HUMBAK|śpiewający wieloryb
+FOKA|płetwonogi
+MORS|z kłami
+UCHATKA|lew morski
+MANAT|krowa morska
+REKIN|szczęki
+PŁASZCZKA|płaska ryba
+TUŃCZYK|w puszce
+ŁOSOŚ|norweski
+PSTRĄG|tęczowy
+SZCZUPAK|drapieżnik w stawie
+KARP|w wannie
+SUM|wąsaty
+OKOŃ|pasiasty
+LESZCZ|płaski
+PŁOĆ|czerwonooka
+KARAŚ|złocisty
+DORSZ|bałtycki
+ŚLEDŹ|w beczce
+SZPROT|w oleju
+SARDYNKA|w puszce
+MAKRELA|wędzona
+HALIBUT|płaska ryba
+FLĄDRA|płaska
+WĘGORZ|śliski
+MINÓG|bezżuchwowiec
+JESIOTR|kawior
+PIRANIA|zęby
+MURENA|groźna ryba
+KONIK|morski
+OŚMIORNICA|osiem ramion
+KAŁAMARNICA|z atramentem
+MĄTWA|sepia
+MEDUZA|parzy
+ROZGWIAZDA|gwiazda morska
+JEŻOWIEC|kolczasty w morzu
+KORAL|rafa
+GĄBKA|morska
+KRAB|bokiem
+HOMAR|szczypce
+KREWETKA|tygrysia
+RAK|wstecz
+MAŁŻ|w muszli
+ŚLIMAK|winniczek
+WINNICZEK|ślimak jadalny
+POMRÓW|ślimak bez muszli
+DŻDŻOWNICA|na wędkę
+PIJAWKA|krwiopijca
+KLESZCZ|na psie
+PAJĄK|krzyżak
+TARANTULA|włochaty pająk
+SKORPION|kolec jadowy
+MRÓWKA|pracuś
+TERMIT|zjada drewno
+PSZCZOŁA|robotnica
+TRZMIEL|włochaty
+OSA|żądli
+SZERSZEŃ|wielka osa
+MUCHA|bzyka
+KOMAR|tnie
+MOTYL|cytrynek
+ĆMA|nocny motyl
+GĄSIENICA|przyszły motyl
+WAŻKA|nad stawem
+BIEDRONKA|siedem kropek
+CHRZĄSZCZ|brzmi w trzcinie
+ŻUK|gnojarz
+JELONEK|chrząszcz z rogami
+KONIK|polny
+ŚWIERSZCZ|cyka
+SZARAŃCZA|plaga
+KARALUCH|przetrwa wszystko
+PLUSKWA|w łóżku
+PCHŁA|skacze
+WESZ|we włosach
+MRÓWKOJAD|długi język
+PANCERNIK|zwija się w kulkę
+LENIWIEC|powolny
+TAPIR|z trąbką
+LAMA|pluje
+ALPAKA|wełna z Andów
+WIELBŁĄD|dwa garby
+DROMADER|jeden garb
+JAK|tybetański
+BYK|rogaty
+KROKODYL|łzy
+ALIGATOR|z Florydy
+LEGWAN|jaszczurka
+KAMELEON|zmienia barwy
+GEKON|chodzi po suficie
+WARAN|z Komodo
+ŻÓŁW|skorupa
+ŻMIJA|zygzak
+PYTON|dusiciel
+KOBRA|kaptur
+GRZECHOTNIK|grzechocze
+ANAKONDA|wielki wąż
+ŻABA|rechocze
+ROPUCHA|brodawki
+RZEKOTKA|zielona żabka
+TRASZKA|płaz z ogonem
+SALAMANDRA|plamista
+KIJANKA|przyszła żaba
+DĄB|Bartek
+BUK|gładka kora
+BRZOZA|biała kora
+SOSNA|szyszki
+ŚWIERK|świąteczny
+JODŁA|pachnąca
+MODRZEW|zrzuca igły
+CIS|trujący
+JAŁOWIEC|do ginu
+LIPA|miód
+KLON|syrop
+JESION|twarde drewno
+WIĄZ|drzewo
+GRAB|drzewo
+OLCHA|nad wodą
+TOPOLA|puch
+WIERZBA|płacząca
+KASZTANOWIEC|kasztany
+ORZECH|włoski
+LESZCZYNA|orzechy laskowe
+JABŁOŃ|jabłka
+GRUSZA|klapsy na niej
+ŚLIWA|węgierki na niej
+WIŚNIA|drzewo w sadzie
+CZEREŚNIA|słodka z drzewa
+MORWA|jedwabniki
+PALMA|kokosy
+BAOBAB|afrykańskie
+SEKWOJA|olbrzym
+CYPRYS|smukły
+CEDR|z Libanu
+EUKALIPTUS|dla koala
+BAMBUS|dla pandy
+RÓŻA|kolce
+TULIPAN|Holandia
+NARCYZ|żółty
+HIACYNT|pachnący
+KROKUS|wiosenny
+PRZEBIŚNIEG|pierwszy wiosną
+KONWALIA|maj
+BRATEK|fiołek trójbarwny
+FIOŁEK|pachnący
+STOKROTKA|na trawniku
+MAK|polny
+CHABER|niebieski
+RUMIANEK|na herbatę
+MNISZEK|dmuchawiec
+DMUCHAWIEC|mlecz
+SŁONECZNIK|pestki
+LILIA|biała
+STORCZYK|orchidea
+GOŹDZIK|na dzień kobiet
+PIWONIA|bujna
+DALIA|jesienna
+ASTER|jesienny
+WRZOS|fioletowy
+LAWENDA|Prowansja
+JAŚMIN|pachnący
+BEZ|lilak
+PAPROĆ|noc Kupały
+MECH|zielony dywan
+POROST|na skale
+GRZYB|w lesie
+BOROWIK|prawdziwek
+KURKA|pieprznik
+MAŚLAK|śliski
+RYDZ|pomarańczowy
+OPIEŃKA|na pniu
+KOŹLARZ|pod brzozą
+MUCHOMOR|czerwony w kropki
+PIECZARKA|ze sklepu
+TRUFLA|droga bulwa
+POKRZYWA|parzy
+OSET|kłuje
+BLUSZCZ|pnie się
+TRAWA|zielona
+TRZCINA|nad wodą
+SITOWIE|szuwary
+LILIA|wodna
+GRZYBNIA|pod ziemią
+ZBOŻE|na polu
+PSZENICA|chleb
+ŻYTO|razowy chleb
+JĘCZMIEŃ|piwo
+OWIES|płatki
+PROSO|kasza jaglana
+GRYKA|kasza gryczana
+KUKURYDZA|popcorn
+RZEPAK|olej
+LEN|płótno
+KONOPIE|lina
+CHMIEL|do piwa
+TYTOŃ|liście na papierosy
+BAWEŁNA|koszulki
+DESZCZ|pada
+ULEWA|leje
+MŻAWKA|drobny deszcz
+BURZA|grzmi
+GRAD|kulki lodu
+ŚNIEG|biały puch
+ŚNIEŻYCA|zamieć
+ZAMIEĆ|śnieżyca
+ZAWIEJA|zamieć
+MRÓZ|szczypie
+SZRON|na szybie
+GOŁOLEDŹ|ślisko
+LÓD|ślisko
+ODWILŻ|topnieje
+MGŁA|nic nie widać
+WIATR|wieje
+WICHURA|łamie drzewa
+HURAGAN|cyklon
+TORNADO|lej powietrza
+TRĄBA|powietrzna
+TĘCZA|kolorowy łuk
+PIORUN|błyskawica
+BŁYSKAWICA|piorun
+GRZMOT|huk w burzy
+CHMURA|na niebie
+OBŁOK|chmurka
+SŁOŃCE|świeci
+UPAŁ|żar z nieba
+SKWAR|upał
+SUSZA|bez deszczu
+POWÓDŹ|zalało
+ZORZA|polarna
+ZORZA|nad Islandią
+WULKAN|Hekla
+GEJZER|Strokkur
+LODOWIEC|Vatnajökull
+FIORD|zatoka w górach
+KLIF|urwisko
+PLAŻA|piasek
+WYDMA|piaszczysta
+LAGUNA|zalew
+ZATOKA|zalew
+RAFA|koralowa
+ATOL|pierścień wysp
+WYSPA|ląd w morzu
+PÓŁWYSEP|Hel
+CYPEL|przylądek
+PRZYLĄDEK|Dobrej Nadziei
+DOLINA|między górami
+WĄWÓZ|jar
+KANION|Wielki _
+JASKINIA|grota
+GROTA|jaskinia
+STALAKTYT|zwisa z sufitu
+STALAGMIT|rośnie z dołu
+SKAŁA|głaz
+GŁAZ|kamień
+KAMIEŃ|filozoficzny
+PIASEK|plaża
+BŁOTO|kałuża
+KAŁUŻA|po deszczu
+BAGNO|moczary
+TORFOWISKO|torf
+STAW|z rybami
+JEZIORO|mazurskie
+RZEKA|płynie
+STRUMIEŃ|potok
+POTOK|górski
+WODOSPAD|Gullfoss
+WODOSPAD|Niagara
+ŹRÓDŁO|wody
+OCEAN|Atlantyk
+MORZE|Bałtyk
+FALA|na morzu
+PRZYPŁYW|wysoka woda
+ODPŁYW|niska woda
+GÓRA|szczyt
+SZCZYT|wierzchołek
+PRZEŁĘCZ|między szczytami
+HALA|górska łąka
+POLANA|w lesie
+ŁĄKA|kwiaty
+PASTWISKO|dla krów
+STEP|trawiasty
+PRERIA|bizony
+SAWANNA|lwy
+DŻUNGLA|tropikalna
+PUSTYNIA|Sahara
+OAZA|na pustyni
+TUNDRA|bez drzew
+TAJGA|syberyjska
+LAS|bór
+PUSZCZA|Białowieska
+ZAGAJNIK|lasek
+GAJ|lasek
+KNIEJA|puszcza

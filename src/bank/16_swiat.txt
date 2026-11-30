@@ -1,0 +1,318 @@
+# Geografia, historia, kultura (dopisane 2026-11-30)
+POLSKA|nad Wisłą
+NIEMCY|nad Renem
+FRANCJA|wieża Eiffla
+WŁOCHY|but na mapie
+HISZPANIA|corrida
+PORTUGALIA|Lizbona
+GRECJA|Akropol
+TURCJA|Stambuł
+ROSJA|Kreml
+UKRAINA|Kijów
+CZECHY|piwo i Praga
+SŁOWACJA|Tatry od południa
+WĘGRY|gulasz
+AUSTRIA|Wiedeń
+SZWAJCARIA|zegarki
+BELGIA|gofry
+HOLANDIA|tulipany
+DANIA|klocki Lego
+SZWECJA|IKEA
+NORWEGIA|fiordy
+FINLANDIA|sauna
+ISLANDIA|gejzery
+IRLANDIA|koniczyna
+SZKOCJA|kilt
+ANGLIA|herbata o piątej
+WALIA|smok na fladze
+LITWA|Wilno
+ŁOTWA|Ryga
+ESTONIA|Tallin
+BIAŁORUŚ|Mińsk
+RUMUNIA|Drakula
+BUŁGARIA|Sofia
+SERBIA|Belgrad
+CHORWACJA|Dubrownik
+SŁOWENIA|Lublana
+ALBANIA|Tirana
+CYPR|wyspa
+MALTA|wyspa rycerzy
+EGIPT|piramidy
+MAROKO|Marrakesz
+TUNEZJA|Kartagina
+KENIA|safari
+ETIOPIA|kawa
+NIGERIA|Lagos
+CHINY|mur
+JAPONIA|sushi
+KOREA|kimchi
+INDIE|Taj Mahal
+TAJLANDIA|Bangkok
+WIETNAM|pho
+INDONEZJA|Bali
+FILIPINY|Manila
+IRAN|Persja
+IRAK|Bagdad
+IZRAEL|Jerozolima
+KANADA|klon
+MEKSYK|tequila
+KUBA|cygara
+BRAZYLIA|karnawał
+ARGENTYNA|tango
+CHILE|Andy
+PERU|Machu Picchu
+AUSTRALIA|kangur
+WARSZAWA|Syrenka
+KRAKÓW|smok
+GDAŃSK|Neptun
+WROCŁAW|krasnale
+POZNAŃ|koziołki
+ŁÓDŹ|Piotrkowska
+SZCZECIN|port
+LUBLIN|koziołek
+TORUŃ|pierniki
+ZAKOPANE|Krupówki
+SOPOT|molo
+GDYNIA|Dar Pomorza
+KATOWICE|Spodek
+BIAŁYSTOK|Podlasie
+RZESZÓW|Podkarpacie
+OPOLE|festiwal
+KIELCE|scyzoryki
+OLSZTYN|Warmia
+ZAMOŚĆ|perła renesansu
+MALBORK|zamek krzyżacki
+KOWARY|Karkonosze
+REYKJAVIK|stolica Islandii
+PARYŻ|miasto miłości
+LONDYN|Big Ben
+RZYM|Koloseum
+MADRYT|Real
+BERLIN|mur
+WIEDEŃ|walc
+PRAGA|Hradczany
+BUDAPESZT|Dunaj
+AMSTERDAM|kanały
+BRUKSELA|Atomium
+LIZBONA|tramwaj
+ATENY|Akropol
+MOSKWA|Kreml
+KIJÓW|Dniepr
+NOWY|York
+TOKIO|stolica Japonii
+PEKIN|Zakazane Miasto
+DUBAJ|Burdż Chalifa
+KAIR|piramidy
+SYDNEY|opera
+RIO|de Janeiro
+WISŁA|królowa
+ODRA|granica
+WARTA|Poznań
+BUG|graniczna
+SAN|Przemyśl
+NIL|Egipt
+DUNAJ|modry
+REN|Lorelei
+SEKWANA|Paryż
+TAMIZA|Londyn
+WOŁGA|Rosja
+AMAZONKA|dżungla
+MISSISIPI|Tom Sawyer
+TATRY|Giewont
+RYSY|najwyższy w Polsce
+GIEWONT|krzyż
+ŚNIEŻKA|Karkonosze
+KARKONOSZE|Śnieżka
+BIESZCZADY|połoniny
+PIENINY|spływ
+ALPY|Mont Blanc
+HIMALAJE|Everest
+ANDY|Aconcagua
+URAL|granica Azji
+SAHARA|piasek
+GOBI|pustynia
+BAŁTYK|nasze morze
+ATLANTYK|ocean
+PACYFIK|Spokojny
+ARKTYKA|biegun północny
+ANTARKTYDA|pingwiny
+EUROPA|kontynent
+AZJA|kontynent
+AFRYKA|kontynent
+AMERYKA|Kolumb
+MAZURY|jeziora
+KASZUBY|Kaszebe
+PODHALE|górale
+ŚLĄSK|kopalnie
+POMORZE|morze
+MAZOWSZE|Warszawa
+HEL|półwysep
+MIESZKO|chrzest
+CHROBRY|pierwszy król
+JAGIEŁŁO|Grunwald
+SOBIESKI|Wiedeń 1683
+KOŚCIUSZKO|kopiec
+PIŁSUDSKI|marszałek
+WAŁĘSA|Solidarność
+SOLIDARNOŚĆ|związek z 1980
+KOPERNIK|Słońce
+CHOPIN|Fryderyk
+SKŁODOWSKA|Nobel
+MICKIEWICZ|Pan Tadeusz
+SŁOWACKI|Kordian
+SIENKIEWICZ|Quo vadis
+REYMONT|Chłopi
+PRUS|Lalka
+SZYMBORSKA|Nobel 1996
+MIŁOSZ|Nobel 1980
+LEM|Solaris
+TOKARCZUK|Nobel
+WIEDŹMIN|Geralt
+GERALT|z Rivii
+SAPKOWSKI|Wiedźmin
+KOPCIUSZEK|zgubiony pantofelek
+ŚNIEŻKA|i siedmiu krasnoludków
+CZERWONY|Kapturek
+KAPTUREK|czerwony
+WILK|zjadł babcię
+PINOKIO|rośnie mu nos
+ALADYN|lampa
+DŻIN|z lampy
+SMERFY|niebiescy
+SMERFETKA|jedyna
+GARGAMEL|wróg Smerfów
+REKSIO|pies
+BOLEK|i Lolek
+LOLEK|i Bolek
+KOZIOŁEK|Matołek
+TYTUS|Romek i A'Tomek
+KAJKO|i Kokosz
+KOKOSZ|i Kajko
+KUBUŚ|Puchatek
+PROSIACZEK|przyjaciel Kubusia
+KŁAPOUCHY|osiołek
+TYGRYSEK|skacze
+MUMINKI|trolle
+SHREK|ogr
+FIONA|żona Shreka
+HARRY|Potter
+POTTER|Harry
+HOGWART|szkoła magii
+ZORRO|Z na ścianie
+TARZAN|król dżungli
+SHERLOCK|Holmes
+HOLMES|Sherlock
+WATSON|doktor
+BOND|James
+DRAKULA|wampir
+FRANKENSTEIN|potwór
+GODZILLA|potwór
+KING|Kong
+YODA|mistrz Jedi
+JEDI|rycerz
+VADER|Darth
+ODYN|bóg Asgardu
+THOR|młot
+LOKI|psotnik
+FREJA|bogini
+ASGARD|świat bogów
+WALHALLA|raj wojowników
+EDDA|sagi
+SAGA|islandzka
+WIKING|drakkar
+TROLL|islandzki
+ELF|islandzki
+ZEUS|piorun
+HERA|żona Zeusa
+ATENA|sowa
+APOLLO|lira
+ARES|wojna
+HERMES|posłaniec
+HADES|podziemia
+POSEJDON|trójząb
+AFRODYTA|piana
+EROS|strzały
+HERKULES|dwanaście prac
+ACHILLES|pięta
+ODYSEUSZ|Itaka
+TROJA|koń
+MEDUZA|wzrok zamienia w kamień
+PEGAZ|skrzydła
+CENTAUR|pół koń
+SFINKS|zagadka
+FENIKS|z popiołów
+SMOK|wawelski
+SYRENA|warszawska
+BAZYLISZEK|warszawski
+WARS|i Sawa
+SAWA|i Wars
+KRAK|legendarny król
+WANDA|Kopiec
+LECH|Czech i Rus
+OPERA|Carmen
+CARMEN|opera Bizeta
+TOSCA|Puccini
+AIDA|Verdi
+NABUCCO|Verdi
+HALKA|Moniuszko
+BALET|Jezioro łabędzie
+FILM|kino
+KINO|seans
+TEATR|scena
+SCENA|teatr
+KURTYNA|w teatrze
+WIDOWNIA|publiczność
+OKLASKI|brawa
+BIS|na koncercie
+KONCERT|na żywo
+FESTIWAL|muzyki
+ORKIESTRA|dyrygent
+DYRYGENT|batuta
+BATUTA|pałeczka
+NUTY|zapis
+MELODIA|nucona
+PIOSENKA|refren
+REFREN|powtarzany
+ZWROTKA|w piosence
+PRZEBÓJ|hit
+ALBUM|płyta
+PŁYTA|winylowa
+GRAMOFON|winyle
+JAZZ|improwizacja
+BLUES|smutek
+ROCK|gitary
+REGGAE|Marley
+RAP|hip-hop
+DISCO|polo
+TECHNO|bit
+OPERETKA|lekka opera
+MUSICAL|Broadway
+POWIEŚĆ|książka
+OPOWIADANIE|krótka proza
+WIERSZ|rymy
+BAJKA|morał
+BAŚŃ|czary
+LEGENDA|podanie
+MIT|grecki
+PRZYSŁOWIE|mądrość ludowa
+ZAGADKA|łamigłówka
+REBUS|obrazki
+KRZYŻÓWKA|hasła
+MUZEUM|wystawa
+GALERIA|obrazy
+OBRAZ|płótno
+PORTRET|twarz
+PEJZAŻ|krajobraz
+MARTWA|natura
+RZEŹBA|posąg
+POMNIK|cokół
+KOLUMNA|Zygmunta
+ZAMEK|warowny
+PAŁAC|kultury
+KATEDRA|wawelska
+KOŚCIÓŁ|wieża
+MOST|nad rzeką
+WIEŻA|Eiffla
+PIRAMIDA|Cheopsa
+KOLOSEUM|gladiatorzy
+AKROPOL|Partenon

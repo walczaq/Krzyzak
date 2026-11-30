@@ -1,0 +1,283 @@
+# Uzupełnianki: _ to brakujący kawałek (dopisane 2026-11-30)
+KOT|_wica
+KOT|_let
+PIES|_ek
+LAS|_er
+LAS|_ka
+LIS|_t
+LIS|_tek
+DOM|_ek
+DOM|_ator
+BAL|_on
+BAL|_kon
+BAL|_et
+RAK|_ieta
+RAK|_ietka
+MAK|_aron
+MAK|_ijaż
+SER|_ce
+SER|_wis
+SER|_nik
+PAN|_da
+PAN|_cerz
+PAN|_tera
+PAN|_tofel
+TOR|_ba
+TOR|_t
+TOR|_nado
+KAR|_ta
+KAR|_p
+KAR|_ton
+KOS|_mos
+KOS|_tka
+KOS|_metyk
+MAT|_ka
+MAT|_ura
+MAT|_ematyka
+PAS|_ta
+PAS|_ek
+PAS|_ieka
+PAS|_ażer
+SOK|_ół
+LOT|_os
+LOT|_nik
+LOT|_eria
+KOC|_ioł
+WAL|_c
+WAL|_izka
+WAL|_ka
+RAJ|_d
+KURA|_tor
+KUR|_tka
+KUR|_s
+GAZ|_eta
+GAZ|_ela
+GAZ|_on
+PAL|_ma
+PAL|_eta
+PAL|_ec
+SEN|_ator
+SEN|_at
+MUR|_arz
+BUT|_elka
+BUT|_ik
+WAR|_ta
+WAR|_ga
+WAR|_kocz
+LEN|_iwiec
+BAR|_an
+BAR|_ka
+BAR|_szcz
+BAR|_ykada
+TAR|_ka
+TAR|_cza
+MAR|_ka
+MAR|_chew
+MAR|_zec
+MAR|_mur
+KAP|_usta
+KAP|_tur
+KAP|_ral
+KAP|_itan
+GRA|_bie
+GRA|_nat
+GRA|_nit
+GRA|_fit
+MIS|_ka
+MIS|_ja
+NOC|_leg
+NOS|_ek
+NOS|_orożec
+SOS|_na
+SOS|_nowiec
+LOK|_aj
+LOK|_omotywa
+ROD|_zina
+CEL|_ownik
+BIS|_kup
+BIS|_kwit
+ŁUK|_asz
+WIR|_us
+OSA|_da
+BÓB|_r
+GAJ|_owy
+MAJ|_onez
+MAJ|_ątek
+MAJ|_ster
+KOŃ|_czyna
+KOŃ|_cówka
+SUM|_a
+DYM|_ek
+LEW|_ar
+LEW|_atywa
+KIT|_ara
+MIT|_enka
+OKO|_lica
+KAW|_ałek
+KAW|_iarnia
+KAWA|_ler
+KAWA|_lerka
+POT|_ok
+POT|_wór
+POT|_ęga
+POT|_rawa
+KOŁ|_dra
+KOŁ|_ysanka
+ZEW|_nątrz
+PUCH|_ar
+ŁAD|_unek
+ŁAD|_owarka
+DRZE|_wo
+NIE|_bo
+NIE|_dziela
+KREW|_etka
+CYK|_lop
+TAK|_sówka
+TAKT|_yka
+RUM|_ianek
+RUM|_unia
+RAMA|_dan
+PIK|_nik
+PIK|_antny
+SAD|_zawka
+ŻAR|_ówka
+ŻAR|_t
+ŻAR|_łok
+KIJ|_ów
+LAK|_ier
+BUK|_iet
+MAJ|_tki
+SZAL|_eniec
+SZAL|_upa
+SZAŁ|_as
+KRAN|_ik
+KARA|_wan
+KARA|_luch
+KARA|_bin
+KARA|_oke
+PARA|_sol
+PARA|_pet
+PARA|_wan
+PARA|_lotnia
+KOMA|_r
+KOMAR|_ek
+DIA|_bełek
+DIA|_ment
+DIA|_gnoza
+DIA|_log
+DI|_eta
+DI|_nozaur
+ALGO|_rytm
+LOGA|_rytm
+RYTM|loga_
+LOG|ana_
+LOG|dia_
+LOG|kata_
+SKOP|tele_
+SKOP|mikro_
+FON|tele_
+FON|mikro_
+GRAF|foto_
+GRAF|kali_
+METR|termo_
+METR|baro_
+METR|kilo_
+NAUT|astro_
+NAUT|kosmo_
+LOGIA|bio_
+LOGIA|geo_
+LOGIA|eko_
+GRAFIA|foto_
+GRAFIA|geo_
+ZOFIA|filo_
+TEKA|biblio_
+TEKA|dyskot_
+TEKA|ap_
+TEKA|pinako_
+MANIA|klepto_
+MANIA|mega_
+FOBIA|klaustro_
+FOBIA|arachno_
+KRATA|demo_
+KRATA|arysto_
+DROM|hipo_
+DROM|aero_
+DROM|palin_
+PORT|lotni_
+PORT|pasz_
+PORT|re_
+NOGA|hulaj_
+WIEC|leni_
+NIK|lot_
+NIK|cel_
+NIK|pracow_
+ARZ|lek_
+ARZ|piek_
+ARZ|mal_
+ATKA|łop_
+ATKA|kr_
+OWA|teści_
+GROCH|_ z kapustą
+GROCH|_ o ścianę
+KAPUSTA|groch z _
+KAPUSTA|kiszona _
+ŚCIANA|groch o _
+MAŁPI|_ gaj
+NOGA|lewa _
+NOGI|wziąć _ za pas
+RĘKA|_ rękę myje
+RĘKĘ|mieć złotą _
+WŁOS|o _
+WŁOS|_ się jeży
+WŁOSY|_ dęba
+CHLEB|_ z masłem
+MASŁO|maślane _
+SŁOWO|_ się rzekło
+KOBYŁKA|_ u płota
+PŁOTA|kobyłka u _
+GRZYB|stary _
+GRZYBY|po deszczu jak _
+PIES|tu leży _ pogrzebany
+BOGA|jak u pana _ za piecem
+PIECEM|jak u Pana Boga za _
+WILKA|o _ mowa
+MOWA|o wilku _
+KOŁEM|życie toczy się _
+KARTY|odkryć _
+LAS|nie ma _
+LASU|nosić drwa do _
+DRWA|nosić _ do lasu
+WODA|_ na młyn
+MŁYN|woda na _
+BEZ|_ łaski
+ŁASKI|bez _
+KAMIEŃ|_ węgielny
+WĘGIEL|czarny jak _
+ŚNIEG|biały jak _
+MLEKO|po rozlanym _
+ROZLANYM|płakać nad _ mlekiem
+ŁZY|krokodyle _
+ŁZAMI|płakać rzewnymi _
+SERCE|_ z kamienia
+KAMIENIA|serce z _
+ZŁOTO|_, co się świeci
+MILCZENIE|_ jest złotem
+MOWA|_ jest srebrem
+SREBREM|mowa jest _
+ZŁOTEM|milczenie jest _
+APETYT|_ rośnie w miarę jedzenia
+SKÓRA|_ na niedźwiedziu
+NIEDŹWIEDZIU|skóra na _
+DZIELIĆ|_ skórę na niedźwiedziu
+GWIAZDKA|_ z nieba
+NIEBA|gwiazdka z _
+DYM|_ bez ognia
+OGNIA|nie ma dymu bez _
+KOŃCA|bez _
+JĘZYKA|na końcu _
+MIARA|_ cierpliwości
+KROPLA|_ w morzu
+MORZU|kropla w _
+IGŁA|_ w stogu siana
+SIANA|igła w stogu _
+STOGU|igła w _ siana

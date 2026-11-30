@@ -1,0 +1,197 @@
+# Hasła z podtekstem, część 2 (dopisane 2026-11-30)
+KIEŁBASA|na grilla i nie tylko
+PARÓWKA|w bułce
+OGÓREK|długi i zielony
+CUKINIA|większa od ogórka
+BAKŁAŻAN|fioletowe emoji
+BANAN|obrać i zjeść
+ŚLIWKA|soczysta
+MORELA|meszek
+BRZOSKWINIA|meszek i emoji
+MELONY|para
+ARBUZY|para dużych
+JABŁUSZKA|para małych
+WISIENKA|na torcie
+MALINKA|na szyi
+JAGÓDKA|pieszczotliwie
+CYCKI|biust (pot.)
+BUFORY|biust (pot.)
+DEKOLT|zagląda się tam
+ZAGLĄDANIE|w dekolt
+PUPA|klaps
+TYŁEK|kształtny
+POŚLADEK|jeden z dwóch
+KOLANO|pod stołem
+STOPA|pod stołem
+STÓŁ|nóżka pod _
+NÓŻKA|pod stołem
+DOTYK|pod stołem
+RĘKA|na kolanie
+KOLANKO|w mini
+MINI|spódniczka
+SPÓDNICZKA|krótka
+OBCASY|wysokie
+SZPILKI|i pończochy
+POŃCZOCHA|z koronką
+KORONKI|czarne
+CZERWIEŃ|bielizny
+SATYNA|pościel
+JEDWAB|na skórze
+SKÓRA|gęsia
+MASAŻ|pleców i nie tylko
+OLEJEK|rozgrzewający
+ŚWIECE|zapachowe
+KADZIDEŁKO|nastrój
+NASTRÓJ|romantyczny
+MUZYKA|nastrojowa
+SAKSOFON|w tle
+BOLERO|Ravela i rytm
+TANGO|namiętne
+SALSA|gorąca
+LAMBADA|zakazany taniec
+TANIEC|przytulany
+WOLNY|taniec przytulany
+PRZYTULANKA|wolny
+POCAŁUNEK|namiętny
+NAMIĘTNOŚĆ|płomień
+PŁOMIEŃ|uczucia
+ŻAR|namiętności
+OGIEŃ|w sypialni
+ROZPALIĆ|ogień
+ROZPALONY|gorący
+GORĄCY|seksowny
+SEKSOWNY|gorący
+SEKSAPIL|urok
+UROK|osobisty
+WDZIĘK|kobiecy
+PONĘTNA|kusząca
+KUSZĄCA|ponętna
+POKUSA|grzech
+GRZECH|słodki
+ZAKAZANY|owoc
+OWOC|zakazany
+JABŁKO|z raju i grzech
+RAJ|na ziemi
+NIEBO|siódme
+SIÓDME|niebo
+EKSTAZA|uniesienie
+UNIESIENIE|ekstaza
+ROZKOSZ|przyjemność
+PRZYJEMNOŚĆ|rozkosz
+WESTCHNIENIE|ach
+JĘKI|za ścianą
+SKRZYPIENIE|łóżka
+SPRĘŻYNY|w łóżku
+MATERAC|na podłodze
+PODŁOGA|zamiast łóżka
+STÓŁ|kuchenny i namiętność
+PRALKA|wiruje
+WIROWANIE|w pralce
+AUTO|na tylnym siedzeniu
+SIEDZENIE|tylne
+PARKING|leśny
+PARA|w samochodzie
+ZAPAROWANE|szyby
+SZYBY|zaparowane
+WINDA|zatrzymana
+SCHODY|na klatce
+KLATKA|schodowa
+PRZEBIERALNIA|we dwoje
+KABINA|prysznicowa
+DUCHOTA|w kabinie
+WAKACJE|z kochankiem
+NARTY|i grzane wino
+SAUNA|nago
+GOLAS|w saunie
+RĘCZNIK|tylko
+NAGUSEK|golas
+SZLAFROK|rozchylony
+RANEK|leniwy
+ŁÓŻKO|niepościelone
+KAWA|w łóżku
+ŚNIADANIE|nago
+KOSZULA|jego, na niej
+BOKSERKI|jego
+MAJTECZKI|jej
+FIGI|majtki
+TANGA|majtki
+BIUSTONOSZ|stanik
+STANIK|push-up
+GORSET|ściśnięty
+PIERSI|biust
+BIUST|okazały
+TALIA|wcięcie
+BIODRA|kołysanie
+KOŁYSANIE|bioder
+SPOJRZENIE|spod rzęs
+RZĘSY|trzepot
+TRZEPOT|rzęs
+OCZKO|puścić
+USTA|pełne
+WARGI|ponętne
+JĘZYK|w uchu
+UCHO|przygryzione
+PRZYGRYZIENIE|ucha
+SZYJA|całowana
+OBOJCZYK|całowany
+PLECY|drapane
+PAZNOKCIE|na plecach
+DRAPANIE|pleców
+ŚLAD|na szyi
+PAMIĄTKA|z nocy
+TAJEMNICA|alkowy
+ALKOWA|sypialnia
+BUDUAR|damski pokój
+SYPIALNIA|tajemnice
+DYWAN|przed kominkiem
+SKÓRA|futro przed kominkiem
+WINO|i świece
+TRUSKAWKI|i szampan
+CZEKOLADA|roztopiona
+ŚMIETANKA|bita
+LODY|lizane
+LIZAK|na patyku
+GRUSZKA|kształtna
+TRUSKAWKA|czerwona jak usta
+POMIDOR|czerwony ze wstydu
+WSTYD|rumieniec
+RUMIEŃCE|po wszystkim
+PAPIEROSEK|po
+POTEM|papieros
+WSPÓLNY|prysznic
+NIEGRZECZNY|chłopiec
+NIEGRZECZNA|dziewczynka
+KARA|za bycie niegrzeczną
+KLAPS|kara
+NAGRODA|za grzeczność
+GRZECZNY|nudny
+NUDNY|grzeczny
+SZALONY|w łóżku
+NOC|szalona
+SZALEŃSTWO|nocy
+ZABAWA|dla dorosłych
+DOROŚLI|tylko dla _
+OSIEMNAŚCIE|lat i więcej
+CENZURA|piknięcie
+PIKNIĘCIE|cenzura
+GWIAZDKI|zamiast brzydkich słów
+KROPKI|zamiast słowa
+DOMYSŁ|niedopowiedzenie
+NIEDOPOWIEDZENIE|domysł
+PODTEKST|ukryty sens
+ALUZJA|przytyk
+DWUZNACZNOŚĆ|podtekst
+DWUZNACZNY|z podtekstem
+FIGLARNY|psotny
+PSOTNY|figlarny
+ŁOBUZ|niegrzeczny
+ŁOBUZICA|niegrzeczna
+ZBERESZNIK|psotnik
+FIGIEL|psota
+PSOTA|figiel
+POŻĄDANIE|chcica
+CHCICA|pożądanie (pot.)
+OCHOTA|na więcej
+SMAK|na ciebie
+APETYT|na miłość
+GŁÓD|uczuć

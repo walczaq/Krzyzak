@@ -1,0 +1,296 @@
+# Sport, szkoła, technika, czas (dopisane 2026-11-30)
+PIŁKA|nożna
+FUTBOL|piłka nożna
+SIATKÓWKA|siatka
+KOSZYKÓWKA|kosz
+RĘCZNA|piłka _
+TENIS|rakieta
+BADMINTON|lotka
+LOTKA|badminton
+HOKEJ|krążek
+KRĄŻEK|hokej
+GOLF|dołek
+BOKS|rękawice
+JUDO|kimono
+KARATE|kata
+ZAPASY|mata
+SZERMIERKA|floret
+FLORET|szermierka
+SZPADA|szermierka
+ŁUCZNICTWO|łuk
+STRZELECTWO|tarcza
+KOLARSTWO|rower
+PŁYWANIE|basen
+NURKOWANIE|płetwy
+SURFING|deska
+ŻEGLARSTWO|jacht
+WIOŚLARSTWO|łódź
+KAJAKARSTWO|kajak
+NARCIARSTWO|narty
+SNOWBOARD|deska
+ŁYŻWIARSTWO|łyżwy
+BIATHLON|karabin
+SKOKI|narciarskie
+BIEGI|narciarskie
+MARATON|42 km
+SPRINT|sto metrów
+SZTAFETA|pałeczka
+PŁOTKI|bieg
+SKOK|w dal
+TYCZKA|skok
+KULA|pchnięcie
+MŁOT|rzut
+DYSK|rzut
+OSZCZEP|rzut
+GIMNASTYKA|kółka
+AKROBATYKA|salto
+SALTO|przewrót
+JOGA|asany
+FITNESS|ćwiczenia
+AEROBIK|ćwiczenia
+PILATES|ćwiczenia
+POMPKI|ćwiczenie
+PRZYSIAD|ćwiczenie
+BRZUSZKI|ćwiczenie
+HANTLE|ciężarki
+SZTANGA|ciężary
+BIEŻNIA|bieg
+ROWER|stacjonarny
+TRENING|ćwiczenia
+MECZ|spotkanie
+TURNIEJ|zawody
+LIGA|mistrzów
+PUCHAR|świata
+MEDAL|złoty
+PODIUM|trzy stopnie
+FINAŁ|ostatni mecz
+PÓŁFINAŁ|przed finałem
+KARNY|rzut
+KORNER|rzut rożny
+AUT|wyrzut
+SPALONY|ofsajd
+FAUL|przewinienie
+KARTKA|czerwona
+GWIZDEK|sędziego
+BRAMKA|gol
+SŁUPEK|bramki
+POPRZECZKA|bramki
+SIATKA|bramki
+BOISKO|murawa
+STADION|trybuny
+TRYBUNA|kibice
+KIBICE|doping
+DOPING|kibiców
+DRUŻYNA|zespół
+REPREZENTACJA|narodowa
+OLIMPIADA|igrzyska
+IGRZYSKA|olimpijskie
+REKORD|świata
+MISTRZ|świata
+SZKOŁA|lekcje
+KLASA|uczniowie
+LEKCJA|godzina
+PRZERWA|dzwonek
+DZWONEK|na przerwę
+TABLICA|kreda
+KREDA|tablica
+ŁAWKA|szkolna
+PLECAK|tornister
+PIÓRNIK|długopisy
+ZESZYT|notatki
+PODRĘCZNIK|książka
+SPRAWDZIAN|test
+KARTKÓWKA|niezapowiedziana
+EGZAMIN|matura
+MATURA|egzamin dojrzałości
+ŚWIADECTWO|oceny
+OCENA|stopień
+DYPLOM|ukończenia
+INDEKS|studenta
+UCZELNIA|uniwersytet
+SESJA|egzaminy
+WYKŁAD|aula
+AULA|sala wykładowa
+MATEMATYKA|liczby
+FIZYKA|siła
+CHEMIA|reakcje
+BIOLOGIA|życie
+GEOGRAFIA|mapy
+HISTORIA|dzieje
+POLSKI|język
+ANGIELSKI|język
+WF|gimnastyka
+PLASTYKA|rysunek
+MUZYKA|nuty
+INFORMATYKA|komputery
+DODAWANIE|plus
+ODEJMOWANIE|minus
+MNOŻENIE|razy
+DZIELENIE|przez
+SUMA|wynik dodawania
+RÓŻNICA|wynik odejmowania
+ILOCZYN|wynik mnożenia
+ILORAZ|wynik dzielenia
+ZERO|nic
+JEDEN|1
+DWA|2
+TRZY|3
+CZTERY|4
+PIĘĆ|5
+SZEŚĆ|6
+SIEDEM|7
+OSIEM|8
+DZIEWIĘĆ|9
+DZIESIĘĆ|10
+DWANAŚCIE|tuzin
+STO|setka
+TYSIĄC|kawałek
+MILION|liczba
+POŁOWA|pół
+ĆWIERĆ|jedna czwarta
+TRÓJKĄT|trzy boki
+KWADRAT|cztery boki
+KOŁO|okrąg
+OKRĄG|koło
+PROSTOKĄT|boki
+ROMB|figura
+KULA|bryła
+SZEŚCIAN|kostka
+STOŻEK|lody
+WALEC|bryła
+PROMIEŃ|r
+ŚREDNICA|przez środek
+KĄT|prosty
+METR|długość
+KILOGRAM|waga
+LITR|objętość
+SEKUNDA|chwila
+MINUTA|sześćdziesiąt sekund
+GODZINA|sześćdziesiąt minut
+DOBA|dzień i noc
+DZIEŃ|i noc
+NOC|ciemność
+RANEK|świt
+POŁUDNIE|dwunasta
+WIECZÓR|zmierzch
+PÓŁNOC|dwunasta w nocy
+TYDZIEŃ|siedem dni
+MIESIĄC|trzydzieści dni
+ROK|dwanaście miesięcy
+WIEK|stulecie
+STULECIE|sto lat
+EPOKA|era
+STYCZEŃ|nowy rok
+LUTY|walentynki
+MARZEC|wiosna
+KWIECIEŃ|plecień
+MAJ|matury
+CZERWIEC|lato
+LIPIEC|wakacje
+SIERPIEŃ|żniwa
+WRZESIEŃ|szkoła
+PAŹDZIERNIK|liście
+LISTOPAD|szaro
+GRUDZIEŃ|święta
+WIOSNA|kwiaty
+LATO|upał
+JESIEŃ|liście
+ZIMA|śnieg
+WCZORAJ|przedwczoraj
+DZISIAJ|teraz
+JUTRO|pojutrze
+ZARAZ|za chwilę
+TERAZ|w tej chwili
+ZAWSZE|nigdy
+NIGDY|zawsze
+CZĘSTO|rzadko
+RZADKO|często
+KOMPUTER|procesor
+PROCESOR|mózg komputera
+PAMIĘĆ|RAM
+DYSK|twardy
+PLIK|dokument
+FOLDER|katalog
+KATALOG|folder
+PROGRAM|aplikacja
+APLIKACJA|program
+GRA|komputerowa
+INTERNET|sieć
+STRONA|internetowa
+LINK|odnośnik
+EMAIL|poczta
+HASŁO|logowanie
+LOGIN|nazwa
+KONTO|profil
+PROFIL|konto
+ROBOT|automat
+DRON|latający
+SATELITA|orbita
+RAKIETA|kosmos
+TELESKOP|gwiazdy
+MIKROSKOP|bakterie
+LASER|wiązka
+MAGNES|przyciąga
+PRĄD|elektryczny
+NAPIĘCIE|wolty
+BATERIA|ogniwo
+SILNIK|motor
+KOŁO|zębate
+ŚRUBA|okrętowa
+DŹWIGNIA|Archimedes
+WAGA|szalki
+TERMOMETR|stopnie
+BAROMETR|ciśnienie
+KOMPAS|północ
+ZEGAR|wskazówki
+AUTO|samochód
+SAMOCHÓD|auto
+MOTOCYKL|motor
+SKUTER|motorower
+ROWER|dwa kółka
+HULAJNOGA|elektryczna
+AUTOBUS|przystanek
+TRAMWAJ|szyny
+POCIĄG|dworzec
+METRO|podziemne
+SAMOLOT|lotnisko
+HELIKOPTER|śmigłowiec
+ŚMIGŁOWIEC|helikopter
+STATEK|port
+PROM|przeprawa
+ŁÓDŹ|wiosła
+JACHT|żagle
+KAJAK|wiosło
+PONTON|dmuchany
+TRAKTOR|pole
+KOMBAJN|żniwa
+CIĘŻARÓWKA|towar
+KARETKA|szpital
+RADIOWÓZ|policja
+STRAŻ|pożarna
+TAKSÓWKA|kurs
+PALIWO|benzyna
+BENZYNA|tankowanie
+DIESEL|ropa
+OPONA|koło
+KIEROWNICA|skręt
+HAMULEC|stop
+GAZ|pedał
+SPRZĘGŁO|pedał
+BIEG|wsteczny
+LUSTERKO|wsteczne
+PAS|bezpieczeństwa
+PRAWKO|prawo jazdy
+MANDAT|kara
+PARKING|miejsce
+GARAŻ|auto
+DROGA|szosa
+SZOSA|droga
+AUTOSTRADA|szybka
+SKRZYŻOWANIE|światła
+RONDO|krąg
+MOST|przeprawa
+TUNEL|pod ziemią
+CHODNIK|pieszy
+PRZEJŚCIE|dla pieszych
+ŚWIATŁA|sygnalizacja
