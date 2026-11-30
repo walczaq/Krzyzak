@@ -1,0 +1,1243 @@
+# Hasła ambitne: psychologia, filozofia, nauka, F1, gry wideo, kino, literatura, sztuka, muzyka, historia, mity, sport, łacina
+# Psychologia
+JUNG|nieświadomość zbiorowa
+JUNG|archetypy i cień
+FREUD|ojciec psychoanalizy
+FREUD|id, ego, superego
+ADLER|kompleks niższości
+PAWŁOW|odruch warunkowy
+PAWŁOW|pies i dzwonek
+SKINNER|warunkowanie sprawcze
+MASLOW|piramida potrzeb
+PIAGET|rozwój poznawczy dzieci
+ERIKSON|kryzysy rozwojowe
+FROMM|Ucieczka od wolności
+MILGRAM|badanie posłuszeństwa
+ZIMBARDO|więzienie stanfordzkie
+KAHNEMAN|Pułapki myślenia
+FRANKL|w poszukiwaniu sensu
+ID|nieświadome popędy
+SUPEREGO|wewnętrzny cenzor
+ARCHETYP|wzorzec według Junga
+CIEŃ|archetyp Junga
+ANIMA|kobieca strona u Junga
+ANIMUS|męska strona u Junga
+PERSONA|maska społeczna
+JAŹŃ|archetyp całości
+MANDALA|symbol pełni u Junga
+LIBIDO|energia popędu
+TANATOS|popęd śmierci
+EROS|popęd życia u Freuda
+WYPARCIE|mechanizm obronny
+PROJEKCJA|swoje cechy u innych
+REGRESJA|cofnięcie się w rozwoju
+TRAUMA|uraz psychiczny
+KATHARSIS|oczyszczenie
+EMPATIA|wczuwanie się
+INTUICJA|szósty zmysł
+HIPNOZA|trans na zawołanie
+PLACEBO|cukrowa pigułka
+NOCEBO|szkodzi przez wiarę
+DYSONANS|_ poznawczy
+FLOW|stan przepływu
+AMNEZJA|utrata pamięci
+KOMPLEKS|_ Edypa
+EDYP|zgadł zagadkę Sfinksa
+ELEKTRA|kompleks córki
+NARCYZM|zapatrzenie w siebie
+PSYCHE|dusza po grecku
+TERAPIA|leczenie rozmową
+KOZETKA|mebel psychoanalityka
+RORSCHACH|test plam atramentu
+IQ|iloraz inteligencji
+EQ|inteligencja emocjonalna
+SNY|Freud je objaśniał
+REM|faza snu z marzeniami
+MEM|pojęcie Dawkinsa
+BARNUM|efekt horoskopu
+PIGMALION|efekt oczekiwań
+HALO|efekt aureoli
+ZEIGARNIK|niedokończone pamiętamy
+DUNNING|_-Kruger
+MANDELA|efekt fałszywej pamięci
+MOTYLA|efekt _
+OCKHAM|autor brzytwy
+BRZYTWA|_ Ockhama
+MURPHY|co może pójść źle
+PARETO|zasada 80/20
+HIPOKAMP|pamięć w mózgu
+KORA|_ mózgowa
+ODRUCH|_ Pawłowa
+BODZIEC|wywołuje reakcję
+MOTYWACJA|wewnętrzny napęd
+SAMOOCENA|zdanie o sobie
+PERCEPCJA|postrzeganie
+UWAŻNOŚĆ|mindfulness
+WGLĄD|nagłe zrozumienie
+CHARYZMA|dar porywania tłumów
+ALTRUIZM|bezinteresowność
+HEDONIZM|kult przyjemności
+ASCEZA|wyrzeczenie
+ATARAKSJA|spokój ducha (Epikur)
+NOSTALGIA|tęsknota za przeszłością
+ETOS|wzorzec postaw
+PATOS|wzniosłość
+LOGOS|słowo i rozum
+AGAPE|miłość bezinteresowna
+HYBRIS|pycha bohatera
+NEMEZIS|kara za pychę
+FATUM|przeznaczenie
+# Filozofia
+KANT|imperatyw kategoryczny
+KANT|Krytyka czystego rozumu
+HEGEL|duch dziejów
+NIETZSCHE|Bóg umarł
+NIETZSCHE|Tako rzecze Zaratustra
+COGITO|_ ergo sum
+ERGO|cogito _ sum
+SARTRE|Mdłości
+CAMUS|Dżuma
+SYZYF|bohater eseju Camusa
+SYZYF|toczy głaz pod górę
+PLATON|mit jaskini
+DIOGENES|mieszkał w beczce
+EPIKUR|ogród i przyjemność
+SENEKA|Listy moralne
+AURELIUSZ|Marek, Rozmyślania
+STOIK|niewzruszony mędrzec
+STOICYZM|filozofia spokoju
+HUME|szkocki empirysta
+LOCKE|tabula rasa
+HOBBES|Lewiatan
+LEWIATAN|dzieło Hobbesa
+LEWIATAN|morski potwór z Biblii
+MARKS|Kapitał
+KAPITAŁ|dzieło Marksa
+SPINOZA|Bóg albo natura
+LEIBNIZ|monady
+MONADA|byt Leibniza
+TALES|z Miletu
+HERAKLIT|wszystko płynie
+PANTA|_ rhei
+ZENON|Achilles i żółw
+PARADOKS|pozorna sprzeczność
+PITAGORAS|twierdzenie o trójkącie
+EUKLIDES|Elementy
+ETYKA|nauka o moralności
+LOGIKA|nauka o wnioskowaniu
+ESTETYKA|filozofia piękna
+ONTOLOGIA|nauka o bycie
+SYLOGIZM|rozumowanie z przesłanek
+APORIA|problem bez wyjścia
+MAJEUTYKA|metoda Sokratesa
+UTOPIA|dzieło Morusa
+DYSTOPIA|Rok 1984
+NIHILIZM|wiara w nic
+ABSURD|Camus i Beckett
+EMPIRYZM|wiedza z doświadczenia
+IDEALIZM|idee ponad materię
+DUALIZM|ciało i dusza
+TAO|droga Laozi
+LAOZI|Tao te ching
+ZEN|buddyjska medytacja
+KARMA|skutki czynów
+NIRWANA|wygaszenie w buddyzmie
+MANTRA|powtarzana formuła
+JIN|_ i jang
+JANG|jin i _
+KSIĄŻĘ|dzieło Machiavellego
+ROUSSEAU|umowa społeczna
+WOLTER|Kandyd
+KANDYD|bohater Woltera
+HEIDEGGER|Bycie i czas
+HUSSERL|fenomenologia
+ARENDT|banalność zła
+BEAUVOIR|Druga płeć
+FOUCAULT|Nadzorować i karać
+DERRIDA|dekonstrukcja
+INGARDEN|fenomenolog z Krakowa
+TISCHNER|filozofia po góralsku
+BAUMAN|płynna nowoczesność
+HARARI|Sapiens
+DAWKINS|Samolubny gen
+HAWKING|Krótka historia czasu
+SAGAN|Kosmos
+FEYNMAN|fizyk z bongosami
+TESLA|prąd zmienny
+SOFIZMAT|pozornie poprawny błąd
+ERYSTYKA|sztuka wygrywania sporów
+RETORYKA|sztuka przemawiania
+DEMAGOG|podburza tłum
+SOFISTA|płatny mędrzec z Aten
+KONSENSUS|zgoda ogółu
+ANOMALIA|odstępstwo od normy
+HIPOTEZA|przypuszczenie naukowe
+TEORIA|_ względności
+EMPIRIA|doświadczenie
+INDUKCJA|od szczegółu do ogółu
+DEDUKCJA|metoda Sherlocka
+SYNTEZA|łączenie w całość
+ANALIZA|rozkład na części
+KICZ|tandeta udająca sztukę
+EKLEKTYZM|mieszanka stylów
+EFEMERYDA|coś przelotnego
+VANITAS|marność nad marnościami
+# Fizyka i kosmos
+ENTROPIA|miara nieładu
+KWANT|porcja energii
+FOTON|cząstka światła
+BOZON|_ Higgsa
+HIGGS|boska cząstka
+KWARK|składnik protonu
+GLUON|klei kwarki
+NEUTRINO|cząstka-duch
+HADRON|proton lub neutron
+CERN|zderzacz pod Genewą
+LHC|Wielki Zderzacz Hadronów
+PLANCK|stała h
+BOHR|model atomu
+FARADAY|odkrył indukcję
+MAXWELL|równania pola
+OHM|jednostka oporu
+NEWTON|jednostka siły
+PASKAL|jednostka ciśnienia
+TESLA|jednostka indukcji
+KANDELA|jednostka światłości
+PLAZMA|czwarty stan materii
+IZOTOP|odmiana pierwiastka
+FUZJA|synteza jądrowa
+INERCJA|bezwładność
+HORYZONT|_ zdarzeń
+PULSAR|wirująca gwiazda
+KWAZAR|jasne jądro galaktyki
+MGŁAWICA|obłok gazu w kosmosie
+SUPERNOWA|wybuch gwiazdy
+KARZEŁ|biały _
+OLBRZYM|czerwony _
+ANDROMEDA|galaktyka sąsiadka
+ORION|pas trzech gwiazd
+SYRIUSZ|najjaśniejsza gwiazda
+BETELGEZA|czerwony nadolbrzym
+POLARNA|Gwiazda _
+PLEJADY|Siedem Sióstr
+ZODIAK|dwanaście znaków
+EKLIPTYKA|droga Słońca po niebie
+ZENIT|punkt nad głową
+NADIR|punkt pod stopami
+APOGEUM|najdalej od Ziemi
+PERYGEUM|najbliżej Ziemi
+ŚWIETLNY|rok _
+PARSEK|3,26 roku świetlnego
+HUBBLE|teleskop na orbicie
+WEBB|następca Hubble'a
+KEPLER|prawa ruchu planet
+HALLEY|kometa co 76 lat
+GAGARIN|pierwszy w kosmosie
+ARMSTRONG|pierwszy na Księżycu
+APOLLO|program księżycowy
+SPUTNIK|pierwszy satelita
+ŁAJKA|pies w kosmosie
+UZNAŃSKI|drugi Polak w kosmosie
+ISS|stacja na orbicie
+NASA|agencja kosmiczna USA
+ESA|agencja kosmiczna Europy
+# Biologia i chemia
+GENOM|cały DNA organizmu
+CRISPR|nożyczki genetyczne
+MITOZA|podział komórki
+MEJOZA|podział na gamety
+ENZYM|biokatalizator
+HORMON|chemiczny posłaniec
+NEURON|komórka nerwowa
+SYNAPSA|styk neuronów
+DOPAMINA|przekaźnik nagrody
+KORTYZOL|hormon stresu
+ENDORFINY|hormony szczęścia
+INSULINA|obniża cukier
+RYBOSOM|fabryka białek
+PRION|zakaźne białko
+MENDEL|groch i dziedziczenie
+PASTEUR|pogromca wścieklizny
+FLEMING|odkrył penicylinę
+DARWIN|O powstawaniu gatunków
+RNA|kwas rybonukleinowy
+HELISA|kształt DNA
+MUTACJA|zmiana w genie
+DOLLY|sklonowana owca
+SYMBIOZA|współżycie gatunków
+LINNEUSZ|twórca systematyki
+HOMO|_ sapiens
+HOMO|_ homini lupus
+SAPIENS|Homo _
+LUCY|słynny australopitek
+DINOZAUR|gad z mezozoiku
+TRYLOBIT|morska skamieniałość
+AMONIT|skamieniała muszla
+KATALIZA|przyspieszenie reakcji
+PH|kwas czy zasada
+ZASADA|pH powyżej 7
+POLON|odkryty przez Curie
+CURIE|Maria Skłodowska-_
+NOBEL|wynalazca dynamitu
+DYNAMIT|wynalazek Nobla
+OZON|tarcza przed UV
+FREON|niszczył ozon
+EEG|zapis fal mózgu
+EKG|zapis pracy serca
+TOMOGRAF|skanuje warstwami
+# Matematyka i kody
+EULER|liczba e
+GAUSS|krzywa dzwonowa
+FIBONACCI|1, 1, 2, 3, 5, 8
+FRAKTAL|samopodobny kształt
+ALGORYTM|przepis dla komputera
+LOGARYTM|odwrotność potęgi
+CAŁKA|pole pod wykresem
+POCHODNA|tempo zmiany funkcji
+MACIERZ|tablica liczb
+WEKTOR|strzałka z kierunkiem
+SINUS|funkcja kąta
+TANGENS|sinus przez cosinus
+SILNIA|n!
+AKSJOMAT|pewnik
+LEMAT|twierdzenie pomocnicze
+DOWÓD|co należało wykazać
+PARABOLA|wykres x²
+HIPERBOLA|wykres 1/x
+ELIPSA|orbita planety
+TOPOLOGIA|kubek to pączek
+WSTĘGA|_ Möbiusa
+BANACH|lwowski matematyk
+ULAM|twórca Monte Carlo
+TURING|maszyna i Enigma
+ENIGMA|złamana w Polsce 1932
+REJEWSKI|złamał Enigmę
+RÓŻYCKI|kryptolog od Enigmy
+ZYGALSKI|Enigma i płachty
+# Technologia
+PYTHON|język programowania
+JAVA|język z filiżanką
+LINUX|pingwin Tux
+UNIX|system z Bell Labs
+HAKER|włamywacz komputerowy
+TROJAN|złośliwy program-podstęp
+WIKIPEDIA|wolna encyklopedia
+BITCOIN|cyfrowe złoto
+NFT|token niewymienialny
+CHATBOT|rozmawia jak człowiek
+ASIMOV|trzy prawa robotyki
+ANDROID|robot jak człowiek
+CYBORG|człowiek-maszyna
+ROBOT|słowo z dramatu Čapka
+SONAR|radar pod wodą
+HOLOGRAM|obraz 3D
+ENIAC|lampowy komputer USA
+UNESCO|kultura w ONZ
+WHO|zdrowie w ONZ
+MKOL|komitet olimpijski
+# F1 i motorsport
+SENNA|trzy tytuły, Brazylia
+SENNA|legenda McLarena
+PROST|Profesor z Francji
+LAUDA|Nürburgring 1976
+HAMILTON|siedem tytułów F1
+ALONSO|mistrz 2005 i 2006
+VETTEL|4 tytuły z Red Bullem
+KUBICA|GP Kanady 2008
+KUBICA|Le Mans 2025
+NORRIS|mistrz F1 2025
+PIQUET|mistrz 1981, 1983, 1987
+FANGIO|5 tytułów w latach 50.
+CLARK|Jim, gwiazda Lotusa
+STEWART|Jackie, latający Szkot
+SCHUMI|Michael (pot.)
+ROSBERG|mistrz 2016
+BUTTON|mistrz z Brawn GP
+MANSELL|mistrz 1992 z Williamsem
+HUNT|James, mistrz 1976
+HILL|Graham i Damon
+BRABHAM|Jack, mistrz 1966
+MAX|_ Verstappen
+LEWIS|_ Hamilton
+NIKI|_ Lauda
+AYRTON|_ Senna
+ALAIN|_ Prost
+KIMI|_ Räikkönen
+MIKA|_ Häkkinen
+LANDO|_ Norris
+DAMON|_ Hill
+NIGEL|_ Mansell
+ENZO|_ Ferrari
+TOTO|_ Wolff
+NEWEY|Adrian, konstruktor
+MONZA|Świątynia prędkości
+SPA|tor z Eau Rouge
+IMOLA|tor Enzo i Dino Ferrari
+SUZUKA|tor w kształcie ósemki
+ZANDVOORT|tor na wydmach
+SINGAPUR|nocne Grand Prix
+MONAKO|GP w Monte Carlo
+BAKU|GP nad Morzem Kaspijskim
+MONTREAL|tor Villeneuve'a
+FERRARI|stajnia z Maranello
+MCLAREN|stajnia z Woking
+WILLIAMS|stajnia z Grove
+MERCEDES|Srebrne Strzały
+LOTUS|zespół Colina Chapmana
+BENETTON|tytuły Schumachera 94–95
+BRAWN|_ GP, mistrz 2009
+MARANELLO|siedziba Ferrari
+TIFOSI|kibice Ferrari
+SCUDERIA|stajnia po włosku
+PIRELLI|opony F1
+PADOK|zaplecze toru
+PIT|_ stop
+POLE|_ position
+DRS|klapa skrzydła (F1)
+KERS|odzysk energii w F1
+HALO|osłona kokpitu F1
+SLICKI|opony bez bieżnika
+DOCISK|siła aerodynamiczna
+APEX|wierzchołek zakrętu
+SZYKANA|sztuczny zakręt
+SZAMPAN|prysznic na podium
+RUSH|film o Laudzie i Huncie
+OKRĄŻENIE|najszybsze _
+DAKAR|rajd przez pustynię
+MOTOGP|wyścigi motocykli
+GOLLOB|Tomasz, żużel
+# Gry wideo
+TETRIS|Pażytnow, 1984
+PONG|tenis Atari z 1972
+PACMAN|żółty zjadacz kropek
+DOOM|id Software, 1993
+IDDQD|kod nieśmiertelności
+QUAKE|strzelanka z 1996
+MARIO|hydraulik Nintendo
+LUIGI|brat Mario
+BOWSER|wróg Mario
+ZELDA|księżniczka z Hyrule
+LINK|bohater Zeldy
+HYRULE|kraina Zeldy
+GANON|wróg Linka
+SONIC|niebieski jeż Segi
+PIKACHU|elektryczny Pokemon
+POKEMON|złap je wszystkie
+KIRBY|różowa kulka Nintendo
+SAMUS|łowczyni z Metroida
+SKYRIM|Elder Scrolls V
+OBLIVION|Elder Scrolls IV
+MORROWIND|Elder Scrolls III
+FALLOUT|postapo z Pip-Boyem
+DIABLO|hack'n'slash Blizzarda
+STARCRAFT|zergi i protossi
+WARCRAFT|orkowie kontra ludzie
+AZEROTH|świat Warcrafta
+MINECRAFT|kopanie i kwadraty
+FORTNITE|battle royale z tańcami
+SIMS|życie w symulacji
+LARA|_ Croft
+CROFT|Lara _
+KRATOS|God of War
+SNAKE|Solid _
+PORTAL|gra z GLaDOS
+GLADOS|zła SI z Portalu
+VALVE|Half-Life i Steam
+GORDON|_ Freeman
+FREEMAN|Gordon _
+HALO|Master Chief
+CORTANA|SI z Halo
+XBOX|konsola Microsoftu
+DUALSHOCK|pad PlayStation
+NINTENDO|Mario i Switch
+SWITCH|konsola Nintendo
+WII|konsola z ruchem
+ATARI|Pong i joystick
+SEGA|Mega Drive
+AMIGA|komputer Commodore
+PEGASUS|konsola z bazaru
+COMMODORE|C64
+ARCADE|automat do gier
+STEAM|sklep z grami Valve
+TWITCH|streamy z gier
+ESPORT|sport elektroniczny
+SPEEDRUN|gra na czas
+JOYSTICK|drążek do gier
+RPG|gra fabularna
+FPS|strzelanka z oczu
+NPC|postać niezależna
+MMORPG|RPG dla tłumów online
+KONAMI|kod ↑↑↓↓←→←→BA
+WIEDŹMIN|gra CD Projekt Red
+CIRI|Dziecko Niespodzianka
+YENNEFER|czarodziejka Geralta
+JASKIER|bard z Wiedźmina
+PŁOTKA|klacz Geralta
+NOVIGRAD|miasto z Wiedźmina
+CYBERPUNK|Night City
+FROSTPUNK|zima i generator
+GOTHIC|RPG z Kolonią Karną
+HEROES|_ of Might and Magic
+WORMS|robale z bazooką
+TIBIA|MMO z Rookgaardu
+MARGONEM|polskie MMORPG
+HITMAN|Agent 47
+MAFIA|gangsterzy z Lost Heaven
+BIOSHOCK|podwodne Rapture
+# Filmy, seriale, kino
+MATRIX|czerwona pigułka
+NEO|Wybraniec z Matriksa
+MORFEUSZ|mentor Neo
+TRINITY|partnerka Neo
+INCEPCJA|sen we śnie
+MEMENTO|Nolan, tatuaże
+TENET|palindrom Nolana
+DIUNA|planeta Arrakis
+ARRAKIS|planeta przyprawy
+OBCY|ósmy pasażer Nostromo
+RIPLEY|bohaterka Obcego
+SKYNET|SI z Terminatora
+PSYCHOZA|Hitchcock, prysznic
+PTAKI|Hitchcock, 1963
+SZCZĘKI|rekin Spielberga
+ROCKY|Stallone, boks
+RAMBO|Pierwsza krew
+AVATAR|Pandora i Na'vi
+TITANIC|Cameron, góra lodowa
+CORLEONE|Ojciec chrzestny
+VITO|_ Corleone
+PARASITE|Oscar 2020
+AMADEUSZ|Forman o Mozarcie
+FORREST|_ Gump
+GUMP|Forrest _
+LŚNIENIE|Kubrick, hotel Overlook
+ODYSEJA|_ kosmiczna
+HAL|komputer z Odysei
+LOLITA|Nabokov i Kubrick
+MIŚ|komedia Barei
+REJS|Piwowski, 1970
+SEKSMISJA|komedia Machulskiego
+VABANK|Kwinto i Machulski
+KILER|Machulski, 1997
+PSY|Pasikowski, 1992
+DEKALOG|10 filmów Kieślowskiego
+IDA|Oscar dla Polski 2015
+PIANISTA|Oscar Polańskiego
+SPIELBERG|E.T. i Szczęki
+KUBRICK|Lśnienie i Odyseja
+NOLAN|Incepcja, Oppenheimer
+TARANTINO|Pulp Fiction
+SCORSESE|Taksówkarz
+HITCHCOCK|mistrz suspensu
+SUSPENS|napięcie w kinie
+LYNCH|Twin Peaks
+FINCHER|Podziemny krąg
+WAJDA|Człowiek z marmuru
+POLAŃSKI|Chinatown i Pianista
+BAREJA|Miś i Alternatywy
+MACHULSKI|Seksmisja, Kiler
+ZANUSSI|Barwy ochronne
+HOLLAND|Agnieszka, reżyserka
+KOMEDA|jazz i Dziecko Rosemary
+KILAR|muzyka do Draculi
+PREISNER|muzyka do Trzech kolorów
+KOLORY|Trzy _ Kieślowskiego
+KASKADER|dubler od wypadków
+KLAPS|deska na planie
+KADR|klatka filmu
+MONTAŻ|cięcie filmu
+ZWIASTUN|trailer
+SEQUEL|część druga
+PREQUEL|historia sprzed
+REMAKE|nowa wersja filmu
+SPOILER|zdradza zakończenie
+CAMEO|epizod gwiazdy
+NOIR|czarny kryminał
+WESTERN|kowboje i rewolwery
+HORROR|kino grozy
+ANIME|japońska kreskówka
+MANGA|japoński komiks
+GHIBLI|studio Miyazakiego
+TOTORO|leśny duch Ghibli
+MIYAZAKI|twórca Totoro
+PIXAR|Toy Story
+PALMA|Złota _ w Cannes
+LEW|Złoty _ w Wenecji
+CANNES|Złota Palma
+BERLINALE|Złoty Niedźwiedź
+GDYNIA|Złote Lwy
+ORŁY|polskie Oscary
+SUNDANCE|festiwal niezależnych
+GANDALF|Szary, potem Biały
+FRODO|Powiernik Pierścienia
+GOLLUM|dawniej Smeagol
+SAURON|Oko z Mordoru
+MORDOR|kraina Saurona
+ARAGORN|król Gondoru
+LEGOLAS|elf łucznik
+GIMLI|krasnolud z toporem
+HOBBIT|niziołek Tolkiena
+RIVENDELL|dom Elronda
+GONDOR|Minas Tirith
+ROHAN|kraina koni
+SMAUG|smok z Samotnej Góry
+BALROG|demon z Morii
+NAZGUL|Upiór Pierścienia
+HAGRID|gajowy z Hogwartu
+SNAPE|Mistrz Eliksirów
+VOLDEMORT|Sam-Wiesz-Kto
+HERMIONA|przyjaciółka Harry'ego
+RON|_ Weasley
+QUIDDITCH|mecz na miotłach
+MUGOL|nie-czarodziej
+HORKRUKS|kawałek duszy
+DEMENTOR|wysysa szczęście
+AZKABAN|więzienie czarodziejów
+SLYTHERIN|dom Węża
+HEDWIGA|sowa Harry'ego
+ZGREDEK|wolny skrzat
+PATRONUS|expecto _
+SITH|ciemna strona Mocy
+MOC|niech będzie z tobą
+LUKE|_ Skywalker
+LEIA|księżniczka z Alderaanu
+HAN|_ Solo
+SOLO|Han _
+CHEWBACCA|Wookie z Sokoła
+TATOOINE|planeta z dwoma słońcami
+TWIN|_ Peaks
+SOPRANO|Tony _
+WALTER|_ White
+SEINFELD|serial o niczym
+HOMER|Simpson
+LUMIERE|bracia, kino 1895
+MELIES|Podróż na Księżyc
+CHAPLIN|włóczęga z laską
+KEATON|kamienna twarz
+BOGART|Casablanca
+MONROE|Marilyn
+HEPBURN|Śniadanie u Tiffany'ego
+BRANDO|Ojciec chrzestny
+PACINO|Michael Corleone
+NICHOLSON|aktor z Lśnienia
+STREEP|Meryl, 3 Oscary
+DICAPRIO|Zjawa i Oscar
+HANKS|Forrest Gump
+FREEMAN|Morgan, głos Boga
+BURTON|Edward Nożycoręki
+ALMODOVAR|hiszpański reżyser
+TARKOWSKI|Stalker, Solaris
+STALKER|Zona Tarkowskiego
+BERGMAN|Siódma pieczęć
+FELLINI|Słodkie życie
+KUROSAWA|Siedmiu samurajów
+SAMURAJ|wojownik z Japonii
+RONIN|samuraj bez pana
+KATANA|miecz samuraja
+SZOGUN|władca Japonii
+GEJSZA|artystka z Kioto
+NINJA|cichy zabójca
+BUSHIDO|kodeks samuraja
+KABUKI|teatr japoński
+ORIGAMI|sztuka składania
+BONSAI|drzewko w doniczce
+IKEBANA|układanie kwiatów
+KAMIKAZE|boski wiatr
+SAKURA|kwitnąca wiśnia
+KIOTO|dawna stolica Japonii
+STEADICAM|kamera bez wstrząsów
+RUNNER|Blade _
+REPLIKANT|android z Blade Runnera
+LEON|zawodowiec
+AMELIA|Paryż, Audrey Tautou
+# Literatura
+KAFKA|Proces
+KAFKA|Przemiana
+ORWELL|Rok 1984
+ORWELL|Folwark zwierzęcy
+HUXLEY|Nowy wspaniały świat
+BRADBURY|451° Fahrenheita
+TOLKIEN|Władca Pierścieni
+LEM|Cyberiada
+SOLARIS|myślący ocean
+IJON|_ Tichy
+TICHY|Ijon _
+CONRAD|Jądro ciemności
+MARLOW|narrator Conrada
+WITKACY|Szewcy
+SCHULZ|Sklepy cynamonowe
+HERBERT|Pan Cogito
+HERBERT|Frank, Diuna
+COGITO|Pan _
+MROŻEK|Tango
+BUŁHAKOW|Mistrz i Małgorzata
+WOLAND|szatan w Moskwie
+BEHEMOT|kot Wolanda
+TOŁSTOJ|Wojna i pokój
+KARENINA|Anna _
+CZECHOW|strzelba na ścianie
+GOGOL|Martwe dusze
+PUSZKIN|Eugeniusz Oniegin
+ONIEGIN|Eugeniusz _
+DANTE|Boska komedia
+BEATRYCZE|ukochana Dantego
+INFERNO|piekło Dantego
+ILIADA|gniew Achillesa
+ENEIDA|epos Wergiliusza
+OWIDIUSZ|Metamorfozy
+SAFONA|poetka z Lesbos
+CERVANTES|Don Kichot
+KICHOT|Don _
+ROSYNANT|koń Don Kichota
+DULCYNEA|dama Don Kichota
+GOETHE|Faust
+MEFISTO|diabeł z Fausta
+OTELLO|zazdrosny Maur
+MAKBET|szkocki tyran
+LEAR|król _
+JAGO|intrygant z Otella
+OFELIA|ukochana Hamleta
+YORICK|biedny _!
+MOLIER|Świętoszek
+HUGO|Nędznicy
+BALZAK|Komedia ludzka
+FLAUBERT|Pani Bovary
+BOVARY|Pani _
+PROUST|magdalenka
+JOYCE|Ulisses
+ULISSES|powieść Joyce'a
+BECKETT|Czekając na Godota
+GODOT|na niego się czeka
+ECO|Imię róży
+BORGES|Biblioteka Babel
+MARQUEZ|Sto lat samotności
+MACONDO|wioska Buendíów
+MURAKAMI|Kafka nad morzem
+CHRISTIE|Herkules Poirot
+POIROT|małe szare komórki
+MARPLE|panna _
+MORIARTY|wróg Holmesa
+STOKER|Drakula
+SHELLEY|Frankenstein
+VERNE|Nemo i Nautilus
+NAUTILUS|okręt kapitana Nemo
+NEMO|kapitan Nautilusa
+SWIFT|Podróże Guliwera
+GULIWER|wśród Liliputów
+LILIPUT|kraj maluczkich
+ROBINSON|_ Crusoe
+PIĘTASZEK|sługa Robinsona
+DEFOE|Robinson Crusoe
+MOBY|_ Dick
+AHAB|kapitan Pequoda
+TWAIN|Przygody Tomka Sawyera
+SAWYER|Tomek _
+FINN|Huck _
+LONDON|Biały Kieł
+HEMINGWAY|Stary człowiek i morze
+GATSBY|Wielki _
+SALINGER|Buszujący w zbożu
+NABOKOV|Lolita
+KING|Stephen, mistrz grozy
+LOVECRAFT|mity Cthulhu
+CTHULHU|Przedwieczny
+GIBSON|Neuromancer
+GAIMAN|Sandman
+PRATCHETT|Świat Dysku
+ROWLING|Harry Potter
+MARTIN|Gra o tron
+WESTEROS|kontynent z Gry o tron
+LANNISTER|Lew z Casterly Rock
+STARK|Zima nadchodzi
+TARGARYEN|ród smoków
+SNOW|Jon _
+IZABELA|Łęcka z Lalki
+RZECKI|subiekt z Lalki
+KONRAD|Wielka Improwizacja
+WALLENROD|Konrad _
+GUSTAW|kochanek z IV Dziadów
+SOPLICOWO|dwór z Pana Tadeusza
+ROBAK|ksiądz _
+GERWAZY|klucznik Horeszków
+ZAGŁOBA|Onufry z Trylogii
+BOHUN|rywal Skrzetuskiego
+LIGIA|ukochana Winicjusza
+WINICJUSZ|Marek _
+URSUS|siłacz z Quo vadis
+JAGNA|z Chłopów
+BORYNA|Maciej z Chłopów
+STAŚ|W pustyni i w puszczy
+NEL|Staś i _
+SABA|pies z W pustyni
+KING|słoń z W pustyni
+ŻEROMSKI|Przedwiośnie
+BARYKA|Cezary z Przedwiośnia
+TRENY|Kochanowski po córce
+URSZULKA|bohaterka Trenów
+REJ|Polacy nie gęsi
+KRASICKI|książę poetów
+FREDRO|Zemsta
+PAPKIN|tchórz ze Zemsty
+CHOCHOŁ|tańczy w Weselu
+LEŚMIAN|Dusiołek
+BACZYŃSKI|poeta Powstania
+RÓŻEWICZ|Kartoteka
+BARAŃCZAK|tłumacz Szekspira
+LEC|Myśli nieuczesane
+TYRMAND|Zły
+HŁASKO|Pętla
+KONWICKI|Mała apokalipsa
+TOKARCZUK|Księgi Jakubowe
+MIŁOSZ|Zniewolony umysł
+CESARZ|reportaż Kapuścińskiego
+NOWOMOWA|język Oceanii
+BRAT|Wielki _
+GROTESKA|Mrożek i absurd
+METAFORA|przenośnia
+IRONIA|mówienie na odwrót
+OKSYMORON|gorący lód
+HIPERBOLA|wyolbrzymienie
+ALEGORIA|Temida z wagą
+ANAFORA|powtórzenie na początku
+EPITET|określenie
+EUFEMIZM|złagodzone słowo
+AFORYZM|myśl w pigułce
+MAKSYMA|zasada życiowa
+SENTENCJA|złota myśl
+PARABOLA|przypowieść
+PASTISZ|naśladowanie stylu
+HAIKU|5-7-5 sylab
+LIMERYK|żartobliwy pięciowiersz
+PUENTA|zaskakujące zakończenie
+PROLOG|wstęp do utworu
+EPILOG|zakończenie utworu
+NARRATOR|opowiadacz
+PSEUDONIM|przybrane nazwisko
+INCOGNITO|bez ujawniania się
+ARCHAIZM|dawne słowo
+NEOLOGIZM|nowe słowo
+AKRONIM|skrótowiec
+ELEGIA|smutny wiersz
+# Sztuka
+REMBRANDT|Straż nocna
+VERMEER|Dziewczyna z perłą
+DALI|płynące zegary
+PICASSO|Guernica
+GUERNICA|obraz Picassa
+MONET|Impresja, wschód słońca
+MANET|Śniadanie na trawie
+DEGAS|baletnice
+VAN|_ Gogh
+GOGH|van _
+MUNCH|Krzyk
+KRZYK|obraz Muncha
+KLIMT|Pocałunek
+WARHOL|puszki zupy Campbell
+POLLOCK|kapanie farby
+BANKSY|anonimowy grafficiarz
+MAGRITTE|To nie jest fajka
+BOSCH|Ogród rozkoszy
+GOYA|Saturn pożerający syna
+VELAZQUEZ|Panny dworskie
+RAFAEL|Szkoła ateńska
+LEONARDO|Ostatnia Wieczerza
+GIOCONDA|Mona Lisa
+LUWR|dom Mony Lisy
+PRADO|muzeum w Madrycie
+UFFIZI|galeria we Florencji
+ERMITAŻ|muzeum w Petersburgu
+MICHAŁ|_ Anioł
+DAWID|rzeźba Michała Anioła
+FRESK|malowidło na tynku
+MOZAIKA|obraz z kamyków
+WITRAŻ|kolorowe szkło w oknie
+TRYPTYK|trzy skrzydła ołtarza
+STWOSZ|ołtarz Mariacki
+BEKSIŃSKI|mroczne wizje z Sanoka
+BOZNAŃSKA|Olga, portrecistka
+KOSSAK|Panorama Racławicka
+PANORAMA|_ Racławicka
+GIERYMSKI|Żydówka z pomarańczami
+BAROK|Bernini i Rubens
+RENESANS|odrodzenie
+ROKOKO|po baroku
+GOTYK|ostre łuki
+ROMAŃSKI|styl _
+KUBIZM|Picasso i Braque
+DADAIZM|Duchamp i pisuar
+SECESJA|Art Nouveau
+AWANGARDA|nowatorzy w sztuce
+MODERNIZM|nowoczesność w sztuce
+ROMANTYZM|Mickiewicz i Chopin
+# Muzyka
+BACH|Toccata i fuga d-moll
+MOZART|Czarodziejski flet
+BEETHOVEN|Oda do radości
+BEETHOVEN|głuchy geniusz
+VIVALDI|Cztery pory roku
+WAGNER|Pierścień Nibelunga
+VERDI|Aida i Traviata
+PUCCINI|Tosca i Cyganeria
+ROSSINI|Cyrulik sewilski
+BIZET|Carmen
+DZIADEK|_ do orzechów
+ŁABĘDZIE|Jezioro _
+RAVEL|Bolero
+DEBUSSY|Światło księżyca
+SMETANA|Wełtawa
+HAENDEL|Mesjasz
+HAYDN|ojciec symfonii
+LISZT|Rapsodie węgierskie
+PAGANINI|wirtuoz skrzypiec
+MONIUSZKO|Straszny dwór
+GÓRECKI|III Symfonia
+OGIŃSKI|Pożegnanie Ojczyzny
+NIEMEN|Dziwny jest ten świat
+GRECHUTA|Ocalić od zapomnienia
+MAANAM|zespół Kory
+PERFECT|Autobiografia
+DŻEM|zespół Riedla
+RIEDEL|Ryszard z Dżemu
+KULT|zespół Kazika
+KAZIK|lider Kultu
+BEATLESI|czwórka z Liverpoolu
+QUEEN|Bohemian Rhapsody
+MERCURY|Freddie z Queen
+ABBA|Waterloo
+NIRVANA|Kurt Cobain
+COBAIN|Kurt, grunge
+GRUNGE|Seattle lat 90.
+METALLICA|Master of Puppets
+ELVIS|król rock and rolla
+BOWIE|Ziggy Stardust
+JACKSON|król popu
+MADONNA|królowa popu
+PRINCE|Purple Rain
+MARLEY|reggae z Jamajki
+HENDRIX|gitara w ogniu
+DYLAN|Nobel 2016 za teksty
+SINATRA|My Way
+DAVIS|Miles, Kind of Blue
+ARMSTRONG|Louis, trąbka
+COLTRANE|A Love Supreme
+FUGA|kontrapunkt Bacha
+KANON|Pachelbel
+REQUIEM|nieukończone u Mozarta
+NOKTURN|nocny utwór Chopina
+ETIUDA|Rewolucyjna
+PRELUDIUM|Deszczowe
+SCHERZO|żartobliwy utwór
+LIBRETTO|tekst opery
+UWERTURA|wstęp do opery
+TONACJA|dur lub moll
+OKTAWA|osiem stopni
+KAMERTON|stroi na a
+METRONOM|odmierza tempo
+FORTE|głośno
+ALLEGRO|szybko
+ADAGIO|powoli
+ANDANTE|krokiem
+PRESTO|bardzo szybko
+LARGO|bardzo wolno
+CRESCENDO|coraz głośniej
+SYNKOPA|przesunięty akcent
+TRYL|ozdobnik
+DUR|wesoła tonacja
+MOLL|smutna tonacja
+KLAWESYN|przodek fortepianu
+ALTÓWKA|większa od skrzypiec
+SWING|jazz do tańca
+BEBOP|szybki jazz z lat 40.
+GOSPEL|chóralne pieśni z USA
+WINYL|czarna płyta
+# Historia
+SUMER|pismo klinowe
+KLINOWE|pismo _
+HIEROGLIF|znak Egipcjan
+BABILON|wiszące ogrody
+HAMMURABI|oko za oko
+ASYRIA|Niniwa
+FENICJA|alfabet i purpura
+KARTAGINA|Hannibal i słonie
+HANNIBAL|słonie przez Alpy
+SPARTA|Termopile
+TERMOPILE|300 Spartan
+LEONIDAS|król Sparty
+PERYKLES|złoty wiek Aten
+PARTENON|świątynia Ateny
+MACEDONIA|ojczyzna Aleksandra
+BUCEFAŁ|koń Aleksandra
+ROMULUS|założyciel Rzymu
+REMUS|brat Romulusa
+WILCZYCA|karmiła Romulusa
+RUBIKON|kości zostały rzucone
+BRUTUSIE|i ty, _?
+IDY|_ marcowe
+KLEOPATRA|ostatnia królowa Egiptu
+OKTAWIAN|_ August
+POMPEJE|Wezuwiusz, 79 rok
+CENTURION|dowódca setki
+KONSUL|urzędnik rzymski
+TRYBUN|_ ludowy
+BIZANCJUM|wschodni Rzym
+JUSTYNIAN|Hagia Sophia
+ATTYLA|bicz Boży
+HUNOWIE|lud Attyli
+WANDALE|złupili Rzym w 455
+WINLANDIA|Ameryka wikingów
+LEIF|_ Eriksson
+ERYK|_ Rudy
+KAROL|_ Wielki
+CZYNGIS|_-chan
+GRAAL|święty kielich
+EXCALIBUR|miecz Artura
+ARTUR|król z Camelotu
+MERLIN|czarodziej Artura
+CAMELOT|zamek Artura
+LANCELOT|rycerz Ginewry
+AVALON|wyspa Artura
+JOANNA|_ d'Arc
+MAGNA|_ Charta
+CHARTA|Magna _
+LUTER|95 tez
+TEZ|95 _ Lutra
+KALWIN|predestynacja
+VESPUCCI|dał imię Ameryce
+PIZARRO|zdobywca Inków
+AZTEKOWIE|Tenochtitlán
+MAJOWIE|piramidy Jukatanu
+INKOWIE|Machu Picchu
+BASTYLIA|14 lipca 1789
+GILOTYNA|maszyna rewolucji
+WATERLOO|klęska Napoleona
+TRAFALGAR|bitwa Nelsona
+NELSON|admirał z Trafalgaru
+BISMARCK|żelazny kanclerz
+LINCOLN|zniósł niewolnictwo
+LENIN|rewolucja 1917
+NORMANDIA|D-Day 1944
+CHURCHILL|krew, pot i łzy
+GANDHI|bez przemocy
+MANDELA|27 lat w więzieniu
+KING|Mam marzenie
+ROSA|_ Parks
+MONTE|_ Cassino
+CASSINO|Monte _
+ANDERS|generał spod Cassino
+PILECKI|ochotnik do Auschwitz
+KORCZAK|Stary Doktor
+STOCZNIA|sierpień 1980
+WOJTYŁA|Karol, papież
+MUR|_ berliński
+CZARNOBYL|katastrofa 1986
+HIROSZIMA|6 sierpnia 1945
+MANHATTAN|projekt bomby A
+GŁASNOST|jawność Gorbaczowa
+GORBACZOW|pierestrojka
+PIASTOWIE|pierwsza dynastia
+WAZOWIE|dynastia ze Szwecji
+MAJA|Konstytucja 3 _
+VETO|liberum _
+LIBERUM|_ veto
+HUSARIA|skrzydlata jazda
+SARMATA|szlachcic w kontuszu
+SARMATYZM|kultura szlachecka
+ZABORY|1795–1918
+TRAUGUTT|dyktator 1863
+DĄBROWSKI|legiony we Włoszech
+DMOWSKI|endecja
+KOTWICA|znak Polski Walczącej
+SZARE|_ Szeregi
+ZOŚKA|batalion harcerzy
+RUDY|Kamienie na szaniec
+ALEK|przyjaciel Rudego
+ARSENAŁEM|akcja pod _
+HOŁD|_ pruski
+JADWIGA|kobieta-król Polski
+BATORY|król z Siedmiogrodu
+BONA|królowa od włoszczyzny
+ZAMOYSKI|hetman, Zamość
+ODSIECZ|wiedeńska 1683
+CHOCIM|bitwa Sobieskiego 1673
+KIRCHOLM|husaria 1605
+KŁUSZYN|husaria 1610
+# Ekonomia i społeczeństwo
+INFLACJA|wzrost cen
+DEFLACJA|spadek cen
+RECESJA|spadek PKB
+HOSSA|byk na giełdzie
+BESSA|niedźwiedź na giełdzie
+DYWIDENDA|zysk akcjonariusza
+OBLIGACJA|papier dłużny
+PODAŻ|_ i popyt
+POPYT|podaż i _
+OLIGOPOL|kilku na rynku
+KARTEL|zmowa firm
+SMITH|niewidzialna ręka
+KEYNES|interwencjonizm
+FRIEDMAN|monetaryzm
+ANARCHIA|brak władzy
+TYRANIA|rządy despoty
+SUWEREN|władza najwyższa
+ELDORADO|złote miasto
+ATLANTYDA|zatopiony ląd
+ARKADIA|kraina szczęścia
+# Biblia i religie
+DOGMAT|niepodważalna prawda
+HEREZJA|odstępstwo od dogmatu
+SCHIZMA|rozłam w Kościele
+EKUMENIZM|jedność chrześcijan
+ARMAGEDON|ostateczna bitwa
+EXODUS|wyjście z Egiptu
+GENESIS|Księga Rodzaju
+BABEL|wieża _
+SODOMA|_ i Gomora
+GOMORA|Sodoma i _
+GOLIAT|olbrzym od procy
+SAMSON|siła we włosach
+SALOMON|mądry król
+MOJŻESZ|dziesięć przykazań
+JUDASZ|trzydzieści srebrników
+HIOB|cierpliwy jak _
+KAIN|zabił Abla
+ABEL|brat Kaina
+MESJASZ|pomazaniec
+GOLGOTA|wzgórze ukrzyżowania
+# Mitologie
+TANTAL|męczony głodem
+IKAR|za blisko słońca
+DEDAL|ojciec Ikara
+ORFEUSZ|zszedł po Eurydykę
+EURYDYKA|żona Orfeusza
+PANDORA|puszka
+PERSEUSZ|pogromca Meduzy
+TEZEUSZ|zabił Minotaura
+ARIADNA|nić w labiryncie
+ECHO|nimfa od Narcyza
+KASANDRA|wieszczka z Troi
+HEKTOR|obrońca Troi
+PRIAM|król Troi
+AGAMEMNON|wódz Achajów
+POLIFEM|cyklop z Odysei
+SCYLLA|_ i Charybda
+CHARYBDA|Scylla i _
+KIRKE|czarodziejka z Odysei
+ITAKA|wyspa Odyseusza
+NIKE|bogini zwycięstwa
+HYPNOS|bóg snu
+CHRONOS|bóg czasu
+GAJA|matka Ziemia
+URAN|bóg nieba
+ATLAS|dźwiga niebo
+MIDAS|wszystko w złoto
+TARTAR|otchłań pod Hadesem
+CHARON|przewoźnik dusz
+STYKS|rzeka zmarłych
+LETE|rzeka zapomnienia
+CERBER|pies Hadesu
+CHIMERA|ziejący ogniem potwór
+GORGONA|Meduza
+AMBROZJA|pokarm bogów
+NEKTAR|napój bogów
+MOJRY|prządki losu
+FENRIR|wilk z Ragnaröku
+MJOLNIR|młot Thora
+BIFROST|tęczowy most
+HEL|bogini zmarłych
+SLEIPNIR|ośmionogi koń Odyna
+HUGIN|kruk Odyna
+MUNIN|drugi kruk Odyna
+BALDUR|zabity jemiołą
+FRIGG|żona Odyna
+SWARÓG|bóg nieba i ognia
+ŚWIATOWID|czterotwarzy bóg
+MOKOSZ|bogini ziemi
+STRZYGA|słowiański upiór
+LESZY|duch lasu
+RUSAŁKA|wodna nimfa
+JAGA|Baba _
+KIKIMORA|zmora domowa
+DZIWOŻONA|porywa dzieci
+SKARBNIK|duch kopalni
+BOROWY|duch boru
+# Sport
+MAŁYSZ|orzeł z Wisły
+STOCH|trzy złota olimpijskie
+LEWY|Robert (pot.)
+ŚWIĄTEK|Iga, rakieta
+SZEWIŃSKA|Irena, sprinterka
+KOWALCZYK|Justyna, narty
+OTYLIA|_ Jędrzejczak
+BONIEK|Zbigniew, Juventus
+DEYNA|Kazimierz, Legia
+LATO|król strzelców 1974
+GÓRSKI|trener Orłów
+WEMBLEY|remis 1973
+PELE|król futbolu
+MARADONA|ręka Boga
+MESSI|mistrz świata 2022
+RONALDO|CR7
+CRUYFF|totalny futbol
+ZIDANE|Zizou
+BOLT|9,58 na setkę
+PHELPS|23 złota olimpijskie
+JORDAN|Michael z Bulls
+ALI|Muhammad, bokser
+TYSON|Iron Mike
+FEDERER|20 Wielkich Szlemów
+NADAL|król mączki
+WIMBLEDON|trawa i truskawki
+GARROS|Roland _
+TOUR|_ de France
+GIRO|_ d'Italia
+OLIMPIA|igrzyska starożytne
+KASPAROW|przegrał z Deep Blue
+FISCHER|Bobby, szachy
+CARLSEN|Magnus, Norweg
+ZUGZWANG|przymus ruchu
+MAJEWSKI|Tomasz, kula
+KUREK|Bartosz, siatkówka
+LEON|Wilfredo, siatkarz
+# Łacina na co dzień
+CARPE|_ diem
+DIEM|carpe _
+VERITAS|in vino _
+VINO|in _ veritas
+ALEA|_ iacta est
+VENI|_, vidi, vici
+VIDI|veni, _, vici
+VICI|veni, vidi, _
+MORI|memento _
+MEMENTO|_ mori
+TABULA|_ rasa
+RASA|tabula _
+GRATA|persona non _
+STATUS|_ quo
+DEUS|_ ex machina
+MACHINA|deus ex _
+ALMA|_ mater
+MATER|alma _
+HOC|ad _
+AD|_ hoc
+VICE|_ versa
+VERSA|vice _
+MAGNUM|opus _
+NOTA|_ bene
+BENE|nota _
+LAPSUS|pomyłka (łac.)
+ERRATA|lista poprawek
+SIC|tak w oryginale
+PER|_ aspera ad astra
+ASTRA|per aspera ad _
+HABEMUS|_ papam
+PAPAM|habemus _
+URBI|_ et orbi
+ORBI|urbi et _
+PAX|pokój po łacinie
+LUX|światło po łacinie
+TERRA|_ incognita
+INCOGNITA|terra _
+FIAT|_ lux
+PANEM|_ et circenses
+CIRCENSES|panem et _
+LUPUS|homo homini _
