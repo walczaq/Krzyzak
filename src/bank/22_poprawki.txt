@@ -1,0 +1,253 @@
+# Poprawki: poprawione lub trudniejsze wersje haseł wycofanych w src/retired.txt
+RF|Federacja Rosyjska
+RFN|Niemcy oficjalnie
+MÓL|szkodnik szafy
+MÓL|_ książkowy
+MÓL|zjada swetry
+MOL|jednostka chemiczna
+MUS|konieczność
+JAN|_ Paweł II
+RYĆ|kopać jak dzik
+ŁOM|narzędzie włamywacza
+BUS|furgonetka pasażerska
+RÓG|ma go nosorożec
+MAT|bez połysku
+TAM|nie tu
+NAD|nie pod
+ERA|_ mezozoiczna
+KAWA|mała czarna
+LEK|medykament
+LEW|dawna waluta Bułgarii
+WÓR|tobół
+NET|sieć (pot.)
+WNUK|dziecko syna
+KOP|uderzenie nogą
+HAK|_ holowniczy
+GRAB|drzewo na żywopłot
+KOSA|atrybut śmierci
+KREW|płynie w żyłach
+LATO|pora wakacji
+LIPA|drzewo z fraszki
+MORS|zimowy pływak
+ORKA|waleń zabójca
+ORKA|praca pługiem
+SARI|indyjski strój
+SEUL|stolica Korei Płd.
+WARS|_ i Sawa
+ZIMA|pora bałwanów
+DWÓR|siedziba szlachcica
+LILIA|kwiat Burbonów
+MODA|styl sezonu
+PALMA|rośnie w oazie
+PUCH|wypełnia kołdrę
+SŁOMA|po żniwach
+TROJA|miasto z koniem
+WIOSNA|pora roztopów
+BABKA|matka ojca
+EKLER|podłużny ptyś
+FARBA|do malowania ścian
+ISKRA|skra
+JOKER|karta z błaznem
+MANGO|owoc z Indii
+MURAL|malowidło na bloku
+POLKA|rodaczka
+RYBAK|łowi siecią
+SANKI|zjazd z górki zimą
+SELER|warzywo korzeniowe
+WIĄZ|brzost
+PUDEŁKO|karton
+ZĄBEK|mleczak
+BABCIA|mama mamy
+BOCIAN|gniazdo na kominie
+BRZUCH|kałdun
+CUKIER|z buraków
+FIOLET|kolor lawendy
+GAJOWY|strażnik lasu
+KASJER|wydaje resztę
+KASZEL|pokasływanie
+KURNIK|dom niosek
+LIPIEC|siódmy miesiąc
+MARZEC|trzeci miesiąc
+PALUCH|duży u stopy
+ROGACZ|samiec sarny
+RZEPKA|kość w kolanie
+SERNIK|ciasto z twarogiem
+SINIAK|fioletowa plama
+ZMIANA|_ warty
+CERKIEW|prawosławna świątynia
+CHRZEST|pierwszy sakrament
+DZBANEK|naczynie z uchem
+DZIOBAK|jajorodny ssak
+DŻINSY|spodnie z denimu
+ENERGIA|mierzona w dżulach
+GOLONKA|wieprzowa noga
+JESIEŃ|złota polska
+KAPUSTA|do bigosu
+KARPATY|łuk z Tatrami
+KLARNET|dęty drewniany
+KOLIBER|najmniejszy ptak
+KOMUNIA|pierwsza w maju
+KOPARKA|maszyna z łyżką
+KOTWICA|trzyma statek
+KRĘGLE|strike i spare
+KUCHARZ|gotuje zawodowo
+LATARKA|kieszonkowe światło
+MIESZKO|chrzest w 966
+OSCYPEK|wędzony ser góralski
+POLONEZ|taniec na studniówce
+SENATOR|z izby wyższej
+SŁOWIK|śpiewa nocą
+TANCERZ|baletnik
+WARKOCZ|spleciony z włosów
+WATYKAN|państwo papieża
+WSCHÓD|tam świta
+ZACHÓD|kierunek zmierzchu
+CHOINKA|ubierana w grudniu
+GODZINA|3600 sekund
+PIĄTEK|postny dzień
+ALIGATOR|gad z Florydy
+DACHÓWKA|ceramiczne pokrycie
+KOSYNIER|Racławice 1794
+MAGELLAN|wyprawa dookoła świata
+MAGNOLIA|kwitnie przed liśćmi
+MAKOWIEC|świąteczna rolada
+SKRZYNKA|_ pocztowa
+SOKRATES|wiem, że nic nie wiem
+TAKSÓWKA|żółta w Nowym Jorku
+WINOROŚL|pnącze z gronami
+ZSZYWACZ|spina kartki
+ŚREDNICA|dwa promienie
+DZIURKACZ|do segregatora
+GRONOSTAJ|futro królewskie
+INDONEZJA|Jawa i Bali
+KRAKOWIAK|taniec narodowy
+MIKROSKOP|do oglądania komórek
+NAUSZNIKI|futrzane ochraniacze
+ODKURZACZ|sprząta dywany
+PIEKARNIK|w nim ciasto
+WINOGRONO|przyszły rodzynek
+ZAKONNICA|mniszka
+ŻABĘ|połknąć _
+KARKU|nadstawiać _
+DUCHU|podnieść na _
+DUCHA|wyzionąć _
+ŚWINIA|mieszka w chlewie
+TEŚCIOWEJ|język _
+LALUNIA|pusta piękność
+GAPA|roztrzepaniec
+TWARZY|pięćdziesiąt _
+SZAFIE|kochanek w _
+RURZE|taniec na _
+ROZPORECZEK|niezapięty
+JĘZYCZKIEM|całus z _
+KLAMCE|wywieszka na _
+SAUNIE|gorąco jak w _
+KAPUSTY|dzieci z _
+GŁOWĘ|stracić _
+PERKOZ|_ dwuczuby
+ROZGWIAZDA|ma pięć ramion
+CIELĘ|dziecko krowy
+GRZECHOTNIK|wąż z prerii
+EUKALIPTUS|dla koali
+TORFOWISKO|bagno z mchem
+SŁOŃCE|nasza gwiazda
+SZAMPAN|musujący
+ZAMRAŻARKA|minus 18 stopni
+PRALKA|wiruje w łazience
+ŻELAZKO|ma stopę i parę
+LODÓWKA|biała szafa w kuchni
+KALORYFER|żeberka pod oknem
+MIOTŁA|pojazd czarownicy
+SPAWACZ|łączy metal
+ZEGARMISTRZ|naprawia czasomierze
+KOSMONAUTA|Gagarin
+ŁUCZNIK|strzela z cięciwy
+BIEGACZ|maratończyk
+SKOCZEK|Małysz
+SZACHISTA|arcymistrz
+WNUCZKA|córka syna
+KUZYNKA|córka cioci
+CHŁOPIEC|młodzian
+KRĘGOSŁUP|oś szkieletu
+SKAKAĆ|hasać
+PISAĆ|skrobać piórem
+SZUKAĆ|tropić
+PCHAĆ|napierać
+PRAĆ|z proszkiem
+CZEKAĆ|wystawać w kolejce
+UCZYĆ|wykładać
+PRZYTULAĆ|obejmować
+BRUDNY|umorusany
+SUCHY|bez kropli
+KLAWIATURA|QWERTY
+EUROPA|Stary Kontynent
+AZJA|największy kontynent
+AFRYKA|Czarny Ląd
+POMORZE|region nad Bałtykiem
+FRANKENSTEIN|doktor od potwora
+SIATKÓWKA|zagrywka i blok
+KOSZYKÓWKA|NBA
+ŁUCZNICTWO|sport z cięciwą
+KAJAKARSTWO|spływy i slalom
+NARCIARSTWO|sport na stoku
+ŁYŻWIARSTWO|jazda figurowa
+FITNESS|klub z bieżniami
+AEROBIK|ćwiczenia przy muzyce
+PILATES|ćwiczenia na macie
+POMPKI|w podporze
+PRZYSIAD|ćwiczenie na uda
+BRZUSZKI|na kaloryfer
+PÓŁFINAŁ|przedostatnia runda
+JEDEN|7 − 6
+DWA|para
+TRZY|√9
+CZTERY|2 × 2
+PIĘĆ|V rzymskie
+SZEŚĆ|3 + 3
+SIEDEM|_ cudów świata
+OSIEM|nogi pająka
+DZIEWIĘĆ|3 × 3
+DZIESIĘĆ|_ przykazań
+PROSTOKĄT|kształt kartki A4
+ROMB|krzywy kwadrat
+WALEC|bryła jak puszka
+WCZORAJ|dzień temu
+JUTRO|następny dzień
+ZAWSZE|antonim nigdy
+NIGDY|antonim zawsze
+CZĘSTO|nie rzadko
+RZADKO|nie często
+BALI|wyspa bogów
+JAWA|wyspa z Dżakartą
+KRETA|wyspa Minotaura
+RODOS|wyspa Kolosa
+SYCYLIA|wyspa z Etną
+TENERYFA|wyspa kanaryjska
+MADERA|wyspa Ronaldo
+KAPUSTĄ|groch z _
+ŚCIANĘ|groch o _
+WILKU|o _ mowa
+LASU|nie ma _
+MLEKIEM|płakać nad rozlanym _
+REKLAMÓWKA|torba z torbami
+STOŁEM|nóżka pod _
+DOROSŁYCH|tylko dla _
+ZBEREŹNIK|psotnik
+MOTYKĄ|z _ na słońce
+TYCZCE|skok o _
+ZAJĄCA|jazda na _
+GAPĘ|jeździ na _
+UCHA|szepnąć do _
+OSY|talia jak u _
+PAWIA|puścić _
+BYKA|zrobić _ w zeszycie
+GRUSZKI|_ na wierzbie
+ALGIERIA|największy kraj Afryki
+IMIENINY|dzień patrona
+LOTNISKO|Okęcie
+KRZYŻODZIÓB|ptak od szyszek
+KOLCZATKA|australijski stekowiec
+KASZTANOWIEC|kwitnie na matury
+GRZANIEC|wino z goździkami
+WOLNY|niezajęty
+PEŁNY|po brzegi

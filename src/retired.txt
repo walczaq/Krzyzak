@@ -1,0 +1,354 @@
+# Wycofane hasła: zostają w banku (indeksy starych gier się nie zmieniają),
+# ale generator ich już nie używa. Format jak w banku: HASŁO|podpowiedź
+RF|radiofrekw.
+DI|_alog
+DI|_ament
+RFN|Niemcy (dawniej)
+MOL|szkodnik szafy
+MAK|nasiona do makowca
+BUK|drzewo leśne
+MUS|przymus
+JAN|imię Pawła II
+RYĆ|kopać ryjem
+ŁOM|łomik
+BUS|mikrobus
+RÓG|ostra kość u byka
+MAT|nie błyszczący
+TAM|w tamtym miejscu
+NAD|ponad
+KOŁ|_dra
+ERA|_ lodowcowa
+ŁUT|szczęścia
+KAWA|kawusia
+BUM|hossa (ang.)
+SMS|esemes
+LEK|lekarstwo
+LEW|waluta Bułgarii
+TOK|tokowisko
+WÓR|worek
+NET|internet
+KIC|zając
+ŁYK|łyczek
+WNUK|wnuczek
+CIOCIA|ciotka
+KOP|kopniak
+BAS|kontrabas
+GUZ|guzik
+HAK|haczyk
+GRAB|drzewo
+KIWI|owoc
+KLON|drzewo
+KOSA|do koszenia
+KREW|osocze i krwinki
+LATO|pora roku
+LIPA|drzewo
+MORS|alfabet kropek
+ORKA|walenie zabójca
+ORKA|oranie pola
+SARI|strój Hinduski
+SEUL|stolica Korei
+WARS|syrenka i _
+ZIMA|pora roku
+BUŁA|bułka
+DWÓR|dworek
+FAJA|fajka
+FOKS|lis polarny
+LILIA|kwiat
+MODA|krzyk mody
+MUCHA|muszka
+PALMA|drzewo
+PUCH|puszek ptasi
+RURA|rurka
+SŁOMA|siano
+TRÓJA|miasto z koniem
+WIOSNA|pora roku
+ZĘBY|uzębienie
+BABKA|babcia
+EKLER|ptyś z kremem
+FARBA|lakier
+ISKRA|iskierka
+JOKER|dżoker
+MANGO|owoc
+MIARA|wymiar
+MURAL|obraz na murze
+POLKA|Polakówna
+RYBAK|łowi ryby
+SANKI|sanie dziecięce
+SELER|warzywo
+WIĄZ|drzewo
+WUJEK|wuj
+MOTYKA|z _ na słońce
+PUDEŁKO|pudło
+TAKSÓWKA|taxi
+ZĄBEK|ząb
+APARAT|kamera
+BABCIA|babunia
+BOCIAN|bociek
+BRZUCH|żołądek
+CUKIER|słodzik
+FIOLET|kolor
+GAJOWY|leśniczy
+KASJER|przy kasie
+KASZEL|krztusiec
+KURNIK|dom kur
+LIPIEC|miesiąc
+MARZEC|miesiąc
+PALUCH|gruby palec
+ROGACZ|jeleń
+RZEPKA|kolano
+RZĘSY|nad okiem
+SERNIK|ciasto
+SINIAK|siniec
+TYCZKA|skok o _
+ZMIANA|przemiana
+CERKIEW|z kopułami
+CHOINKA|drzewko świąteczne
+CHRZEST|sakrament
+CZAJNIK|do gotowania wody
+DZBANEK|dzban
+DZIOBAK|ssak z dziobem
+DŻINSY|spodnie
+ENERGIA|siła
+GODZINA|60 minut
+GOLONKA|udziec wieprzowy
+GRUSZKA|_ na wierzbie
+JESIEŃ|pora roku
+KAPUSTA|główka
+KARPATY|łańcuch górski
+KLARNET|instrument dęty
+KOLIBER|mały ptak
+KOMUNIA|sakrament
+KOPARKA|maszyna do kopania
+KOTWICA|kotew
+KRĘGLE|strącanie kul
+KUCHARZ|szef kuchni
+LATARKA|źródło światła
+MIESZKO|chrzcił Polskę
+OSCYPEK|ser z Zakopanego
+PIĄTEK|przed sobotą
+POLONEZ|taniec
+SENATOR|członek senatu
+SŁOWIK|śpiewak
+TANCERZ|baletmistrz
+WARKOCZ|włosy
+WATYKAN|Państwo Papieskie
+WSCHÓD|strona świata
+ZACHÓD|strona świata
+ALGIERIA|Algier
+ALIGATOR|krokodyl z Florydy
+DACHÓWKA|kryje dach
+IMIENINY|święto imienia
+KATOWICE|stolica Śląska
+KOSYNIER|z kosą na sztorc
+LOTNISKO|port lotniczy
+MAGELLAN|żeglarz
+MAGNOLIA|drzewo z kwiatami
+MAKOWIEC|ciasto z makiem
+SKRZYNKA|skrzynia
+SOKRATES|filozof
+WINOROŚL|krzew winny
+ZSZYWACZ|zszywki
+ŚREDNICA|przez środek koła
+DZIURKACZ|robi dziurki
+GRONOSTAJ|łasica w bieli
+INDONEZJA|Dżakarta
+KRAKOWIAK|taniec
+MIKROSKOP|szkło do mikrobów
+NAUSZNIKI|na uszy
+ODKURZACZ|ssie kurz
+PIEKARNIK|do pieczenia
+WINOGRONO|grono
+ZAKONNICA|siostra zakonna
+HOTDOG|🌭
+SOPEL|🧊
+ŻABĘ|zjeść _
+ŻUBR|_ w puszczy
+LOGA|_rytm
+ALGO|_rytm
+DIA|_gnoza
+KAW|_ałek
+MAR|_chew
+MAR|_ka
+MAR|_zec
+LIM|_onka
+KAP|_usta
+KAP|_tur
+KAP|_ral
+DRZE|_wo
+CYK|_lop
+KARK|nadstawiać _
+DUCHA|podnieść na _
+MOL|zjada swetry
+ŚWINIA|nieład w pokoju
+ZAJĄC|jazda na _
+BYK|zrobić _ w zeszycie
+PAW|puścić _
+ŻABA|zjeść _ rano
+TEŚCIOWA|język _
+FOCH|strzelić _a
+LALUNIA|laleczka
+DISCOPOLO|weselne przeboje
+GAPA|zagapiony
+GAPA|jeździ na _
+UCHO|szepnąć do _
+TWARZE|pięćdziesiąt _
+SZAFA|kochanek w _
+RURA|taniec na _
+OSA|talia jak _
+ROZPORECZEK|nie zapięty
+JĘZYCZEK|całus z _
+KLAMKA|wywieszka na _
+SAUNA|gorąco jak w _
+KAPUSTA|dzieci z _
+GŁOWA|stracić _
+PERKOZ|dwuczuby
+KRZYŻODZIÓB|dziób na krzyż
+KOLCZATKA|kolczasty stekowiec
+CIELĘ|młoda krowa
+ROZGWIAZDA|gwiazda morska
+GRZECHOTNIK|grzechocze
+KASZTANOWIEC|kasztany
+EUKALIPTUS|dla koala
+DESZCZ|pada
+WIATR|wieje
+CHMURA|na niebie
+SŁOŃCE|świeci
+TORFOWISKO|torf
+RZEKA|płynie
+HOTDOG|parówka w bułce
+SZAMPAN|musujące
+GRZANIEC|grzane wino
+PIEKARNIK|piecze
+LODÓWKA|chłodzi
+ZAMRAŻARKA|mrozi
+ZMYWARKA|myje
+KUCHNIA|gotowanie
+KALORYFER|grzeje
+MIOTŁA|zamiata
+ODKURZACZ|ssie
+PRALKA|pierze
+ŻELAZKO|prasuje
+LEŚNIK|las
+KOWAL|podkowy
+SPAWACZ|spawa
+ZEGARMISTRZ|zegarki
+TANCERZ|taniec
+KUCHARZ|kuchnia
+KASJER|kasa
+KOSMONAUTA|kosmos
+ŁUCZNIK|łuk
+BRAMKARZ|bramka
+BIEGACZ|bieżnia
+SKOCZEK|skocznia
+SZACHISTA|szachownica
+WNUCZKA|wnusia
+KUZYNKA|kuzyn
+CHŁOPIEC|chłopak
+KRĘGOSŁUP|kręgi
+SKAKAĆ|podskakiwać
+PISAĆ|długopisem
+SZUKAĆ|poszukiwać
+PCHAĆ|popychać
+PRAĆ|w pralce
+CZEKAĆ|wyczekiwać
+UCZYĆ|nauczać
+PRZYTULAĆ|tulić
+WOLNY|powolny
+BRUDNY|zabrudzony
+SUCHY|wysuszony
+PEŁNY|napełniony
+KLEJ|klei
+KLAWIATURA|klawisze
+EUROPA|kontynent
+AZJA|kontynent
+AFRYKA|kontynent
+POMORZE|morze
+FRANKENSTEIN|potwór
+EDDA|sagi
+SIATKÓWKA|siatka
+KOSZYKÓWKA|kosz
+ŁUCZNICTWO|łuk
+KAJAKARSTWO|kajak
+NARCIARSTWO|narty
+ŁYŻWIARSTWO|łyżwy
+FITNESS|ćwiczenia
+AEROBIK|ćwiczenia
+PILATES|ćwiczenia
+POMPKI|ćwiczenie
+PRZYSIAD|ćwiczenie
+BRZUSZKI|ćwiczenie
+PÓŁFINAŁ|przed finałem
+JEDEN|1
+DWA|2
+TRZY|3
+CZTERY|4
+PIĘĆ|5
+SZEŚĆ|6
+SIEDEM|7
+OSIEM|8
+DZIEWIĘĆ|9
+DZIESIĘĆ|10
+MILION|liczba
+PROSTOKĄT|boki
+ROMB|figura
+KULA|bryła
+WALEC|bryła
+WCZORAJ|przedwczoraj
+JUTRO|pojutrze
+ZAWSZE|nigdy
+NIGDY|zawsze
+CZĘSTO|rzadko
+RZADKO|często
+ŻE|że też
+BY|gdyby
+MA|ma rację
+ŻUK|gnojarek
+OSA|w ulu
+MOL|książkowy
+BUK|brzeg
+LIPA|lipiec
+ŁUK|na skrzypce
+WAT|żarówka 60 _
+NUR|dał _a
+BALI|wyspa
+JAWA|wyspa
+KRETA|wyspa
+RODOS|wyspa
+SYCYLIA|wyspa
+TENERYFA|wyspa
+MADERA|wyspa
+MAR|_mur
+KAP|_itan
+MIS|_ka
+MIS|_ja
+KAW|_iarnia
+KOŁ|_ysanka
+DIA|_bełek
+DIA|_ment
+DIA|_log
+DI|_eta
+DI|_nozaur
+NAUT|astro_
+NAUT|kosmo_
+LOGIA|bio_
+LOGIA|geo_
+LOGIA|eko_
+GRAFIA|foto_
+GRAFIA|geo_
+DROM|hipo_
+DROM|aero_
+DROM|palin_
+ARZ|lek_
+ARZ|piek_
+ARZ|mal_
+ATKA|łop_
+ATKA|kr_
+KAPUSTA|groch z _
+ŚCIANA|groch o _
+WILKA|o _ mowa
+LAS|nie ma _
+MLEKO|po rozlanym _
+REKLAMÓWKA|w reklamówce
+STÓŁ|nóżka pod _
+DOROŚLI|tylko dla _
+ZBERESZNIK|psotnik

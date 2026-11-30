@@ -243,6 +243,9 @@ h4{margin:14px 0 6px;font-size:17px}
 <script type="text/plain" id="bank">
 @@BANK@@
 </script>
+<script type="text/plain" id="retired">
+@@RETIRED@@
+</script>
 <script>
 /*@@CORE@@*/
 </script>
@@ -250,7 +253,7 @@ h4{margin:14px 0 6px;font-size:17px}
 {
 'use strict';
 const K = window.KrzCore;
-const BANK = K.parseBank(document.getElementById('bank').textContent);
+const BANK = K.parseBank(document.getElementById('bank').textContent, document.getElementById('retired').textContent);
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
 const LS = {
@@ -945,7 +948,7 @@ function statusHTML() {
   if (G.seat == null) return '<p>Wybierz, kim jesteś w tej grze.</p><button class="btn pri" data-act="seat" type="button">Wybierz</button>';
   if (myTurn()) return G.tent.size ? '' : `<p><b>Twój ruch.</b>${G.moves.length > 1 ? '' : ' Przeciągnij kafelek na pole, gdzie pasuje.'}</p>`;
   const waitingGuest = G.seat === 0 && !(G.names && G.names[1]);
-  return `<p>Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>. ${waitingGuest ? 'Gość jeszcze nie dołączył.' : 'Zobaczysz go od razu.'}</p>${waitingGuest ? '<button class="btn" data-act="invite" type="button">Link</button>' : ''}`;
+  return `<p>Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>. ${waitingGuest ? 'Gość jeszcze nie dołączył.' : 'Zobaczysz go od razu po zatwierdzeniu ruchu przez przeciwnika.'}</p>${waitingGuest ? '<button class="btn" data-act="invite" type="button">Link</button>' : ''}`;
 }
 function paint() {
   if (!G || !G.puz) { paintSub(); return; }

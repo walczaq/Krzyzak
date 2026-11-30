@@ -4,20 +4,32 @@
   const ANS_RE = /^[A-ZĄĆĘŁŃÓŚŹŻ]{1,12}$/;
 
   // Bank lines: "ANSWER|clue". The order is part of the game-code format: only ever append.
-  function parseBank(text) {
-    const seen = new Set(), out = [];
-    for (const raw of String(text).split('\n')) {
+  // Retired lines (same format, separate text) stay in the bank so old game codes keep their
+  // indices, but the generator no longer uses them.
+  const PIC = /\p{Extended_Pictographic}/u;
+  function parseLines(text, cb) {
+    for (const raw of String(text || '').split('\n')) {
       if (!raw || raw[0] === '#') continue;
       const i = raw.indexOf('|');
       if (i < 0) continue;
       const s = raw.slice(0, i).trim().toLocaleUpperCase('pl');
       const c = raw.slice(i + 1).trim();
       if (!ANS_RE.test(s) || !c) continue;
-      const key = s + '|' + c;
-      if (seen.has(key)) continue;
-      seen.add(key);
-      out.push({ s, c, i: out.length, w: s.length <= 2 ? 1 : c[0] === '_' || /^\S*_/.test(c) ? 2 : 3 });
+      cb(s, c);
     }
+  }
+  function parseBank(text, retiredText) {
+    const seen = new Set(), out = [], retired = new Set();
+    parseLines(retiredText, (s, c) => retired.add(s + '|' + c));
+    parseLines(text, (s, c) => {
+      const key = s + '|' + c;
+      if (seen.has(key)) return;
+      seen.add(key);
+      const e = { s, c, i: out.length, w: s.length <= 2 ? 1 : c[0] === '_' || /^\S*_/.test(c) ? 2 : 3 };
+      if (retired.has(key)) e.r = 1;
+      if (PIC.test(c) && [...c].length <= 3) e.p = 1; // picture (emoji) clue
+      out.push(e);
+    });
     return out;
   }
   function fnv16str(str) { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return (h ^ (h >>> 16)) & 0xffff; }
@@ -53,6 +65,7 @@
     const mk = () => ({ ch: new Map(), end: null, mask: 0, n: 0 });
     const rootN = mk(), single = new Map();
     for (const w of bank) {
+      if (w.r) continue;
       if (w.s.length === 1) { if (!single.has(w.s)) single.set(w.s, []); single.get(w.s).push(w.i); continue; }
       let n = rootN;
       for (const ch of w.s) { if (!n.ch.has(ch)) n.ch.set(ch, mk()); n = n.ch.get(ch); }
@@ -69,6 +82,14 @@
     return idx;
   }
 
+  // Emoji clues are the easiest kind: when the answer also has a text clue, use the picture only 1 time in 4.
+  function pickClue(bank, list, rng) {
+    if (list.length > 1) {
+      const txt = list.filter(i => !bank[i].p);
+      if (txt.length && txt.length < list.length && rng() < 0.75) return txt[Math.floor(rng() * txt.length)];
+    }
+    return list[Math.floor(rng() * list.length)];
+  }
   function fillGrid(bank, idx, cfg, rng, budget) {
     const R = cfg.R, C = cfg.C, root = idx.root;
     const g = Array.from({ length: R }, (_, r) => Array.from({ length: C }, (_, c) => (r === 0 || c === 0 ? '#' : null)));
@@ -109,7 +130,7 @@
       if (L === 2 && twos >= cfg.max2) return null;
       if (!node || !node.end || usedNode.has(node)) return null;
       usedNode.add(node); if (L === 2) twos++;
-      const bi = node.end[Math.floor(rng() * node.end.length)];
+      const bi = pickClue(bank, node.end, rng);
       words.push({ r: r0, c: c0, dir, len: L, bi });
       return () => { usedNode.delete(node); if (L === 2) twos--; words.pop(); };
     }
@@ -219,7 +240,7 @@
 
   const ansCache = new WeakMap();
   function answersIndex(bank) {
-    if (!ansCache.has(bank)) { const m = new Map(); for (const w of bank) { if (!m.has(w.s)) m.set(w.s, []); m.get(w.s).push(w.i); } ansCache.set(bank, m); }
+    if (!ansCache.has(bank)) { const m = new Map(); for (const w of bank) { if (w.r) continue; if (!m.has(w.s)) m.set(w.s, []); m.get(w.s).push(w.i); } ansCache.set(bank, m); }
     return ansCache.get(bank);
   }
   const clueLen = c => [...c].length;

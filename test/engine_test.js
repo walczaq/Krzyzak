@@ -1,5 +1,8 @@
 const K = require('../src/core.js');
-const bank = K.parseBank(require('../tools/bank_text.js')());
+const BT = require('../tools/bank_text.js');
+const bank = K.parseBank(BT(), BT.retired());
+const retiredN = bank.filter(w => w.r).length;
+let usedRetired = 0, picUsed = 0, picPossible = 0;
 console.log('bank', bank.length);
 let fails = 0, games = 0, rtFail = 0, maxCode = 0, genMs = { S: [], M: [], L: [] }, genFail = 0;
 const stats = { S: [], M: [], L: [] };
@@ -11,6 +14,8 @@ for (const size of ['S', 'M', 'L']) {
     genMs[size].push(Date.now() - t0);
     if (!lay) { genFail++; continue; }
     const puz = K.buildPuzzle(bank, lay);
+    for (const e of lay.ents) { if (bank[e.bi].r) usedRetired++; if (bank[e.bi].p) picUsed++; }
+    picPossible += lay.ents.length;
     const ones = puz.entries.filter(e => e.ans.length === 1).length, twos = puz.entries.filter(e => e.ans.length === 2).length;
     stats[size].push({ words: puz.entries.length, ones, twos, letters: puz.letters.size, clues: puz.clues.size });
     // every letter must belong to an entry; every clue cell has >= 1 clue
@@ -54,9 +59,13 @@ for (const size of ['S', 'M', 'L']) {
 const lay = K.generate(bank, 'M', 123);
 const def = { seed: 123, np: 2, first: 0, names: ['', ''], lay };
 const code = K.encodeGame(bank, def, []);
-const bank2 = K.parseBank(require('../tools/bank_text.js')() + '\nZZZ|test appended');
+const bank2 = K.parseBank(BT() + '\nZZZ|test appended', BT.retired());
+// a code made before the retired list existed (same bank text, nothing retired) still decodes and replays
+const bankOld = K.parseBank(BT());
+let retireCompat = true; try { const d0 = K.decodeGame(bank, K.encodeGame(bankOld, def, [])); K.replay(bank, d0.def, d0.moves); } catch (e) { retireCompat = false; }
 let prefixOk = true; try { K.decodeGame(bank2, code); } catch (e) { prefixOk = false; }
 let shrinkCaught = false; try { K.decodeGame(bank.slice(0, bank.length - 1), code); } catch (e) { shrinkCaught = !!e.bankMismatch; }
 const avg = a => (a.reduce((x, y) => x + y, 0) / Math.max(1, a.length)).toFixed(1);
 for (const s of ['S', 'M', 'L']) console.log(s, 'gen ms avg', avg(genMs[s]), 'max', Math.max(...genMs[s]), 'words', avg(stats[s].map(x => x.words)), 'ones', avg(stats[s].map(x => x.ones)), 'twos', avg(stats[s].map(x => x.twos)), 'letters', avg(stats[s].map(x => x.letters)));
-console.log({ games, fails, rtFail, genFail, maxCode, prefixOk, shrinkCaught });
+console.log({ games, fails, rtFail, genFail, maxCode, prefixOk, shrinkCaught, retireCompat, retiredN, usedRetired, picShare: (picUsed / picPossible).toFixed(3) });
+if (fails || rtFail || genFail || !prefixOk || !shrinkCaught || !retireCompat || usedRetired) { console.log('FAIL'); process.exit(1); }

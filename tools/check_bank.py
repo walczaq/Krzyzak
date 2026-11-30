@@ -1,6 +1,12 @@
 import sys, re, glob, unicodedata
 files = sorted(glob.glob(str(__import__('pathlib').Path(__file__).resolve().parent.parent / 'src' / 'bank' / '*.txt')))
 ANS = re.compile(r'^[A-ZĄĆĘŁŃÓŚŹŻ]{1,12}$')
+root = __import__('pathlib').Path(__file__).resolve().parent.parent
+retired = set()
+for line in open(root / 'src' / 'retired.txt', encoding='utf-8'):
+    line = line.rstrip('\n')
+    if line and not line.startswith('#') and '|' in line:
+        a, c = line.split('|', 1); retired.add(a.strip() + '|' + c.strip())
 seen = {}
 bad = []
 stats = {}
@@ -13,6 +19,7 @@ for f in files:
         a = a.strip(); c = c.strip()
         if not ANS.match(a): bad.append((f, ln, line, 'answer chars/len')); continue
         if not c: bad.append((f, ln, line, 'empty clue')); continue
+        if a + '|' + c in retired: continue  # kept for old game codes, never generated
         cl = c.lower(); al = a.lower()
         words = re.findall(r'[a-ząćęłńóśźż]+', cl)
         if len(a) >= 3 and (al in words or any(w.startswith(al[:max(4, len(al) - 1)]) and len(al) >= 4 for w in words)):
