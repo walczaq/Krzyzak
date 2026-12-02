@@ -1,0 +1,267 @@
+# Poprawki 2: zwroty z wyraźnym miejscem na hasło "_" zamiast urwanych fragmentów
+ROBOTA|_ nie zając
+KRZYŻAK|pająk z krzyżem
+MISIEK|czule o chłopaku
+ŻABCIA|czule o dziewczynie
+SŁONKO|moje _ (czule)
+AS|_ w rękawie
+OŚ|_ ziemska
+NA|_ wierzchu
+ZA|_ plecami
+PO|_ wszystkim
+OD|_ rana
+DO|_ widzenia
+KU|_ chwale
+ON|_ i ona
+WY|_ i oni
+TY|_ i ja
+TO|_ i owo
+TU|_ i tam
+BO|_ tak!
+AŻ|_ do skutku
+JE|_ zupę
+DO|_, re, mi
+RE|do, _, mi
+MI|re, _, fa
+FA|mi, _, sol
+LA|sol, _, si
+SI|la, _, do
+OKO|puszczone _
+NOS|_ do interesów
+UCHO|_ od śledzia
+RAJ|_ na ziemi
+ROK|_ szkolny
+DZIEŃ|_ dobry
+SEN|_ o Warszawie
+LAS|_ rąk
+LIS|_ w kurniku
+KOT|_ w worku
+PIES|_ ogrodnika
+LEW|_ salonowy
+KOŃ|_ trojański
+OWCA|zabłąkana _
+MYSZ|_ kościelna
+SÓL|_ ziemi
+CEL|_ uświęca środki
+GRA|_ wstępna
+GRA|_ warta świeczki
+ŁUK|_ tęczy
+TOR|_ przeszkód
+BAL|_ przebierańców
+BAL|_ maturalny
+BAR|_ mleczny
+BAR|_ szybkiej obsługi
+SAD|_ wiśniowy
+GAJ|_ oliwny
+WIR|_ walki
+WIR|_ wydarzeń
+ŻAR|_ tropików
+ZŁO|_ konieczne
+ZEW|_ natury
+ZEW|_ wolności
+KIR|żałobny _
+MIT|_ o Syzyfie
+HIT|_ lata
+FAN|_ piłki
+DAR|_ z niebios
+DAR|_ przekonywania
+CUD|_ świata
+KAC|_ gigant
+GAZ|_ do dechy
+LUD|_ boży
+KOD|_ pocztowy
+KOD|_ da Vinci
+GOL|_ samobójczy
+GEN|_ sukcesu
+ERA|nowa _
+PAN|_ młody
+PAN|_ i władca
+ŁEB|_ na karku
+RÓG|_ obfitości
+RÓG|_ ulicy
+BÓG|_ wie
+BÓJ|ostatni _
+ŁAD|_ i porządek
+MIR|_ domowy
+KĘS|łakomy _
+ŁYK|_ świeżego powietrza
+TIK|_ nerwowy
+ILE|_ kosztuje?
+OBY|_ tak dalej
+NAD|_ morzem
+POD|_ stołem
+BEZ|_ cukru
+DLA|_ ciebie
+EGO|wielkie _
+ALFA|_ i omega
+DELTA|_ Nilu
+NYSA|_ Kłodzka
+ADAM|_ i Ewa
+EWA|Adam i _
+TOMEK|_ i przyjaciele
+JAŚ|_ i Małgosia
+MAŁGOSIA|Jaś i _
+JACEK|_ i Placek
+PLACEK|Jacek i _
+FILIP|_ z konopi
+EMIL|_ z Lönnebergi
+ANIA|_ z Zielonego Wzgórza
+DMUCHANY|_ materac
+ZADANIE|_ domowe
+DZIENNIK|_ elektroniczny
+PLUS|_ i minus
+PIĘĆ|_ kilo po świętach
+KILO|pięć _ po świętach
+JUTRO|_ zacznę
+BRODA|_ drwala
+NOCNY|_ głód
+JESZCZE|_ pięć minut
+KONTROLA|_ bezpieczeństwa
+DISCO|_ polo
+LANIE|_ wody w Dyngusa
+ZAJĄCZEK|_ wielkanocny
+KOLEJ|_ na mnie
+ZRZUT|_ ekranu
+KAWAŁ|_ drania
+CYRK|_ na kółkach
+KOMEDIA|_ romantyczna
+NETFLIX|_ i chill
+ROZTARGNIONY|_ profesor
+PROFESOR|roztargniony _
+GENIUSZ|szalony _
+NAUKOWIEC|szalony _
+NOWY|_ Jork
+RIO|_ de Janeiro
+CZERWONY|_ Kapturek
+KAPTUREK|Czerwony _
+BOLEK|_ i Lolek
+LOLEK|Bolek i _
+KAJKO|_ i Kokosz
+KOKOSZ|Kajko i _
+KUBUŚ|_ Puchatek
+HARRY|_ Potter
+POTTER|Harry _
+SHERLOCK|_ Holmes
+HOLMES|Sherlock _
+BOND|James _
+KING|_ Kong
+VADER|Darth _
+SAWA|Wars i _
+MARTWA|_ natura
+KOLUMNA|_ Zygmunta
+PAŁAC|_ Kultury i Nauki
+WIEŻA|_ Eiffla
+PIRAMIDA|_ Cheopsa
+DUNAJ|modry _
+WISŁA|królowa polskich rzek
+PACYFIK|Ocean Spokojny
+FENIKS|_ z popiołów
+GERALT|_ z Rivii
+SMERFETKA|jedyna wśród Smerfów
+PIŁKA|_ nożna
+SKOKI|_ narciarskie
+BIEGI|_ narciarskie
+SKOK|_ w dal
+KULĄ|pchnięcie _
+MŁOTEM|rzut _
+DYSKIEM|rzut _
+OSZCZEPEM|rzut _
+ROWER|_ stacjonarny
+LIGA|_ Mistrzów
+PUCHAR|_ Świata
+MEDAL|złoty _
+REKORD|_ świata
+MISTRZ|_ świata
+KARNY|rzut _
+KARTKA|czerwona _
+IGRZYSKA|_ olimpijskie
+DYPLOM|_ ukończenia
+POLSKI|język _
+ANGIELSKI|język _
+DZIEŃ|_ i noc
+DYSK|_ twardy
+GRA|_ komputerowa
+STRONA|_ internetowa
+KOŁO|_ zębate
+ŚRUBA|_ okrętowa
+BIEG|_ wsteczny
+LUSTERKO|_ wsteczne
+PAS|_ bezpieczeństwa
+STRAŻ|_ pożarna
+PRZEJŚCIE|_ dla pieszych
+SKÓRA|gęsia _
+WISIENKA|_ na torcie
+ZAKAZANY|_ owoc
+NIEBO|siódme _
+SIÓDME|_ niebo
+UROK|_ osobisty
+WSPÓLNY|_ prysznic
+NIEGRZECZNY|_ chłopiec
+NIEGRZECZNA|_ dziewczynka
+NOC|szalona _
+SZALEŃSTWO|_ nocy
+KLATKA|_ schodowa
+KABINA|_ prysznicowa
+SIEDZENIE|tylne _
+PARKING|leśny _
+ZAPAROWANE|_ szyby
+SZYBY|zaparowane _
+OCZKO|puścić _
+TAJEMNICA|_ alkowy
+GRZECH|słodki _
+GŁÓD|_ uczuć
+KOŁYSANIE|_ bioder
+TRZEPOT|_ rzęs
+DRAPANIE|_ pleców
+CZERWIEŃ|_ bielizny
+SKRZYPIENIE|_ łóżka
+SZPILKI|_ i pończochy
+STARA|_ panna
+NOCNA|_ zmiana
+ZMIANA|nocna _
+ZŁAMANE|_ serce
+SERCE|złamane _
+ZAKOCHANY|_ po uszy
+MIESIĄC|_ miodowy
+NOC|_ poślubna
+WIECZÓR|_ kawalerski
+DZIEWICA|_ Orleańska
+PANNA|_ na wydaniu
+ZAMEK|_ błyskawiczny
+SKOK|_ w bok
+TRÓJKĄT|_ miłosny
+SPOTKANIE|_ na szczycie
+PIES|_ na baby
+KOT|_ marcowy
+GASZENIE|_ światła
+DZIURKA|_ od klucza
+KLUCZ|_ i dziurka
+LAMPKA|_ nocna
+DYŻUR|_ nocny
+ZAPIĘCIE|_ stanika
+LIST|_ miłosny
+RUNDA|druga _
+GŁÓD|_ miłości
+ZORZA|_ polarna
+TRĄBA|_ powietrzna
+KONIK|_ morski
+KONIK|_ polny
+KAMIEŃ|_ filozoficzny
+RAFA|_ koralowa
+OLIWA|_ sprawiedliwa
+LIŚĆ|_ laurowy
+ZIELE|_ angielskie
+OKNO|_ na świat
+MIELONY|_ kotlet
+PANNA|_ młoda
+KCIUK|_ w górę
+PIĘTA|_ achillesowa
+CIERPLIWOŚĆ|anielska _
+PRZYSIĘGA|_ ślubna
+ZĄB|_ mleczny
+AGENT|tajny _
+PALEC|_ wskazujący
+SONATA|_ Księżycowa
+STRACH|_ na wróble
+ŚRODA|_ Popielcowa
+HELENA|_ Trojańska

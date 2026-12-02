@@ -86,8 +86,10 @@ BABCIA|babunia
 BOCIAN|bociek
 BRZUCH|żołądek
 CUKIER|słodzik
+FENIKS|z popiołów
 FIOLET|kolor
 GAJOWY|leśniczy
+HELENA|trojańska
 KASJER|przy kasie
 KASZEL|krztusiec
 KURNIK|dom kur
@@ -99,8 +101,12 @@ RZEPKA|kolano
 RZĘSY|nad okiem
 SERNIK|ciasto
 SINIAK|siniec
+SONATA|księżycowa
+STRACH|na wróble
+STRAŻ|pożarna
 TYCZKA|skok o _
 ZMIANA|przemiana
+ŚRODA|popielcowa
 CERKIEW|z kopułami
 CHOINKA|drzewko świąteczne
 CHRZEST|sakrament
@@ -179,6 +185,7 @@ CYK|_lop
 KARK|nadstawiać _
 DUCHA|podnieść na _
 MOL|zjada swetry
+LEW|leży i ryczy
 ŚWINIA|nieład w pokoju
 ZAJĄC|jazda na _
 BYK|zrobić _ w zeszycie
@@ -187,42 +194,105 @@ PAW|puścić _
 TEŚCIOWA|język _
 FOCH|strzelić _a
 LALUNIA|laleczka
+MISIEK|pieszczotliwie
+ŻABCIA|pieszczotliwie
+SŁONKO|pieszczotliwie
+ŻONA|głowa domu
+DISCO|polo!
 DISCOPOLO|weselne przeboje
+LANIE|wody w Dyngusa
+ZAJĄCZEK|wielkanocny
+KOLEJ|na mnie
+APTEKA|kolejka
+SZPITAL|kolejka
+ROBOTA|głupi ma zawsze
+PREZES|ma helikopter
+KRZYŻAK|pająk z tej gry
+RYBAK|nie łowi w sieci
+ZRZUT|ekranu
+KAWAŁ|drania
+CYRK|na kółkach
+KOMEDIA|romantyczna
+NETFLIX|i chill
 GAPA|zagapiony
 GAPA|jeździ na _
+ROZTARGNIONY|profesor
+PROFESOR|roztargniony
+GENIUSZ|szalony
+NAUKOWIEC|szalony
 UCHO|szepnąć do _
+WISIENKA|na torcie
 TWARZE|pięćdziesiąt _
 SZAFA|kochanek w _
+SKOK|w bok
+TRÓJKĄT|miłosny
+SPOTKANIE|na szczycie
+TINDER|w prawo
 RURA|taniec na _
 OSA|talia jak _
+ZAPIĘCIE|stanika
 ROZPORECZEK|nie zapięty
+ZAMEK|błyskawiczny
 JĘZYCZEK|całus z _
+NOC|poślubna
+MIESIĄC|miodowy
 KLAMKA|wywieszka na _
 SAUNA|gorąco jak w _
+DZIEWICA|orleańska
+PANNA|na wydaniu
+STARA|panna
+WIECZÓR|kawalerski
+PIES|na baby
+KOT|marcowy
 KAPUSTA|dzieci z _
+KLUCZ|i dziurka
+DZIURKA|od klucza
+GASZENIE|światła
+LAMPKA|nocna
+NOCNA|zmiana
+ZMIANA|nocna
+DYŻUR|nocny
+GŁÓD|miłości
+RUNDA|druga
+ZAKOCHANY|po uszy
 GŁOWA|stracić _
+SERCE|złamane
+ZŁAMANE|serce
+LIST|miłosny
 PERKOZ|dwuczuby
 KRZYŻODZIÓB|dziób na krzyż
 KOLCZATKA|kolczasty stekowiec
 CIELĘ|młoda krowa
+KONIK|morski
 ROZGWIAZDA|gwiazda morska
+KONIK|polny
 GRZECHOTNIK|grzechocze
 KASZTANOWIEC|kasztany
 EUKALIPTUS|dla koala
 DESZCZ|pada
 WIATR|wieje
+TRĄBA|powietrzna
 CHMURA|na niebie
 SŁOŃCE|świeci
+ZORZA|polarna
+RAFA|koralowa
+KAMIEŃ|filozoficzny
 TORFOWISKO|torf
 RZEKA|płynie
+MIELONY|kotlet
 HOTDOG|parówka w bułce
 SZAMPAN|musujące
 GRZANIEC|grzane wino
+LIŚĆ|laurowy
+ZIELE|angielskie
+OLIWA|sprawiedliwa
+GROCH|z kapustą
 PIEKARNIK|piecze
 LODÓWKA|chłodzi
 ZAMRAŻARKA|mrozi
 ZMYWARKA|myje
 KUCHNIA|gotowanie
+OKNO|na świat
 KALORYFER|grzeje
 MIOTŁA|zamiata
 ODKURZACZ|ssie
@@ -237,14 +307,23 @@ KUCHARZ|kuchnia
 KASJER|kasa
 KOSMONAUTA|kosmos
 ŁUCZNIK|łuk
+AGENT|tajny
 BRAMKARZ|bramka
 BIEGACZ|bieżnia
 SKOCZEK|skocznia
 SZACHISTA|szachownica
 WNUCZKA|wnusia
 KUZYNKA|kuzyn
+PANNA|młoda
 CHŁOPIEC|chłopak
+ZĄB|mleczny
+PALEC|wskazujący
+KCIUK|w górę
 KRĘGOSŁUP|kręgi
+PIĘTA|achillesowa
+CIERPLIWOŚĆ|anielska
+UPÓR|ośli
+PRZYSIĘGA|ślubna
 SKAKAĆ|podskakiwać
 PISAĆ|długopisem
 SZUKAĆ|poszukiwać
@@ -259,25 +338,76 @@ SUCHY|wysuszony
 PEŁNY|napełniony
 KLEJ|klei
 KLAWIATURA|klawisze
+NOWY|York
+RIO|de Janeiro
+WISŁA|królowa
+DUNAJ|modry
+PACYFIK|Spokojny
 EUROPA|kontynent
 AZJA|kontynent
 AFRYKA|kontynent
 POMORZE|morze
+GERALT|z Rivii
+CZERWONY|Kapturek
+KAPTUREK|czerwony
+SMERFETKA|jedyna
+BOLEK|i Lolek
+LOLEK|i Bolek
+KOZIOŁEK|Matołek
+KAJKO|i Kokosz
+KOKOSZ|i Kajko
+KUBUŚ|Puchatek
+HARRY|Potter
+POTTER|Harry
+SHERLOCK|Holmes
+HOLMES|Sherlock
+BOND|James
 FRANKENSTEIN|potwór
+KING|Kong
+VADER|Darth
 EDDA|sagi
+WARS|i Sawa
+SAWA|i Wars
+DISCO|polo
+MARTWA|natura
+KOLUMNA|Zygmunta
+PAŁAC|kultury
+WIEŻA|Eiffla
+PIRAMIDA|Cheopsa
+PIŁKA|nożna
 SIATKÓWKA|siatka
 KOSZYKÓWKA|kosz
 ŁUCZNICTWO|łuk
 KAJAKARSTWO|kajak
 NARCIARSTWO|narty
 ŁYŻWIARSTWO|łyżwy
+SKOKI|narciarskie
+BIEGI|narciarskie
+SKOK|w dal
+TYCZKA|skok
+KULA|pchnięcie
+MŁOT|rzut
+DYSK|rzut
+OSZCZEP|rzut
 FITNESS|ćwiczenia
 AEROBIK|ćwiczenia
 PILATES|ćwiczenia
 POMPKI|ćwiczenie
 PRZYSIAD|ćwiczenie
 BRZUSZKI|ćwiczenie
+ROWER|stacjonarny
+LIGA|mistrzów
+PUCHAR|świata
+MEDAL|złoty
 PÓŁFINAŁ|przed finałem
+KARNY|rzut
+KARTKA|czerwona
+IGRZYSKA|olimpijskie
+REKORD|świata
+MISTRZ|świata
+DYPLOM|ukończenia
+POLSKI|język
+ANGIELSKI|język
 JEDEN|1
 DWA|2
 TRZY|3
@@ -293,23 +423,136 @@ PROSTOKĄT|boki
 ROMB|figura
 KULA|bryła
 WALEC|bryła
+DZIEŃ|i noc
 WCZORAJ|przedwczoraj
 JUTRO|pojutrze
 ZAWSZE|nigdy
 NIGDY|zawsze
 CZĘSTO|rzadko
 RZADKO|często
+DYSK|twardy
+GRA|komputerowa
+STRONA|internetowa
+KOŁO|zębate
+ŚRUBA|okrętowa
+BIEG|wsteczny
+LUSTERKO|wsteczne
+PAS|bezpieczeństwa
+PRZEJŚCIE|dla pieszych
+AS|w rękawie
+OŚ|ziemska
+NA|wierzchu
+ZA|plecami
+PO|wszystkim
+OD|rana
+DO|widzenia
+KU|chwale
+ON|i ona
+WY|i oni
+TY|i ja
+TO|i owo
+TU|i tam
+BU|płacz
+FE|be
+BO|tak!
 ŻE|że też
 BY|gdyby
+AŻ|do skutku
 MA|ma rację
+JE|zupę
+SĄ|tu i tam
+DO|re mi
+RE|mi fa
+MI|fa sol
+FA|sol la
+LA|si do
+SI|do re
+OKO|puszczone
+NOS|do interesów
+UCHO|od śledzia
+RAJ|na ziemi
+ROK|szkolny
+DZIEŃ|dobry
+SEN|o Warszawie
+LAS|rąk
+LIS|w kurniku
+KOT|w worku
+PIES|ogrodnika
+LEW|salonowy
 ŻUK|gnojarek
 OSA|w ulu
 MOL|książkowy
+RAK|nieborak
+KOŃ|trojański
+WÓŁ|roboczy
+OWCA|zabłąkana
+MYSZ|kościelna
+SÓL|ziemi
 BUK|brzeg
 LIPA|lipiec
+CEL|uświęca środki
+GRA|wstępna
+GRA|warta świeczki
+ŁUK|tęczy
 ŁUK|na skrzypce
+TOR|przeszkód
+BAL|przebierańców
+BAL|maturalny
+BAR|mleczny
+BAR|szybkiej obsługi
+SAD|wiśniowy
+GAJ|oliwny
+WIR|walki
+WIR|wydarzeń
+ŻAR|tropików
+ZŁO|konieczne
+ZEW|natury
+ZEW|wolności
+KIR|żałobny
+MIT|o Syzyfie
+HIT|lata
+FAN|piłki
+TON|wyższy
+TOM|pierwszy
+DAR|z niebios
+DAR|przekonywania
+CUD|świata
+KAC|gigant
+GAZ|do dechy
+LUD|boży
+KOD|pocztowy
+KOD|da Vinci
+GOL|samobójczy
+GEN|sukcesu
 WAT|żarówka 60 _
+ERA|nowa
+PAN|młody
+PAN|i władca
+WUJ|dobra rada
+ŁEB|na karku
+RÓG|obfitości
+RÓG|ulicy
+BÓG|wie
+BÓJ|ostatni
+ŁAD|i porządek
+MIR|domowy
 NUR|dał _a
+KĘS|łakomy
+ŁYK|świeżego powietrza
+TIK|nerwowy
+TAK|i nie
+NIE|i tak
+ILE|kosztuje?
+OBY|tak dalej
+NAD|morzem
+POD|stołem
+BEZ|cukru
+DLA|ciebie
+EGO|wielkie
+ABC|kucharza
+ALFA|i omega
+DELTA|Nilu
+NYSA|Kłodzka
 BALI|wyspa
 JAWA|wyspa
 KRETA|wyspa
@@ -317,6 +560,17 @@ RODOS|wyspa
 SYCYLIA|wyspa
 TENERYFA|wyspa
 MADERA|wyspa
+EMIL|z Lönnebergi
+ADAM|i Ewa
+EWA|i Adam
+ANIA|z Zielonego Wzgórza
+FILIP|z konopi
+MAREK|nocny
+TOMEK|i przyjaciele
+JAŚ|i Małgosia
+MAŁGOSIA|i Jaś
+JACEK|i Placek
+PLACEK|i Jacek
 MAR|_mur
 KAP|_itan
 MIS|_ka
@@ -349,6 +603,68 @@ WILKA|o _ mowa
 LAS|nie ma _
 MLEKO|po rozlanym _
 REKLAMÓWKA|w reklamówce
+MAMA|gdzie jest...?
+TATA|a dla kogo?
+WÓZEK|z przyczepą
+KLOCKI|na boso
+PRZEDSZKOLE|katar
+APTEKA|witamina C
+KAWA|bez kawy nie gadam
+POCHMURNO|jak zawsze
+DMUCHANY|materac z dziurą
+KONTROLA|bezpieczeństwa
+PASZPORT|gdzie jest?
+KUBEK|szefa
+SLAJD|nudny
+ZADANIE|domowe
+DZIENNIK|elektroniczny
+PLUS|i minus
+PIĘĆ|kilo po świętach
+KILO|po świętach
+JUTRO|zacznę
+SIŁOWNIA|selfie
+BRODA|drwala
+FRYZJER|mamy
+NOŻYCZKI|mamy
+NOCNY|głód
+JESZCZE|pięć minut
+DZIADEK|wysyła kropki
+KROPKI|wiadomość od dziadka
+EMOTKA|zła
+KCIUK|od taty
 STÓŁ|nóżka pod _
+SZPILKI|i pończochy
+CZERWIEŃ|bielizny
+SKÓRA|gęsia
+PRZYTULANKA|wolny
+UROK|osobisty
+GRZECH|słodki
+ZAKAZANY|owoc
+NIEBO|siódme
+SIÓDME|niebo
+SKRZYPIENIE|łóżka
+SIEDZENIE|tylne
+PARKING|leśny
+ZAPAROWANE|szyby
+SZYBY|zaparowane
+KLATKA|schodowa
+KABINA|prysznicowa
+RĘCZNIK|tylko
+BOKSERKI|jego
+MAJTECZKI|jej
+KOŁYSANIE|bioder
+TRZEPOT|rzęs
+OCZKO|puścić
+DRAPANIE|pleców
+TAJEMNICA|alkowy
+PAPIEROSEK|po
+POTEM|papieros
+WSPÓLNY|prysznic
+NIEGRZECZNY|chłopiec
+NIEGRZECZNA|dziewczynka
+NOC|szalona
+SZALEŃSTWO|nocy
 DOROŚLI|tylko dla _
 ZBERESZNIK|psotnik
+SMAK|na ciebie
+GŁÓD|uczuć
