@@ -302,7 +302,8 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>+1</b> za każdy dobry kafelek, <b>−1</b> za zły (zły wraca na stojak). Kto uzupełni hasło, dostaje dodatkowo tyle punktów, ile ma ono liter.</li>
 <li><b>Komplet:</b> wszystkie 5 kafelków dobrze w jednym ruchu daje <b>+10</b>.</li>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
-<li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li></ul>
+<li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
+<li>Telefon pamięta hasła z Waszych gier (wymieniacie się tą pamięcią w pokoju), więc nowa plansza bierze słowa, których jeszcze nie było. Wracają tylko krótkie łączniki typu „i”, „na”, „AR”, za każdym razem z inną podpowiedzią.</li></ul>
 <h4>Gra na żywo</h4><ul>
 <li>Utwórz grę i wyślij link raz. Druga osoba otwiera go w przeglądarce telefonu, bez konta i instalacji.</li>
 <li>Ruchy przesyła darmowy serwer ntfy.sh. Pokój pamięta grę przez około 12 godzin na serwerze, a Wasze telefony dłużej: gdy ktoś otworzy grę, telefon odświeży stan.</li>
@@ -322,6 +323,50 @@ function decodeSafe(code) {
   try { const dec = K.decodeGame(BANK, code); const rep = K.replay(BANK, dec.def, dec.moves); return { def: dec.def, moves: dec.moves, puz: rep.puz, st: rep.st }; }
   catch (e) { return e && e.bankMismatch ? { err: 'bank' } : null; }
 }
+
+/* ---------- clue memory: new grids are built from clues this phone (and the other player) has not seen ---------- */
+// krzk3:hist = { v, g: games counted, s: { bank index: number of the game it was last seen in }, seeds: recent game seeds }
+const HIST = 'krzk3:hist';
+const hist = loadHist();
+function loadHist() {
+  const h = LS.json(HIST, null);
+  if (h && h.v === 1 && Number.isInteger(h.g) && h.s && typeof h.s === 'object' && !Array.isArray(h.s) && Array.isArray(h.seeds)) return h;
+  // first start with the memory: count the games this phone still keeps, oldest first
+  const fresh = { v: 1, g: 0, s: {}, seeds: [] };
+  const saved = store.rooms().map(store.room).filter(r => r && typeof r.code === 'string' && r.code).map(r => [r.upd || 0, r.code]);
+  const so = store.solo(); if (so) saved.push([so.upd || 0, so.code]);
+  saved.sort((a, b) => a[0] - b[0]);
+  for (const [, code] of saved) { try { addSeen(fresh, K.decodeGame(BANK, code).def); } catch (e) {} }
+  LS.set(HIST, JSON.stringify(fresh));
+  return fresh;
+}
+function addSeen(h, def) {
+  if (!def || !def.lay || !Array.isArray(def.lay.ents) || h.seeds.includes(def.seed)) return false;
+  h.g++;
+  for (const e of def.lay.ents) if (Number.isInteger(e.bi) && e.bi >= 0 && e.bi < BANK.length) h.s[e.bi] = h.g;
+  h.seeds.push(def.seed);
+  if (h.seeds.length > 500) h.seeds.splice(0, h.seeds.length - 500);
+  return true;
+}
+function noteSeen(def) { if (addSeen(hist, def)) LS.set(HIST, JSON.stringify(hist)); }
+function seenMap() { const m = new Map(); for (const k in hist.s) { const i = +k; if (i >= 0 && i < BANK.length) m.set(i, hist.s[k]); } return m; }
+// the other player's phone sends its seen clues as a bitset over bank indices (base64), so a new grid avoids both
+function seenBits() {
+  const n = BANK.length, bytes = new Uint8Array((n + 7) >> 3);
+  for (const k in hist.s) { const i = +k; if (i >= 0 && i < n) bytes[i >> 3] |= 1 << (i & 7); }
+  let s = ''; for (const b of bytes) s += String.fromCharCode(b);
+  const b64 = btoa(s);
+  return b64.length <= 3200 ? b64 : undefined; // ntfy keeps a message as text only up to 4 KB
+}
+function mergeSeenBits(b64) {
+  if (typeof b64 !== 'string' || b64.length > 6000 || !/^[A-Za-z0-9+/]*={0,2}$/.test(b64)) return;
+  let s; try { s = atob(b64); } catch (e) { return; }
+  const n = Math.min(BANK.length, s.length * 8);
+  let added = 0;
+  for (let i = 0; i < n; i++) if (((s.charCodeAt(i >> 3) >> (i & 7)) & 1) && !(i in hist.s)) { hist.s[i] = hist.g; added++; }
+  if (added) LS.set(HIST, JSON.stringify(hist));
+}
+const hiMsg = (s, nm) => ({ v: 1, t: 'hi', s, nm, cid: CID, h: seenBits() });
 
 /* ---------- lobby ---------- */
 function buildMini() {
@@ -393,11 +438,12 @@ $('duoBtn').onclick = () => createRoom();
 $('soloBtn').onclick = () => createSolo();
 
 async function makeDef(np, first, names, size) {
-  toast('Układam krzyżówkę…', 8000);
+  toast('Układam krzyżówkę z nowych haseł…', 8000);
   await new Promise(r => setTimeout(r, 30));
+  const seen = seenMap();
   for (let i = 0; i < 6; i++) {
     const seed = crypto.getRandomValues(new Uint32Array(1))[0];
-    const lay = K.generate(BANK, size, seed);
+    const lay = K.generate(BANK, size, seed, seen);
     if (lay) { $('toast').classList.remove('on'); return { seed, np, first, names, lay }; }
   }
   toast('Nie udało się ułożyć planszy. Spróbuj jeszcze raz.', 4000);
@@ -516,7 +562,7 @@ function afterFirstPoll(n) {
   // the server may have lost the room (12 h cache) or be behind this device: send our latest state
   if (r.code && !(n.serverAt > r.at || (n.serverAt === r.at && n.serverN >= r.n))) publish(n, stMsg(n.rid, r), true);
   if (isSeat(r.seat) && r.names && r.names[r.seat] && (!r.lastHi || Date.now() - r.lastHi > 30 * 60000)) {
-    publish(n, { v: 1, t: 'hi', s: r.seat, nm: r.names[r.seat], cid: CID });
+    publish(n, hiMsg(r.seat, r.names[r.seat]));
     r.lastHi = Date.now(); store.saveRoom(n.rid, r);
   }
   if (G && G.kind === 'room' && G.rid === n.rid) roomReady();
@@ -534,7 +580,7 @@ function roomMessage(rid, d, fromPoll) {
       if (g && g.err === 'bank') { if (!fromPoll || !r.code) toast('Ta gra jest z nowszej wersji Krzyżaka. Odśwież stronę.', 5000); }
       else if (g && g.moves.length === d.n) { prev = { at: r.at, n: r.n }; r.code = d.g; r.at = d.at; r.n = d.n; adopted = g; dirty = true; }
     }
-  } else if (d.t === 'hi' && d.cid !== CID) setName(d.s, d.nm);
+  } else if (d.t === 'hi' && d.cid !== CID) { setName(d.s, d.nm); if (d.h) mergeSeenBits(d.h); }
   if (dirty) store.saveRoom(rid, r);
   if (!(G && G.kind === 'room' && G.rid === rid)) return;
   if (namesChanged) { G.names = r.names.slice(); if (d.t === 'hi' && !fromPoll) toast(`${cleanName(d.nm)} jest w grze!`, 3000); }
@@ -549,6 +595,7 @@ function leaveGame() { closeNet(); G = null; closeSheet(); $('toast').classList.
 const TITLE = document.title;
 
 function setGame(g, extra) {
+  noteSeen(g.def);
   const keep = G && G.def && g.def && G.def.seed === g.def.seed && G.puz && G.at === (extra.at ?? G.at);
   const base = { def: g.def, moves: g.moves, puz: g.puz, st: g.st, sel: null, dirPref: 'a', selCell: null, selTile: null,
     tent: new Map(), swap: false, swapSel: new Set(), hints: 0, hintK: null, flash: { pop: new Set(), miss: new Set(), last: new Set(), until: 0 } };
@@ -636,7 +683,7 @@ function takeSeat(s, nm) {
   store.saveRoom(G.rid, r);
   G.seat = s; G.names = r.names;
   sheetOnClose = null; closeSheet();
-  if (NET) publish(NET, { v: 1, t: 'hi', s, nm, cid: CID });
+  if (NET) publish(NET, hiMsg(s, nm));
   if (!G.st) { paint(); return; }
   G.tent.clear(); G.swap = false;
   paint();

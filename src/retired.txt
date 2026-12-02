@@ -668,3 +668,4 @@ DOROŚLI|tylko dla _
 ZBERESZNIK|psotnik
 SMAK|na ciebie
 GŁÓD|uczuć
+MOR|zaraza

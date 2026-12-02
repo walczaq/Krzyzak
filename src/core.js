@@ -60,12 +60,12 @@
     L: { R: 10, C: 9, max1: 10, max2: 12, q: 0.15 }
   };
   const idxCache = new WeakMap();
-  function bankIndex(bank) {
-    if (idxCache.has(bank)) return idxCache.get(bank);
+  function bankIndex(bank, allow) {
+    if (!allow && idxCache.has(bank)) return idxCache.get(bank);
     const mk = () => ({ ch: new Map(), end: null, mask: 0, n: 0 });
     const rootN = mk(), single = new Map();
     for (const w of bank) {
-      if (w.r) continue;
+      if (w.r || (allow && !allow(w.i))) continue;
       if (w.s.length === 1) { if (!single.has(w.s)) single.set(w.s, []); single.get(w.s).push(w.i); continue; }
       let n = rootN;
       for (const ch of w.s) { if (!n.ch.has(ch)) n.ch.set(ch, mk()); n = n.ch.get(ch); }
@@ -78,19 +78,26 @@
       n.mask = m; n.n = cnt; return [m, cnt];
     })(rootN);
     const idx = { root: rootN, single };
-    idxCache.set(bank, idx);
+    if (!allow) idxCache.set(bank, idx);
     return idx;
   }
-
   // Emoji clues are the easiest kind: when the answer also has a text clue, use the picture only 1 time in 4.
-  function pickClue(bank, list, rng) {
+  // When the device has seen some of the clues, keep only the least recently seen ones.
+  function freshest(list, age) {
+    if (!age || list.length < 2) return list;
+    let best = Infinity, out = [];
+    for (const i of list) { const a = age(i); if (a < best) { best = a; out = [i]; } else if (a === best) out.push(i); }
+    return out;
+  }
+  function pickClue(bank, list, rng, age) {
+    list = freshest(list, age);
     if (list.length > 1) {
       const txt = list.filter(i => !bank[i].p);
       if (txt.length && txt.length < list.length && rng() < 0.75) return txt[Math.floor(rng() * txt.length)];
     }
     return list[Math.floor(rng() * list.length)];
   }
-  function fillGrid(bank, idx, cfg, rng, budget) {
+  function fillGrid(bank, idx, cfg, rng, budget, age) {
     const R = cfg.R, C = cfg.C, root = idx.root;
     const g = Array.from({ length: R }, (_, r) => Array.from({ length: C }, (_, c) => (r === 0 || c === 0 ? '#' : null)));
     const usedNode = new Set(), usedSingle = new Set();
@@ -120,7 +127,7 @@
       if (L === 1) {
         if (ones >= cfg.max1) return null;
         const l = idx.single.get(g[r0][c0]);
-        const free = l ? l.filter(i => !usedSingle.has(i)) : [];
+        const free = freshest(l ? l.filter(i => !usedSingle.has(i)) : [], age);
         ones++;
         if (!free.length) return () => { ones--; };
         const si = free[Math.floor(rng() * free.length)];
@@ -130,7 +137,7 @@
       if (L === 2 && twos >= cfg.max2) return null;
       if (!node || !node.end || usedNode.has(node)) return null;
       usedNode.add(node); if (L === 2) twos++;
-      const bi = pickClue(bank, node.end, rng);
+      const bi = pickClue(bank, node.end, rng, age);
       words.push({ r: r0, c: c0, dir, len: L, bi });
       return () => { usedNode.delete(node); if (L === 2) twos--; words.pop(); };
     }
@@ -244,12 +251,39 @@
     return ansCache.get(bank);
   }
   const clueLen = c => [...c].length;
-  function generate(bank, size, seed) {
-    const cfg = SIZES[size] || SIZES.M, idx = bankIndex(bank);
+  // seen (optional): Map bank index -> number of the game in which this device last saw that clue.
+  // One- and two-letter words are the glue every grid needs (there are too few to never repeat them),
+  // so for them only the least recently seen clue is chosen. Longer words: first try words never seen
+  // before; then 4+ letter words never seen and 3-letter ones only with a clue never seen (3-letter words
+  // run out first); then clues never seen; then clues not seen in the last 30 / 10 games; then anything.
+  function generate(bank, size, seed, seen) {
+    const cfg = SIZES[size] || SIZES.M;
+    if (!seen || !seen.size) return generateWith(bank, cfg, seed, bankIndex(bank), null, null, 240);
+    let now = 0;
+    const ansSeen = new Set();
+    for (const [i, g] of seen) { if (g > now) now = g; if (bank[i]) ansSeen.add(bank[i].s); }
+    const age = i => (seen.has(i) ? seen.get(i) : -1);
+    const glue = i => bank[i].s.length <= 2;
+    const fresh = i => !ansSeen.has(bank[i].s), unseen = i => !seen.has(i);
+    const tiers = [
+      [i => glue(i) || fresh(i), 0, 60],
+      [i => glue(i) || (bank[i].s.length === 3 ? unseen(i) : fresh(i)), 1, 50],
+      [i => glue(i) || unseen(i), 2, 50],
+      [i => glue(i) || !(seen.get(i) > now - 30), 3, 40],
+      [i => glue(i) || !(seen.get(i) > now - 10), 4, 40],
+      [null, 5, 240]
+    ];
+    for (const [allow, tier, tries] of tiers) {
+      const lay = generateWith(bank, cfg, seed, allow ? bankIndex(bank, allow) : bankIndex(bank), allow, age, tries);
+      if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); return lay; }
+    }
+    return null;
+  }
+  function generateWith(bank, cfg, seed, idx, allow, age, tries) {
     let best = null, found = 0;
-    for (let att = 0; att < 240 && found < 5; att++) {
+    for (let att = 0; att < tries && found < 5; att++) {
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
-      const res = fillGrid(bank, idx, cfg, rng, 6000);
+      const res = fillGrid(bank, idx, cfg, rng, 6000, age);
       if (!res) continue;
       const words = pruneSingles(res.words, cfg.C);
       // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
@@ -260,7 +294,9 @@
       const ents = words.map(w => {
         let bi = w.bi;
         if (perQ.get(qOf(w)) > 1) {
-          const alts = byAns.get(bank[bi].s) || [bi];
+          let alts = byAns.get(bank[bi].s) || [bi];
+          if (allow) { const ok = alts.filter(allow); if (ok.length) alts = ok; }
+          if (age) alts = freshest(alts, age);
           const best = Math.min(...alts.map(i => clueLen(bank[i].c)));
           if (clueLen(bank[bi].c) > best) { const short = alts.filter(i => clueLen(bank[i].c) === best); bi = short[Math.floor(rng() * short.length)]; }
         }

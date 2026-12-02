@@ -21,6 +21,12 @@ Ruchy przesyła darmowy, publiczny serwer [ntfy.sh](https://ntfy.sh): każdy pok
 
 Inny serwer ntfy można podać w adresie: `?serwer=https://moj-ntfy.example`.
 
+## Hasła się nie powtarzają
+
+Telefon zapamiętuje każde hasło, które pokazał (`localStorage`, klucz `krzk3:hist`: numer gry, w której hasło było ostatnio). W pokoju telefony wymieniają się tą pamięcią w wiadomości powitalnej (mapa bitów indeksów banku, ok. 2 KB), więc nowa plansza omija też to, co druga osoba widziała w treningu.
+
+Generator (`generate(bank, size, seed, seen)` w `src/core.js`) próbuje po kolei: same nowe słowa od 3 liter; nowe słowa od 4 liter i trzyliterowe tylko z niewidzianą podpowiedzią; żadnej widzianej pary słowo + podpowiedź; pary niewidziane od 30 gier; od 10 gier; cokolwiek. Słowa 1–2-literowe (I, NA, AR…) to łączniki, których nie da się nie powtarzać: dla nich wybierana jest najdawniej widziana podpowiedź. Symulacja średniej planszy (`test/engine_test.js` sprawdza 30 gier): pierwsze powtórzone słowo od 3 liter około 60.–75. gry, od 4 liter około 110. gry, ta sama podpowiedź do słowa od 3 liter nie wraca przez co najmniej 150 gier.
+
 ## Budowanie
 
 Gra to jeden plik `index.html`, sklejany z `src/`:
@@ -31,7 +37,7 @@ node test/engine_test.js      # generator, zasady, kody gry
 python3 tools/check_bank.py   # kontrola bazy haseł
 ```
 
-Testy na żywo (`test/live_test.py`, `test/restart_test.py`) używają Playwright i lokalnej atrapy ntfy (`test/mock_ntfy.py`).
+Testy na żywo (`test/live_test.py`, `test/restart_test.py`, `test/hist_test.py`) używają Playwright i lokalnej atrapy ntfy (`test/mock_ntfy.py`).
 
 **Baza haseł** (`src/bank/*.txt`, format `ODPOWIEDŹ|hasło`): nowe hasła dopisuj tylko na końcu ostatniego pliku albo w nowym pliku o dalszym numerze. Kolejność wpisów jest częścią kodu gry, więc zmiana lub usunięcie istniejącej linii psuje trwające gry (gra pokaże wtedy prośbę o odświeżenie strony).
 

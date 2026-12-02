@@ -66,6 +66,25 @@ let retireCompat = true; try { const d0 = K.decodeGame(bank, K.encodeGame(bankOl
 let prefixOk = true; try { K.decodeGame(bank2, code); } catch (e) { prefixOk = false; }
 let shrinkCaught = false; try { K.decodeGame(bank.slice(0, bank.length - 1), code); } catch (e) { shrinkCaught = !!e.bankMismatch; }
 const avg = a => (a.reduce((x, y) => x + y, 0) / Math.max(1, a.length)).toFixed(1);
+// memory between games: with the device's history, words of 3+ letters must not come back in the first 30 games
+// and a clue (answer + hint) of 3+ letters must not come back at all; 1-2 letter glue only rotates its hints
+const histSeen = new Map(), histAns = new Set(), histMs = [];
+let histRepeatAns = 0, histRepeatPair = 0, histFail = 0;
+const hr = K.mulberry32(4711);
+for (let g = 1; g <= 30; g++) {
+  const t0 = Date.now();
+  const hl = K.generate(bank, ['S', 'M', 'L'][g % 3], Math.floor(hr() * 4294967296) >>> 0, histSeen);
+  histMs.push(Date.now() - t0);
+  if (!hl) { histFail++; continue; }
+  for (const e of hl.ents) {
+    const w = bank[e.bi]; if (w.s.length < 3) continue;
+    if (histAns.has(w.s)) histRepeatAns++;
+    if (histSeen.has(e.bi)) histRepeatPair++;
+  }
+  for (const e of hl.ents) { histSeen.set(e.bi, g); histAns.add(bank[e.bi].s); }
+}
+console.log('history: 30 games, repeated 3+ answers', histRepeatAns, 'repeated 3+ clues', histRepeatPair, 'fails', histFail, 'ms avg', avg(histMs), 'max', Math.max(...histMs));
+if (histFail || histRepeatAns || histRepeatPair) { console.log('FAIL history'); process.exit(1); }
 for (const s of ['S', 'M', 'L']) console.log(s, 'gen ms avg', avg(genMs[s]), 'max', Math.max(...genMs[s]), 'words', avg(stats[s].map(x => x.words)), 'ones', avg(stats[s].map(x => x.ones)), 'twos', avg(stats[s].map(x => x.twos)), 'letters', avg(stats[s].map(x => x.letters)));
 console.log({ games, fails, rtFail, genFail, maxCode, prefixOk, shrinkCaught, retireCompat, retiredN, usedRetired, picShare: (picUsed / picPossible).toFixed(3) });
 if (fails || rtFail || genFail || !prefixOk || !shrinkCaught || !retireCompat || usedRetired) { console.log('FAIL'); process.exit(1); }

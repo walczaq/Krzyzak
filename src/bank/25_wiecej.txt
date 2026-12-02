@@ -1,0 +1,1998 @@
+# Więcej haseł, żeby nie powtarzały się między grami: krótkie słowa (1–4 litery), kody, skróty i nowe podpowiedzi do często losowanych odpowiedzi
+# Jednoliterowe: więcej wariantów, żeby te same podpowiedzi nie wracały co grę
+A|spójnik przeciwstawny
+A|od _ do Z
+A|format kartki _4
+A|grupa krwi
+A|witamina z marchewki
+A|dźwięk la
+A|plan _ i plan B
+A|ocena celująca w USA
+A|prawo jazdy na motocykl
+A|_ jednak się kręci
+A|klasa energetyczna _+++
+A|brak jej: kurza ślepota
+I|kropka nad _
+I|_ tak dalej
+I|jeden po rzymsku
+I|spójnik łączny
+I|natężenie prądu (symbol)
+I|jednostka urojona
+I|samogłoska z kropką
+I|_ po co to było?
+O|_ mój rozmarynie
+O|litera jak obręcz
+O|_ rety!
+O|_ czym mowa?
+O|mówić _ pogodzie
+O|_ wilku mowa
+O|kształt obwarzanka
+U|litera jak podkowa
+U|_ fryzjera
+U|_ progu kariery
+U|_ siebie w domu
+U|_-boot, okręt
+U|napięcie (symbol)
+W|zachód na róży wiatrów
+W|_ samo południe
+W|_ końcu!
+W|litera jak dwa V
+W|wieża w zapisie szachów
+W|_ gorącej wodzie kąpany
+Z|pokolenie _
+Z|znak Zorro
+Z|kawa _ mlekiem
+Z|od A do _
+Z|liczba atomowa (symbol)
+Z|_ góry dzięki
+Z|_ deszczu pod rynnę
+K|_-pop
+K|król w zapisie szachów
+K|litera po J
+K|witamina krzepnięcia
+K|litera ka
+E|liczba Eulera
+E|_-mail
+E|wschód na róży wiatrów
+E|_=mc²
+E|dźwięk mi
+E|_-sport
+E|_-book
+R|rok (skrót)
+R|litera warcząca
+R|opór (symbol)
+R|litera er
+N|północ na róży wiatrów
+N|niuton
+N|zbiór liczb naturalnych
+N|litera en
+T|_-shirt
+T|_-rex, dinozaur
+T|tesla
+T|litera te
+L|rozmiar duży
+L|litera nauki jazdy
+L|litera el
+L|indukcyjność (symbol)
+S|południe na róży wiatrów
+S|rozmiar mały
+S|sekunda (symbol)
+S|litera jak wąż
+S|skoczek, zapis szachowy
+Y|chromosom męski
+Y|pokolenie _
+Y|oś pionowa
+Y|igrek
+D|_-Day w Normandii
+D|kino 3_
+D|dźwięk re
+D|litera de
+C|język programowania
+C|stopień Celsjusza
+C|prędkość światła
+C|dźwięk do
+C|litera ce
+P|ciśnienie (symbol)
+P|litera po O
+P|litera pe
+M|rozmiar średni
+M|znak metra w Warszawie
+M|masa (symbol)
+M|litera em
+H|dźwięk si
+H|godzina (symbol)
+H|bomba _
+H|hetman w zapisie szachów
+H|stała Plancka (symbol)
+B|plan _
+B|film klasy _
+B|prawo jazdy na auto
+B|grupa krwi
+B|witaminy z grupy _
+B|indukcja magnetyczna
+F|farad
+F|siła (symbol)
+F|dźwięk fa
+F|ocena oblana w USA
+F|klawisz _1, pomoc
+G|dźwięk sol
+G|wiolinowy to klucz _
+G|przeciążenie pilota
+G|goniec w zapisie szachów
+G|stała grawitacji
+G|grupa _7, bogate kraje
+J|jot
+J|litera po I
+X|dawny Twitter
+X|niewiadoma w równaniu
+X|pokolenie _
+X|promienie _
+X|oś pozioma
+X|Malcolm _
+V|wolt
+V|znak zwycięstwa z palców
+V|_ jak vendetta
+V|prędkość (symbol)
+Ó|u zamknięte
+Ó|u z kreską
+Ą|nosowe a
+Ą|ostatnia w słowie mają
+Ę|nosowe e
+Ę|ostatnia w słowie idę
+Ł|pierwsza litera Łodzi
+Ł|ostatnia w słowie stół
+Ś|pierwsza litera śniegu
+Ś|ostatnia w słowie łoś
+Ż|z kropką
+Ż|pierwsza litera żaby
+Ż|ostatnia w słowie jeż
+Ź|pierwsza litera źrebaka
+Ź|z kreską nad z
+Ć|pierwsza litera ćmy
+Ć|ostatnia w słowie mieć
+Ń|ostatnia w słowie koń
+Ń|n z kreską
+# Dwuliterowe: nowe warianty dla częstych odpowiedzi i nowe odpowiedzi
+AR|setna część hektara
+AR|10 m na 10 m
+AR|gaz w żarówce (symbol)
+AR|Argentyna w adresach WWW
+AR|działka liczona w nich
+AL|_ Pacino
+AL|_ Capone
+AL|aleja (skrót)
+AL|_ dente
+AL|_ fresco
+AL|metal puszek (symbol)
+LA|_ Scala w Mediolanie
+LA|_ Niña, chłodny prąd
+LA|_ Liga, hiszpańska
+LA|_ Paz, stolica Boliwii
+LA|Los Angeles (skrót)
+LA|lantan (symbol)
+LA|szósty stopień gamy
+LA|kanał _ Manche
+RA|egipski bóg słońca
+RA|bóg z głową sokoła
+RA|rad, odkryty przez Curie
+RA|słoneczne bóstwo Nilu
+NA|_ zdrowie!
+NA|_ razie!
+NA|_ szczęście
+NA|_ wznak
+NA|_ pewno
+NA|_ złość mamie
+NA|sód w tablicy
+RO|litera przed sigmą
+RO|Rumunia w adresach WWW
+RO|gęstość (grecki symbol)
+AS|jedynka w kartach
+AS|_ przestworzy
+AS|serwis nie do odbioru
+AS|arsen (symbol)
+AS|dźwięk a obniżony
+AS|_ wywiadu
+OK|_ boomer
+OK|_ Computer, Radiohead
+OK|spoko
+OK|jasne, przyjąłem
+OK|przycisk zatwierdzenia
+KR|Kraków na rejestracji
+KR|Korea Płd. (domena)
+EJ|_, ty tam!
+EJ|_, uchnem!
+EJ|zawołanie zaczepne
+PA|pożegnanie malucha
+PA|_ de deux w balecie
+PA|paskal (symbol)
+PA|protaktyn (symbol)
+PA|_, pa, buziaki
+ZA|głosuję _!
+ZA|_ i przeciw
+ZA|_ górami, _ lasami
+ZA|_ młodu
+ZA|_ dużo, _ mało
+ZA|_ pięć dwunasta
+NO|_ nie!
+NO|nobel (symbol)
+NO|Norwegia w adresach WWW
+NO|japoński teatr masek
+NO|Olsztyn na rejestracji
+NO|_ i co z tego?
+RE|ren (symbol)
+RE|odpowiedź w mailu
+RE|drugi stopień gamy
+OB|odczyn Biernackiego
+OB|rzeka z Zatoką Obską
+OB|syberyjski gigant
+SI|układ jednostek _
+SI|siódmy stopień gamy
+SI|po włosku: tak
+OD|_ zaraz
+OD|_ kuchni
+OD|_ deski do deski
+OD|_ czasu do czasu
+OD|_ święta
+TO|_ jest to!
+TO|tak _ już jest
+TO|zaimek wskazujący
+TO|_ się w pale nie mieści
+MA|_ rację
+MA|_ się rozumieć
+MA|jest w posiadaniu
+MA|Maroko w adresach WWW
+MA|_ gest
+ON|zaimek męski
+ON|_ ci powie
+ON|to _, nie ona
+ON|_, jedyny
+AU|Australia w adresach WWW
+AU|_ pair
+AU|_ revoir!
+AU|aurum (symbol)
+AD|_ acta
+AD|_ astra!
+AD|_ infinitum
+AD|_ vocem
+AD|Anno Domini (skrót)
+AD|_ rem, do rzeczy
+ID|freudowskie ono
+ID|dowód tożsamości (ang.)
+ID|identyfikator (skrót)
+NI|_ w ząb
+NI|_ widu, _ słychu
+NI|_ pies, _ wydra
+NI|_ to, _ owo
+SE|Szwecja (domena)
+SE|selen (symbol)
+SE|selen, od Selene
+PO|_ co?
+PO|_ cichu
+PO|_ staremu
+PO|_ ptakach
+PO|polon, od Polski
+PO|Poznań na rejestracji
+PI|obwód przez średnicę
+PI|_ razy oko
+PI|_ razy drzwi
+PI|ludolfina
+PI|stała z kołem
+NE|gaz w świecących rurkach
+NE|neon (symbol)
+NE|Elbląg na rejestracji
+CA|Kanada w adresach WWW
+CA|około (skrót łac.)
+CA|Kalifornia (skrót)
+CA|wapń w kościach (symbol)
+MI|daj _ spokój
+MI|_ się podoba
+MI|trzeci stopień gamy
+MI|grecka litera m
+BA|_, a jakże!
+BA|_, nawet więcej!
+BA|licencjat (ang. skrót)
+II|Jan Paweł _
+II|_ wojna światowa
+II|_ RP
+II|dwójka u Rzymian
+KU|_ pokrzepieniu serc
+KU|_ przestrodze
+KU|_ uciesze gawiedzi
+KU|_ pamięci
+SN|metal lutowia (symbol)
+TU|_ i teraz
+TU|_ jestem!
+TU|_ leży pies pogrzebany
+RP|II _, międzywojnie
+RP|kraj nad Wisłą (skrót)
+DO|_ zobaczenia
+DO|_ dna!
+DO|_ siego roku
+DO|_ boju!
+DO|pierwszy stopień gamy
+LI|51 rzymskie
+LI|metal baterii (symbol)
+LI|_ Bai, chiński poeta
+UL|ulica (skrót)
+UL|pasieka ma ich wiele
+UL|siedziba roju
+UL|kłoda pszczela
+AG|spółka akcyjna (niem.)
+AG|argentum (symbol)
+TI|metal implantów (symbol)
+PR|rekord życiowy (ang.)
+PR|wizerunek firmy (skrót)
+PR|prazeodym (symbol)
+KM|tysiąc metrów (symbol)
+KM|moc silnika (skrót)
+JA|_ też!
+JA|to _, otwórz!
+JA|pierwsza osoba
+PS|konsola Sony (skrót)
+PS|post scriptum
+AJ|_ waj!
+DM|prywatna wiadomość
+DM|dziesięć centymetrów
+HA|_! Mam cię!
+MM|2000 rzymskie
+MM|_, pyszne!
+DE|nazwa litery D
+DE|_ facto
+DE|_ Gaulle
+DE|_ domo, z domu
+DE|_ Niro
+IO|kochanka Zeusa
+IO|wulkaniczny księżyc
+ML|uczenie maszynowe
+ML|łyżeczka to 5 _
+FA|czwarty stopień gamy
+FA|nuta po mi
+JE|_ z ręki
+JE|_ za dwóch
+OJ|_ tam!
+OJ|_, nie przesadzaj
+UF|_, udało się!
+UF|westchnienie ulgi
+BO|_ ja wiem?
+AŻ|_ miło popatrzeć
+AŻ|_ po uszy
+AŻ|_ dziw bierze
+BY|_ się chciało
+BY|tryb przypuszczający
+SĄ|_ dwa wyjścia
+SĄ|_ i tacy
+SĄ|_ dni, kiedy...
+ŻE|_ też!
+ŻE|spójnik: wiem, _ wiesz
+TY|_ to masz szczęście
+WY|_ tam, cisza!
+MY|_, naród
+CO|_ jest?
+CO|_ za dużo, to niezdrowo
+CO|tlenek węgla (wzór)
+NP|neptun (symbol)
+CD|400 rzymskie
+DJ|Jelenia Góra na tablicy
+UE|Wspólnota w Brukseli
+HE|hel w balonie (symbol)
+CL|chlor w basenie (symbol)
+CU|miedź w kablu (symbol)
+CU|do zobaczenia (czat)
+PT|piątek (skrót)
+BR|Brazylia w adresach WWW
+FE|żelazo we krwi (symbol)
+IV|Henryk _, król
+XX|chromosomy kobiety
+PN|poniedziałek (skrót)
+WF|lekcja gimnastyki
+IQ|test na inteligencję
+XD|uśmiech w czacie
+PH|skala kwasowości
+PH|odczyn (symbol)
+# Nowe dwuliterowe odpowiedzi
+EL|nazwa litery L
+EL|Łódź na rejestracji
+EL|_ Greco, malarz
+EL|_ Niño, ciepły prąd
+EL|_ Dorado
+EL|_ Clásico
+EN|nazwa litery N
+EN|_ bloc
+EN|_ face
+EN|_ vogue
+EN|_ route, w drodze
+ER|nazwa litery R
+ER|erb (symbol)
+ER|_-ka, karetka
+ES|nazwa litery S
+ES|Hiszpania w adresach WWW
+ES|dźwięk e obniżony
+ES|einstein (symbol)
+EM|nazwa litery M
+EF|nazwa litery F
+TE|nazwa litery T
+TE|tellur (symbol)
+TE|zaimek: _ książki
+TA|_ jedyna
+TA|tantal (symbol)
+KA|nazwa litery K
+KA|egipska siła życiowa
+PE|nazwa litery P
+PE|polietylen (skrót)
+BE|nazwa litery B
+BE|beryl (symbol)
+CE|nazwa litery C
+CE|znak _ na zabawkach
+CE|cer (symbol)
+WU|nazwa litery W
+AT|astat (symbol)
+AT|Austria w adresach WWW
+AT|małpa w mailu (ang.)
+IN|_ vitro
+IN|_ plus
+IN|ind (symbol)
+IN|na czasie (ang.)
+IT|informatyka (ang. skrót)
+IT|Włochy (domena)
+IS|Islandia w adresach WWW
+IS|Islandia (skrót)
+UK|Wielka Brytania (ang.)
+UK|Zjednoczone Królestwo
+WA|Warszawa na rejestracji
+GD|Gdańsk na rejestracji
+GD|gadolin (symbol)
+DW|Wrocław na rejestracji
+SK|Katowice na rejestracji
+SK|Słowacja w adresach WWW
+LU|Lublin na rejestracji
+LU|lutet (symbol)
+BI|Białystok na rejestracji
+BI|bizmut (symbol)
+RZ|Rzeszów na rejestracji
+TK|Kielce na rejestracji
+OP|Opole na rejestracji
+ZS|Szczecin na rejestracji
+CB|radio _
+CB|Bydgoszcz na rejestracji
+CT|Toruń na rejestracji
+CT|tomografia (skrót)
+GA|gal, topi się w dłoni
+GA|Gdynia na rejestracji
+GE|german (symbol)
+GE|Gruzja (domena)
+OS|osm, najgęstszy metal
+OS|osiedle (skrót)
+OS|system operacyjny
+IR|iryd (symbol)
+IR|podczerwień (ang. skrót)
+MO|molibden (symbol)
+RN|radon z piwnicy (symbol)
+RN|radon (symbol)
+RB|rubid (symbol)
+SR|stront w fajerwerkach
+SR|stront (symbol)
+SB|antymon (symbol)
+SB|Bielsko-Biała na tablicy
+XE|ksenon (symbol)
+XE|gaz w reflektorach
+ZR|cyrkon (symbol)
+TL|tal (symbol)
+RH|czynnik _ we krwi
+RH|rod (symbol)
+RU|ruten (symbol)
+RU|Rosja (domena)
+CS|cez, wzorzec sekundy
+CS|Counter-Strike (skrót)
+EU|europ (symbol)
+EU|Unia Europejska (ang.)
+ND|neodym w magnesach
+HO|holm (symbol)
+HO|śmiech Mikołaja: _ ho ho
+AM|ameryk (symbol)
+AM|radio na falach _
+FM|radio _
+FM|ferm (symbol)
+PU|pluton (symbol)
+TH|tor (symbol)
+TB|terabajt
+TB|terb (symbol)
+AC|prąd zmienny (ang.)
+AC|aktyn (symbol)
+AC|_/DC, rockowa kapela
+DC|prąd stały (ang.)
+DC|600 rzymskie
+DC|Waszyngton _
+SC|skand (symbol)
+NB|nota bene (skrót)
+NB|niob (symbol)
+MD|pierwiastek Mendelejewa
+MD|1500 rzymskie
+CM|900 rzymskie
+CM|kiur, od Curie (symbol)
+CI|daję _ słowo
+CI|101 rzymskie
+CI|_ to masz fajnie
+MU|daj _ znać
+MU|_ też się należy
+GO|azjatycka gra planszowa
+GO|nie widzę _
+JĄ|widzę _
+JĄ|kocham _
+WE|_ wtorek
+WE|_ śnie
+WE|_ dwoje
+ZE|_ mną
+ZE|_ wszech miar
+ZE|_ złości
+OM|jednostka oporu
+OM|święta sylaba hinduizmu
+HM|_, zastanówmy się
+EH|_, szkoda gadać
+ÓW|tamten (książkowo)
+IŻ|że (dawniej)
+ZŁ|złoty (skrót)
+ZŁ|waluta na metce (skrót)
+GR|grosz (skrót)
+GR|Grecja (domena)
+DR|doktor (skrót)
+NR|numer (skrót)
+ŚW|święty (skrót)
+KS|ksiądz (skrót)
+KS|klub sportowy (skrót)
+WG|według (skrót)
+ZW|zaraz wracam (czat)
+NN|nieznany z nazwiska
+AA|baterie paluszki
+XL|rozmiar bardzo duży
+XL|40 rzymskie
+XS|rozmiar najmniejszy
+LX|60 rzymskie
+XC|90 rzymskie
+CC|200 rzymskie
+CC|kopia maila (pole)
+MC|raper z mikrofonem
+MC|1100 rzymskie
+SF|fantastyka naukowa
+GP|Grand Prix (skrót)
+KO|nokaut (skrót)
+LP|płyta długogrająca
+EP|minialbum (skrót)
+HD|wysoka rozdzielczość
+CV|życiorys zawodowy
+AI|sztuczna inteligencja
+AI|leniwiec trójpalczasty
+VR|wirtualna rzeczywistość
+UV|ultrafiolet (skrót)
+UV|filtr _ w kremie
+HR|kadry w firmie (ang.)
+QR|kod _
+HP|punkty życia w grze
+XP|punkty doświadczenia
+XP|Windows _
+GG|dobra gra (czat)
+ET|kosmita Spielberga
+ET|_ cetera
+UR|sumeryjskie miasto
+UR|miasto Abrahama
+TT|wyścig _ na wyspie Man
+# Nowe trzyliterowe odpowiedzi (największe wąskie gardło generatora)
+DÓŁ|jama w ziemi
+DÓŁ|przeciwieństwo góry
+DÓŁ|kto pod kim _ kopie...
+CŁO|opłata na granicy
+CŁO|danina od importu
+NIĆ|wątek do igły
+NIĆ|_ Ariadny
+NIĆ|_ porozumienia
+OŚĆ|rybia kość
+PÓŁ|jedna druga
+PÓŁ|_ żartem, _ serio
+PÓŁ|_ biedy
+RÓW|wykop przy drodze
+RÓW|_ Mariański
+RÓW|fosa, przekop
+RÓD|dynastia, familia
+RÓD|_ Piastów
+RÓD|_ Jagiellonów
+TYŁ|przeciwieństwo przodu
+TYŁ|rewers, odwrotna strona
+TYŁ|_em do kierunku jazdy
+TŁO|drugi plan obrazu
+TŁO|_ historyczne powieści
+WOŃ|zapach, aromat
+WOŃ|smród lub aromat
+TYP|rodzaj, model
+TYP|podejrzany gość
+TYP|_ osobowości
+SAM|bez nikogo
+SAM|_ sobie sterem
+SAM|Kevin _ w domu
+TEŻ|również
+TEŻ|_ coś!
+ŹLE|niedobrze
+ŹLE|nie najlepiej
+ŻEL|do włosów
+ŻEL|_ pod prysznic
+ŻEL|galareta, glut
+ŻER|pokarm zwierząt
+ŻER|wyjść na _
+JAD|trucizna żmii
+JAD|_ kiełbasiany
+JAD|złośliwość w słowach
+JON|naładowany atom
+JON|kation lub anion
+JOD|dodatek do soli
+JOD|pierwiastek I
+KTO|_ pyta, nie błądzi
+KTO|_ tam?
+KTO|_ rano wstaje...
+BIT|zero albo jedynka
+BIT|ósma część bajtu
+BIT|podkład do rapu
+BON|talon, kupon
+BON|_ ton, dobre maniery
+BON|_ mot, celna riposta
+BOR|pierwiastek o symbolu B
+BOT|program do czatu
+BOT|automat w sieci
+BOT|gracz sterowany przez AI
+CAR|władca Rosji
+CAR|Iwan Groźny, np.
+CER|metal ziem rzadkich
+CEZ|metal zegarów atomowych
+COŚ|nie wiadomo co
+COŚ|_ jest na rzeczy
+CZY|_ to prawda?
+CZY|partykuła pytająca
+CZY|być _ nie być
+CÓŻ|_ z tego?
+CÓŻ|_ poradzić
+DAL|daleka przestrzeń
+DAL|w siną _
+DAN|stopień w karate
+DAN|mistrzowski pas, stopień
+DEL|klawisz kasowania
+DIP|sos do maczania
+DIP|sos do nachosów
+DOG|niemiecki olbrzym (pies)
+DOG|hot _
+DON|_ Kichot
+DON|Cichy _, Szołochow
+DON|_ Corleone
+DON|tytuł mafijnego szefa
+DĄS|foch, obraza
+EMO|subkultura z grzywką
+EMO|płaczliwy rock
+ERG|piaszczysta pustynia
+ERG|jednostka pracy (CGS)
+ETC|i tak dalej (łac.)
+FEN|ciepły wiatr górski
+FEZ|czapka z chwostem
+FEZ|marokańskie miasto
+FIN|mieszkaniec Finlandii
+FIN|sąsiad Szweda
+FOK|żagiel przedni
+FUJ|okrzyk obrzydzenia
+FUJ|_, ohyda!
+GAG|komiczny numer
+GAL|metal topi się w dłoni
+GAL|jednostka przyspieszenia
+GEM|część seta
+GEM|_, set i mecz
+GIT|w porządku (slang)
+GIT|system kontroli wersji
+HEN|_ daleko
+HEN|_, za górami
+HIP|_-hop
+HOL|przedpokój, korytarz
+HOL|_ hotelowy
+HUB|rozgałęźnik USB
+ICH|należący do nich
+ICH|_ troje
+JAW|wyjść na _
+JEJ|należący do niej
+JOT|nazwa litery J
+JOT|ani na _
+KIM|_ jesteś?
+KIM|_ Jong Un
+LAT|sto _!
+LAT|ile masz _?
+LAT|wiele _ temu
+LEJ|krater po bombie
+LEJ|waluta Rumunii
+LIT|najlżejszy metal
+LIT|metal w baterii
+LIT|dawna waluta Litwy
+LOB|odbicie nad rywalem
+LWI|_ pazur
+LWI|_ ryk
+LWI|_a część
+MAŹ|lepka substancja
+MAŹ|smar do osi
+MER|burmistrz we Francji
+MGR|tytuł po studiach
+MLD|tysiąc milionów (skrót)
+MLN|milion (skrót)
+MOD|modyfikacja gry
+MOD|fanowska przeróbka gry
+MÓJ|należący do mnie
+NAĆ|liście pietruszki
+NAĆ|zielone liście marchwi
+NIT|łącznik blach
+NON|_ stop
+NON|_ possumus
+NUŻ|a _ się uda
+OBA|ten i tamten
+OBA|_ końce kija
+OBI|pas do kimona
+OLE|okrzyk na korridzie
+ONI|tamci ludzie
+ONI|my, wy, _
+ORK|stwór Saurona
+ORK|zielony wojownik z gier
+ORT|błąd w pisowni (slang)
+OTO|_ i jest!
+OTO|_ jestem
+PAR|norma uderzeń w golfie
+PAR|_ Francji
+POP|muzyka z list przebojów
+POP|prawosławny duchowny
+POP|_-art, Warhol
+PRO|za, na korzyść
+PRO|zawodowiec (ang.)
+PRO|_ forma, dla formy
+PUF|miękki podnóżek
+PUK|stuknięcie w drzwi
+PĄS|rumieniec
+PĄS|ciemny róż, kolor
+PĘK|wiązka kluczy
+PĘK|bukiet, wiązka
+RTG|prześwietlenie
+RTG|zdjęcie kości (skrót)
+RUN|szturm na bank
+RYK|odgłos lwa
+RYK|_ silnika
+RYK|_ śmiechu
+RYS|cecha charakteru
+RYS|_ twarzy
+RYT|obrządek
+RYT|_ rzymski
+SAK|siatka rybacka
+SIM|karta w telefonie
+SIO|precz, ptaku!
+SIR|tytuł rycerza w Anglii
+SIR|_ Isaac Newton
+SIĘ|zaimek zwrotny
+SIĘ|_ masz!
+SKA|przodek reggae
+SUK|arabski targ
+SUS|skok
+SUW|ruch tłoka
+SYK|odgłos węża
+SYK|_ pary z czajnika
+SĄG|stos drewna
+SĘK|w tym _
+SĘK|zgrubienie w desce
+TAG|znacznik w sieci
+TAG|rzeka Lizbony
+TAL|trujący metal (Tl)
+TUZ|as, gruba ryba
+TUZ|_ biznesu
+UNO|gra karciana
+USG|badanie ultradźwiękowe
+VIA|przez (łac.)
+VIA|_ Appia
+VIA|_ Dolorosa
+WEK|słoik na przetwory
+WIO|okrzyk na konia
+WOK|chińska patelnia
+WYĆ|jak wilk do księżyca
+WYĆ|_ z bólu
+YIN|_ i yang
+ZET|nazwa litery Z
+ŁÓW|polowanie (dawniej)
+ŻUĆ|gumę _
+MÓR|zaraza, czarna śmierć
+MÓR|dawna zaraza
+ANO|tak (gwarowo)
+AVE|_ Maria
+AVE|_ Caesar!
+ENE|_, due, rike, fake
+ISO|czułość matrycy
+ISO|norma międzynarodowa
+IWA|wierzba z baziami
+ORA|_ et labora
+EOS|grecka bogini jutrzenki
+EOS|zorza po grecku
+UMA|_ Thurman
+ANA|_ de Armas
+KEN|chłopak Barbie
+BOB|_ Budowniczy
+BOB|krótka fryzura do brody
+BOB|_ Marley
+BOB|ślizg w lodowej rynnie
+BEN|Big _
+LEO|DiCaprio zdrobniale
+ALF|kosmita z Melmac
+MAO|_ Zedong
+PLN|złoty (kod waluty)
+EUR|euro (kod waluty)
+USD|dolar (kod waluty)
+GBP|funt (kod waluty)
+CHF|frank szwajcarski (kod)
+JPY|jen (kod waluty)
+ISK|korona islandzka (kod)
+NOK|korona norweska (kod)
+SEK|korona szwedzka (kod)
+DKK|korona duńska (kod)
+CZK|korona czeska (kod)
+HUF|forint (kod waluty)
+CAD|dolar kanadyjski (kod)
+CNY|juan (kod waluty)
+KEF|lotnisko Keflavík (kod)
+WAW|Lotnisko Chopina (kod)
+KRK|lotnisko Balice (kod)
+JFK|inicjały Kennedy'ego
+JFK|lotnisko w Nowym Jorku
+LHR|Heathrow (kod)
+RAM|pamięć operacyjna
+ROM|pamięć tylko do odczytu
+CPU|procesor (skrót)
+GPU|układ graficzny (skrót)
+URL|adres strony WWW
+API|interfejs programisty
+PDF|format dokumentu
+FAQ|częste pytania (skrót)
+DIY|zrób to sam (skrót)
+SUV|miejska terenówka
+GUS|urząd statystyczny
+NBA|liga koszykówki
+NBA|liga Jordana i LeBrona
+NHL|zawodowa liga hokeja
+NFL|liga futbolu
+MMA|mieszane sztuki walki
+WTA|ranking tenisistek
+ATP|ranking tenisistów
+ATP|nośnik energii w komórce
+FIA|federacja rządząca F1
+MMO|gra dla tysięcy online
+DLC|dodatek do gry
+AFK|z dala od klawiatury
+PVP|gracz kontra gracz
+LAG|opóźnienie w grze online
+HIV|wirus wywołujący AIDS
+LPG|gaz do aut
+ABS|układ przeciwblokujący
+ESP|stabilizacja toru jazdy
+CIA|amerykański wywiad
+FBI|federalne biuro śledcze
+FBI|Mulder i Scully
+BBC|brytyjski nadawca
+CNN|amerykańska stacja news
+MTV|muzyczna telewizja
+HBO|stacja Gry o tron
+BMW|bawarska marka aut
+KIA|koreańska marka aut
+FSO|fabryka Polonezów
+FSM|fabryka Maluchów
+MPK|komunikacja miejska
+SKM|szybka kolej miejska
+AZS|sport akademicki (skrót)
+KEA|nowozelandzka papuga
+MOA|wymarły olbrzymi ptak
+PHO|wietnamska zupa
+GIS|g podwyższone
+DES|d obniżone
+CES|c obniżone
+BEL|dziesięć decybeli
+FIS|federacja narciarska
+HAU|psie szczeknięcie
+UPS|kurier w brązie
+BOX|wezwanie na pit stop
+VER|Verstappen w tabeli F1
+HAM|Hamilton w tabeli F1
+NOR|Norris w tabeli F1
+ALO|Alonso w tabeli F1
+KUB|Kubica w tabeli F1
+GTA|seria gier Rockstara
+GTA|Grand Theft Auto (skrót)
+WOW|hit MMO Blizzarda
+GRU|szef Minionków
+EVE|ukochana WALL-E
+REY|zbieraczka z Jakku
+POE|autor Kruka
+POE|Edgar Allan _
+MAY|Karol _, Winnetou
+WIT|_ Stwosz
+BEM|Józef _, generał
+ELO|ranking szachistów
+BTS|k-popowy boysband
+IOS|system iPhone'a
+IOS|wyspa z grobem Homera
+DAN|_ Brown, Kod da Vinci
+GON|pogoń psów za zwierzyną
+SID|leniwiec z kreskówki
+EOS|Canon _, aparaty
+# Trzyliterowe: dodatkowe nowe odpowiedzi
+ARS|_ longa, vita brevis
+ARS|sztuka po łacinie
+ATM|bankomat (ang.)
+AUĆ|_, to boli!
+BRR|_, ale ziąb!
+CHE|_ Guevara
+CYT|cicho, sza!
+DYG|ukłon dziewczynki
+EAU|_ de toilette
+ECU|poprzednik euro
+EXE|plik programu w Windows
+FOX|amerykańska stacja TV
+HMM|_, niech pomyślę
+HOT|_ dog
+KIP|waluta Laosu
+LEP|_ na muchy
+LEP|pójść na _
+MAN|wyspa wyścigu TT
+NIM|_ słońce wzejdzie
+OFF|teatr _, alternatywny
+PAK|zbita kra polarna
+MIG|radziecki myśliwiec
+MUU|krowie powitanie
+REX|tyranozaur _
+REX|pies komisarz z Wiednia
+SZA|cicho, ćśś
+TAJ|_ Mahal
+TFU|splunięcie
+VOX|_ populi
+ZIP|spakowane archiwum
+ZIP|kod pocztowy w USA
+WSK|motocykl ze Świdnika
+SHL|kielecki motocykl
+PZL|polskie samoloty (skrót)
+TVN|prywatna stacja TV
+TVP|telewizja publiczna
+RMF|radio z Krakowa
+ZET|Radio _
+VHS|kaseta wideo
+LAN|sieć lokalna
+SSD|szybki dysk
+HDD|dysk talerzowy
+LTE|sieć komórkowa 4G
+GSM|sieć komórkowa (skrót)
+NFC|zbliżeniówka w telefonie
+PUK|kod odblokowania karty
+PNG|format obrazka
+JPG|format zdjęcia
+AVI|format wideo
+TXT|zwykły plik tekstowy
+IPO|debiut na giełdzie
+ETF|fundusz indeksowy
+GPW|warszawska giełda
+EBC|bank centralny euro
+FED|bank centralny USA
+CIT|podatek od firm
+IKE|konto emerytalne (skrót)
+GMO|żywność modyfikowana
+PET|plastik butelek
+PCV|tworzywo na rury
+# Warianty dla częstych trzyliterowych
+ANI|_ widu, _ słychu
+ANI|_ mru-mru
+ANI|_ rusz
+ANI|_ chybi
+ARA|_ hiacyntowa
+ARA|papuga z Amazonii
+ARA|wielka papuga
+TAR|perski instrument
+KAR|system nagród i _
+AKT|_ urodzenia
+AKT|_ notarialny
+AKT|obraz nagiego ciała
+AKT|_ łaski
+ALE|_ heca!
+ALE|_ jazda!
+ALE|_ numer!
+ALA|zdrobnienie Alicji
+RNA|m_ w szczepionce
+RNA|kuzyn DNA
+EKO|przyjazny przyrodzie
+EKO|bio, organiczny
+NAD|_ Niemnem
+NAD|_ wyraz
+NAD|_ ranem
+ERA|_ komputerów
+ERA|okres w dziejach
+ALT|niski głos żeński
+ALT|_+F4 zamyka okno
+ALT|Ctrl+_+Delete
+LAS|puszcza, knieja
+LAS|_ deszczowy
+LAS|_ Birnamski
+ADA|_! To nie wypada!
+ADA|pierwsza programistka
+OSA|bzyczy przy kompocie
+OSA|krewna szerszenia
+KRA|płynie wiosną po rzece
+KRA|lodowa tafla
+ĆMA|leci do światła
+ĆMA|motyl nocy
+ODA|_ do młodości
+ALI|_ Baba
+EON|nadrzędny wobec ery
+OKA|dopływ Wołgi
+SOL|waluta Peru
+SOL|słońce po łacinie
+SOL|doba na Marsie
+RAD|_ nie _
+RAD|jednostka dawki
+ILE|_ lat, _ zim
+ILE|_ wlezie
+WAR|wrzątek (dawniej)
+SPA|uzdrowisko, wellness
+SPA|belgijski kurort
+RIO|_ Grande
+EPO|erytropoetyna (skrót)
+LCD|ciekłe kryształy (skrót)
+USA|kraj Wuja Sama
+IKS|nazwa litery X
+KIR|czarna tkanina żałobna
+TOK|_ studiów
+INN|dopływ Dunaju w Pasawie
+OGR|olbrzym z bajek
+OGR|ludożerca z baśni
+ROD|metal biżuterii (Rh)
+RAP|rymy do bitu
+STO|_ lat!
+STO|_ pociech
+IGO|_ tatarskie
+IDA|góra na Krecie
+LOL|League of Legends
+DWA|_ światy
+PAD|kontroler do konsoli
+ONZ|Narody Zjednoczone
+III|Ryszard _
+NIC|_ nie szkodzi
+NIC|_ dwa razy
+PAN|grecki bóg pasterzy
+CAP|stary kozioł
+SET|egipski bóg chaosu
+KOS|grecka wyspa Hipokratesa
+TOM|_ Hanks
+TOM|_ i Jerry
+TON|_ wypowiedzi
+TEN|_ sam
+BÓL|_ głowy
+BÓR|ciemny las
+BÓR|_ sosnowy
+BYT|istnienie
+BUS|_ na lotnisko
+LĄD|stały _
+LĄD|_ na horyzoncie!
+LĘK|strach, obawa
+LĘK|_ wysokości
+JĘK|_ bólu
+RYM|współbrzmienie wersów
+ŁZA|_ w oku
+WÓZ|_ albo przewóz
+WÓR|_ ziemniaków
+WUJ|brat mamy
+NIŻ|_ demograficzny
+NIŻ|niskie ciśnienie, chmury
+WYŻ|_ demograficzny
+LUZ|swoboda
+LUZ|na _ie
+RÓŻ|kosmetyk na policzki
+RÓŻ|kolor flaminga
+TUR|wymarły dziki byk
+WON|precz!
+OCH|_ i ach
+OHO|_, ktoś się złości
+ECH|_, życie
+HEJ|_, sokoły!
+HOP|_ do góry
+GAD|wąż albo jaszczurka
+HAK|_ na kogoś
+KOP|cios nogą
+DOK|basen stoczni
+BAN|blokada konta
+BAS|niski głos męski
+BEŻ|kolor kawy z mlekiem
+CEP|narzędzie do młócenia
+GIF|animowany obrazek
+JAZ|budowla piętrząca rzekę
+KIL|stępka łodzi
+LIK|lina na brzegu żagla
+LIN|ryba karpiowata
+LUK|otwór w pokładzie
+LUX|jednostka oświetlenia
+MIM|aktor pantomimy
+PIC|_ na wodę, fotomontaż
+PSI|_ los
+PSY|_ szczekają
+QUO|status _
+RON|lej rumuński (kod)
+RUŃ|młode zboże
+SÓD|metal reagujący z wodą
+TAU|grecka litera t
+UPS|_, pomyłka
+VAN|dostawczy bus
+WIĆ|_ gniazdo
+ŁÓJ|tłuszcz na świece
+ŁAN|pole zboża
+ŻYĆ|_ chwilą
+DAĆ|_ słowo
+IŚĆ|_ na całość
+KIT|wciskać _
+KOD|_ kreskowy
+DNO|_ oceanu
+GEN|odcinek DNA
+JEN|waluta z Tokio
+LED|żarówka _
+LOS|wygrać _ na loterii
+MOC|_ silnika
+MUR|_ chiński
+NOS|wyczucie, intuicja
+PAT|sytuacja bez wyjścia
+PIT|zeznanie roczne
+POT|krople na czole
+ROK|_ przestępny
+RUM|napój Jacka Sparrowa
+TOP|szczyt, czołówka
+WAL|_ błękitny
+ZEN|spokój, wyciszenie
+ZEW|_ przygody
+# Trzyliterowe, partia trzecia: skróty, kody, muzyka, gry, kino
+OSP|ochotnicza straż (skrót)
+SOR|ostry dyżur (skrót)
+POZ|lekarz rodzinny (skrót)
+BIK|baza kredytobiorców
+PCK|Czerwony Krzyż (skrót)
+ZHP|harcerze (skrót)
+AWF|uczelnia sportowców
+AGH|górniczo-hutnicza
+SGH|uczelnia ekonomistów
+KUL|uniwersytet w Lublinie
+UAM|uniwersytet w Poznaniu
+UMK|uniwersytet w Toruniu
+ASP|akademia sztuk pięknych
+POL|Polska (kod sportowy)
+ISL|Islandia (kod sportowy)
+NED|Holandia (kod sportowy)
+GER|Niemcy (kod sportowy)
+ESP|Hiszpania (kod sportowy)
+ITA|Włochy (kod sportowy)
+FRA|Francja (kod sportowy)
+CRO|Chorwacja (kod sportowy)
+BRA|Brazylia (kod sportowy)
+ARG|Argentyna (kod sportowy)
+JPN|Japonia (kod sportowy)
+GDN|lotnisko Gdańsk (kod)
+WRO|lotnisko Wrocław (kod)
+KTW|Pyrzowice (kod)
+CDG|lotnisko w Paryżu (kod)
+AMS|lotnisko Schiphol (kod)
+OSL|lotnisko w Oslo (kod)
+CPH|Kastrup (kod)
+LAX|Los Angeles, lotnisko
+DXB|lotnisko w Dubaju (kod)
+AUD|dolar australijski (kod)
+INR|rupia indyjska (kod)
+UAH|hrywna (kod waluty)
+TRY|lira turecka (kod)
+BRL|real brazylijski (kod)
+ZAR|rand (kod waluty)
+THB|bat tajski (kod)
+MXN|peso meksykańskie (kod)
+IND|metal miękki jak wosk
+OSM|najgęstszy metal
+DIS|d podwyższone
+GES|g obniżone
+FES|f obniżone
+EIS|e podwyższone
+HIS|h podwyższone
+AIS|a podwyższone
+XIX|wiek pary
+XVI|wiek Kopernika
+XVI|Ludwik _
+ENT|drzewiec z Tolkiena
+MIA|Wallace z Pulp Fiction
+TED|18-minutowe wykłady
+SIA|głos Chandelier
+BAO|bułeczka na parze
+MAC|komputer Apple
+VPN|tunel w sieci (skrót)
+SEO|pozycjonowanie stron
+PHP|język stron WWW
+SQL|język baz danych
+AMD|twórca procesorów Ryzen
+IBM|Big Blue z Armonk
+MOB|potwór w grze
+RNG|losowość w grze
+COD|Call of Duty (skrót)
+NES|konsola Nintendo z 1985
+MVP|najlepszy gracz meczu
+MLB|liga baseballu
+MRI|rezonans (ang. skrót)
+INŻ|tytuł po politechnice
+DOC|docent (skrót)
+MEC|mecenas (skrót)
+KPT|kapitan (skrót)
+MJR|major (skrót)
+PŁK|pułkownik (skrót)
+SZT|sztuka (skrót)
+PKT|punkt (skrót)
+TYS|tysiąc (skrót)
+MIN|minuta (skrót)
+TEL|telefon (skrót)
+WOJ|województwo (skrót)
+RED|redaktor (skrót)
+ZOB|zobacz (skrót)
+WYD|wydanie (skrót)
+ANG|angielski (skrót)
+ŁAC|łaciński (skrót)
+ROS|rosyjski (skrót)
+ULM|tu urodził się Einstein
+GOA|indyjski stan plaż
+BET|druga litera hebrajska
+BĘC|_ i leży
+# Nowe podpowiedzi do istniejących trzyliterowych
+SAM|wierny druh Froda
+SEK|sekunda (skrót)
+GEN|generał (skrót)
+LEK|lekarz (skrót)
+BUG|błąd w programie
+PAD|_ thai
+OHM|Georg _, fizyk
+MATA|raper, Patointeligencja
+TACO|_ Hemingway, raper
+MACH|liczba _
+UJ|Collegium Maius (skrót)
+UW|warszawski uniwersytet
+XV|stulecie Grunwaldu
+GM|gmina (skrót)
+WŁ|włoski (skrót)
+LG|koreańska marka RTV
+DS|konsola z 2 ekranami
+OP|przegięta postać (slang)
+EA|wydawca gier sportowych
+VW|Volkswagen (skrót)
+AK|Armia Krajowa (skrót)
+IP|adres _ komputera
+OZ|kraina z Dorotką
+OZ|uncja (skrót)
+XVII|wiek potopu
+XVIII|wiek oświecenia
+GOPR|ratownicy górscy (skrót)
+TOPR|ratownicy tatrzańscy
+WOPR|ratownicy wodni (skrót)
+PZPN|piłkarski związek
+PKOL|nasz komitet olimpijski
+MKOL|komitet z Lozanny
+FIFA|federacja z Zurychu
+UEFA|federacja z Nyonu
+NATO|sojusz z artykułem 5
+NASA|agencja od Apollo
+CERN|laboratorium pod Genewą
+JWST|teleskop Webba (skrót)
+# Nowe czteroliterowe odpowiedzi (zwykłe słowa, których brakowało)
+ABAK|liczydło starożytnych
+AFRO|bujna kręcona fryzura
+AGAT|kamień w kolorowe pasy
+AHOJ|żeglarskie powitanie
+AKTA|dokumenty sprawy
+AKTA|Archiwum X: _ X
+ALOE|_ vera
+AMEN|jak _ w pacierzu
+AMOK|szał, furia
+AMUR|bożek miłości z łukiem
+AMUR|rzeka Dalekiego Wschodu
+ANYŻ|przyprawa jak lukrecja
+APEL|odezwa, wezwanie
+ARAK|anyżowa wódka
+ATAK|natarcie, szarża
+AUDI|marka z czterema kółkami
+AXEL|skok łyżwiarski
+AZYL|bezpieczne schronienie
+BAHT|waluta Tajlandii
+BAKS|dolar (slang)
+BAZA|_ danych
+BAZA|podstawa, zaplecze
+BELG|mieszkaniec Brukseli
+BIBA|impreza (pot.)
+BIOM|tundra albo sawanna
+BIOS|program płyty głównej
+BLAT|wierzch stołu
+BLIK|płatność kodem w apce
+BLIN|rosyjski placuszek
+BLOG|internetowy pamiętnik
+BOOM|gwałtowny wzrost
+BORA|zimny wiatr Adriatyku
+BOSS|finałowy wróg w grze
+BOSS|szef, przełożony
+BRIE|ser z białą pleśnią
+BRIO|z _, z werwą
+BROM|ciekły niemetal
+BROŃ|oręż
+BRUD|nieczystość
+BRUT|wytrawny szampan
+BRYG|żaglowiec dwumasztowy
+BRYK|ściągawka z lektury
+BUNT|rebelia
+BURY|szarobrązowy
+BUSZ|australijskie zarośla
+BYLE|_ jak, niedbale
+BZIK|mania, fioł
+BŁĄD|pomyłka
+BŁĄD|_ w sztuce
+BĄDŹ|_ sobą
+CAPO|szef mafijnej grupy
+CAŁY|kompletny
+CECH|zrzeszenie rzemieślników
+CELA|pokój w więzieniu
+CERA|skóra twarzy
+CHAN|władca mongolski
+CHÓD|sposób chodzenia
+CHÓW|hodowla zwierząt
+CHĘĆ|ochota
+CIAO|cześć po włosku
+CIEK|strumień
+CIOS|uderzenie
+CIĄG|_ dalszy nastąpi
+CIĄG|szereg, sekwencja
+CLOU|gwóźdź programu
+CODA|zakończenie utworu
+CTRL|klawisz kontrolny
+CUDO|cudeńko
+CWAŁ|najszybszy bieg konia
+CYKL|obieg, seria
+CZAT|rozmowa w sieci
+CZEK|dokument płatniczy
+CZYM|_ chata bogata
+CZYN|postępek
+CÓRA|córka (podniośle)
+CĘGI|kowalskie kleszcze
+DANE|_ osobowe
+DARŃ|wierzchnia warstwa trawy
+DBAĆ|troszczyć się
+DEKA|dziesięć gramów (pot.)
+DEMO|wersja próbna
+DLAŃ|wnętrze ręki
+DODO|wymarły ptak nielot
+DOIĆ|pozyskiwać mleko
+DOJO|sala treningowa karate
+DOŚĆ|wystarczy!
+DOŻA|władca Wenecji
+DOZA|porcja, dawka
+DRES|strój sportowy
+DRYF|znoszenie statku
+DRYF|kontrolowany poślizg
+DRYG|talent, smykałka
+DRYL|musztra
+DRÓB|kury i kaczki
+DRĄG|gruby kij
+DUKT|leśna droga
+DWAJ|_ ludzie z szafą
+DWIE|para pań
+DZIW|cud, osobliwość
+DZIŚ|tego dnia
+DŁUG|zobowiązanie
+DŻIP|terenówka (pot.)
+ECCE|_ homo
+ELKA|auto nauki jazdy
+ENTY|_ raz, kolejny
+ERKA|karetka (pot.)
+ESIK|zakrętas
+ETAN|składnik gazu ziemnego
+ETUI|futerał
+FACH|zawód
+FADO|portugalska pieśń
+FAIR|_ play
+FAMA|wieść, pogłoska
+FAUN|leśny bożek z rogami
+FAUX|_ pas, gafa
+FAŁD|zagięcie
+FIOŁ|bzik, mania
+FIRN|zbity śnieg lodowca
+FLIS|spław drewna Wisłą
+FLOP|klapa, niewypał
+FOLK|muzyka ludowa
+FONT|krój pisma
+FORD|marka z Detroit
+FORY|dać komuś _
+FOTO|zdjęcie (pot.)
+FRYZ|ozdobny pas na ścianie
+FUKS|szczęśliwy traf
+FULL|układ w pokerze
+GAGA|Lady _
+GANG|banda
+GARB|wybrzuszenie pleców
+GAŻA|wynagrodzenie artysty
+GBUR|prostak
+GEEK|zapaleniec techniki
+GLIF|znak pisma
+GLON|wodna roślina
+GNIĆ|psuć się
+GNOM|krasnal
+GONG|koniec rundy w boksie
+GONG|metalowy talerz
+GONT|drewniana dachówka
+GREK|mieszkaniec Aten
+GRES|płytka podłogowa
+GROG|grzany rum z wodą
+GURU|duchowy mistrz
+GUST|smak, upodobanie
+GWAR|szum rozmów
+GZIK|twarożek ze szczypiorem
+GĘŚL|dawny instrument
+GŁOS|oddać _ w wyborach
+GŁOS|dźwięk mowy
+GŁĄB|środek kapusty
+HADŻ|pielgrzymka do Mekki
+HAFT|wyszywanie
+HAJS|kasa (slang)
+HERB|godło rodu
+HEŁM|ochrona głowy
+HINC|_ illae lacrimae
+HOLA|cześć po hiszpańsku
+HOST|gospodarz programu
+HOŻY|rumiany, zdrowy
+HUBA|grzyb na pniu
+HULA|hawajski taniec
+HULK|zielony olbrzym Marvela
+HURA|okrzyk radości
+HUTA|zakład metalurgiczny
+IBIS|święty ptak Egiptu
+IDEA|pomysł
+IGLU|domek z lodu
+IMIĘ|Jan, Anna lub Ola
+INFO|wiadomość (pot.)
+INNY|odmienny
+IZBA|pokój w chacie
+IZBA|_ lekarska
+JARD|0,9144 metra
+JEEP|wojskowa terenówka
+JEGO|należący do niego
+JUAN|waluta Chin
+JUTA|włókno na worki
+KAKI|owoc persymony
+KARB|złożyć na _
+KAŹŃ|męczeństwo
+KEKS|ciasto z bakaliami
+KEPI|czapka legionisty
+KIKS|wpadka, fałsz
+KIMA|drzemka (slang)
+KIPA|jarmułka
+KITA|ogon lisa
+KIŚĆ|grono winogron
+KLIK|dźwięk przycisku myszy
+KLIN|kawałek do rozłupywania
+KLIP|teledysk
+KLOC|gruby kawał drewna
+KNOT|w środku świecy
+KNUĆ|spiskować
+KOAN|zagadka mistrzów zen
+KOJA|łóżko na jachcie
+KOMU|_ w drogę, temu czas
+KOTA|wysokość na mapie
+KPIĆ|drwić
+KRAS|jaskinie w wapieniu
+KREM|do twarzy lub tortu
+KRES|koniec
+KROS|bieg przełajowy
+KRYĆ|zasłaniać
+KRÓJ|fason
+KRĄG|_ znajomych
+KRĘG|kość grzbietu
+KTOŚ|nieznana osoba
+KUSY|za krótki
+KWAK|głos kaczki
+KWIK|głos świni
+KWIT|potwierdzenie wpłaty
+KWIT|jesteśmy _ (pot.)
+KĘPA|skupisko krzaków
+KŁAM|zadać _
+KŁUS|chód konia
+KŁĄB|_ dymu
+LABA|nicnierobienie (pot.)
+LADA|kontuar
+LAIK|amator, nowicjusz
+LAND|niemiecki kraj związkowy
+LECZ|ale
+LEWO|w lewą stronę
+LICO|oblicze (dawniej)
+LILA|kolor bzu
+LONT|sznurek do petardy
+LOFT|mieszkanie w fabryce
+LOŻA|miejsce w teatrze
+LUFA|część strzelby
+LUKA|brak, przerwa
+LUKS|wygoda, przepych
+LUNA|Księżyc po łacinie
+LWIĘ|lwiątko
+MACA|chleb przaśny
+MANA|energia magiczna w grach
+MASZ|_ ci los!
+MATA|do jogi
+MAŁO|niewiele
+MDŁY|bez smaku
+MEJL|e-mail (pot.)
+MERC|auto z gwiazdą (pot.)
+MESA|stołowa góra
+MIAU|głos kota
+MIAŁ|drobny węgiel
+MIDI|spódnica do łydki
+MIEĆ|posiadać
+MIKS|mieszanka
+MIMO|_ wszystko
+MIOT|szczenięta naraz
+MIRT|krzew panny młodej
+MISS|królowa piękności
+MIŁO|przyjemnie
+MOJA|_ wina
+MONO|jednokanałowy dźwięk
+MOPS|piesek z płaskim pyskiem
+MORO|wojskowy wzór
+MOŚĆ|wasza _
+MOŻE|być _
+MRUK|milczek
+MUFA|łącznik rur
+MYTO|opłata za przejazd
+MYŚL|idea
+MĘKA|cierpienie
+MŻYĆ|kropić drobno
+NAGA|_ prawda
+NARA|dawna stolica Japonii
+NASZ|należący do nas
+NERD|kujon od komputerów
+NEWS|wiadomość
+NIBY|rzekomo
+NIKT|ani jedna osoba
+NIMB|aureola
+NORI|wodorosty do sushi
+NOWA|gwiazda nagle jaśniejąca
+NUŻE|do dzieła!
+OBAJ|dwaj panowie
+OBIE|dwie panie
+OBOL|moneta dla Charona
+OCZY|zwierciadło duszy
+ODÓR|smród
+OGAR|pies myśliwski
+OGÓŁ|całość
+OKAZ|egzemplarz
+OKOP|rów strzelecki
+OKRA|warzywo do gumbo
+OKUP|zapłata za zakładnika
+OMEN|zły znak
+OPAD|deszcz lub śnieg
+OPAT|przełożony klasztoru
+OPEL|marka z błyskawicą
+OPEN|turniej otwarty
+OPÓR|przeciwdziałanie
+ORAĆ|uprawiać pole pługiem
+ORAZ|i, a także
+ORDA|Złota _
+ORNY|_ grunt, uprawny
+ORĘŻ|broń
+OSAD|złóg na dnie
+OSPA|wietrzna choroba
+OSĄD|ocena
+OTOK|obwódka czapki
+OUZO|grecka wódka
+OWAD|mucha lub mrówka
+OXER|przeszkoda dla konia
+OZÓR|język krowy
+OŚLI|_ upór
+PACA|narzędzie tynkarza
+PASY|przejście dla pieszych
+PAWI|_ ogon
+PAŚĆ|wypasać owce
+PEAN|pieśń pochwalna
+PERZ|uparty chwast
+PESO|waluta Meksyku
+PION|zachować _
+PISK|wysoki dźwięk
+POLO|gra na koniach
+PORA|czas, moment
+PRĘT|długi kawałek metalu
+PSIK|kichnięcie
+PSUĆ|niszczyć
+PTAK|skrzydlate stworzenie
+PUCZ|zamach stanu
+PULA|stawka w grze
+PULS|tętno
+PULT|pulpit dyrygenta
+PYRA|ziemniak po poznańsku
+PYSK|morda
+PYZA|_ na polskich dróżkach
+PŁAT|_ czołowy mózgu
+PŁAZ|żaba lub traszka
+PŁUG|narzędzie do orki
+PŁYN|ciecz
+PŁYW|ruch wód oceanu
+PŁÓD|_ wyobraźni
+QUAD|czterokołowiec
+QUIZ|test wiedzy
+RACA|flara
+RAGA|indyjska improwizacja
+RAND|waluta RPA
+RAUT|przyjęcie wieczorne
+RAVE|impreza techno
+RDZA|korozja żelaza
+REDA|kotwicowisko statków
+RIFF|gitarowy motyw
+ROTA|przysięga Konopnickiej
+RUDA|skała z metalem
+RUNA|znak pisma Wikingów
+RUNO|złote _
+RUTA|ziele z wianka
+RWAĆ|zrywać, szarpać
+RYSA|zadrapanie
+RYŁO|świński nos
+RZĄD|władza wykonawcza
+RZĄD|szereg
+SAAB|szwedzka marka aut
+SAKE|japońskie wino ryżowe
+SAMO|_ życie
+SEAT|hiszpańska marka aut
+SEJF|kasa pancerna
+SENS|znaczenie
+SHOW|widowisko
+SIEW|ziarno w ziemię
+SIEŃ|przedsionek
+SIWY|szpakowaty
+SKAN|cyfrowa kopia
+SKAT|niemiecka gra karciana
+SKOS|ukos
+SKUP|_ butelek
+SKĄD|z jakiego miejsca?
+SLIM|wąski krój
+SLOT|gniazdo karty
+SMYK|szkrab
+SNOP|wiązka zboża
+SNUĆ|_ opowieść
+SODA|_ oczyszczona
+SOLO|występ w pojedynkę
+SOUL|muzyka duszy
+SPAW|zgrzew metalu
+SPIS|lista, wykaz
+SPIŻ|stop na dzwony
+SPOT|krótka reklamówka
+SSAK|kot, wieloryb, człowiek
+STAN|Teksas lub Ohio
+STAŻ|praktyka zawodowa
+STOS|sterta
+STUK|odgłos uderzenia
+STYK|miejsce zetknięcia
+STYL|maniera
+STĄD|z tego miejsca
+SURF|deska na fale
+SUSZ|suche gałęzie
+SWAT|kojarzy pary
+SZUM|szelest fal
+SŁUP|pal
+SŁÓJ|duży słoik
+TABU|zakaz kulturowy
+TAKI|_ sobie
+TALK|puder z minerału
+TARA|waga opakowania
+TARO|bulwa tropikalna
+TAXI|taksówka
+TEAM|drużyna (ang.)
+TEMA|motyw muzyczny
+TEZA|twierdzenie
+TIPI|namiot Indian
+TKAĆ|robić tkaninę
+TLEĆ|żarzyć się
+TORS|tułów
+TRAF|przypadek
+TRAN|olej z wątroby dorsza
+TRAP|schodki na statek
+TRAŁ|sieć rybacka
+TREK|górska wędrówka
+TRIK|sztuczka
+TRIP|wyprawa (slang)
+TRUD|wysiłek
+TRYB|sposób, modus
+TUSZ|atrament
+TUTU|spódniczka baletnicy
+TYCI|malutki
+TYLE|_ ile
+TYNK|warstwa na ścianie
+TĘDY|tą drogą
+TĘGI|krzepki
+TĘPY|nieostry
+TŁOK|ścisk
+TŁUM|mnóstwo ludzi
+UBAW|świetna zabawa
+UDAR|_ słoneczny
+UFNY|ufający
+UGÓR|nieobsiane pole
+UJMA|dyshonor
+UKAZ|carski rozkaz
+UKOS|skos
+UNIK|uchylenie się
+URAZ|kontuzja
+URDU|język Pakistanu
+UZDA|uprząż na łeb konia
+VALE|bywaj (łac.)
+VITA|życie (łac.)
+VLOG|wideoblog
+WADI|suche koryto na pustyni
+WARA|_ od mojej rzeczy!
+WASZ|należący do was
+WAŚŃ|spór, zwada
+WENA|natchnienie
+WETO|sprzeciw
+WIKI|encyklopedia online
+WINA|przewinienie
+WIÓR|strużyna drewna
+WIĘC|zatem
+WIĘŹ|łączność, związek
+WLEW|_ paliwa
+WLOT|otwór wejściowy
+WNET|wkrótce
+WOLA|silna _
+WPIS|zapis
+WRAK|zniszczony statek
+WRAZ|razem
+WSAD|wkład
+WTEM|nagle
+WTÓR|akompaniament
+WZÓR|wzorzec
+WĘCH|zmysł psa
+WŁAZ|otwór do kanału
+YETI|śnieżny człowiek
+ZBIR|łotr
+ZBYT|_ dużo
+ZBYT|sprzedaż towaru
+ZBÓJ|_ Madej
+ZDUN|budowniczy pieców
+ZEBU|garbaty byk indyjski
+ZGON|śmierć
+ZIOM|kumpel (slang)
+ZLOT|spotkanie fanów
+ZNAĆ|wiedzieć
+ZNÓJ|trud, mozół
+ZNÓW|ponownie
+ZOOM|przybliżenie obrazu
+ZRAZ|zawijana wołowina
+ZRĄB|szkielet budynku
+ZULU|lud z RPA
+ZWAĆ|nazywać
+ZWÓJ|rulon
+ZŁOM|stary metal
+ŁACH|stare ubranie (pot.)
+ŁADA|radziecka marka aut
+ŁAPA|kończyna zwierzęcia
+ŁATA|naszywka na dziurze
+ŁAWA|długa ławka
+ŁKAĆ|płakać głośno
+ŁOWY|polowanie
+ŁOZA|wiklina
+ŁOŻE|_ śmierci
+ŁUNA|poświata pożaru
+ŁYKO|włókno z kory
+ŚLUZ|wydzielina ślimaka
+ŚRUT|pociski do wiatrówki
+ŻBIK|dziki kot
+ŻLEB|górski wąwóz
+ŻUPA|dawna kopalnia soli
+ŻWIR|drobne kamyki
+ŻYRO|poręczenie weksla
+ŻYWY|nie martwy
+ŻÓŁĆ|wydzielina wątroby
+ŻŁÓB|koryto dla bydła
+# Tematyczne: sagi, gry, kino, F1
+EDDA|zbiór pieśni nordyckich
+YMIR|lodowy olbrzym z sag
+ODYN|jednooki władca Asgardu
+LOKI|nordycki bóg podstępu
+ESJA|góra nad Reykjavíkiem
+LAKI|islandzki wulkan z 1783
+YODA|zielony mistrz Jedi
+JEDI|rycerz Mocy
+SITH|mroczny władca Mocy
+DORY|rybka bez pamięci
+OLAF|bałwanek z Krainy lodu
+ELSA|królowa z Krainy lodu
+NALA|lwica z Króla Lwa
+SIMS|The _
+DOOM|strzelanka z 1993 roku
+PONG|pierwszy hit arcade
+NOOB|nowicjusz w grach
+LOOT|łup w grze
+BUFF|wzmocnienie postaci
+HILL|Damon lub Graham _
+HUNT|James _, mistrz F1 1976
+TRON|film Disneya z 1982
+# Nowe podpowiedzi do najczęściej losowanych krótkich odpowiedzi
+ANA|hiszpańska Anna
+ANA|_konda, wielki wąż
+ORA|_ pro nobis
+ORK|wojownik Mordoru
+OKA|_zja, sposobność
+KAT|wykonawca wyroku
+KAT|_ana, japoński miecz
+SAK|_sofon, instrument
+EIS|dźwięk równy F
+REM|zespół Michaela Stipe'a
+IND|pierwiastek In
+KSI|litera po ni
+AUT|Austria (kod sportowy)
+SKA|jamajski gatunek muzyki
+ETA|litera po dzecie
+REN|rzeka Bazylei
+RIO|_ Negro
+PAR|_ excellence
+TAL|pierwiastek Tl
+RAM|kości pamięci
+ENT|pasterz drzew
+DLA|_ Elizy
+ASY|_ przestworzy
+SAS|za króla _a
+POR|porucznik (skrót)
+TAO|_ Te Ching
+CAR|samodzierżca Rosji
+YIN|żeńska zasada
+OLA|zdrobnienie Aleksandry
+ONA|zaimek żeński
+ONA|_ i on
+ONO|Yoko _
+RAZ|_ na wozie, _ pod wozem
+RUN|bieg (ang.)
+KEN|lalka-mężczyzna
+PKO|bank z Polski (skrót)
+MAG|Merlin, na przykład
+LOG|dziennik zdarzeń
+ŁOM|stalowy pręt
+ARS|_ amandi, Owidiusz
+ALA|_ i As, z elementarza
+KRA|_ na Wiśle
+SAN|_ i Wisłok
+NIE|_ ma mowy
+NAD|_ Wisłą
+RAD|Ra w tablicy
+ONI|zaimek męskoosobowy
+RTG|zdjęcie rentgenowskie
+EKO|ekologiczny (skrót)
+ERG|jednostka energii
+OTO|_ ja!
+ULA|zdrobnienie Urszuli
+ODA|poemat pochwalny
+ERA|_ wiktoriańska
+IKS|_ i igrek
+RNA|_ polimeraza
+SPA|wellness hotelowy
+PRO|_ bono, za darmo
+OGR|potwór z bagien
+KIR|żałobna chusta
+ĆMA|nocny gość lampy
+ALI|bokser Cassius Clay
+LIT|pierwiastek Li
+LWI|_ ogon
+URL|link (ang.)
+ATP|ranking Djokovicia
+KEA|papuga-psotnica z NZ
+REY|uczennica Luke'a
+ATM|wypłata gotówki (ang.)
+PIN|_ do karty
+SOS|wołanie o pomoc
+GRA|_ słów
+NOC|_ muzeów
+OSA|talia _y
+SOK|_ z cytryny
+RUM|_ z colą
+TOR|_ kolejowy
+# Czteroliterowe
+ARES|bóg wojny u Greków
+ARES|odpowiednik Marsa
+ARAK|wódka z Lewantu
+IMAM|przewodnik modlitwy
+YMIR|praolbrzym nordycki
+ORAZ|tudzież
+AURA|_ tajemnicy
+OAZA|_ spokoju
+ASIA|zdrobnienie Joanny
+ANIA|zdrobnienie Anny
+RDZA|ruda plama na żelazie
+ARKA|_ Przymierza
+INKA|władca z Cuzco
+RATA|_ kredytu
+RIAL|waluta Iranu
+ORKA|czarno-biały waleń
+AIDA|opera z Egiptem
+REAL|_ Madryt
+EURO|piłkarskie mistrzostwa
+ADAM|_ Małysz
+AMOR|rzymski Kupidyn
+ARIA|popis śpiewaka w operze
+DART|gra w rzutki
+IRAK|Mezopotamia dziś
+SALA|_ kinowa
+STAL|stop żelaza z węglem
+MROK|zmierzch, ciemność
+OLEK|zdrobnienie Aleksandra
+AKTA|_ sprawy
+NARA|cześć, na razie (slang)
+PORA|_ roku
+TARA|waga bez towaru
+KASA|_ fiskalna
+NEON|gaz szlachetny Ne
+PAKT|_ Ribbentrop-Mołotow
+RZUT|_ karny
+ARAB|koń pustyni
+PAKA|gruba paczka
+PIKA|broń piechura
+AULA|_ uniwersytecka
+IKEA|szwedzki gigant meblowy
+ABEL|ofiara Kaina
+IKAR|syn Dedala
+AMOK|wpaść w _
+APEL|_ poległych
+ATAK|_ paniki
+ERKA|nazwa litery R
+KEPI|czapka de Gaulle'a
+OBAJ|_ panowie
+ORDA|tatarska armia
+OSAD|_ w czajniku
+REDA|miasto pod Gdynią
+ZRAZ|_ zawijany
+ATOL|Bikini, na przykład
+DAMA|_ pikowa
+HERA|królowa Olimpu
+KARP|_ królewski
+KORA|_ dębu
+LINA|_ holownicza
+MASA|_ krytyczna
+MATE|yerba _
+NORA|lisia kryjówka
+OSET|chwast z kolcami
+RAMA|_ okienna
+TARG|_ rybny
+TORA|zwój w synagodze
+URAL|rzeka i góry
+ZNAK|_ drogowy
+EPIK|autor eposów
+ESEJ|_ filozoficzny
+KOLT|rewolwer kowboja
+KROK|_ milowy
+RANA|_ cięta
+OKEJ|w porządku
+TANI|za grosze
+EROS|bóg miłości
+KRAK|król z legendy o smoku
+LARA|bohaterka Tomb Raidera
+LEON|lew po hiszpańsku
+NEMO|rybka z kreskówki Pixara
+SNOW|Jon _ z Gry o tron
+ALEK|druh Rudego i Zośki
+CZEK|_ podróżny
+INNY|nie ten
+OBIE|_ siostry
+OGAR|pies gończy
+OKAZ|_ zdrowia
+OUZO|grecki anyżowy trunek
+PION|_ i poziom
+SAKE|ryżowy trunek z Japonii
+SAMO|_ zło
+TRAF|ślepy _
+TRAN|_ dla dzieci
+WRAK|_ Titanica
+TRIO|tercet jazzowy
+OPAL|mieniący się kamień
+AZOT|gaz z powietrza
+DATA|_ urodzenia
+GAMA|_ kolorów
+IDOL|gwiazda dla fanów
+JOJO|wraca na sznurku
+KILT|spódnica Szkota
+LUPA|szkło powiększające
+LYON|miasto nad Rodanem
+NERW|_ wzrokowy
+OKAP|wyciąg nad kuchenką
+PLAC|_ zabaw
+RING|_ bokserski
+ROLA|_ życia
+ROPA|_ naftowa
+SITO|_ do mąki
+TROP|_ zwierzyny
+TURA|druga _ wyborów
