@@ -1,0 +1,588 @@
+@ Przyroda
+# Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji
+KM|koń mechaniczny
+UL|dom pszczół
+LEW|król zwierząt
+JEŻ|kolczasty ssak
+ŁOŚ|olbrzymi jeleń
+KOŃ|rumak
+WÓŁ|zwierzę pociągowe
+OSA|żądlący owad
+ŻUK|chrząszcz
+SUM|wąsata ryba
+LIN|ryba stawowa
+JAŹ|ryba karpiowata
+GNU|antylopa
+EMU|ptak nielot
+PAW|dumny ptak
+BĄK|trzmiel
+MAK|czerwony kwiat
+BEZ|krzew lilak
+LEN|roślina na płótno
+CIS|iglaste drzewo
+OKO|_ cyklonu
+ZĄB|kieł
+ALA|_ ma kota
+RYM|kot-płot
+SAD|drzewa owocowe
+BÓR|las
+GAJ|małpi _
+ZAD|tył zwierzęcia
+PĄK|zawiązek kwiatu
+ARA|papuga
+NUR|ptak wodny
+ŁAŃ|samica jelenia
+BÓB|roślina strączkowa
+BOA|wąż dusiciel
+ŻAK|sieć na ryby
+RYŚ|dziki kot
+WAL|wieloryb
+ŁUSKA|pancerzyk ryby
+GĘŚ|ptak domowy
+KUR|kogut
+RÓJ|pszczoły z królową
+ZOO|zwierzyniec
+TREL|śpiew ptaka
+CAP|kozioł
+GAD|wąż lub jaszczurka
+GIL|zimowy ptak
+ATOL|wyspa koralowa
+AURA|pogoda
+BIEL|kolor śniegu
+CEDR|drzewo z Libanu
+FALA|bałwan morski
+FOKA|ssak płetwonogi
+GRAD|lód z nieba
+JAMA|nora
+KARP|ryba wigilijna
+KIWI|owoc lub ptak
+KORA|skóra drzewa
+KRUK|czarny ptak
+MEWA|ptak morski
+MORS|ssak z kłami
+NOGA|kończyna
+OWOC|plon drzewa
+RYDZ|grzyb
+SOJA|roślina strączkowa
+SOWA|nocny ptak
+YETI|człowiek śniegu
+ARAB|koń
+BURZA|piorun
+GROM|piorun
+JAWOR|klon
+JURA|dinozaury
+KAJAK|łódka z wiosłem
+KLACZ|samica konia
+KLON|drzewo z syropem
+KŁOS|na końcu źdźbła
+KOGUT|piejący ptak
+KUCYK|mały koń
+LOTOS|kwiat wodny
+ŁANIA|samica jelenia
+MOTYL|kolorowy owad
+MUCHA|owad
+OKOŃ|ryba
+ORZEŁ|ptak z godła
+PIÓRO|lotka ptaka
+RAJA|ryba
+REJA|drzewce
+RÓŻA|kwiat z kolcami
+TAJGA|las Syberii
+TAPIR|ssak z trąbką
+TYGRYS|pręgowany kot
+WĄŻ|gad
+ZIOŁO|roślina lecznicza
+ŻABA|płaz
+ŻUBR|król puszczy
+ALEJA|droga z drzewami
+ASTER|jesienny kwiat
+DINGO|dziki pies
+DORSZ|ryba bałtycka
+DUDEK|ptak z czubem
+FENEK|lis pustynny
+FUTRO|sierść
+GEKON|jaszczurka
+GORYL|wielka małpa
+GROCH|roślina strączkowa
+INDYK|gulgoczący ptak
+JAWOR|klon górski
+KOBRA|jadowity wąż
+KOGUT|kur
+KOJOT|wilk preriowy
+KOMAR|bzyczący owad
+KURKA|grzyb
+LILIA|kwiat herbowy
+NANDU|ptak nielot
+NARTY|deski na śnieg
+OGIER|samiec konia
+OKOŃ|ryba z kolcami
+OLCHA|drzewo nad wodą
+OSADA|wioska
+PALMA|drzewo z daktylami
+PEGAZ|skrzydlaty koń
+PERUN|bóg piorunów
+REKIN|drapieżna ryba
+SMYCZ|dla psa
+SOSNA|drzewo iglaste
+SUSZA|brak deszczu
+SZPAK|ptak naśladowca
+WARAN|wielka jaszczurka
+WAZON|na kwiaty
+WRONA|czarny ptak
+WRZOS|jesienna krzewinka
+WYDRA|ssak wodny
+ZEBRA|pasiasty koń
+ŁĘG|wilgotna łąka
+TĘCZA|po deszczu
+ŁYŻWA|na lód
+KRZAK|krzew
+OBŁOK|chmura
+PAWIAN|małpa
+SOWA|puszczyk
+TULIPAN|kwiat z Holandii
+AKACJA|drzewo sawanny
+ANANAS|owoc z pióropuszem
+BAOBAB|drzewo z Afryki
+BORSUK|ssak z norą
+BRATEK|fiołek trójbarwny
+BRZOZA|białe drzewo
+CHABER|niebieski kwiat
+CYPRYS|drzewo Toskanii
+CZAJKA|ptak z czubkiem
+CZAPLA|ptak brodzący
+DANIEL|jeleniowaty
+DELFIN|morski ssak
+DREWNO|budulec z lasu
+FASOLA|roślina strączkowa
+GAZELA|antylopa
+GEPARD|najszybszy kot
+GŁÓG|krzew z owocami
+HUSARZ|ze skrzydłami
+IGUANA|jaszczurka
+JAGUAR|kot z Ameryki
+JELEŃ|z porożem
+JODŁA|drzewo iglaste
+KLATKA|dla ptaka
+KORNIK|szkodnik drzew
+KROKUS|wiosenny kwiat
+LAWINA|śniegowa
+LESZCZ|ryba
+LIŚĆ|z drzewa
+MUFLON|dzika owca
+MUSZKA|mały owad
+NARWAL|jednorożec morski
+NEKTAR|dla pszczół
+OCELOT|cętkowany kot
+OJCÓW|park narodowy
+PCHŁA|pasożyt psa
+PERKOZ|ptak z czubem
+POLANA|łąka w lesie
+PYŁEK|kwiatowy
+RÓŻA|królowa kwiatów
+SZTORM|burza
+TERMIT|owad z kopca
+TOPOLA|drzewo z puchem
+TUNDRA|bezdrzewna
+WAŻKA|owad nad wodą
+ŻMIJA|wąż
+BAZYLIA|zioło do pesto
+BAŻANT|ptak łowny
+FIOŁEK|wiosenny kwiatek
+FLAMING|różowy ptak
+FLĄDRA|płaska ryba
+HURAGAN|cyklon
+IGLIWIE|szpilki drzew
+JESIOTR|ryba z kawiorem
+KASZTAN|jesienny owoc
+LAMPART|cętkowany kot
+LAWENDA|fioletowy krzew
+MAKRELA|ryba wędzona
+MAŚLAK|śliski grzyb
+MRÓWKA|pracowity owad
+OBROŻA|dla psa
+PAPROĆ|kwiat w noc Kupały
+PARASOL|na deszcz
+PELIKAN|ptak z workiem
+PIRANIA|ryba z zębami
+POZNAŃ|koziołki
+PSTRĄG|tęczowa ryba
+PUCHACZ|sowa
+PŁOTKI|ryby lub bieg
+ROPUCHA|płaz z brodawkami
+SANDACZ|drapieżna ryba
+SASANKA|wiosenny kwiat
+SEKWOJA|drzewo olbrzym
+SOKÓŁ|ptak łowczy
+SYBERIA|tajga
+SZPARAG|wiosenne warzywo
+SZYSZKA|z sosny
+TARNINA|ciernisty krzew
+TATARAK|roślina nad wodą
+TRASZKA|płaz z ogonem
+TRZMIEL|włochaty owad
+UCHATKA|lew morski
+WRÓBEL|szary ptaszek
+WTYCZKA|do gniazdka
+WĘGORZ|wężowata ryba
+ŁOSOŚ|różowa ryba
+ŹREBAK|młody koń
+ALBATROS|ptak oceaniczny
+CIEŚNINA|przesmyk morski
+HOLANDIA|wiatraki
+JASTRZĄB|drapieżny ptak
+JAŁOWIEC|krzew do ginu
+KAGANIEC|na pysk psa
+KASZALOT|wieloryb z zębami
+KONWALIA|majowy kwiatek
+KORMORAN|czarny ptak wodny
+KROKODYL|gad z Nilu
+LATARNIA|morska wieża
+LENIWIEC|wisi na drzewie
+MASKONUR|ptak z Islandii
+MUCHOMOR|trujący grzyb
+NAGIETEK|kwiat do maści
+PUSTUŁKA|mały sokół
+ROZMARYN|igiełkowe zioło
+SZCZENIĘ|piesek
+SZCZUPAK|ryba drapieżna
+SZERSZEŃ|wielka osa
+SZYMPANS|małpa z Afryki
+WIELORYB|ssak morski
+BIEDRONKA|owad w kropki
+HIPOPOTAM|koń rzeczny
+LESZCZYNA|krzew z orzechami
+MAJERANEK|zioło do żurku
+MODLISZKA|owad drapieżny
+ORANGUTAN|małpa z Borneo
+PANCERNIK|okręt lub ssak
+PIECZARKA|grzyb ze sklepu
+POCZWARKA|przed motylem
+SNOWBOARD|deska na śnieg
+STOKROTKA|kwiatek z trawnika
+OFIARNY|kozioł _
+ZDROWIE|końskie _
+DRWA|nosić _ do lasu
+SKÓRZE|wilk w owczej _
+BUTACH|kot w _
+POLU|szukaj wiatru w _
+WYDRA|ni pies, ni _
+REKSIO|pies z bajki
+SKOWRONEK|ranny ptaszek
+PĄCZEK|zaczątek kwiatu
+SKNERA|ma węża w kieszeni
+PECHOWIEC|kot mu przeszedł drogę
+FLIRT|puszczanie oczka
+OCZKO|puszczone
+ODKURZACZ|boi się go kot
+FAJERWERKI|psy się boją
+CHOINKA|kot ją przewraca
+JAJKO|czy kura?
+PIT|do końca kwietnia
+WAGARY|pierwszy dzień wiosny
+GRZYBIARZ|o świcie w lesie
+WĘDKARZ|ryba taka wielka
+BATMAN|nietoperz
+KAWKA|mała wrona
+GAWRON|czarny ptak polny
+ZIĘBA|ptak z pieśnią
+CZYŻ|zielonkawy ptaszek
+KOS|czarny z żółtym dziobem
+DZIĘCIOŁ|stuka w drzewo
+JASKÓŁKA|wiosny nie czyni
+PELIKAN|z workiem pod dziobem
+EDREDON|kaczka puchowa
+MASKONUR|papuga morza
+ALKA|ptak z Islandii
+NURZYK|ptak klifów
+FULMAR|ptak morski
+RYBITWA|ptak nad morzem
+KRUK|ptak Odyna
+SZPONY|pazury orła
+BIELIK|orzeł z godła
+JASTRZĄB|polujący ptak
+PUSZCZYK|sowa leśna
+PŁOMYKÓWKA|sowa ze stodoły
+PUCHACZ|wielka sowa
+KAKADU|papuga z czubem
+ARA|kolorowa papuga
+TUKAN|z bananowym dziobem
+KOLIBER|maleńki ptak
+KIWI|ptak z antypodów
+PERLICZKA|ptak w kropki
+BAŻANT|kogut w kolorach
+KRZYŻÓWKA|dzika kaczka
+KOŃ|kopyto i grzywa
+KUC|mały koń
+ANTYLOPA|szybka z sawanny
+JAGUAR|kot z Amazonii
+OCELOT|kot z dżungli
+SERWAL|długonogi kot
+KARAKAL|kot z pustyni
+FENEK|lis z uszami
+GRIZZLY|niedźwiedź z Ameryki
+RYJÓWKA|mały owadożerca
+JELEŃ|poroże
+WARCHLAK|młody dzik
+LOCHA|samica dzika
+MAKAK|małpa z Japonii
+MARMOZETA|mała małpka
+WALEŃ|wieloryb
+HUMBAK|śpiewający wieloryb
+FOKA|płetwonogi
+MANAT|krowa morska
+PŁASZCZKA|płaska ryba
+PSTRĄG|tęczowy
+HALIBUT|płaska ryba
+MURENA|groźna ryba
+GĄBKA|morska
+WINNICZEK|ślimak jadalny
+POMRÓW|ślimak bez muszli
+TARANTULA|włochaty pająk
+ĆMA|nocny motyl
+GĄSIENICA|przyszły motyl
+JELONEK|chrząszcz z rogami
+LEGWAN|jaszczurka
+ANAKONDA|wielki wąż
+RZEKOTKA|zielona żabka
+KIJANKA|przyszła żaba
+WIŚNIA|drzewo w sadzie
+CZEREŚNIA|słodka z drzewa
+KROKUS|wiosenny
+PRZEBIŚNIEG|pierwszy wiosną
+DALIA|jesienna
+ASTER|jesienny
+GRZYB|w lesie
+KOŹLARZ|pod brzozą
+MŻAWKA|drobny deszcz
+WICHURA|łamie drzewa
+BŁYSKAWICA|piorun
+GRZMOT|huk w burzy
+OBŁOK|chmurka
+SUSZA|bez deszczu
+KAŁUŻA|po deszczu
+HALA|górska łąka
+POLANA|w lesie
+ŁĄKA|kwiaty
+TUNDRA|bez drzew
+KNIEJA|puszcza
+USZKA|z grzybami
+BALKON|z kwiatami
+OGRÓD|kwiaty
+PARAPET|kwiatki
+ROLETA|opuszczana
+POŚCIEL|w kwiatki
+KONTAKT|gniazdko
+RYNNA|deszczówka
+WETERYNARZ|leczy zwierzęta
+PIRAT|papuga na ramieniu
+SADZIĆ|kwiaty
+ZBIERAĆ|grzyby
+TOPNIEĆ|lód
+SŁONY|morski
+BIAŁY|jak śnieg
+PARASOL|deszcz
+KALOSZE|na deszcz
+HOLANDIA|tulipany
+KANADA|klon
+LUBLIN|koziołek
+AMAZONKA|dżungla
+ANTARKTYDA|pingwiny
+REKSIO|pies
+TARZAN|król dżungli
+ZEUS|piorun
+ATENA|sowa
+TROJA|koń
+PEGAZ|skrzydła
+CENTAUR|pół koń
+NURKOWANIE|płetwy
+MARZEC|wiosna
+CZERWIEC|lato
+WIOSNA|kwiaty
+ZIMA|śnieg
+ŁÓDŹ|wiosła
+KAJAK|wiosło
+UL|pszczeli
+PS|na końcu listu
+LOT|nad kukułczym gniazdem
+BAT|na konia
+ZAD|konia
+WĄS|kota
+ZOO|z małpami
+DNA|helisa
+MAJA|pszczółka
+WŁOS|_ się jeży
+GRZYBY|po deszczu jak _
+MOWA|o wilku _
+ŁZY|krokodyle _
+JĘZYKA|na końcu _
+INSTRUKCJA|czyta się na końcu
+URLOP|pada deszcz
+ISLANDIA|wiatr w poziomie
+WYMÓWKA|pies zjadł
+RYĆ|kopać jak dzik
+GRAB|drzewo na żywopłot
+LIPA|drzewo z fraszki
+LILIA|kwiat Burbonów
+BOCIAN|gniazdo na kominie
+GAJOWY|strażnik lasu
+ROGACZ|samiec sarny
+DZIOBAK|jajorodny ssak
+KOLIBER|najmniejszy ptak
+ALIGATOR|gad z Florydy
+GRONOSTAJ|futro królewskie
+GRZECHOTNIK|wąż z prerii
+TORFOWISKO|bagno z mchem
+OSIEM|nogi pająka
+GRUSZKI|_ na wierzbie
+KRZYŻODZIÓB|ptak od szyszek
+PAWŁOW|pies i dzwonek
+LEWIATAN|morski potwór z Biblii
+ZENON|Achilles i żółw
+DEMAGOG|podburza tłum
+HIPOTEZA|przypuszczenie naukowe
+ŁAJKA|pies w kosmosie
+DOLLY|sklonowana owca
+DINOZAUR|gad z mezozoiku
+TRYLOBIT|morska skamieniałość
+LINUX|pingwin Tux
+DRS|klapa skrzydła (F1)
+SONIC|niebieski jeż Segi
+FROSTPUNK|zima i generator
+SZCZĘKI|rekin Spielberga
+BERLINALE|Złoty Niedźwiedź
+HOBBIT|niziołek Tolkiena
+SLYTHERIN|dom Węża
+HEDWIGA|sowa Harry'ego
+BONSAI|drzewko w doniczce
+IKEBANA|układanie kwiatów
+KAMIKAZE|boski wiatr
+ORWELL|Folwark zwierzęcy
+BEHEMOT|kot Wolanda
+ROSYNANT|koń Don Kichota
+ECO|Imię róży
+MACONDO|wioska Buendíów
+LONDON|Biały Kieł
+STARK|Zima nadchodzi
+STAŚ|W pustyni i w puszczy
+SABA|pies z W pustyni
+OKSYMORON|gorący lód
+GIOCONDA|Mona Lisa
+TRYPTYK|trzy skrzydła ołtarza
+PRELUDIUM|Deszczowe
+BUCEFAŁ|koń Aleksandra
+BESSA|niedźwiedź na giełdzie
+CERBER|pies Hadesu
+FENRIR|wilk z Ragnaröku
+BIFROST|tęczowy most
+SLEIPNIR|ośmionogi koń Odyna
+HUGIN|kruk Odyna
+MUNIN|drugi kruk Odyna
+LESZY|duch lasu
+MAŁYSZ|orzeł z Wisły
+ROBOTA|_ nie zając
+KRZYŻAK|pająk z krzyżem
+OKO|puszczone _
+OWCA|zabłąkana _
+ŁUK|_ tęczy
+KONIK|_ morski
+RAFA|_ koralowa
+O|mówić _ pogodzie
+O|_ wilku mowa
+W|zachód na róży wiatrów
+W|_ końcu!
+Z|_ deszczu pod rynnę
+E|wschód na róży wiatrów
+N|północ na róży wiatrów
+T|_-rex, dinozaur
+S|południe na róży wiatrów
+S|litera jak wąż
+Ś|pierwsza litera śniegu
+Ż|pierwsza litera żaby
+Ż|ostatnia w słowie jeż
+Ń|ostatnia w słowie koń
+NI|_ pies, _ wydra
+PO|_ ptakach
+TU|_ leży pies pogrzebany
+UL|kłoda pszczela
+BY|tryb przypuszczający
+DJ|Jelenia Góra na tablicy
+AT|małpa w mailu (ang.)
+ŻER|pokarm zwierząt
+DOG|niemiecki olbrzym (pies)
+FEN|ciepły wiatr górski
+LWI|_ pazur
+OBA|_ końce kija
+PĄS|ciemny róż, kolor
+SIO|precz, ptaku!
+SYK|odgłos węża
+TUZ|as, gruba ryba
+WIO|okrzyk na konia
+WYĆ|jak wilk do księżyca
+IWA|wierzba z baziami
+KEA|nowozelandzka papuga
+MOA|wymarły olbrzymi ptak
+POE|autor Kruka
+GON|pogoń psów za zwierzyną
+LEP|_ na muchy
+REX|tyranozaur _
+REX|pies komisarz z Wiednia
+ARA|papuga z Amazonii
+ARA|wielka papuga
+LAS|puszcza, knieja
+LAS|_ deszczowy
+KRA|płynie wiosną po rzece
+ĆMA|motyl nocy
+CAP|stary kozioł
+BÓR|ciemny las
+BÓR|_ sosnowy
+NIŻ|niskie ciśnienie, chmury
+RÓŻ|kolor flaminga
+TUR|wymarły dziki byk
+GAD|wąż albo jaszczurka
+LIN|ryba karpiowata
+WIĆ|_ gniazdo
+ENT|drzewiec z Tolkiena
+BIOM|tundra albo sawanna
+BORA|zimny wiatr Adriatyku
+CHÓW|hodowla zwierząt
+CWAŁ|najszybszy bieg konia
+DODO|wymarły ptak nielot
+DRÓB|kury i kaczki
+FIRN|zbity śnieg lodowca
+GLON|wodna roślina
+GUST|smak, upodobanie
+HUBA|grzyb na pniu
+IBIS|święty ptak Egiptu
+KITA|ogon lisa
+KWAK|głos kaczki
+KŁUS|chód konia
+MIAU|głos kota
+MIRT|krzew panny młodej
+MOPS|piesek z płaskim pyskiem
+OGAR|pies myśliwski
+OPAD|deszcz lub śnieg
+OWAD|mucha lub mrówka
+OXER|przeszkoda dla konia
+PAWI|_ ogon
+PERZ|uparty chwast
+POLO|gra na koniach
+PŁAZ|żaba lub traszka
+SLOT|gniazdo karty
+SSAK|kot, wieloryb, człowiek
+UZDA|uprząż na łeb konia
+WĘCH|zmysł psa
+ŁAPA|kończyna zwierzęcia
+ŚLUZ|wydzielina ślimaka
+ŚRUT|pociski do wiatrówki
+ŻBIK|dziki kot
+DORY|rybka bez pamięci
+ANA|_konda, wielki wąż
+ENT|pasterz drzew
+LWI|_ ogon
+KEA|papuga-psotnica z NZ
+ARAB|koń pustyni
+OSET|chwast z kolcami
+NEMO|rybka z kreskówki Pixara
+OGAR|pies gończy
+LUPA|szkło powiększające
+TROP|_ zwierzyny

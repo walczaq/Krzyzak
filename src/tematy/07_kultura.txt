@@ -1,0 +1,237 @@
+@ Książki, sztuka, muzyka
+# Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji
+= Literatura
+= Sztuka
+= Muzyka
+CD|płyta kompaktowa
+DO|nuta C
+RE|nuta D
+MI|nuta E
+FA|nuta F
+LA|nuta A
+SI|nuta H
+DVD|płyta z filmem
+SOL|nuta G
+KOS|czarny śpiewak
+TON|dźwięk
+EPOS|poemat
+FIS|nuta
+AKT|część sztuki
+ADAM|Mickiewicz
+ARIA|utwór operowy
+BLOK|z wielkiej płyty
+DUDY|instrument dęty
+DUET|para śpiewaków
+ECHO|odbity dźwięk
+FILM|obraz kinowy
+FLET|instrument dęty
+KOPA|60 sztuk
+NUTA|dźwięk
+RAMA|oprawa obrazu
+ROCK|gatunek muzyki
+SAGA|opowieść rodu
+TUBA|instrument dęty
+WALC|taniec
+WERS|wiersz
+BAŚŃ|opowieść
+CHÓR|zespół śpiewaków
+IKONA|obraz święty
+JAMB|stopa wierszowa
+LIRA|instrument
+MAZUR|taniec
+OPERA|teatr muzyczny
+PUNK|muzyka
+TAFLA|płyta
+BAJKA|baśń
+BALET|taniec na scenie
+BLUES|smutna muzyka
+DISCO|muzyka taneczna
+FAGOT|instrument dęty
+FAUST|bohater Goethego
+HOMER|autor Iliady
+OBÓJ|instrument dęty
+POLKA|taniec
+PUZON|instrument dęty
+RAPER|muzyk hip-hop
+RUMBA|taniec kubański
+SALSA|taniec
+SAMBA|taniec z Brazylii
+SKALD|poeta wikingów
+SONET|14 wersów
+TANGO|taniec z Argentyny
+TROLL|potwór z bajki
+TUZIN|dwanaście sztuk
+DŁUTO|do rzeźbienia
+STRUNA|w gitarze
+TRĄBKA|instrument
+DRAMAT|sztuka
+DZIADY|Mickiewicza
+KANKAN|taniec
+KAPELA|zespół ludowy
+KARATE|sztuka walki
+OBEREK|taniec
+PISARZ|literat
+REGGAE|muzyka
+REKSIO|psiak z bajki
+WIERSZ|poezja
+BALLADA|utwór Mickiewicza
+FRASZKA|krótki wierszyk
+KANAREK|żółty śpiewak
+KOMEDIA|śmieszna sztuka
+KORDIAN|Słowackiego
+KWARTET|czwórka muzyków
+PĘDZEL|narzędzie malarza
+UKULELE|gitarka
+ZWROTKA|strofa
+BRZECHWA|Jan, autor bajek
+FESTIWAL|święto muzyki
+FLAMENCO|taniec z Hiszpanii
+PIANISTA|Chopin
+ROZDZIAŁ|część książki
+SAKSOFON|instrument jazzu
+SALZBURG|miasto Mozarta
+SYMFONIA|dzieło orkiestry
+SZEKSPIR|Hamlet
+TRAGEDIA|dramat
+ZAKŁADKA|do książki
+BALLADYNA|Słowackiego
+FORTEPIAN|instrument Chopina
+KONTRABAS|duże skrzypce
+LIVERPOOL|miasto Beatlesów
+PARTYTURA|nuty dyrygenta
+REKSIO|pies z bajki
+CHŁOPI|_ Reymonta
+DZIADY|_ Mickiewicza
+WESELE|chocholi taniec
+FERDYDURKE|Gombrowicza
+MYŚLIWY|i jego opowieści
+PELERYNA|bohatera
+DROZD|śpiewak leśny
+REGAŁ|na książki
+PISARZ|książki
+POETA|wiersze
+MUZYK|nuty
+ŚPIEWAK|opera
+DZIĄSŁO|przy zębach
+GRAĆ|na gitarze
+CZYTAĆ|książkę
+KSIĄŻKA|lektura
+GŁOŚNIK|dźwięk
+SYDNEY|opera
+CARMEN|opera Bizeta
+SCENA|teatr
+KURTYNA|w teatrze
+FESTIWAL|muzyki
+ORKIESTRA|dyrygent
+ALBUM|płyta
+ROCK|gitary
+OPERETKA|lekka opera
+POWIEŚĆ|książka
+WIERSZ|rymy
+PEJZAŻ|krajobraz
+DRUŻYNA|zespół
+PODRĘCZNIK|książka
+MUZYKA|nuty
+BETA|wersja testowa
+GROSZ|moneta
+SZMINKA|na zębach
+PIETRUSZKA|w zębach
+MÓL|_ książkowy
+LIPA|drzewo z fraszki
+POLONEZ|taniec na studniówce
+TANCERZ|baletnik
+KRAKOWIAK|taniec narodowy
+RURZE|taniec na _
+OCKHAM|autor brzytwy
+HYBRIS|pycha bohatera
+SYZYF|bohater eseju Camusa
+KANDYD|bohater Woltera
+ERYSTYKA|sztuka wygrywania sporów
+RETORYKA|sztuka przemawiania
+KICZ|tandeta udająca sztukę
+ROBOT|słowo z dramatu Čapka
+HOLOGRAM|obraz 3D
+LOTUS|zespół Colina Chapmana
+LINK|bohater Zeldy
+FORTNITE|battle royale z tańcami
+BIOSHOCK|podwodne Rapture
+RIPLEY|bohaterka Obcego
+KOMEDA|jazz i Dziecko Rosemary
+KILAR|muzyka do Draculi
+PREISNER|muzyka do Trzech kolorów
+REMAKE|nowa wersja filmu
+KABUKI|teatr japoński
+ORIGAMI|sztuka składania
+CZARNOBYL|katastrofa 1986
+FRIEDMAN|monetaryzm
+KOD|_ da Vinci
+A|dźwięk la
+E|dźwięk mi
+D|dźwięk re
+C|dźwięk do
+H|dźwięk si
+F|dźwięk fa
+G|dźwięk sol
+AS|dźwięk a obniżony
+NO|japoński teatr masek
+LI|_ Bai, chiński poeta
+FA|nuta po mi
+EL|_ Greco, malarz
+ES|dźwięk e obniżony
+TE|zaimek: _ książki
+OS|system operacyjny
+ÓW|tamten (książkowo)
+MC|raper z mikrofonem
+LP|płyta długogrająca
+EP|minialbum (skrót)
+TŁO|drugi plan obrazu
+TŁO|_ historyczne powieści
+BIT|podkład do rapu
+EMO|płaczliwy rock
+GIT|system kontroli wersji
+POP|muzyka z list przebojów
+POP|_-art, Warhol
+USG|badanie ultradźwiękowe
+WAW|Lotnisko Chopina (kod)
+RAM|pamięć operacyjna
+MMA|mieszane sztuki walki
+POE|autor Kruka
+DAN|_ Brown, Kod da Vinci
+ARS|sztuka po łacinie
+OFF|teatr _, alternatywny
+TAR|perski instrument
+AKT|obraz nagiego ciała
+RAP|rymy do bitu
+RYM|współbrzmienie wersów
+ASP|akademia sztuk pięknych
+SZT|sztuka (skrót)
+MATA|raper, Patointeligencja
+TACO|_ Hemingway, raper
+BIOS|program płyty głównej
+BRYK|ściągawka z lektury
+DEMO|wersja próbna
+FOLK|muzyka ludowa
+GĘŚL|dawny instrument
+GŁOS|dźwięk mowy
+HULA|hawajski taniec
+KLIK|dźwięk przycisku myszy
+LOŻA|miejsce w teatrze
+MONO|jednokanałowy dźwięk
+OBOL|moneta dla Charona
+PISK|wysoki dźwięk
+PULT|pulpit dyrygenta
+RIFF|gitarowy motyw
+SNUĆ|_ opowieść
+SOUL|muzyka duszy
+TUTU|spódniczka baletnicy
+ZOOM|przybliżenie obrazu
+SAK|_sofon, instrument
+EIS|dźwięk równy F
+REM|zespół Michaela Stipe'a
+SKA|jamajski gatunek muzyki
+ODA|poemat pochwalny
+AIDA|opera z Egiptem
+ARIA|popis śpiewaka w operze
+EPIK|autor eposów
+LARA|bohaterka Tomb Raidera
+TRIO|tercet jazzowy

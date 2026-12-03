@@ -1,0 +1,264 @@
+@ Nauka i kosmos
+# Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji
+= Fizyka i kosmos
+= Biologia i chemia
+= Matematyka i kody
+K|kelwin
+W|wat
+J|dżul
+D|witamina słońca
+HZ|herc
+IO|księżyc Jowisza
+RAD|pierwiastek Curie
+ŁUG|zasada sodowa
+TOR|pierwiastek
+WAT|jednostka mocy
+MIR|stacja kosmiczna
+ROD|pierwiastek
+MOC|siła
+WYŻ|wysokie ciśnienie
+NIŻ|niskie ciśnienie
+OCET|kwas do marynat
+HEL|gaz w balonikach
+MARS|czerwona planeta
+MILA|jednostka długości
+NÓW|faza Księżyca
+DIVA|gwiazda opery
+LAMPA|źródło światła
+MÓZG|szare komórki
+CYFRA|znak liczby
+LASER|wiązka światła
+NUMER|liczba
+SPORT|aktywność fizyczna
+WENUS|planeta
+ZORZA|polarne światło
+ZIEMIA|planeta
+CYNK|metal
+APOLLO|bóg słońca
+BLACHA|arkusz metalu
+DARWIN|ewolucja
+LUNETA|teleskop
+METEOR|spadająca gwiazda
+NEWTON|grawitacja
+OKRĘT|jednostka floty
+PLUTON|planeta karłowata
+PROTON|cząstka
+ZIEMIA|błękitna planeta
+MERKURY|najbliżej Słońca
+NEUTRON|obojętna cząstka
+PEŁNIA|faza Księżyca
+SZPINAK|siła Popeye'a
+TELEFON|komórka
+ELEKTRON|cząstka ujemna
+EWOLUCJA|Darwin
+KOPERNIK|wstrzymał Słońce
+SMARTFON|komórka
+ZMIERZCH|zachód słońca
+ASTEROIDA|planetoida
+SMALEC|ze skwarkami
+ASTRONAUTA|kosmos
+MIĘSIEŃ|siła
+PIEG|plamka od słońca
+GORĄCZKA|temperatura
+WŁĄCZAĆ|światło
+TELEFON|komórkowy
+ŻARÓWKA|światło
+BRUKSELA|Atomium
+KOPERNIK|Słońce
+MATEMATYKA|liczby
+FIZYKA|siła
+SATELITA|orbita
+RAKIETA|kosmos
+TELESKOP|gwiazdy
+MIKROSKOP|bakterie
+NAPIĘCIE|wolty
+BAROMETR|ciśnienie
+SKRZYŻOWANIE|światła
+PI|liczba
+NIEBA|gwiazdka z _
+ZERO|z matematyki
+FIZYKA|jabłko Newtona
+MOL|jednostka chemiczna
+ENERGIA|mierzona w dżulach
+LATARKA|kieszonkowe światło
+ŚREDNICA|dwa promienie
+SŁOŃCE|nasza gwiazda
+SPAWACZ|łączy metal
+MOTYKĄ|z _ na słońce
+LIBIDO|energia popędu
+PARETO|zasada 80/20
+KANDYD|bohater Woltera
+DAWKINS|Samolubny gen
+SAGAN|Kosmos
+FEYNMAN|fizyk z bongosami
+CLARK|Jim, gwiazda Lotusa
+KERS|odzysk energii w F1
+DOCISK|siła aerodynamiczna
+ESPORT|sport elektroniczny
+DIUNA|planeta Arrakis
+ARRAKIS|planeta przyprawy
+ODYSEJA|_ kosmiczna
+CAMEO|epizod gwiazdy
+TATOOINE|planeta z dwoma słońcami
+MELIES|Podróż na Księżyc
+POIROT|małe szare komórki
+MAKSYMA|zasada życiowa
+MONET|Impresja, wschód słońca
+DEBUSSY|Światło księżyca
+GILOTYNA|maszyna rewolucji
+LENIN|rewolucja 1917
+SAMSON|siła we włosach
+IKAR|za blisko słońca
+LUX|światło po łacinie
+DZIENNIK|_ elektroniczny
+GASZENIE|_ światła
+SONATA|_ Księżycowa
+I|natężenie prądu (symbol)
+I|jednostka urojona
+U|napięcie (symbol)
+Z|liczba atomowa (symbol)
+E|liczba Eulera
+R|opór (symbol)
+N|niuton
+N|zbiór liczb naturalnych
+T|tesla
+L|indukcyjność (symbol)
+S|sekunda (symbol)
+C|prędkość światła
+P|ciśnienie (symbol)
+M|masa (symbol)
+H|godzina (symbol)
+H|stała Plancka (symbol)
+F|siła (symbol)
+G|stała grawitacji
+X|niewiadoma w równaniu
+X|promienie _
+V|wolt
+V|prędkość (symbol)
+AR|gaz w żarówce (symbol)
+AL|metal puszek (symbol)
+LA|lantan (symbol)
+RA|egipski bóg słońca
+RA|rad, odkryty przez Curie
+AS|arsen (symbol)
+PA|paskal (symbol)
+PA|protaktyn (symbol)
+NO|nobel (symbol)
+RE|ren (symbol)
+AU|aurum (symbol)
+SE|selen (symbol)
+NE|gaz w świecących rurkach
+NE|neon (symbol)
+CA|wapń w kościach (symbol)
+SN|metal lutowia (symbol)
+DO|_ dna!
+LI|metal baterii (symbol)
+AG|argentum (symbol)
+TI|metal implantów (symbol)
+PR|prazeodym (symbol)
+KM|tysiąc metrów (symbol)
+IO|wulkaniczny księżyc
+CO|tlenek węgla (wzór)
+NP|neptun (symbol)
+HE|hel w balonie (symbol)
+CL|chlor w basenie (symbol)
+CU|miedź w kablu (symbol)
+FE|żelazo we krwi (symbol)
+PH|skala kwasowości
+PH|odczyn (symbol)
+ER|erb (symbol)
+ES|einstein (symbol)
+TE|tellur (symbol)
+TA|tantal (symbol)
+KA|egipska siła życiowa
+BE|beryl (symbol)
+CE|cer (symbol)
+AT|astat (symbol)
+IN|ind (symbol)
+GD|gadolin (symbol)
+LU|lutet (symbol)
+BI|bizmut (symbol)
+GE|german (symbol)
+OS|osm, najgęstszy metal
+IR|iryd (symbol)
+MO|molibden (symbol)
+RN|radon z piwnicy (symbol)
+RN|radon (symbol)
+RB|rubid (symbol)
+SR|stront (symbol)
+SB|antymon (symbol)
+XE|ksenon (symbol)
+XE|gaz w reflektorach
+ZR|cyrkon (symbol)
+TL|tal (symbol)
+RH|rod (symbol)
+RU|ruten (symbol)
+EU|europ (symbol)
+HO|holm (symbol)
+AM|ameryk (symbol)
+FM|ferm (symbol)
+PU|pluton (symbol)
+TH|tor (symbol)
+TB|terb (symbol)
+AC|aktyn (symbol)
+SC|skand (symbol)
+NB|niob (symbol)
+MD|pierwiastek Mendelejewa
+CM|kiur, od Curie (symbol)
+OM|jednostka oporu
+JON|naładowany atom
+JOD|pierwiastek I
+BOR|pierwiastek o symbolu B
+CER|metal ziem rzadkich
+CEZ|metal zegarów atomowych
+ERG|jednostka pracy (CGS)
+GAL|metal topi się w dłoni
+GAL|jednostka przyspieszenia
+LIT|najlżejszy metal
+LIT|metal w baterii
+SIR|_ Isaac Newton
+TAL|trujący metal (Tl)
+WYĆ|jak wilk do księżyca
+ATP|nośnik energii w komórce
+HIV|wirus wywołujący AIDS
+LPG|gaz do aut
+NIM|_ słońce wzejdzie
+LTE|sieć komórkowa 4G
+GSM|sieć komórkowa (skrót)
+RNA|kuzyn DNA
+ĆMA|leci do światła
+SOL|słońce po łacinie
+RAD|jednostka dawki
+ROD|metal biżuterii (Rh)
+NIŻ|niskie ciśnienie, chmury
+LUX|jednostka oświetlenia
+SÓD|metal reagujący z wodą
+GEN|odcinek DNA
+IND|metal miękki jak wosk
+OSM|najgęstszy metal
+XVI|wiek Kopernika
+ULM|tu urodził się Einstein
+OHM|Georg _, fizyk
+MACH|liczba _
+JWST|teleskop Webba (skrót)
+BROM|ciekły niemetal
+ETAN|składnik gazu ziemnego
+GONG|metalowy talerz
+HUTA|zakład metalurgiczny
+LUNA|Księżyc po łacinie
+MANA|energia magiczna w grach
+MERC|auto z gwiazdą (pot.)
+MORO|wojskowy wzór
+NOWA|gwiazda nagle jaśniejąca
+PRĘT|długi kawałek metalu
+RUDA|skała z metalem
+SPAW|zgrzew metalu
+ZŁOM|stary metal
+IND|pierwiastek In
+TAL|pierwiastek Tl
+YIN|żeńska zasada
+ERG|jednostka energii
+LIT|pierwiastek Li
+NEON|gaz szlachetny Ne
+AZOT|gaz z powietrza
+IDOL|gwiazda dla fanów

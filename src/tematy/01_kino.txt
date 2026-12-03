@@ -1,0 +1,88 @@
+@ Kino i seriale
+# Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji
+= Filmy, seriale, kino
+TV|telewizja
+RTV|radio i telewizja
+DVD|płyta z filmem
+OGR|Shrek
+MIR|stacja kosmiczna
+FILM|obraz kinowy
+KINO|seans
+ROLA|zadanie aktora
+AKTOR|odtwórca roli
+EKRAN|monitor
+FARSA|komedia
+LALKA|Barbie
+OSCAR|nagroda filmowa
+KAMERA|do filmowania
+KOMIKS|dymki i kadry
+SERIAL|tasiemiec
+DWORZEC|stacja kolejowa
+OSIOŁ|kolega Shreka
+LODÓWKA|kino nocne
+RANDKA|kino i kolacja
+ROMANSIDŁO|łzawy film
+SERIAL|jeszcze jeden odcinek
+AKTOR|rola
+AKTORKA|rola
+REŻYSER|film
+EKRAN|wyświetlacz
+SHREK|ogr
+FIONA|żona Shreka
+YODA|mistrz Jedi
+JEDI|rycerz
+FILM|kino
+DVD|film na płycie
+KOC|i serial
+WAGARY|do kina
+ISS|stacja na orbicie
+RUSH|film o Laudzie i Huncie
+DANTE|Boska komedia
+BALZAK|Komedia ludzka
+NEMO|kapitan Nautilusa
+ROWLING|Harry Potter
+MARTIN|Gra o tron
+WESTEROS|kontynent z Gry o tron
+BOND|James _
+D|kino 3_
+B|film klasy _
+ET|kosmita Spielberga
+ORK|stwór Saurona
+UMA|_ Thurman
+ANA|_ de Armas
+KEN|chłopak Barbie
+LEO|DiCaprio zdrobniale
+ALF|kosmita z Melmac
+CNN|amerykańska stacja news
+MTV|muzyczna telewizja
+HBO|stacja Gry o tron
+GRU|szef Minionków
+EVE|ukochana WALL-E
+REY|zbieraczka z Jakku
+SID|leniwiec z kreskówki
+FOX|amerykańska stacja TV
+TVN|prywatna stacja TV
+TVP|telewizja publiczna
+GIF|animowany obrazek
+MIM|aktor pantomimy
+ENT|drzewiec z Tolkiena
+MIA|Wallace z Pulp Fiction
+SAM|wierny druh Froda
+HULK|zielony olbrzym Marvela
+KLIP|teledysk
+YODA|zielony mistrz Jedi
+JEDI|rycerz Mocy
+SITH|mroczny władca Mocy
+DORY|rybka bez pamięci
+OLAF|bałwanek z Krainy lodu
+ELSA|królowa z Krainy lodu
+NALA|lwica z Króla Lwa
+TRON|film Disneya z 1982
+ANA|hiszpańska Anna
+ANA|_konda, wielki wąż
+ORK|wojownik Mordoru
+KEN|lalka-mężczyzna
+REY|uczennica Luke'a
+SALA|_ kinowa
+NEMO|rybka z kreskówki Pixara
+SNOW|Jon _ z Gry o tron

@@ -1,0 +1,55 @@
+@ Psychologia i filozofia
+# Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji
+= Psychologia
+= Filozofia
+JA|ego
+ZŁO|nie dobro
+SEN|marzenie nocne
+BYT|egzystencja
+JAWA|nie sen
+ATENA|bogini mądrości
+MELON|kantalupa
+PLATON|filozof
+ŻYCIE|byt
+MARZENIE|sen na jawie
+PRACA|zło konieczne
+PODATEK|zło konieczne
+SEN|marzenie
+STRACH|lęk
+ULGA|po stresie
+MIŁOŚĆ|uczucie
+UCZUCIE|emocja
+EMOCJA|uczucie
+KOCHAĆ|darzyć uczuciem
+CHRAPAĆ|przez sen
+PRZYSŁOWIE|mądrość ludowa
+PROCESOR|mózg komputera
+WYWIADÓWKA|stres
+SYNAPSA|styk neuronów
+KORTYZOL|hormon stresu
+EEG|zapis fal mózgu
+INCEPCJA|sen we śnie
+HERMIONA|przyjaciółka Harry'ego
+HORKRUKS|kawałek duszy
+HEDWIGA|sowa Harry'ego
+HEPBURN|Śniadanie u Tiffany'ego
+GIBSON|Neuromancer
+MIŁOSZ|Zniewolony umysł
+KING|Mam marzenie
+DOGMAT|niepodważalna prawda
+ECHO|nimfa od Narcyza
+CHARON|przewoźnik dusz
+KAMIEŃ|_ filozoficzny
+ID|freudowskie ono
+TYP|_ osobowości
+CZY|_ to prawda?
+JFK|inicjały Kennedy'ego
+ROM|pamięć tylko do odczytu
+ETF|fundusz indeksowy
+NOS|wyczucie, intuicja
+NAGA|_ prawda
+OCZY|zwierciadło duszy
+PŁAT|_ czołowy mózgu
+SOUL|muzyka duszy
+ESEJ|_ filozoficzny
+SAMO|_ zło

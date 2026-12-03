@@ -1,0 +1,164 @@
+@ Sport
+# Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji
+= Sport
+HOP|skok!
+KOŃ|figura szachowa
+IGA|Świątek
+GOL|bramka
+PAT|remis w szachach
+AUT|wyjście piłki
+SET|partia w tenisie
+EPO|doping
+NET|siatka
+BOKS|ring i rękawice
+FAUL|gwizdek sędziego
+GOLF|sport z dołkami
+JUDO|sport na tatami
+KORT|boisko tenisowe
+RING|arena boksera
+TOGA|strój sędziego
+KAJAK|łódka z wiosłem
+KRÓL|figura szachowa
+ŁÓDŹ|kajak lub ponton
+AMMAN|stolica Jordanii
+BASEN|pływalnia
+KIBIC|fan drużyny
+KRAUL|styl pływacki
+TORBA|siatka
+BRAMKA|gol
+GAMBIT|otwarcie szachowe
+GONIEC|figura szachowa
+HETMAN|figura szachowa
+KOLARZ|na rowerze
+SKUTER|motorower
+SLALOM|narciarski
+SPRINT|bieg
+ZAPASY|sport na macie
+ŻABKA|styl pływacki
+MARATON|bieg 42 km
+MOTYLEK|styl pływacki
+OSZCZEP|włócznia sportowa
+PELETON|kolarze
+PŁOTKI|ryby lub bieg
+RAKIETA|do tenisa
+ROSZADA|ruch w szachach
+SKOCZEK|figura szachowa
+TARNÓW|biegun ciepła
+TRAMPKI|sportowe obuwie
+ŁÓDŹ|kajak
+BIATHLON|narty i strzelanie
+KOLCZYKI|w uszach
+MARYNARZ|żeglarz
+POŁUDNIK|linia od bieguna
+PŁYWANIE|sport w basenie
+SZTAFETA|bieg z pałeczką
+ZAWODNIK|sportowiec
+KOLARSTWO|sport rowerowy
+PALINDROM|kajak lub oko
+PCHŁA|_ Szachrajka
+KIBIC|wie lepiej od trenera
+SZACHY|nuda dla kibica
+MAT|szach i _
+WYDRA|pływa na plecach
+BOKSER|ring
+KOLARZ|rower
+ZAPAŚNIK|mata
+ZŁOTY|jak medal
+ARKTYKA|biegun północny
+FUTBOL|piłka nożna
+RĘCZNA|piłka _
+KRĄŻEK|hokej
+ZAPASY|mata
+FLORET|szermierka
+SZPADA|szermierka
+KOLARSTWO|rower
+PŁOTKI|bieg
+BIEŻNIA|bieg
+FINAŁ|ostatni mecz
+GWIZDEK|sędziego
+SŁUPEK|bramki
+POPRZECZKA|bramki
+SIATKA|bramki
+TRYBUNA|kibice
+KIBICE|doping
+DOPING|kibiców
+WF|gimnastyka
+ŁÓDŹ|wiosła
+KAJAK|wiosło
+SET|w siatkówce
+PAT|w szachach
+AUT|piłka poza boiskiem
+PIWO|przyjaciel kibica
+BABCIA|na rowerze
+KARNET|na siłownię
+MORS|zimowy pływak
+SKOCZEK|Małysz
+ŁUCZNICTWO|sport z cięciwą
+NARCIARSTWO|sport na stoku
+MADERA|wyspa Ronaldo
+TYCZCE|skok o _
+MKOL|komitet olimpijski
+TIFOSI|kibice Ferrari
+PONG|tenis Atari z 1972
+ESPORT|sport elektroniczny
+ROCKY|Stallone, boks
+QUIDDITCH|mecz na miotłach
+FAN|_ piłki
+SKOKI|_ narciarskie
+BIEGI|_ narciarskie
+IGRZYSKA|_ olimpijskie
+W|wieża w zapisie szachów
+K|król w zapisie szachów
+E|_-sport
+S|skoczek, zapis szachowy
+H|hetman w zapisie szachów
+G|goniec w zapisie szachów
+LA|_ Liga, hiszpańska
+PR|rekord życiowy (ang.)
+WF|lekcja gimnastyki
+KS|klub sportowy (skrót)
+DAN|stopień w karate
+GEM|_, set i mecz
+PAR|norma uderzeń w golfie
+SAK|siatka rybacka
+SUS|skok
+NBA|liga koszykówki
+NBA|liga Jordana i LeBrona
+NHL|zawodowa liga hokeja
+NFL|liga futbolu
+WTA|ranking tenisistek
+ATP|ranking tenisistów
+AZS|sport akademicki (skrót)
+FIS|federacja narciarska
+ELO|ranking szachistów
+AWF|uczelnia sportowców
+POL|Polska (kod sportowy)
+ISL|Islandia (kod sportowy)
+NED|Holandia (kod sportowy)
+GER|Niemcy (kod sportowy)
+ESP|Hiszpania (kod sportowy)
+ITA|Włochy (kod sportowy)
+FRA|Francja (kod sportowy)
+CRO|Chorwacja (kod sportowy)
+BRA|Brazylia (kod sportowy)
+ARG|Argentyna (kod sportowy)
+JPN|Japonia (kod sportowy)
+MVP|najlepszy gracz meczu
+MLB|liga baseballu
+EA|wydawca gier sportowych
+PZPN|piłkarski związek
+PKOL|nasz komitet olimpijski
+AHOJ|żeglarskie powitanie
+AXEL|skok łyżwiarski
+CWAŁ|najszybszy bieg konia
+DOJO|sala treningowa karate
+DRES|strój sportowy
+GONG|koniec rundy w boksie
+KROS|bieg przełajowy
+TEAM|drużyna (ang.)
+AUT|Austria (kod sportowy)
+RUN|bieg (ang.)
+ALI|bokser Cassius Clay
+EURO|piłkarskie mistrzostwa
+ADAM|_ Małysz
+RING|_ bokserski

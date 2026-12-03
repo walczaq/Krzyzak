@@ -1,0 +1,600 @@
+@ Świat i podróże
+# Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji
+UE|Unia Europejska
+RP|nasze państwo
+HE|hel
+OB|rzeka syberyjska
+PO|ital. rzeka (Pad)
+PKB|produkt krajowy
+JOTA|odrobina
+DELTA|ujście rzeki
+NIL|rzeka w Egipcie
+BUG|rzeka graniczna
+SAN|dopływ Wisły
+OKA|rzeka w Rosji
+REN|rzeka w Niemczech
+PAD|rzeka we Włoszech
+INN|rzeka w Austrii
+CUD|_ nad Wisłą
+GAZ|lotny stan
+LOT|podróż samolotem
+TOP|szczyt (ang.)
+LEK|waluta Albanii
+JEN|waluta Japonii
+WON|waluta Korei
+REAL|waluta Brazylii
+EURO|waluta
+RUPIA|waluta Indii
+ARKA|łódź Noego
+ATOL|wyspa koralowa
+BALI|wyspa w Indonezji
+BRDA|rzeka Bydgoszczy
+CYPR|wyspa Afrodyty
+DOHA|stolica Kataru
+ETNA|wulkan na Sycylii
+FUNT|waluta brytyjska
+GOBI|pustynia
+JAWA|wyspa Dżakarty
+KRAJ|państwo
+LIMA|stolica Peru
+LYON|miasto we Francji
+MALI|kraj w Afryce
+NYSA|miasto i rzeka
+OAZA|źródło na pustyni
+ODRA|rzeka
+OSLO|stolica Norwegii
+RABA|dopływ Wisły
+REJS|podróż statkiem
+RYGA|stolica Łotwy
+RYSY|szczyt Tatr
+RZYM|wieczne miasto
+SAWA|rzeka Belgradu
+URAL|góry w Rosji
+BRÓD|płycizna rzeki
+JAZ|tama na rzece
+KUTER|łódź rybacka
+LIRA|dawna waluta Włoch
+ŁÓDŹ|miasto włókniarzy
+PLAŻA|piasek nad morzem
+RIAL|waluta
+TOKIO|stolica Japonii
+ULICA|droga w mieście
+WARTA|rzeka Poznania
+AMMAN|stolica Jordanii
+ATENY|Akropol
+BERNO|stolica Szwajcarii
+BIZON|żubr amerykański
+BZURA|dopływ Wisły
+CAPRI|wyspa koło Neapolu
+DAKAR|stolica Senegalu
+DOLAR|waluta USA
+DUNAJ|rzeka Wiednia
+EGIPT|piramidy
+FIORD|zatoka w Norwegii
+GORCE|pasmo górskie
+GWARA|mowa regionu
+GÓRA|szczyt
+HANOI|stolica Wietnamu
+HEKLA|wulkan Islandii
+JACHT|łódź żaglowa
+JAWOR|klon górski
+JAZDA|podróż
+KRETA|grecka wyspa
+LIPSK|miasto w Saksonii
+MALTA|wyspa
+MAMRY|jezioro mazurskie
+MORZE|Bałtyk
+MOTEL|hotel przy drodze
+MOTTO|dewiza
+MUMIA|z piramidy
+OLIMP|góra bogów
+OPOLE|miasto nad Odrą
+PEKIN|stolica Chin
+PORTO|miasto i wino
+PRAGA|stolica Czech
+RADOM|miasto na Mazowszu
+RAMEN|japońska zupa
+SOFIA|stolica Bułgarii
+TUNIS|stolica Tunezji
+TYBER|rzeka Rzymu
+UZNAM|wyspa nad Zalewem
+WILNO|stolica Litwy
+WOLIN|wyspa
+WYSPA|ląd w morzu
+ANGLIA|Londyn
+ANKARA|stolica Turcji
+BAGDAD|stolica Iraku
+BAZALT|skała wulkaniczna
+BEJRUT|stolica Libanu
+BERLIN|stolica Niemiec
+BOGOTA|stolica Kolumbii
+BOSTON|miasto w USA
+CZECHY|Praga
+DREZNO|miasto nad Łabą
+DUBLIN|stolica Irlandii
+FUDŻI|góra w Japonii
+GANGES|rzeka Indii
+GOPŁO|jezioro Popiela
+HAMLET|duński książę
+HAWAJE|wyspy na Pacyfiku
+HAWANA|stolica Kuby
+KAUKAZ|góry
+KIJÓW|stolica Ukrainy
+KIMONO|szata japońska
+KOZICA|z Tatr
+LUBLIN|miasto unii 1569
+MADRYT|stolica Hiszpanii
+MANILA|stolica Filipin
+MAZURY|jeziora
+MEKSYK|kraj Azteków
+MIŃSK|stolica Białorusi
+MOSKWA|stolica Rosji
+NIEMCY|Berlin
+NOTEĆ|dopływ Warty
+ORZECH|włoski
+OTTAWA|stolica Kanady
+PANAMA|kanał
+PARYŻ|wieża Eiffla
+PIASEK|ziarnka na plaży
+PILICA|dopływ Wisły
+PLAŻA|nad morzem
+POLSKA|Warszawa
+PONTON|łódź
+POPRAD|rzeka i miasto
+SAHARA|pustynia
+STRUŚ|afrykański nielot
+SUDETY|góry
+SZCZUR|kanałowy gryzoń
+TAJWAN|wyspa
+TALLIN|stolica Estonii
+TAMIZA|rzeka Londynu
+TEKSAS|stan kowbojów
+TIRANA|stolica Albanii
+TRATWA|łódź
+WOŁGA|rzeka Rosji
+WĘGRY|Budapeszt
+ZURYCH|miasto banków
+ZŁOTY|waluta
+AUSTRIA|Wiedeń
+BANGKOK|stolica Tajlandii
+BAWÓŁ|wół afrykański
+BAŁTYK|nasze morze
+BELGRAD|stolica Serbii
+CARACAS|stolica Wenezueli
+CHICAGO|wietrzne miasto
+DOPŁYW|rzeka wpadająca
+DRAKKAR|łódź wikingów
+ELBLĄG|kanał pochylni
+EVEREST|najwyższy szczyt
+FRANCJA|Paryż
+GNIEZNO|pierwsza stolica
+GONDOLA|łódź w Wenecji
+HAŃCZA|najgłębsze jezioro
+JAMAJKA|wyspa reggae
+KASZUBY|region nad morzem
+KORSYKA|wyspa Napoleona
+LASAGNE|włoska zapiekanka
+LEGNICA|miasto bitwy 1241
+LIZBONA|stolica Portugalii
+LUBLANA|stolica Słowenii
+NAIROBI|stolica Kenii
+NIKOZJA|stolica Cypru
+SAMOLOT|odrzutowiec
+SEKWANA|rzeka Paryża
+SEWILLA|miasto Carmen
+STOLICA|główne miasto
+SYRENKA|warszawska
+SZALUPA|łódź ratunkowa
+TBILISI|stolica Gruzji
+TEHERAN|stolica Iranu
+TORONTO|miasto w Kanadzie
+UJŚCIE|koniec rzeki
+WALIZKA|bagaż
+WENECJA|kanały
+WIEDEŃ|stolica Austrii
+WŁOCHY|Rzym
+ZAGRZEB|stolica Chorwacji
+ALBATROS|ptak oceaniczny
+AMAZONKA|rzeka w Brazylii
+AUGUSTÓW|kanał i jeziora
+BAGIETKA|francuski chleb
+BRUKSELA|stolica Belgii
+BURSZTYN|złoto Bałtyku
+CANBERRA|stolica Australii
+DAMASZEK|stolica Syrii
+EDYNBURG|stolica Szkocji
+FUMAROLA|wyziew wulkanu
+HELSINKI|stolica Finlandii
+IRLANDIA|Zielona Wyspa
+ISLANDIA|gejzery i lodowce
+KIEŁBASA|krakowska
+KREWETKA|owoc morza
+LAJKONIK|krakowski konik
+MASKONUR|ptak z Islandii
+MEDIOLAN|stolica mody
+MONTREAL|miasto w Kanadzie
+NORWEGIA|fiordy
+OBSYDIAN|szkło wulkanu
+PARMEZAN|włoski ser
+PASZPORT|dokument podróży
+PIRENEJE|góry Hiszpanii
+PODLASIE|region żubrów
+ROZTOCZE|region i pajęczaki
+SALZBURG|miasto Mozarta
+SANTIAGO|stolica Chile
+SARDYNIA|włoska wyspa
+SINGAPUR|miasto-państwo
+SZCZECIN|port nad Odrą
+WARSZAWA|stolica Polski
+ZAKOPANE|zimowa stolica
+ŚNIARDWY|największe jezioro
+AMSTERDAM|stolica Holandii
+BARCELONA|miasto Gaudiego
+BUDAPESZT|stolica Węgier
+BUKARESZT|stolica Rumunii
+BURMISTRZ|szef miasta
+BYDGOSZCZ|miasto nad Brdą
+FLORENCJA|miasto Medyceuszy
+FRANKFURT|miasto nad Menem
+HISZPANIA|Madryt
+JASTARNIA|Hel
+KAMIENICA|dom w mieście
+KOPENHAGA|stolica Danii
+LIVERPOOL|miasto Beatlesów
+MISSISIPI|rzeka w USA
+MONACHIUM|stolica Bawarii
+OBWODNICA|droga wokół miasta
+SZTOKHOLM|stolica Szwecji
+POTOP|szwedzki _
+GŁOWA|_ do góry
+KORKI|w mieście
+KOMAR|na Mazurach
+ŁABĘDŹ|biały na jeziorze
+MASKONUR|papuga morza
+ALKA|ptak z Islandii
+RYBITWA|ptak nad morzem
+EMU|nielot z Australii
+KARAKAL|kot z pustyni
+ŚWISTAK|gwiżdże w Tatrach
+SZCZUR|kanałowy
+KOZICA|tatrzańska
+JEŻOWIEC|kolczasty w morzu
+BAOBAB|afrykańskie
+ZORZA|nad Islandią
+FIORD|zatoka w górach
+ATOL|pierścień wysp
+PÓŁWYSEP|Hel
+PIASEK|plaża
+JEZIORO|mazurskie
+POTOK|górski
+FALA|na morzu
+PRZEŁĘCZ|między szczytami
+HALA|górska łąka
+OAZA|na pustyni
+OBWARZANEK|krakowski
+RISOTTO|włoski ryż
+CURRY|indyjskie
+TIRAMISU|włoski deser
+BORÓWKA|amerykańska
+RATOWNIK|na plaży
+ZWIEDZAĆ|turystycznie
+KLUCZ|francuski
+POLSKA|nad Wisłą
+FRANCJA|wieża Eiffla
+GRECJA|Akropol
+CZECHY|piwo i Praga
+SŁOWACJA|Tatry od południa
+ISLANDIA|gejzery
+CYPR|wyspa
+MALTA|wyspa rycerzy
+KOWARY|Karkonosze
+REYKJAVIK|stolica Islandii
+PARYŻ|miasto miłości
+RZYM|Koloseum
+AMSTERDAM|kanały
+PEKIN|Zakazane Miasto
+KAIR|piramidy
+WARTA|Poznań
+SEKWANA|Paryż
+TAMIZA|Londyn
+ŚNIEŻKA|Karkonosze
+ATLANTYK|ocean
+MAZOWSZE|Warszawa
+SOBIESKI|Wiedeń 1683
+SAGA|islandzka
+TROLL|islandzki
+ELF|islandzki
+SYRENA|warszawska
+BAZYLISZEK|warszawski
+BALET|Jezioro łabędzie
+PEJZAŻ|krajobraz
+WIOŚLARSTWO|łódź
+GEOGRAFIA|mapy
+SAMOLOT|lotnisko
+GPS|mapa w telefonie
+EURO|wspólna waluta
+KORONA|czeska waluta
+KORONA|islandzka waluta
+EŁK|miasto na Mazurach
+RABA|rzeka
+SAN|bieszczadzka rzeka
+BUG|wschodnia rzeka
+REN|niemiecka rzeka
+NIL|afrykańska rzeka
+PAD|włoska rzeka
+EBRO|hiszpańska rzeka
+CZAD|kraj lub tlenek
+FIDŻI|wyspy
+SAMOA|wyspy
+TONGA|wyspy
+CAPRI|wyspa
+ELBA|wyspa Napoleona
+SARDYNIA|wyspa
+KORSYKA|wyspa
+IBIZA|imprezowa wyspa
+UZNAM|wyspa
+KROPLA|_ w morzu
+SJESTA|drzemka po hiszpańsku
+WIATR|islandzki
+WULKAN|islandzki budzik
+PARAWAN|i grill na plaży
+GOFR|nad morzem
+RYBA|smażona nad morzem
+LEW|dawna waluta Bułgarii
+SARI|indyjski strój
+SEUL|stolica Korei Płd.
+TROJA|miasto z koniem
+KARPATY|łuk z Tatrami
+WATYKAN|państwo papieża
+EUROPA|Stary Kontynent
+AZJA|największy kontynent
+POMORZE|region nad Bałtykiem
+BALI|wyspa bogów
+JAWA|wyspa z Dżakartą
+KRETA|wyspa Minotaura
+RODOS|wyspa Kolosa
+SYCYLIA|wyspa z Etną
+TENERYFA|wyspa kanaryjska
+MADERA|wyspa Ronaldo
+ALGIERIA|największy kraj Afryki
+KOLCZATKA|australijski stekowiec
+PAWŁOW|odruch warunkowy
+MASLOW|piramida potrzeb
+FLOW|stan przepływu
+INGARDEN|fenomenolog z Krakowa
+PLAZMA|czwarty stan materii
+BAKU|GP nad Morzem Kaspijskim
+SCUDERIA|stajnia po włosku
+DAKAR|rajd przez pustynię
+NOVIGRAD|miasto z Wiedźmina
+TITANIC|Cameron, góra lodowa
+LŚNIENIE|Kubrick, hotel Overlook
+ANIME|japońska kreskówka
+MANGA|japoński komiks
+SMAUG|smok z Samotnej Góry
+MELIES|Podróż na Księżyc
+ALMODOVAR|hiszpański reżyser
+KABUKI|teatr japoński
+KIOTO|dawna stolica Japonii
+AMELIA|Paryż, Audrey Tautou
+SOLARIS|myślący ocean
+MURAKAMI|Kafka nad morzem
+SWIFT|Podróże Guliwera
+LILIPUT|kraj maluczkich
+HEMINGWAY|Stary człowiek i morze
+WESTEROS|kontynent z Gry o tron
+STAŚ|W pustyni i w puszczy
+SABA|pies z W pustyni
+KING|słoń z W pustyni
+NOWOMOWA|język Oceanii
+RENESANS|odrodzenie
+ŁABĘDZIE|Jezioro _
+BIZANCJUM|wschodni Rzym
+WANDALE|złupili Rzym w 455
+AVALON|wyspa Artura
+MAJOWIE|piramidy Jukatanu
+ODSIECZ|wiedeńska 1683
+ELDORADO|złote miasto
+ITAKA|wyspa Odyseusza
+STYKS|rzeka zmarłych
+LETE|rzeka zapomnienia
+MAŁYSZ|orzeł z Wisły
+CARLSEN|Magnus, Norweg
+SEN|_ o Warszawie
+NAD|_ morzem
+PACYFIK|Ocean Spokojny
+ZIELE|_ angielskie
+Z|_ góry dzięki
+M|znak metra w Warszawie
+G|grupa _7, bogate kraje
+Ł|pierwsza litera Łodzi
+AR|Argentyna w adresach WWW
+LA|_ Liga, hiszpańska
+LA|_ Paz, stolica Boliwii
+LA|kanał _ Manche
+RO|Rumunia w adresach WWW
+KR|Kraków na rejestracji
+KR|Korea Płd. (domena)
+NO|Norwegia w adresach WWW
+NO|japoński teatr masek
+NO|Olsztyn na rejestracji
+OB|rzeka z Zatoką Obską
+SI|po włosku: tak
+MA|Maroko w adresach WWW
+AU|Australia w adresach WWW
+SE|Szwecja (domena)
+PO|Poznań na rejestracji
+NE|Elbląg na rejestracji
+CA|Kanada w adresach WWW
+RP|kraj nad Wisłą (skrót)
+LI|_ Bai, chiński poeta
+IO|wulkaniczny księżyc
+DJ|Jelenia Góra na tablicy
+HE|hel w balonie (symbol)
+BR|Brazylia w adresach WWW
+EL|Łódź na rejestracji
+ES|Hiszpania w adresach WWW
+AT|Austria w adresach WWW
+IT|Włochy (domena)
+IS|Islandia w adresach WWW
+IS|Islandia (skrót)
+WA|Warszawa na rejestracji
+GD|Gdańsk na rejestracji
+DW|Wrocław na rejestracji
+SK|Katowice na rejestracji
+SK|Słowacja w adresach WWW
+LU|Lublin na rejestracji
+BI|Białystok na rejestracji
+RZ|Rzeszów na rejestracji
+TK|Kielce na rejestracji
+OP|Opole na rejestracji
+ZS|Szczecin na rejestracji
+CB|Bydgoszcz na rejestracji
+CT|Toruń na rejestracji
+GA|Gdynia na rejestracji
+GE|Gruzja (domena)
+SB|Bielsko-Biała na tablicy
+RU|Rosja (domena)
+EU|Unia Europejska (ang.)
+GO|azjatycka gra planszowa
+ZŁ|waluta na metce (skrót)
+GR|Grecja (domena)
+UR|sumeryjskie miasto
+UR|miasto Abrahama
+TT|wyścig _ na wyspie Man
+DÓŁ|przeciwieństwo góry
+DOG|niemiecki olbrzym (pies)
+ERG|piaszczysta pustynia
+FEN|ciepły wiatr górski
+FEZ|marokańskie miasto
+FIN|mieszkaniec Finlandii
+FIN|sąsiad Szweda
+HOL|_ hotelowy
+LEJ|waluta Rumunii
+LIT|dawna waluta Litwy
+TAG|rzeka Lizbony
+WOK|chińska patelnia
+PLN|złoty (kod waluty)
+EUR|euro (kod waluty)
+USD|dolar (kod waluty)
+GBP|funt (kod waluty)
+CHF|frank szwajcarski (kod)
+JPY|jen (kod waluty)
+ISK|korona islandzka (kod)
+NOK|korona norweska (kod)
+SEK|korona szwedzka (kod)
+DKK|korona duńska (kod)
+CZK|korona czeska (kod)
+HUF|forint (kod waluty)
+CAD|dolar kanadyjski (kod)
+CNY|juan (kod waluty)
+KEF|lotnisko Keflavík (kod)
+WAW|Lotnisko Chopina (kod)
+KRK|lotnisko Balice (kod)
+JFK|lotnisko w Nowym Jorku
+LHR|Heathrow (kod)
+CIA|amerykański wywiad
+CNN|amerykańska stacja news
+IOS|wyspa z grobem Homera
+FOX|amerykańska stacja TV
+KIP|waluta Laosu
+MAN|wyspa wyścigu TT
+RMF|radio z Krakowa
+GPW|warszawska giełda
+KRA|płynie wiosną po rzece
+OKA|dopływ Wołgi
+SOL|waluta Peru
+SPA|uzdrowisko, wellness
+SPA|belgijski kurort
+USA|kraj Wuja Sama
+INN|dopływ Dunaju w Pasawie
+IDA|góra na Krecie
+KOS|grecka wyspa Hipokratesa
+BUS|_ na lotnisko
+HOP|_ do góry
+KIL|stępka łodzi
+RON|lej rumuński (kod)
+DNO|_ oceanu
+JEN|waluta z Tokio
+MUR|_ chiński
+TOP|szczyt, czołówka
+KUL|uniwersytet w Lublinie
+POL|Polska (kod sportowy)
+ISL|Islandia (kod sportowy)
+NED|Holandia (kod sportowy)
+GER|Niemcy (kod sportowy)
+ESP|Hiszpania (kod sportowy)
+ITA|Włochy (kod sportowy)
+FRA|Francja (kod sportowy)
+CRO|Chorwacja (kod sportowy)
+BRA|Brazylia (kod sportowy)
+ARG|Argentyna (kod sportowy)
+JPN|Japonia (kod sportowy)
+GDN|lotnisko Gdańsk (kod)
+WRO|lotnisko Wrocław (kod)
+KTW|Pyrzowice (kod)
+CDG|lotnisko w Paryżu (kod)
+AMS|lotnisko Schiphol (kod)
+OSL|lotnisko w Oslo (kod)
+CPH|Kastrup (kod)
+LAX|Los Angeles, lotnisko
+DXB|lotnisko w Dubaju (kod)
+AUD|dolar australijski (kod)
+INR|rupia indyjska (kod)
+UAH|hrywna (kod waluty)
+TRY|lira turecka (kod)
+BRL|real brazylijski (kod)
+ZAR|rand (kod waluty)
+THB|bat tajski (kod)
+MXN|peso meksykańskie (kod)
+ANG|angielski (skrót)
+GOA|indyjski stan plaż
+UW|warszawski uniwersytet
+WŁ|włoski (skrót)
+AK|Armia Krajowa (skrót)
+TOPR|ratownicy tatrzańscy
+AMUR|rzeka Dalekiego Wschodu
+BAHT|waluta Tajlandii
+BELG|mieszkaniec Brukseli
+BUSZ|australijskie zarośla
+CIAO|cześć po włosku
+FLIS|spław drewna Wisłą
+GREK|mieszkaniec Aten
+HOLA|cześć po hiszpańsku
+JUAN|waluta Chin
+LAND|niemiecki kraj związkowy
+MESA|stołowa góra
+NARA|dawna stolica Japonii
+PESO|waluta Meksyku
+PYRA|ziemniak po poznańsku
+PŁYW|ruch wód oceanu
+RAGA|indyjska improwizacja
+RAND|waluta RPA
+SAAB|szwedzka marka aut
+SAKE|japońskie wino ryżowe
+SEAT|hiszpańska marka aut
+SKAT|niemiecka gra karciana
+TREK|górska wędrówka
+WADI|suche koryto na pustyni
+WŁAZ|otwór do kanału
+ZEBU|garbaty byk indyjski
+ŻLEB|górski wąwóz
+ESJA|góra nad Reykjavíkiem
+LAKI|islandzki wulkan z 1783
+ANA|hiszpańska Anna
+KAT|_ana, japoński miecz
+AUT|Austria (kod sportowy)
+REN|rzeka Bazylei
+SAN|_ i Wisłok
+NAD|_ Wisłą
+SPA|wellness hotelowy
+IMAM|przewodnik modlitwy
+RIAL|waluta Iranu
+REAL|_ Madryt
+ARAB|koń pustyni
+IKEA|szwedzki gigant meblowy
+REDA|miasto pod Gdynią
+URAL|rzeka i góry
+LEON|lew po hiszpańsku
+CZEK|_ podróżny
+LYON|miasto nad Rodanem

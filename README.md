@@ -21,6 +21,13 @@ Ruchy przesyła darmowy, publiczny serwer [ntfy.sh](https://ntfy.sh): każdy pok
 
 Inny serwer ntfy można podać w adresie: `?serwer=https://moj-ntfy.example`.
 
+## Kategorie, poziomy, czas
+
+- **Kategoria**: „Ogólna” albo temat. Tematy to pliki `src/tematy/NN_id.txt`: pierwsza linia `@ Nazwa`, potem pary `ODPOWIEDŹ|hasło` z banku, `= nagłówek sekcji` (cała sekcja banku) albo sama `ODPOWIEDŹ` (wszystkie jej hasła). Generator najpierw układa planszę, w której każde słowo od 3 liter (potem od 4) jest z tematu; gdy się nie da, tylko mocno faworyzuje temat.
+- **Poziom** (tylko w kategorii ogólnej): `src/poziomy.txt`, wiersze `POZIOM|ODPOWIEDŹ|hasło`, 1 = zna 12-latek, 2 = do 18 lat, 3 = do 30, 4 = do 50. Plansza bierze hasła do wybranego poziomu i woli te z dokładnie tym poziomem. Hasło bez wpisu liczy się jako 3.
+- `node tools/meta.js` sprawdza oba pliki (każda para musi być w banku), `build.py` wkłada je do strony w skróconej postaci.
+- **Czas** w grze na żywo: zegar szachowy, 29 / 13 / 7 / 5 minut na gracza. Gra na czas ma kod w formacie 4 (czas na gracza, chwila utworzenia, przy każdym ruchu sekundy od poprzedniego); ruch typu 3 oznacza koniec czasu i przegraną gracza, który był na ruchu. Pierwszy ruch każdego gracza nie zabiera czasu. Gry bez czasu mają dalej format 3.
+
 ## Hasła się nie powtarzają
 
 Telefon zapamiętuje każde hasło, które pokazał (`localStorage`, klucz `krzk3:hist`: numer gry, w której hasło było ostatnio). W pokoju telefony wymieniają się tą pamięcią w wiadomości powitalnej (mapa bitów indeksów banku, ok. 2 KB), więc nowa plansza omija też to, co druga osoba widziała w treningu.
@@ -37,7 +44,7 @@ node test/engine_test.js      # generator, zasady, kody gry
 python3 tools/check_bank.py   # kontrola bazy haseł
 ```
 
-Testy na żywo (`test/live_test.py`, `test/restart_test.py`, `test/hist_test.py`) używają Playwright i lokalnej atrapy ntfy (`test/mock_ntfy.py`).
+Testy na żywo (`test/live_test.py`, `test/restart_test.py`, `test/hist_test.py`, `test/clock_test.py`) używają Playwright i lokalnej atrapy ntfy (`test/mock_ntfy.py`).
 
 **Baza haseł** (`src/bank/*.txt`, format `ODPOWIEDŹ|hasło`): nowe hasła dopisuj tylko na końcu ostatniego pliku albo w nowym pliku o dalszym numerze. Kolejność wpisów jest częścią kodu gry, więc zmiana lub usunięcie istniejącej linii psuje trwające gry (gra pokaże wtedy prośbę o odświeżenie strony).
 

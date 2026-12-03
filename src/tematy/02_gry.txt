@@ -1,0 +1,154 @@
+@ Gry i internet
+# Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji
+= Gry wideo
+= Technologia
+KB|kilobajt
+MB|megabajt
+GB|gigabajt
+SI|AI (pol.)
+MMS|SMS ze zdjęciem
+KOT|łowca myszy
+ALT|klawisz
+DRON|latający robot
+MYSZ|do komputera
+SIEĆ|internet
+TROLL|hejter z sieci
+PAJĄK|tkacz sieci
+MIKSER|robot kuchenny
+POPIEL|król i myszy
+SERWER|maszyna w sieci
+PIANINO|klawisze
+PIOSENKA|szlagier
+PSZCZOŁA|robotnica z ula
+APLIKACJA|program
+BUDAPESZT|stolica Węgier
+NAWIGACJA|GPS
+MAŁPA|znak w e-mailu
+HEJTER|siedzi w sieci
+WIRUS|w komputerze
+LEKARZ|weź dwie tabletki
+ZEBRANIE|mogło być mailem
+SIEĆ|internet lub rybacka
+LOL|śmiech w sieci
+PSZCZOŁA|robotnica
+RYBAK|sieci
+INFORMATYK|komputery
+SZARY|jak mysz
+MYSZKA|komputerowa
+WIEDŹMIN|Geralt
+SAPKOWSKI|Wiedźmin
+TECHNO|bit
+INFORMATYKA|komputery
+KOMPUTER|procesor
+PROCESOR|mózg komputera
+PROGRAM|aplikacja
+LINK|odnośnik
+PC|komputer
+LOL|haha
+SYN|naprawi komputer
+BABCIA|na Facebooku
+APOLLO|program księżycowy
+ALGORYTM|przepis dla komputera
+HAL|komputer z Odysei
+LEM|Cyberiada
+PRATCHETT|Świat Dysku
+GERALT|_ z Rivii
+GRA|_ komputerowa
+STRONA|_ internetowa
+E|_-mail
+C|język programowania
+F|klawisz _1, pomoc
+X|dawny Twitter
+AR|Argentyna w adresach WWW
+RO|Rumunia w adresach WWW
+NO|Norwegia w adresach WWW
+RE|odpowiedź w mailu
+MA|Maroko w adresach WWW
+AU|Australia w adresach WWW
+CA|Kanada w adresach WWW
+PS|konsola Sony (skrót)
+CU|do zobaczenia (czat)
+BR|Brazylia w adresach WWW
+ES|Hiszpania w adresach WWW
+AT|Austria w adresach WWW
+AT|małpa w mailu (ang.)
+IS|Islandia w adresach WWW
+SK|Słowacja w adresach WWW
+CS|cez, wzorzec sekundy
+CS|Counter-Strike (skrót)
+TB|terabajt
+ZW|zaraz wracam (czat)
+CC|kopia maila (pole)
+AI|sztuczna inteligencja
+HP|punkty życia w grze
+XP|punkty doświadczenia
+XP|Windows _
+GG|dobra gra (czat)
+BIT|ósma część bajtu
+BOT|program do czatu
+BOT|automat w sieci
+BOT|gracz sterowany przez AI
+DEL|klawisz kasowania
+HUB|rozgałęźnik USB
+MOD|modyfikacja gry
+MOD|fanowska przeróbka gry
+ORK|zielony wojownik z gier
+TAG|znacznik w sieci
+RAM|pamięć operacyjna
+ROM|pamięć tylko do odczytu
+CPU|procesor (skrót)
+URL|adres strony WWW
+API|interfejs programisty
+PDF|format dokumentu
+MMO|gra dla tysięcy online
+DLC|dodatek do gry
+AFK|z dala od klawiatury
+PVP|gracz kontra gracz
+LAG|opóźnienie w grze online
+GTA|seria gier Rockstara
+GTA|Grand Theft Auto (skrót)
+WOW|hit MMO Blizzarda
+IOS|system iPhone'a
+EXE|plik programu w Windows
+SSD|szybki dysk
+HDD|dysk talerzowy
+PNG|format obrazka
+JPG|format zdjęcia
+AVI|format wideo
+TXT|zwykły plik tekstowy
+ERA|_ komputerów
+ADA|pierwsza programistka
+LOL|League of Legends
+PAD|kontroler do konsoli
+MAC|komputer Apple
+VPN|tunel w sieci (skrót)
+PHP|język stron WWW
+AMD|twórca procesorów Ryzen
+MOB|potwór w grze
+RNG|losowość w grze
+COD|Call of Duty (skrót)
+NES|konsola Nintendo z 1985
+MVP|najlepszy gracz meczu
+DS|konsola z 2 ekranami
+EA|wydawca gier sportowych
+IP|adres _ komputera
+BIOS|program płyty głównej
+BLOG|internetowy pamiętnik
+BOSS|finałowy wróg w grze
+BOSS|szef, przełożony
+CLOU|gwóźdź programu
+CTRL|klawisz kontrolny
+CZAT|rozmowa w sieci
+HOST|gospodarz programu
+KLIK|dźwięk przycisku myszy
+MANA|energia magiczna w grach
+MEJL|e-mail (pot.)
+NERD|kujon od komputerów
+PULA|stawka w grze
+WIKI|encyklopedia online
+SIMS|The _
+DOOM|strzelanka z 1993 roku
+PONG|pierwszy hit arcade
+NOOB|nowicjusz w grach
+LOOT|łup w grze
+BUFF|wzmocnienie postaci

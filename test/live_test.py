@@ -119,6 +119,7 @@ async def main():
         print('A got pass:', got)
         # new game from A's menu
         await A.click('#menuBtn'); await A.click('#sheetBody [data-act=again]'); await A.click('#sheetBody [data-a=ok]')
+        await A.click('#sheetBody [data-a=go]')
         await A.wait_for_timeout(300)
         got = await wait_for(B, "(() => { const G = window.__krz.G; return G && G.moves && G.moves.length === 0; })()", 10000)
         sA = await state(A); sB = await state(B)

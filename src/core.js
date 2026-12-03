@@ -8,24 +8,26 @@
   // indices, but the generator no longer uses them.
   const PIC = /\p{Extended_Pictographic}/u;
   function parseLines(text, cb) {
+    let head = '';
     for (const raw of String(text || '').split('\n')) {
-      if (!raw || raw[0] === '#') continue;
+      if (raw[0] === '#') { head = raw.slice(1).trim(); continue; }
+      if (!raw) continue;
       const i = raw.indexOf('|');
       if (i < 0) continue;
       const s = raw.slice(0, i).trim().toLocaleUpperCase('pl');
       const c = raw.slice(i + 1).trim();
       if (!ANS_RE.test(s) || !c) continue;
-      cb(s, c);
+      cb(s, c, head);
     }
   }
   function parseBank(text, retiredText) {
     const seen = new Set(), out = [], retired = new Set();
     parseLines(retiredText, (s, c) => retired.add(s + '|' + c));
-    parseLines(text, (s, c) => {
+    parseLines(text, (s, c, h) => {
       const key = s + '|' + c;
       if (seen.has(key)) return;
       seen.add(key);
-      const e = { s, c, i: out.length, w: s.length <= 2 ? 1 : c[0] === '_' || /^\S*_/.test(c) ? 2 : 3 };
+      const e = { s, c, h, i: out.length, w: s.length <= 2 ? 1 : c[0] === '_' || /^\S*_/.test(c) ? 2 : 3 };
       if (retired.has(key)) e.r = 1;
       if (PIC.test(c) && [...c].length <= 3) e.p = 1; // picture (emoji) clue
       out.push(e);
@@ -60,8 +62,13 @@
     L: { R: 10, C: 9, max1: 10, max2: 12, q: 0.15 }
   };
   const idxCache = new WeakMap();
-  function bankIndex(bank, allow) {
-    if (!allow && idxCache.has(bank)) return idxCache.get(bank);
+  // allow(i): which entries may be used; mult(i): how strongly the filler steers towards an entry (theme, difficulty);
+  // key: caches the index when the same allow/mult come back (no device memory involved)
+  function bankIndex(bank, allow, mult, key) {
+    let cache = idxCache.get(bank);
+    if (!cache) { cache = new Map(); idxCache.set(bank, cache); }
+    const ck = allow || mult ? key : '';
+    if (ck != null && cache.has(ck)) return cache.get(ck);
     const mk = () => ({ ch: new Map(), end: null, mask: 0, n: 0 });
     const rootN = mk(), single = new Map();
     for (const w of bank) {
@@ -73,12 +80,12 @@
       n.end.push(w.i);
     }
     (function rec(n) {
-      let m = n.end ? 1 : 0, cnt = n.end ? Math.max(...n.end.map(i => bank[i].w)) : 0;
+      let m = n.end ? 1 : 0, cnt = n.end ? Math.max(...n.end.map(i => bank[i].w * (mult ? mult(i) : 1))) : 0;
       for (const c of n.ch.values()) { const [cm, cc] = rec(c); m |= cm << 1; cnt += cc; }
       n.mask = m; n.n = cnt; return [m, cnt];
     })(rootN);
     const idx = { root: rootN, single };
-    if (!allow) idxCache.set(bank, idx);
+    if (ck != null) cache.set(ck, idx);
     return idx;
   }
   // Emoji clues are the easiest kind: when the answer also has a text clue, use the picture only 1 time in 4.
@@ -89,15 +96,22 @@
     for (const i of list) { const a = age(i); if (a < best) { best = a; out = [i]; } else if (a === best) out.push(i); }
     return out;
   }
-  function pickClue(bank, list, rng, age) {
-    list = freshest(list, age);
+  // pref(i): higher = better fit for the chosen theme / difficulty. Glue words rotate first, longer words fit first.
+  function prefer(list, pref) {
+    if (!pref || list.length < 2) return list;
+    let top = -Infinity, out = [];
+    for (const i of list) { const v = pref(i); if (v > top) { top = v; out = [i]; } else if (v === top) out.push(i); }
+    return out;
+  }
+  function pickClue(bank, list, rng, age, pref) {
+    list = list.length && bank[list[0]].s.length <= 2 ? prefer(freshest(list, age), pref) : freshest(prefer(list, pref), age);
     if (list.length > 1) {
       const txt = list.filter(i => !bank[i].p);
       if (txt.length && txt.length < list.length && rng() < 0.75) return txt[Math.floor(rng() * txt.length)];
     }
     return list[Math.floor(rng() * list.length)];
   }
-  function fillGrid(bank, idx, cfg, rng, budget, age) {
+  function fillGrid(bank, idx, cfg, rng, budget, age, pref) {
     const R = cfg.R, C = cfg.C, root = idx.root;
     const g = Array.from({ length: R }, (_, r) => Array.from({ length: C }, (_, c) => (r === 0 || c === 0 ? '#' : null)));
     const usedNode = new Set(), usedSingle = new Set();
@@ -127,7 +141,7 @@
       if (L === 1) {
         if (ones >= cfg.max1) return null;
         const l = idx.single.get(g[r0][c0]);
-        const free = freshest(l ? l.filter(i => !usedSingle.has(i)) : [], age);
+        const free = prefer(freshest(l ? l.filter(i => !usedSingle.has(i)) : [], age), pref);
         ones++;
         if (!free.length) return () => { ones--; };
         const si = free[Math.floor(rng() * free.length)];
@@ -137,7 +151,7 @@
       if (L === 2 && twos >= cfg.max2) return null;
       if (!node || !node.end || usedNode.has(node)) return null;
       usedNode.add(node); if (L === 2) twos++;
-      const bi = pickClue(bank, node.end, rng, age);
+      const bi = pickClue(bank, node.end, rng, age, pref);
       words.push({ r: r0, c: c0, dir, len: L, bi });
       return () => { usedNode.delete(node); if (L === 2) twos--; words.pop(); };
     }
@@ -256,9 +270,41 @@
   // so for them only the least recently seen clue is chosen. Longer words: first try words never seen
   // before; then 4+ letter words never seen and 3-letter ones only with a clue never seen (3-letter words
   // run out first); then clues never seen; then clues not seen in the last 30 / 10 games; then anything.
-  function generate(bank, size, seed, seen) {
-    const cfg = SIZES[size] || SIZES.M;
-    if (!seen || !seen.size) return generateWith(bank, cfg, seed, bankIndex(bank), null, null, 240);
+  // opts (optional): { level: 1-4 (0 = everything), levels: Uint8Array with each entry's level
+  // (1 = a 12-year-old knows it ... 4 = for erudites; 0 = unrated, counts as 3), theme: Uint8Array, 1 = entry
+  // belongs to the chosen theme, key: name for caching }. Entries above the level are never used; the
+  // filler leans towards themed entries and towards the chosen level, and of the grids found it keeps the
+  // one with the most themed and on-level words.
+  function generate(bank, size, seed, seen, opts) {
+    const cfg = SIZES[size] || SIZES.M, o = opts || {};
+    const L = Math.max(0, Math.min(4, o.level | 0)), lvs = L ? o.levels : null, th = o.theme || null;
+    const lvOf = i => (lvs && lvs[i]) || 3;
+    const lvOk = lvs ? i => lvOf(i) <= L : null;
+    const themed = th ? i => th[i] === 1 : null;
+    const lean = lvs && L > 1;
+    const mult = themed || lean ? i => (themed && themed(i) ? 12 : 1) * (lean ? [3, 1.6][L - lvOf(i)] || 1 : 1) : null;
+    const pref = themed || lvs ? i => (themed && themed(i) ? 10 : 0) - (lvs ? Math.abs(L - lvOf(i)) : 0) : null;
+    const scorer = themed || lean ? ents => {
+      let v = 0;
+      for (const e of ents) {
+        const n = bank[e.bi].s.length; if (n < 3) continue;
+        let k = themed && themed(e.bi) ? 2 : 0;
+        if (lean) { const l = lvOf(e.bi); k += l === L ? 1 : l === L - 1 ? 0.4 : 0; }
+        v += k * n;
+      }
+      return v;
+    } : null;
+    const key = L + '|' + (o.key || '');
+    // a theme first tries grids where every word of 3+ letters (then 4+) comes from the theme; glue words may not
+    const strict = themed ? [[i => bank[i].s.length <= 2 || themed(i), 's2'], [i => bank[i].s.length <= 3 || themed(i), 's3']] : [];
+    const both = (a, b) => (a && b ? i => a(i) && b(i) : a || b);
+    if (!seen || !seen.size) {
+      for (const [ok, k] of strict) {
+        const lay = generateWith(bank, cfg, seed, bankIndex(bank, both(ok, lvOk), mult, key + k), both(ok, lvOk), null, 40, pref, scorer);
+        if (lay) { Object.defineProperty(lay, 'strict', { value: k }); return lay; }
+      }
+      return generateWith(bank, cfg, seed, bankIndex(bank, lvOk, mult, key), lvOk, null, 240, pref, scorer);
+    }
     let now = 0;
     const ansSeen = new Set();
     for (const [i, g] of seen) { if (g > now) now = g; if (bank[i]) ansSeen.add(bank[i].s); }
@@ -273,17 +319,25 @@
       [i => glue(i) || !(seen.get(i) > now - 10), 4, 40],
       [null, 5, 240]
     ];
-    for (const [allow, tier, tries] of tiers) {
-      const lay = generateWith(bank, cfg, seed, allow ? bankIndex(bank, allow) : bankIndex(bank), allow, age, tries);
+    for (const [ok, k] of strict) for (const [tierOk, tier] of tiers.slice(0, 3)) {
+      const allow = both(both(ok, lvOk), tierOk);
+      const lay = generateWith(bank, cfg, seed, bankIndex(bank, allow, mult), allow, age, 25, pref, scorer);
+      if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); Object.defineProperty(lay, 'strict', { value: k }); return lay; }
+    }
+    for (const [tierOk, tier, tries] of tiers) {
+      const allow = both(tierOk, lvOk);
+      const idx = tierOk ? bankIndex(bank, allow, mult) : bankIndex(bank, lvOk, mult, key);
+      const lay = generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer);
       if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); return lay; }
     }
     return null;
   }
-  function generateWith(bank, cfg, seed, idx, allow, age, tries) {
+  function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer) {
     let best = null, found = 0;
-    for (let att = 0; att < tries && found < 5; att++) {
+    const want = scorer ? 8 : 5;
+    for (let att = 0; att < tries && found < want; att++) {
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
-      const res = fillGrid(bank, idx, cfg, rng, 6000, age);
+      const res = fillGrid(bank, idx, cfg, rng, 6000, age, pref);
       if (!res) continue;
       const words = pruneSingles(res.words, cfg.C);
       // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
@@ -296,9 +350,10 @@
         if (perQ.get(qOf(w)) > 1) {
           let alts = byAns.get(bank[bi].s) || [bi];
           if (allow) { const ok = alts.filter(allow); if (ok.length) alts = ok; }
+          if (pref) { const p0 = pref(bi); const ok = alts.filter(i => pref(i) >= p0); if (ok.length) alts = ok; }
           if (age) alts = freshest(alts, age);
-          const best = Math.min(...alts.map(i => clueLen(bank[i].c)));
-          if (clueLen(bank[bi].c) > best) { const short = alts.filter(i => clueLen(bank[i].c) === best); bi = short[Math.floor(rng() * short.length)]; }
+          const short = Math.min(...alts.map(i => clueLen(bank[i].c)));
+          if (clueLen(bank[bi].c) > short) { const sh = alts.filter(i => clueLen(bank[i].c) === short); bi = sh[Math.floor(rng() * sh.length)]; }
         }
         return { bi, r: w.r, c: w.c, dir: w.dir };
       });
@@ -310,8 +365,9 @@
       let pen = 0;
       for (const q of puz.clues.values()) if (q.a && q.d) for (const id of [q.a, q.d]) { const n = clueLen(puz.byId.get(id).clue); if (n > 12) pen += n - 12; }
       pen += 2 * puz.entries.filter(e => e.ans.length === 1).length + Math.max(0, puz.entries.filter(e => e.ans.length === 2).length - 6);
-      if (!best || pen < best.pen) best = { pen, lay };
-      if (pen <= 3) break;
+      const val = (scorer ? scorer(ents) : 0) - pen;
+      if (!best || val > best.val) best = { val, lay };
+      if (!scorer && pen <= 3) break;
     }
     return best ? best.lay : null;
   }
@@ -374,7 +430,8 @@
   const toMove = st => (st.turn + (st.first || 0)) % st.np;
   function bad(msg) { const e = new Error(msg); e.badMove = true; return e; }
 
-  // move: {t:0, h, pl:[[rackIndex, cell], ...]} place | {t:1, h, mask} swap | {t:2, h} pass
+  // move: {t:0, h, pl:[[rackIndex, cell], ...]} place | {t:1, h, mask} swap | {t:2, h} pass | {t:3} out of time (timed games)
+  // timed games also carry dt on every move: seconds since the previous move (or since the game was made)
   function applyMove(puz, st, mv) {
     if (st.over) throw bad('game over');
     const p = toMove(st), rack = st.racks[p];
@@ -410,6 +467,11 @@
       const back = idx.sort((a, b) => b - a).map(i => rack.splice(i, 1)[0]).reverse();
       rack.push(...drawn); st.deck.push(...back);
       res.swapped = idx.length;
+    } else if (mv.t === 3) {
+      if (st.np !== 2) throw bad('flag');
+      st.over = true; st.end = 'time'; st.flag = p; res.flag = true;
+      st.last = res; st.history.push(res);
+      return res;
     } else if (mv.t !== 2) throw bad('type');
     res.pts -= h * HINT_COST;
     st.scores[p] += res.pts;
@@ -429,6 +491,20 @@
     const st = newState(puz, def);
     for (const m of moves) applyMove(puz, st, m);
     return { puz, st };
+  }
+
+  // Chess clock for timed games (def.tc seconds per player for the whole game). A player's first move is free,
+  // after that the time between the previous move and theirs is theirs. Returns what has been used so far.
+  function clocks(def, moves, history) {
+    if (!def || !(def.tc > 0)) return null;
+    const used = [0, 0], made = [false, false];
+    let last = def.t0 || 0;
+    moves.forEach((m, k) => {
+      const p = history[k] ? history[k].p : 0, dt = Math.max(0, m.dt | 0);
+      if (made[p]) used[p] += dt;
+      made[p] = true; last += dt;
+    });
+    return { tc: def.tc, used, made, last };
   }
 
   function findHint(puz, st, p, tentCells, tentTiles, focusId) {
@@ -480,10 +556,11 @@
     return r;
   }
   function encodeGame(bank, def, moves) {
-    const w = writer(), n = bank.length, sig = bankSig(bank, n);
-    w.u8(FMT); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    const w = writer(), n = bank.length, sig = bankSig(bank, n), timed = def.tc > 0;
+    w.u8(timed ? 4 : FMT); w.uv(n); w.u8(sig >> 8); w.u8(sig);
     w.uv(def.seed >>> 0); w.u8(def.np); if (def.np === 2) w.u8(def.first === 1 ? 1 : 0);
     w.str(def.names[0]); if (def.np === 2) w.str(def.names[1]);
+    if (timed) { w.uv(def.tc); w.uv(def.t0 || 0); }
     w.u8(def.lay.rows); w.u8(def.lay.cols); w.uv(def.lay.ents.length);
     for (const e of def.lay.ents) { w.uv(e.bi); w.u8(e.r); w.u8(e.c); w.u8(e.dir === 'd' ? 1 : 0); }
     w.uv(moves.length);
@@ -491,6 +568,7 @@
       w.u8((m.t & 3) | (Math.min(31, m.h | 0) << 2));
       if (m.t === 0) { w.u8(m.pl.length); for (const [ri, k] of m.pl) { w.u8(ri); w.u8(k); } }
       else if (m.t === 1) w.u8(m.mask);
+      if (timed) w.uv(Math.max(0, m.dt | 0));
     }
     const sum = fnv16(w.b); w.u8(sum >> 8); w.u8(sum);
     return toB62(w.b);
@@ -501,7 +579,8 @@
     const body = bytes.slice(0, -2), sum = (bytes[bytes.length - 2] << 8) | bytes[bytes.length - 1];
     if (fnv16(body) !== sum) throw bad('checksum');
     const r = reader(body);
-    if (r.u8() !== FMT) throw bad('format');
+    const fmt = r.u8();
+    if (fmt !== FMT && fmt !== 4) { const e = bad('format'); if (fmt > 4 && fmt < 16) e.bankMismatch = true; throw e; }
     const n = r.uv(), sig = (r.u8() << 8) | r.u8();
     if (n > bank.length || bankSig(bank, n) !== sig) { const e = bad('bank'); e.bankMismatch = true; throw e; }
     const seed = r.uv() >>> 0, np = r.u8();
@@ -509,6 +588,8 @@
     const first = np === 2 ? r.u8() : 0;
     if (first > 1) throw bad('first');
     const names = [r.str(), np === 2 ? r.str() : ''];
+    let tc = 0, t0 = 0;
+    if (fmt === 4) { tc = r.uv(); t0 = r.uv(); if (!(tc > 0 && tc <= 86400) || np !== 2) throw bad('clock'); }
     const rows = r.u8(), cols = r.u8(), ne = r.uv();
     if (ne > 80) throw bad('entries');
     const ents = [];
@@ -520,16 +601,19 @@
       const head = r.u8(), t = head & 3, h = head >> 2;
       if (t === 0) { const k = r.u8(); if (k > 5) throw bad('pl'); const pl = []; for (let j = 0; j < k; j++) pl.push([r.u8(), r.u8()]); moves.push({ t, h, pl }); }
       else if (t === 1) moves.push({ t, h, mask: r.u8() });
-      else if (t === 2) moves.push({ t, h });
+      else if (t === 2 || (t === 3 && tc)) moves.push({ t, h });
       else throw bad('type');
+      if (tc) moves[moves.length - 1].dt = r.uv();
     }
     if (r.left() !== 0) throw bad('trailing');
-    return { def: { seed, np, first, names, lay: { rows, cols, ents } }, moves };
+    const def = { seed, np, first, names, lay: { rows, cols, ents } };
+    if (tc) { def.tc = tc; def.t0 = t0; }
+    return { def, moves };
   }
   function sizeOf(lay) { for (const k of Object.keys(SIZES)) if (SIZES[k].R === lay.rows && SIZES[k].C === lay.cols) return k; return 'M'; }
 
   const api = { parseBank, bankSig, mulberry32, generate, buildPuzzle, SIZES, RACK, ALL_BONUS, HINT_COST, WRONG_COST,
-    newState, applyMove, replay, findHint, encodeGame, decodeGame, toMove, sizeOf };
+    newState, applyMove, replay, findHint, encodeGame, decodeGame, toMove, sizeOf, clocks };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.KrzCore = api;
 })(this);
