@@ -44,7 +44,7 @@ node test/engine_test.js      # generator, zasady, kody gry
 python3 tools/check_bank.py   # kontrola bazy haseł
 ```
 
-Testy na żywo (`test/live_test.py`, `test/restart_test.py`, `test/hist_test.py`, `test/clock_test.py`) używają Playwright i lokalnej atrapy ntfy (`test/mock_ntfy.py`).
+Testy na żywo (`test/live_test.py`, `test/restart_test.py`, `test/hist_test.py`, `test/clock_test.py, coop_test.py`) używają Playwright i lokalnej atrapy ntfy (`test/mock_ntfy.py`).
 
 **Baza haseł** (`src/bank/*.txt`, format `ODPOWIEDŹ|hasło`): nowe hasła dopisuj tylko na końcu ostatniego pliku albo w nowym pliku o dalszym numerze. Kolejność wpisów jest częścią kodu gry, więc zmiana lub usunięcie istniejącej linii psuje trwające gry (gra pokaże wtedy prośbę o odświeżenie strony).
 

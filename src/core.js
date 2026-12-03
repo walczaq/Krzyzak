@@ -570,8 +570,9 @@
     return r;
   }
   function encodeGame(bank, def, moves) {
-    const w = writer(), n = bank.length, sig = bankSig(bank, n), timed = def.tc > 0;
-    w.u8(timed ? 4 : FMT); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    // format byte: 3 plain, 4 with a clock, 5 together (co-op), 6 together with a clock
+    const w = writer(), n = bank.length, sig = bankSig(bank, n), timed = def.tc > 0, coop = def.co === 1 && def.np === 2;
+    w.u8(coop ? (timed ? 6 : 5) : (timed ? 4 : FMT)); w.uv(n); w.u8(sig >> 8); w.u8(sig);
     w.uv(def.seed >>> 0); w.u8(def.np); if (def.np === 2) w.u8(def.first === 1 ? 1 : 0);
     w.str(def.names[0]); if (def.np === 2) w.str(def.names[1]);
     if (timed) { w.uv(def.tc); w.uv(def.t0 || 0); }
@@ -594,7 +595,8 @@
     if (fnv16(body) !== sum) throw bad('checksum');
     const r = reader(body);
     const fmt = r.u8();
-    if (fmt !== FMT && fmt !== 4) { const e = bad('format'); if (fmt > 4 && fmt < 16) e.bankMismatch = true; throw e; }
+    if (fmt < FMT || fmt > 6) { const e = bad('format'); if (fmt > 6 && fmt < 16) e.bankMismatch = true; throw e; }
+    const timed = fmt === 4 || fmt === 6, coop = fmt >= 5;
     const n = r.uv(), sig = (r.u8() << 8) | r.u8();
     if (n > bank.length || bankSig(bank, n) !== sig) { const e = bad('bank'); e.bankMismatch = true; throw e; }
     const seed = r.uv() >>> 0, np = r.u8();
@@ -603,7 +605,8 @@
     if (first > 1) throw bad('first');
     const names = [r.str(), np === 2 ? r.str() : ''];
     let tc = 0, t0 = 0;
-    if (fmt === 4) { tc = r.uv(); t0 = r.uv(); if (!(tc > 0 && tc <= 86400) || np !== 2) throw bad('clock'); }
+    if (coop && np !== 2) throw bad('coop');
+    if (timed) { tc = r.uv(); t0 = r.uv(); if (!(tc > 0 && tc <= 86400) || np !== 2) throw bad('clock'); }
     const rows = r.u8(), cols = r.u8(), ne = r.uv();
     if (ne > 80) throw bad('entries');
     const ents = [];
@@ -622,6 +625,7 @@
     if (r.left() !== 0) throw bad('trailing');
     const def = { seed, np, first, names, lay: { rows, cols, ents } };
     if (tc) { def.tc = tc; def.t0 = t0; }
+    if (coop) def.co = 1;
     return { def, moves };
   }
   function sizeOf(lay) { for (const k of Object.keys(SIZES)) if (SIZES[k].R === lay.rows && SIZES[k].C === lay.cols) return k; return 'M'; }

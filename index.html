@@ -70,7 +70,7 @@ body.ingame{overflow:hidden}
 .seg button small{font-weight:500;font-size:13px;color:var(--mut)}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .seg button[aria-pressed=true] small{color:inherit;opacity:.8}
-.seg.s4{grid-template-columns:repeat(4,minmax(0,1fr))}.seg.s5{grid-template-columns:repeat(5,minmax(0,1fr))}.seg.s4 button,.seg.s5 button{padding:6px 2px;font-size:14px}
+.seg.s2{grid-template-columns:repeat(2,minmax(0,1fr))}.seg.s4{grid-template-columns:repeat(4,minmax(0,1fr))}.seg.s5{grid-template-columns:repeat(5,minmax(0,1fr))}.seg.s4 button,.seg.s5 button{padding:6px 2px;font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 14px}
 .chips button{min-height:40px;border:2px solid var(--ink);border-radius:999px;padding:6px 13px;background:var(--bg);font-weight:700;font-size:14px}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -111,6 +111,7 @@ body.ingame{overflow:hidden}
 .pl.turn{border-color:var(--ink);background:var(--hl);color:#141414}
 .bag{flex:none;display:grid;justify-items:center;line-height:1.1;font-size:11px;color:var(--mut);padding:0 2px}
 .bag b{font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums}
+.bag.team{color:var(--ink);font-weight:700;padding:0 6px}.bag.team b{font-size:20px}
 .status{display:flex;align-items:center;gap:8px;padding:2px 12px 4px;font-size:14px;min-height:34px}
 .status:empty{display:none}
 .status p{margin:0;flex:1;line-height:1.3}
@@ -237,6 +238,11 @@ h4{margin:14px 0 6px;font-size:17px}
         <button type="button" data-v="3">Trudny<small>do 30</small></button>
         <button type="button" data-v="4">Ultra<small>do 50</small></button>
       </div></div>
+      <div class="lbl">Gra na żywo</div>
+      <div class="seg s2" id="coSeg">
+        <button type="button" data-v="0">Przeciwko sobie<small>wygrywa lepszy</small></button>
+        <button type="button" data-v="1">Razem<small>wspólne punkty</small></button>
+      </div>
       <div class="lbl">Czas na grę na żywo (każdy gracz)</div>
       <div class="seg s5" id="tcSeg">
         <button type="button" data-v="0">Bez<small>limitu</small></button>
@@ -12855,8 +12861,9 @@ M|litera em
     return r;
   }
   function encodeGame(bank, def, moves) {
-    const w = writer(), n = bank.length, sig = bankSig(bank, n), timed = def.tc > 0;
-    w.u8(timed ? 4 : FMT); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    // format byte: 3 plain, 4 with a clock, 5 together (co-op), 6 together with a clock
+    const w = writer(), n = bank.length, sig = bankSig(bank, n), timed = def.tc > 0, coop = def.co === 1 && def.np === 2;
+    w.u8(coop ? (timed ? 6 : 5) : (timed ? 4 : FMT)); w.uv(n); w.u8(sig >> 8); w.u8(sig);
     w.uv(def.seed >>> 0); w.u8(def.np); if (def.np === 2) w.u8(def.first === 1 ? 1 : 0);
     w.str(def.names[0]); if (def.np === 2) w.str(def.names[1]);
     if (timed) { w.uv(def.tc); w.uv(def.t0 || 0); }
@@ -12879,7 +12886,8 @@ M|litera em
     if (fnv16(body) !== sum) throw bad('checksum');
     const r = reader(body);
     const fmt = r.u8();
-    if (fmt !== FMT && fmt !== 4) { const e = bad('format'); if (fmt > 4 && fmt < 16) e.bankMismatch = true; throw e; }
+    if (fmt < FMT || fmt > 6) { const e = bad('format'); if (fmt > 6 && fmt < 16) e.bankMismatch = true; throw e; }
+    const timed = fmt === 4 || fmt === 6, coop = fmt >= 5;
     const n = r.uv(), sig = (r.u8() << 8) | r.u8();
     if (n > bank.length || bankSig(bank, n) !== sig) { const e = bad('bank'); e.bankMismatch = true; throw e; }
     const seed = r.uv() >>> 0, np = r.u8();
@@ -12888,7 +12896,8 @@ M|litera em
     if (first > 1) throw bad('first');
     const names = [r.str(), np === 2 ? r.str() : ''];
     let tc = 0, t0 = 0;
-    if (fmt === 4) { tc = r.uv(); t0 = r.uv(); if (!(tc > 0 && tc <= 86400) || np !== 2) throw bad('clock'); }
+    if (coop && np !== 2) throw bad('coop');
+    if (timed) { tc = r.uv(); t0 = r.uv(); if (!(tc > 0 && tc <= 86400) || np !== 2) throw bad('clock'); }
     const rows = r.u8(), cols = r.u8(), ne = r.uv();
     if (ne > 80) throw bad('entries');
     const ents = [];
@@ -12907,6 +12916,7 @@ M|litera em
     if (r.left() !== 0) throw bad('trailing');
     const def = { seed, np, first, names, lay: { rows, cols, ents } };
     if (tc) { def.tc = tc; def.t0 = t0; }
+    if (coop) def.co = 1;
     return { def, moves };
   }
   function sizeOf(lay) { for (const k of Object.keys(SIZES)) if (SIZES[k].R === lay.rows && SIZES[k].C === lay.cols) return k; return 'M'; }
@@ -12960,9 +12970,11 @@ const me = {
   size: ['S', 'M', 'L'].includes(LS.get('krzk3:size')) ? LS.get('krzk3:size') : 'M',
   th: themeOf(LS.get('krzk3:th')) ? LS.get('krzk3:th') : '',
   lv: [1, 2, 3, 4].includes(+LS.get('krzk3:lv')) ? +LS.get('krzk3:lv') : 3,
-  tc: TCS.includes(+LS.get('krzk3:tc')) ? +LS.get('krzk3:tc') : 0
+  tc: TCS.includes(+LS.get('krzk3:tc')) ? +LS.get('krzk3:tc') : 0,
+  co: LS.get('krzk3:co') === '1' ? 1 : 0
 };
-const sel = () => ({ th: me.th, lv: me.lv, tc: me.tc });
+const sel = () => ({ th: me.th, lv: me.lv, tc: me.tc, co: me.co });
+const isCoop = () => !!(G && G.def && G.def.co === 1 && G.st && G.st.np === 2);
 
 /* ---------- toast & sheet ---------- */
 let toastT = 0;
@@ -12991,6 +13003,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
 <li><b>Kategoria</b>: „Ogólna” albo temat (np. wyścigi). Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). W kategoriach są hasła z tematu na każdym poziomie.</li>
+<li><b>Razem</b> (gra na żywo): dalej ruch na zmianę, każdy ze swoimi kafelkami, ale punkty są wspólne i na koniec jest jeden wynik drużyny. <b>Przeciwko sobie</b>: wygrywa ten, kto ma więcej punktów.</li>
 <li><b>Czas</b> w grze na żywo działa jak zegar szachowy: każdy ma swoje minuty na całą grę, a odlicza się tylko w jego turze (pierwszy ruch każdego gracza jest za darmo). Komu skończy się czas, ten przegrywa, niezależnie od punktów.</li>
 <li>Telefon pamięta hasła z Waszych gier (wymieniacie się tą pamięcią w pokoju), więc nowa plansza bierze słowa, których jeszcze nie było. Wracają tylko krótkie łączniki typu „i”, „na”, „AR”, za każdym razem z inną podpowiedzią.</li></ul>
 <h4>Gra na żywo</h4><ul>
@@ -13084,7 +13097,7 @@ function roomSummary(r) {
   const g = r && r.code ? decodeSafe(r.code) : null;
   if (!g || g.err) return null;
   const st = g.st, seat = r.seat;
-  return { st, size: K.sizeOf(g.def.lay), tc: g.def.tc || 0, mine: isSeat(seat) && !st.over && K.toMove(st) === seat };
+  return { st, size: K.sizeOf(g.def.lay), tc: g.def.tc || 0, co: g.def.co === 1, mine: isSeat(seat) && !st.over && K.toMove(st) === seat };
 }
 function choiceButtons(c) {
   return `<button type="button" data-th="" aria-pressed="${!c.th}">Ogólna</button>` + THEMES.map(t => `<button type="button" data-th="${esc(t.id)}" aria-pressed="${c.th === t.id}">${esc(t.name)}</button>`).join('');
@@ -13095,6 +13108,7 @@ function renderLobby() {
   $('lvlBox').hidden = !!me.th;
   for (const b of $('lvlSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.lv));
   for (const b of $('tcSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.tc));
+  for (const b of $('coSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.co));
   if (document.activeElement !== $('meName')) $('meName').value = me.name;
   const items = [];
   const solo = store.solo();
@@ -13112,11 +13126,11 @@ function renderLobby() {
     const other = seat === 0 ? names[1] : seat === 1 ? names[0] : '';
     let st = 'Pokój czeka na grę', go = false;
     if (s) {
-      if (s.st.over) st = isSeat(seat) ? `Koniec: ${s.st.scores[seat]} : ${s.st.scores[1 - seat]}` : 'Koniec gry';
+      if (s.st.over) st = s.co ? `Koniec: razem ${s.st.scores[0] + s.st.scores[1]} pkt` : isSeat(seat) ? `Koniec: ${s.st.scores[seat]} : ${s.st.scores[1 - seat]}` : 'Koniec gry';
       else if (s.mine) { st = 'Twój ruch'; go = true; }
       else st = `Ruch: ${names[K.toMove(s.st)] || (seat === 0 ? 'czeka na gościa' : 'rywal')}`;
     }
-    return `<li><div class="gi"><b>${other ? 'Z ' + esc(other) : seat === 0 ? 'Pokój (czeka na gościa)' : 'Pokój'}</b><span class="st${go ? ' go' : ''}">${esc(st)}</span><span>${s ? SIZEL[s.size] + ' · ' : ''}${r.c ? esc(choiceLabel(r.c)) + ' · ' : ''}${s && s.tc ? s.tc / 60 + ' min · ' : ''}${ago(it.upd)}</span></div>
+    return `<li><div class="gi"><b>${other ? 'Z ' + esc(other) : seat === 0 ? 'Pokój (czeka na gościa)' : 'Pokój'}</b><span class="st${go ? ' go' : ''}">${esc(st)}</span><span>${s ? SIZEL[s.size] + ' · ' : ''}${r.c ? esc(choiceLabel(r.c)) + ' · ' : ''}${s && s.co ? 'razem · ' : ''}${s && s.tc ? s.tc / 60 + ' min · ' : ''}${ago(it.upd)}</span></div>
       <button class="gbtn" data-open="${esc(it.rid)}" type="button">Otwórz</button><button class="del" data-del="${esc(it.rid)}" type="button" aria-label="Usuń grę z listy">×</button></li>`;
   }).join('');
 }
@@ -13132,11 +13146,13 @@ $('sizeSeg').onclick = e => { const b = e.target.closest('button'); if (!b) retu
 $('themeSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.th = b.dataset.th; LS.set('krzk3:th', me.th); renderLobby(); };
 $('lvlSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.lv = +b.dataset.v; LS.set('krzk3:lv', String(me.lv)); renderLobby(); };
 $('tcSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.tc = +b.dataset.v; LS.set('krzk3:tc', String(me.tc)); renderLobby(); };
+$('coSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.co = +b.dataset.v ? 1 : 0; LS.set('krzk3:co', String(me.co)); renderLobby(); };
 $('meName').addEventListener('input', () => { me.name = cleanName($('meName').value); LS.set('krzk3:me', me.name); });
 $('duoBtn').onclick = () => createRoom();
 $('soloBtn').onclick = () => createSolo();
 
-// c: { th: theme id ('' = general), lv: difficulty 1-4 (only for the general category), tc: minutes per player (0 = no clock) }
+// c: { th: theme id ('' = general), lv: difficulty 1-4 (only for the general category), tc: minutes per player (0 = no clock),
+//      co: 1 = together (one team score, live games only) }
 async function makeDef(np, first, names, size, c) {
   toast('Układam krzyżówkę z nowych haseł…', 8000);
   await new Promise(r => setTimeout(r, 30));
@@ -13150,6 +13166,7 @@ async function makeDef(np, first, names, size, c) {
       $('toast').classList.remove('on');
       const def = { seed, np, first, names, lay };
       if (np === 2 && c && c.tc) { def.tc = c.tc * 60; def.t0 = Math.floor(Date.now() / 1000); }
+      if (np === 2 && c && c.co) def.co = 1;
       return def;
     }
   }
@@ -13173,7 +13190,7 @@ async function createRoom() {
   $('duoBtn').disabled = $('soloBtn').disabled = false;
   if (!def) return;
   const rid = rid8(10);
-  const r = { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: [me.name, ''], seat: 0, fresh: true, c: { th: c.th, lv: c.th ? 0 : c.lv, tc: c.tc } };
+  const r = { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: [me.name, ''], seat: 0, fresh: true, c: { th: c.th, lv: c.th ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0 } };
   store.saveRoom(rid, r);
   location.hash = '#pokoj-' + rid;
 }
@@ -13265,7 +13282,7 @@ async function flushPending(n) {
   if (G && G.kind === 'room') paintSub();
 }
 function stMsg(rid, r) { return { v: 1, t: 'st', g: r.code, at: r.at, n: r.n, nm: r.names, s: r.seat, cid: CID, c: r.c || undefined }; }
-const cleanChoice = c => (c && typeof c === 'object' ? { th: themeOf(c.th) ? c.th : '', lv: [1, 2, 3, 4].includes(c.lv) ? c.lv : 0, tc: TCS.includes(c.tc) ? c.tc : 0 } : null);
+const cleanChoice = c => (c && typeof c === 'object' ? { th: themeOf(c.th) ? c.th : '', lv: [1, 2, 3, 4].includes(c.lv) ? c.lv : 0, tc: TCS.includes(c.tc) ? c.tc : 0, co: c.co === 1 ? 1 : 0 } : null);
 function afterFirstPoll(n) {
   const r = store.room(n.rid);
   if (!r) return;
@@ -13684,7 +13701,7 @@ function paintSub() {
   if (!G) return;
   const sub = $('gSub');
   const so = G.kind === 'solo' ? store.solo() : null, rc = G.kind === 'room' ? (store.room(G.rid) || {}).c : so && so.c;
-  const lab = rc ? ' · ' + esc(choiceLabel(rc)) : '';
+  const lab = (rc ? ' · ' + esc(choiceLabel(rc)) : '') + (isCoop() ? ' · razem' : '');
   if (G.kind === 'solo') { sub.innerHTML = `Trening · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}${lab}`; return; }
   const n = NET;
   let dot = 'wait', txt = 'Łączenie…';
@@ -13719,8 +13736,8 @@ function scoresHTML() {
     const turn = !st.over && K.toMove(st) === p;
     const label = esc(nameOfP(p)) + (p === G.seat ? ' (Ty)' : '');
     const clk = ck ? `<span class="clk${ck.left[p] < 30 ? ' low' : ''}" data-clk="${p}">${fmtClock(ck.left[p])}</span>` : '';
-    return `<div class="pl${turn ? ' turn' : ''}" style="--pc:var(--${turn ? 'q' : 'p'}${p})"><span class="dot"></span><span class="nm">${label}</span>${clk}<b>${st.scores[p]}</b></div>`;
-  }).join('') + `<div class="bag">worek<b>${st.deck.length}</b></div>`;
+    return `<div class="pl${turn ? ' turn' : ''}" style="--pc:var(--${turn ? 'q' : 'p'}${p})"><span class="dot"></span><span class="nm">${label}</span>${clk}${isCoop() ? '' : `<b>${st.scores[p]}</b>`}</div>`;
+  }).join('') + (isCoop() ? `<div class="bag team">razem<b>${st.scores[0] + st.scores[1]}</b></div>` : '') + `<div class="bag">worek<b>${st.deck.length}</b></div>`;
 }
 function statusHTML() {
   const st = G.st;
@@ -13732,7 +13749,7 @@ function statusHTML() {
   if (G.seat == null) return '<p>Wybierz, kim jesteś w tej grze.</p><button class="btn pri" data-act="seat" type="button">Wybierz</button>';
   if (myTurn()) return G.tent.size ? '' : `<p><b>Twój ruch.</b>${G.moves.length > 1 ? '' : ' Przeciągnij kafelek na pole, gdzie pasuje.'}</p>`;
   const waitingGuest = G.seat === 0 && !(G.names && G.names[1]);
-  return `<p>Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>. ${waitingGuest ? 'Gość jeszcze nie dołączył.' : 'Zobaczysz go od razu po zatwierdzeniu ruchu przez przeciwnika.'}</p>${waitingGuest ? '<button class="btn" data-act="invite" type="button">Link</button>' : ''}`;
+  return `<p>Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>. ${waitingGuest ? 'Gość jeszcze nie dołączył.' : isCoop() ? 'Zobaczysz go od razu, gdy partner zatwierdzi ruch.' : 'Zobaczysz go od razu po zatwierdzeniu ruchu przez przeciwnika.'}</p>${waitingGuest ? '<button class="btn" data-act="invite" type="button">Link</button>' : ''}`;
 }
 function paint() {
   if (!G || !G.puz) { paintSub(); return; }
@@ -13806,12 +13823,22 @@ function showResults() {
   if (!G || !G.st) return;
   const st = G.st, ps = [...Array(st.np).keys()].sort((a, b) => st.scores[b] - st.scores[a]);
   let title;
+  if (isCoop()) {
+    const sum = st.scores[0] + st.scores[1], all = G.puz.entries.length;
+    const done = G.puz.entries.filter(e => e.cells.every(k => st.owner.has(k))).length;
+    openSheet('Wyniki', `<p class="big">${st.end === 'full' ? 'Ułożone! ' : ''}Razem ${sum} pkt</p>
+      <p>${st.end === 'time' ? `Czas minął: ${esc(nameOfP(st.flag))}. Ułożyliście ${done} z ${all} haseł.` : st.end === 'full' ? `Cała plansza ułożona: ${all} haseł.` : `Przez 6 tur nikt nie położył kafelka. Ułożyliście ${done} z ${all} haseł.`}</p>
+      <ol class="res">${[0, 1].map(p => `<li style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${p === G.seat ? ' (Ty)' : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
+      <div class="stack">${isSeat(G.seat) ? '<button class="btn pri" data-act="again" type="button">Nowa gra w tym pokoju</button>' : ''}
+      <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
+    return;
+  }
   if (st.np === 1) title = `Koniec treningu: ${st.scores[0]} pkt`;
   else if (st.end === 'time') title = 1 - st.flag === G.seat ? 'Wygrywasz na czas!' : `Wygrywa ${nameOfP(1 - st.flag)}!`;
   else if (st.scores[0] === st.scores[1]) title = 'Remis!';
   else title = ps[0] === G.seat ? 'Wygrywasz!' : `Wygrywa ${nameOfP(ps[0])}!`;
   openSheet('Wyniki', `<p class="big">${esc(title)}</p>
-    <p>${st.end === 'time' ? `${esc(nameOfP(st.flag))} skończył się czas. Przegrywa niezależnie od punktów.` : st.end === 'full' ? 'Plansza jest pełna.' : 'Przez 6 tur nikt nie położył kafelka.'}</p>
+    <p>${st.end === 'time' ? `Czas minął: ${esc(nameOfP(st.flag))}. Przegrywa niezależnie od punktów.` : st.end === 'full' ? 'Plansza jest pełna.' : 'Przez 6 tur nikt nie położył kafelka.'}</p>
     <ol class="res">${ps.map((p, i) => `<li class="${i === 0 && (st.np === 1 || st.scores[0] !== st.scores[1]) ? 'top' : ''}" style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${st.np === 2 && p === G.seat ? ' (Ty)' : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
     <div class="stack">${G.kind === 'solo' || isSeat(G.seat) ? `<button class="btn pri" data-act="again" type="button">${st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowy trening'}</button>` : ''}
     <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
@@ -13819,10 +13846,11 @@ function showResults() {
 function newRoomSheet() {
   if (!G || G.kind !== 'room' || !isSeat(G.seat)) return;
   const rc = (store.room(G.rid) || {}).c || {};
-  const c = { th: themeOf(rc.th) ? rc.th : '', lv: rc.lv || me.lv, tc: TCS.includes(rc.tc) ? rc.tc : 0 };
+  const c = { th: themeOf(rc.th) ? rc.th : '', lv: rc.lv || me.lv, tc: TCS.includes(rc.tc) ? rc.tc : 0, co: (G.def ? G.def.co === 1 : rc.co === 1) ? 1 : 0 };
   const draw = () => {
     $('sheetBody').innerHTML = `<div class="lbl">Kategoria</div><div class="chips" data-k="th">${choiceButtons(c)}</div>
       ${c.th ? '' : `<div class="lbl">Poziom</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${c.lv === v}">${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
+      <div class="lbl">Gra</div><div class="seg s2" data-k="co"><button type="button" data-v="0" aria-pressed="${!c.co}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.co}">Razem<small>wspólne punkty</small></button></div>
       <div class="lbl">Czas (każdy gracz)</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
       <div class="stack"><button class="btn pri" data-a="go" type="button">Zacznij nową grę</button></div>`;
   };
@@ -13832,7 +13860,7 @@ function newRoomSheet() {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.a === 'go') { $('sheetBody').onclick = null; newRoomGame(c); return; }
     const k = b.parentElement && b.parentElement.dataset.k;
-    if (k === 'th') c.th = b.dataset.th; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else return;
+    if (k === 'th') c.th = b.dataset.th; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'co') c.co = +b.dataset.v ? 1 : 0; else return;
     draw();
   };
 }
@@ -13844,7 +13872,7 @@ async function newRoomGame(c) {
   const def = await makeDef(2, first, [G.names[0] || '', G.names[1] || ''], size, c);
   if (!def || !G || G.kind !== 'room') return;
   const r = store.room(G.rid) || {};
-  Object.assign(r, { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: G.names, seat: G.seat, c: { th: c.th, lv: c.th ? 0 : c.lv, tc: c.tc } });
+  Object.assign(r, { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: G.names, seat: G.seat, c: { th: c.th, lv: c.th ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0 } });
   store.saveRoom(G.rid, r);
   const g = decodeSafe(r.code);
   G.def = null;

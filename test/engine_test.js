@@ -55,6 +55,20 @@ for (const size of ['S', 'M', 'L']) {
     }
   }
 }
+// together (co-op) flag survives the code, with and without a clock; old formats stay readable
+{
+  const lay0 = K.generate(bank, 'S', 99);
+  for (const tc of [0, 300]) for (const co of [0, 1]) {
+    const d0 = { seed: 99, np: 2, first: 1, names: ['A', 'B'], lay: lay0 };
+    if (tc) { d0.tc = tc; d0.t0 = 1800000000; }
+    if (co) d0.co = 1;
+    const mv = tc ? [{ t: 2, h: 0, dt: 5 }, { t: 2, h: 0, dt: 7 }] : [{ t: 2, h: 0 }];
+    const dd = K.decodeGame(bank, K.encodeGame(bank, d0, mv));
+    if ((dd.def.co || 0) !== co || (dd.def.tc || 0) !== tc || dd.moves.length !== mv.length) { console.log('coop/clock roundtrip FAIL', tc, co); rtFail++; }
+  }
+  let soloCoop = 0; try { const c1 = K.encodeGame(bank, { seed: 1, np: 1, first: 0, names: ['A', ''], lay: lay0, co: 1 }, []); soloCoop = K.decodeGame(bank, c1).def.co || 0; } catch (e) { soloCoop = -1; }
+  if (soloCoop !== 0) { console.log('solo must ignore co-op', soloCoop); rtFail++; }
+}
 // bank prefix compatibility: a longer bank (appended) still decodes old codes
 const lay = K.generate(bank, 'M', 123);
 const def = { seed: 123, np: 2, first: 0, names: ['', ''], lay };
