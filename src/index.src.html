@@ -166,6 +166,8 @@ body.ingame{overflow:hidden}
 .tl.mark{opacity:.75}
 .tl.lift{opacity:.35}
 .tray.wait .tl{filter:saturate(.6);opacity:.8}
+.rack.six{gap:6px}.rack.six .tl{width:min(13.6vw,54px);height:min(13.6vw,54px);font-size:min(7.4vw,28px)}
+.fly{position:fixed;z-index:45;display:grid;place-items:center;border-radius:10px;background:var(--tile);color:var(--tileink);font-weight:800;font-size:24px;box-shadow:inset 0 -4px 0 var(--tile2),0 8px 18px rgba(0,0,0,.35);pointer-events:none;transform-origin:0 0;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .25s}
 .ghost{position:fixed;left:0;top:0;width:52px;height:52px;border-radius:10px;background:var(--tile);color:var(--tileink);font-weight:800;font-size:28px;display:grid;place-items:center;box-shadow:inset 0 -5px 0 var(--tile2),0 10px 22px rgba(0,0,0,.35);pointer-events:none;z-index:50;transform:translate(-50%,-70%)}
 .acts{display:grid;grid-template-columns:1fr 1.3fr 1fr 1.35fr;gap:6px}
 .scores,.status,.tray>*{width:100%;max-width:620px;margin-left:auto;margin-right:auto}
@@ -241,9 +243,9 @@ h4{margin:14px 0 6px;font-size:17px}
       <div class="lbl">Gra na żywo</div>
       <div class="seg s2" id="coSeg">
         <button type="button" data-v="0">Przeciwko sobie<small>wygrywa lepszy</small></button>
-        <button type="button" data-v="1">Razem<small>wspólne punkty</small></button>
+        <button type="button" data-v="1">Razem<small>wspólne kafelki</small></button>
       </div>
-      <div class="lbl">Czas na grę na żywo (każdy gracz)</div>
+      <div class="lbl" id="tcLbl">Czas na grę na żywo (każdy gracz)</div>
       <div class="seg s5" id="tcSeg">
         <button type="button" data-v="0">Bez<small>limitu</small></button>
         <button type="button" data-v="29">29<small>min</small></button>
@@ -341,7 +343,10 @@ const me = {
   co: LS.get('krzk3:co') === '1' ? 1 : 0
 };
 const sel = () => ({ th: me.th, lv: me.lv, tc: me.tc, co: me.co });
-const isCoop = () => !!(G && G.def && G.def.co === 1 && G.st && G.st.np === 2);
+const isCoop = () => !!(G && G.def && G.def.co === 1 && G.st && G.st.np === 2); // one team score (both co-op versions)
+const isSim = () => !!(G && G.st && G.st.sim); // together at the same time: shared rack, no turns
+const simNow = () => Date.now() - G.def.t0 * 1000;
+const simLeft = () => (G.st.limit === Infinity ? G.def.tc * 1000 : G.st.limit - simNow());
 
 /* ---------- toast & sheet ---------- */
 let toastT = 0;
@@ -367,10 +372,10 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li>Każdy ma <b>5 kafelków</b> z literami, których brakuje na planszy. W swojej turze przeciągasz kafelki na pola albo dotykasz pola, a potem kafelka. Potem <b>Zatwierdź</b>.</li>
 <li><b>+1</b> za każdy dobry kafelek, <b>−1</b> za zły (zły wraca na stojak). Kto uzupełni hasło, dostaje dodatkowo tyle punktów, ile ma ono liter.</li>
 <li><b>Komplet:</b> wszystkie 5 kafelków dobrze w jednym ruchu daje <b>+10</b>.</li>
-<li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
+<li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka (zawsze na inne litery niż oddane) i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
 <li><b>Kategoria</b>: „Ogólna” albo temat (np. wyścigi). Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). W kategoriach są hasła z tematu na każdym poziomie.</li>
-<li><b>Razem</b> (gra na żywo): dalej ruch na zmianę, każdy ze swoimi kafelkami, ale punkty są wspólne i na koniec jest jeden wynik drużyny. <b>Przeciwko sobie</b>: wygrywa ten, kto ma więcej punktów.</li>
+<li><b>Razem</b> (gra na żywo): jeden wspólny stojak z 6 kafelkami i bez tur, kładziecie kiedy chcecie. Każdy kafelek sprawdza się od razu: dobry zostaje, zły wraca (−1). Punkty i czas są wspólne. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo. <b>Przeciwko sobie</b>: ruch na zmianę, wygrywa ten, kto ma więcej punktów.</li>
 <li><b>Czas</b> w grze na żywo działa jak zegar szachowy: każdy ma swoje minuty na całą grę, a odlicza się tylko w jego turze (pierwszy ruch każdego gracza jest za darmo). Komu skończy się czas, ten przegrywa, niezależnie od punktów.</li>
 <li>Telefon pamięta hasła z Waszych gier (wymieniacie się tą pamięcią w pokoju), więc nowa plansza bierze słowa, których jeszcze nie było. Wracają tylko krótkie łączniki typu „i”, „na”, „AR”, za każdym razem z inną podpowiedzią.</li></ul>
 <h4>Gra na żywo</h4><ul>
@@ -464,7 +469,7 @@ function roomSummary(r) {
   const g = r && r.code ? decodeSafe(r.code) : null;
   if (!g || g.err) return null;
   const st = g.st, seat = r.seat;
-  return { st, size: K.sizeOf(g.def.lay), tc: g.def.tc || 0, co: g.def.co === 1, mine: isSeat(seat) && !st.over && K.toMove(st) === seat };
+  return { st, size: K.sizeOf(g.def.lay), tc: g.def.tc || 0, co: g.def.co === 1, mine: isSeat(seat) && !st.over && (st.sim ? true : K.toMove(st) === seat) };
 }
 function choiceButtons(c) {
   return `<button type="button" data-th="" aria-pressed="${!c.th}">Ogólna</button>` + THEMES.map(t => `<button type="button" data-th="${esc(t.id)}" aria-pressed="${c.th === t.id}">${esc(t.name)}</button>`).join('');
@@ -476,6 +481,7 @@ function renderLobby() {
   for (const b of $('lvlSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.lv));
   for (const b of $('tcSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.tc));
   for (const b of $('coSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.co));
+  $('tcLbl').textContent = me.co ? 'Czas na grę razem (wspólny)' : 'Czas na grę na żywo (każdy gracz)';
   if (document.activeElement !== $('meName')) $('meName').value = me.name;
   const items = [];
   const solo = store.solo();
@@ -494,7 +500,7 @@ function renderLobby() {
     let st = 'Pokój czeka na grę', go = false;
     if (s) {
       if (s.st.over) st = s.co ? `Koniec: razem ${s.st.scores[0] + s.st.scores[1]} pkt` : isSeat(seat) ? `Koniec: ${s.st.scores[seat]} : ${s.st.scores[1 - seat]}` : 'Koniec gry';
-      else if (s.mine) { st = 'Twój ruch'; go = true; }
+      else if (s.mine) { st = s.st.sim ? 'Gracie razem' : 'Twój ruch'; go = true; }
       else st = `Ruch: ${names[K.toMove(s.st)] || (seat === 0 ? 'czeka na gościa' : 'rywal')}`;
     }
     return `<li><div class="gi"><b>${other ? 'Z ' + esc(other) : seat === 0 ? 'Pokój (czeka na gościa)' : 'Pokój'}</b><span class="st${go ? ' go' : ''}">${esc(st)}</span><span>${s ? SIZEL[s.size] + ' · ' : ''}${r.c ? esc(choiceLabel(r.c)) + ' · ' : ''}${s && s.co ? 'razem · ' : ''}${s && s.tc ? s.tc / 60 + ' min · ' : ''}${ago(it.upd)}</span></div>
@@ -531,9 +537,9 @@ async function makeDef(np, first, names, size, c) {
     const lay = K.generate(BANK, size, seed, seen, opts);
     if (lay) {
       $('toast').classList.remove('on');
-      const def = { seed, np, first, names, lay };
+      const def = { seed, np, first, names, lay, sw2: 1 };
       if (np === 2 && c && c.tc) { def.tc = c.tc * 60; def.t0 = Math.floor(Date.now() / 1000); }
-      if (np === 2 && c && c.co) def.co = 1;
+      if (np === 2 && c && c.co) { def.co = 1; def.sim = 1; def.t0 = Math.floor(Date.now() / 1000); }
       return def;
     }
   }
@@ -567,7 +573,8 @@ let NET = null;
 function netStatus(s, detail) { if (!NET) return; NET.status = s; NET.detail = detail || ''; if (G && G.kind === 'room') paintSub(); }
 function openNet(rid) {
   closeNet();
-  const n = { rid, topic: TOPIC(rid), lastId: null, seen: new Set(), es: null, timer: 0, backoff: 1500, status: 'wait', detail: '', pending: null, sending: false, alive: true, polled: false, pollT: 0 };
+  const n = { rid, topic: TOPIC(rid), lastId: null, seen: new Set(), es: null, timer: 0, backoff: 1500, status: 'wait', detail: '', pending: null, sending: false, alive: true, polled: false, pollT: 0,
+    serverKeys: new Set(), sentKeys: new Set(), coopT: 0, coopLast: 0 };
   NET = n;
   (async () => {
     await poll(n, true);
@@ -654,7 +661,13 @@ function afterFirstPoll(n) {
   const r = store.room(n.rid);
   if (!r) return;
   // the server may have lost the room (12 h cache) or be behind this device: send our latest state
-  if (r.code && !(n.serverAt > r.at || (n.serverAt === r.at && n.serverN >= r.n))) publish(n, stMsg(n.rid, r), true);
+  const gs = r.code ? decodeSafe(r.code) : null, sim = !!(gs && !gs.err && gs.def.sim);
+  if (r.code && (sim ? !(n.serverAt >= r.at) : !(n.serverAt > r.at || (n.serverAt === r.at && n.serverN >= r.n)))) publish(n, stMsg(n.rid, r), true);
+  else if (sim && isSeat(r.seat)) {
+    const miss = gs.moves.filter(m => m.p === r.seat && !n.serverKeys.has(K.coopKey(m)));
+    if (miss.length) { miss.forEach(m => n.sentKeys.add(K.coopKey(m))); publish(n, { v: 1, t: 'cm', at: r.at, m: K.encodeCoopMoves(gs.def.seed, miss), cid: CID }); }
+  }
+  if (sim) gs.moves.forEach(m => { if (m.p === r.seat && n.serverKeys.has(K.coopKey(m))) n.sentKeys.add(K.coopKey(m)); });
   if (isSeat(r.seat) && r.names && r.names[r.seat] && (!r.lastHi || Date.now() - r.lastHi > 30 * 60000)) {
     publish(n, hiMsg(r.seat, r.names[r.seat]));
     r.lastHi = Date.now(); store.saveRoom(n.rid, r);
@@ -664,12 +677,23 @@ function afterFirstPoll(n) {
 function roomMessage(rid, d, fromPoll) {
   const r = store.room(rid) || { code: '', at: 0, n: -1, names: ['', ''], seat: null };
   if (!Array.isArray(r.names)) r.names = ['', ''];
-  let dirty = false, namesChanged = false, adopted = null, prev = null;
+  let dirty = false, namesChanged = false, adopted = null, prev = null, simIn = null;
+  const keysIn = ms => { if (NET && NET.rid === rid) ms.forEach(m => NET.serverKeys.add(K.coopKey(m))); };
   const setName = (s, nm) => { nm = cleanName(nm); if ((s === 0 || s === 1) && nm && r.names[s] !== nm) { r.names[s] = nm; namesChanged = dirty = true; } };
   if (d.t === 'st' && typeof d.g === 'string' && typeof d.at === 'number' && typeof d.n === 'number') {
     if (NET && NET.rid === rid && (d.at > (NET.serverAt || 0) || (d.at === NET.serverAt && d.n > NET.serverN))) { NET.serverAt = d.at; NET.serverN = d.n; }
     if (Array.isArray(d.nm)) d.nm.forEach((nm, s) => { if (s !== r.seat || !r.names[s]) setName(s, nm); });
-    if (d.at > (r.at || 0) || (d.at === r.at && d.n > r.n)) {
+    const mine = d.at === r.at && r.code ? decodeSafe(r.code) : null, theirs = mine && !mine.err && mine.def.sim ? decodeSafe(d.g) : null;
+    if (theirs && !theirs.err && theirs.def.sim && theirs.def.seed === mine.def.seed) {
+      // the same game played together: keep every move from both phones
+      keysIn(theirs.moves);
+      const merged = K.mergeCoop(mine.moves, theirs.moves);
+      if (merged.length > mine.moves.length) { r.code = K.encodeGame(BANK, mine.def, merged); r.n = merged.length; dirty = true; simIn = theirs.moves; }
+      if (merged.length > theirs.moves.length && d.cid !== CID && NET && NET.rid === rid && isSeat(r.seat)) {
+        const miss = mine.moves.filter(m => m.p === r.seat && !theirs.moves.some(x => K.coopKey(x) === K.coopKey(m)));
+        if (miss.length) publish(NET, { v: 1, t: 'cm', at: r.at, m: K.encodeCoopMoves(mine.def.seed, miss), cid: CID });
+      }
+    } else if (d.at > (r.at || 0) || (d.at === r.at && d.n > r.n)) {
       const g = decodeSafe(d.g);
       if (g && g.err === 'bank') { if (!fromPoll || !r.code) toast('Ta gra jest z nowszej wersji Krzyżaka. Odśwież stronę.', 5000); }
       else if (g && g.moves.length === d.n) { prev = { at: r.at, n: r.n }; r.code = d.g; r.at = d.at; r.n = d.n; adopted = g; dirty = true; if (d.c) r.c = cleanChoice(d.c); }
@@ -679,11 +703,20 @@ function roomMessage(rid, d, fromPoll) {
       const tsOf = x => { const c = x && !x.err && K.clocks(x.def, x.moves, x.st.history); return c ? c.last : Infinity; };
       if (g && !g.err && g.moves.length === d.n && tsOf(g) < tsOf(mine)) { prev = { at: r.at, n: r.n - 1 }; r.code = d.g; adopted = g; dirty = true; }
     }
+  } else if (d.t === 'cm' && typeof d.m === 'string' && d.at === r.at && r.code) {
+    let pk = null; try { pk = K.decodeCoopMoves(d.m); } catch (e) {}
+    const mine = pk && decodeSafe(r.code);
+    if (mine && !mine.err && mine.def.sim && pk.seed === mine.def.seed) {
+      keysIn(pk.moves);
+      const merged = K.mergeCoop(mine.moves, pk.moves);
+      if (merged.length > mine.moves.length) { r.code = K.encodeGame(BANK, mine.def, merged); r.n = merged.length; dirty = true; simIn = pk.moves; }
+    }
   } else if (d.t === 'hi' && d.cid !== CID) { setName(d.s, d.nm); if (d.h) mergeSeenBits(d.h); }
   if (dirty) store.saveRoom(rid, r);
   if (!(G && G.kind === 'room' && G.rid === rid)) return;
   if (namesChanged) { G.names = r.names.slice(); if (d.t === 'hi' && !fromPoll) toast(`${cleanName(d.nm)} jest w grze!`, 3000); }
   if (adopted) remoteState(adopted, prev, d, fromPoll);
+  else if (simIn && G.st && G.st.sim && G.at === r.at) simMerge(simIn, fromPoll);
   else if (namesChanged) paint();
 }
 
@@ -705,7 +738,7 @@ function setGame(g, extra) {
   return true;
 }
 const myP = () => (G.st.np === 1 ? 0 : G.seat);
-const myTurn = () => !G.st.over && (G.st.np === 1 || (isSeat(G.seat) && K.toMove(G.st) === G.seat));
+const myTurn = () => !G.st.over && (G.st.np === 1 || (isSeat(G.seat) && (G.st.sim ? true : K.toMove(G.st) === G.seat)));
 const nameOfP = p => (G.kind === 'room' ? (G.names && G.names[p]) : '') || G.def.names[p] || (p ? 'Gość' : 'Gracz 1');
 const rivalName = () => nameOfP(1 - (isSeat(G.seat) ? G.seat : 0));
 
@@ -728,6 +761,7 @@ function openRoom(rid) {
   const g = r && r.code ? decodeSafe(r.code) : null;
   if (g && !g.err) {
     setGame(g, { kind: 'room', rid, seat: orv(r.seat, null), names: r.names || ['', ''], code: r.code, at: r.at, n: r.n, openedN: r.n, openedAt: r.at });
+    if (G.st.sim) G.st = K.replayCoop(G.puz, G.def, G.moves, simNow());
     paint();
   } else {
     G = { kind: 'room', rid, seat: r ? r.seat : null, names: r ? r.names : ['', ''], def: null, puz: null, st: null, empty: true };
@@ -746,6 +780,7 @@ function roomReady() {
   if (G.seat == null) { seatSheet(); return; }
   // tell what happened while this device was away
   const last = G.st.last;
+  if (G.st.sim) { if (G.st.over && G.n > orv(G.openedN, -1)) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1600); return; }
   if (G.at !== G.openedAt && G.openedAt) toast(`Nowa gra! ${myTurn() ? 'Twój ruch.' : 'Ruch: ' + nameOfP(K.toMove(G.st)) + '.'}`, 3600);
   else if (G.n > orv(G.openedN, -1) && last && last.p !== G.seat) { flash(last.cells, last.missCells, last.cells); toast(summary(last), 4200); paint(); }
   if (G.st.over && G.n > orv(G.openedN, -1)) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1600);
@@ -786,7 +821,7 @@ function takeSeat(s, nm) {
   if (!G.st) { paint(); return; }
   G.tent.clear(); G.swap = false;
   paint();
-  toast(myTurn() ? `Grasz jako ${nm}. Twój ruch!` : `Grasz jako ${nm}. Teraz ruch: ${nameOfP(K.toMove(G.st))}.`, 3600);
+  toast(G.st.sim ? `Grasz jako ${nm}. Kładźcie kafelki razem!` : myTurn() ? `Grasz jako ${nm}. Twój ruch!` : `Grasz jako ${nm}. Teraz ruch: ${nameOfP(K.toMove(G.st))}.`, 3600);
 }
 function remoteState(g, prev, d, fromPoll) {
   const sameGame = G.def && G.at === d.at;
@@ -805,7 +840,7 @@ function remoteState(g, prev, d, fromPoll) {
     setGame(g, { code: d.g, at: d.at, n: d.n });
     G.at = d.at; G.n = d.n; G.code = d.g;
     paint();
-    if (!firstLoad && !mineSent && !fromPoll) { closeSheet(); toast(`Nowa gra! ${myTurn() ? 'Zaczynasz Ty.' : 'Zaczyna: ' + nameOfP(K.toMove(G.st)) + '.'}`, 3600); }
+    if (!firstLoad && !mineSent && !fromPoll) { closeSheet(); toast(`Nowa gra! ${G.st.sim ? 'Gracie razem.' : myTurn() ? 'Zaczynasz Ty.' : 'Zaczyna: ' + nameOfP(K.toMove(G.st)) + '.'}`, 3600); }
     return;
   }
   if (d.n <= G.n) return;
@@ -908,7 +943,18 @@ function advance() {
   const at = e.cells.indexOf(G.selCell);
   G.selCell = orv(e.cells.slice(at + 1).find(isEmpty), orv(e.cells.find(isEmpty), null));
 }
-function placeTile(ri, k) {
+function placeTile(ri, k, tid) {
+  if (G.st.sim) {
+    // together: the tile is played at once (no confirm); tid = the tile picked up, in case the partner's move shifted the rack
+    const id = tid != null ? tid : G.st.rack[ri];
+    G.selTile = null; G.hintK = null;
+    if (id == null || G.st.rack.indexOf(id) < 0) { toast(`Ten kafelek wziął już ${rivalName()}.`, 2200); return; }
+    const x = G.puz.letters.get(k);
+    if (!(G.sel && G.puz.byId.get(G.sel).cells.includes(k))) G.sel = x[G.dirPref] || x.a || x.d;
+    G.selCell = k;
+    commitSim({ t: 0, id, k });
+    return;
+  }
   G.tent.set(ri, k); G.selTile = null; G.hintK = null;
   if (G.sel && G.puz.byId.get(G.sel).cells.includes(k)) { G.selCell = k; advance(); }
   else { const x = G.puz.letters.get(k); G.sel = x[G.dirPref] || x.a || x.d; G.selCell = k; advance(); }
@@ -936,8 +982,8 @@ $('board').addEventListener('click', e => {
 });
 function tapTile(ri) {
   if (!G || !G.st || G.st.over) return;
-  if (!myTurn()) { toast(G.seat === -1 ? 'Oglądasz tę grę.' : `Teraz ruch: ${nameOfP(K.toMove(G.st))}. Kafelki możesz tylko oglądać.`); return; }
-  const rack = G.st.racks[myP()];
+  if (!myTurn()) { toast(G.seat === -1 || G.st.sim ? 'Oglądasz tę grę.' : `Teraz ruch: ${nameOfP(K.toMove(G.st))}. Kafelki możesz tylko oglądać.`); return; }
+  const rack = G.st.sim ? G.st.rack : G.st.racks[myP()];
   if (ri >= rack.length) return;
   if (G.swap) { G.swapSel.has(ri) ? G.swapSel.delete(ri) : G.swapSel.add(ri); paint(); return; }
   if (G.tent.has(ri)) return;
@@ -950,7 +996,7 @@ $('rack').addEventListener('pointerdown', e => {
   const b = e.target.closest('[data-ri]'); if (!b || !G || !G.st) return;
   const ri = +b.dataset.ri;
   if (G.tent.has(ri)) return;
-  drag = { ri, b, x: e.clientX, y: e.clientY, on: false, id: e.pointerId, ghost: null, over: null };
+  drag = { ri, b, x: e.clientX, y: e.clientY, on: false, id: e.pointerId, ghost: null, over: null, tid: G.st.sim ? G.st.rack[ri] : null };
 });
 addEventListener('pointermove', e => {
   if (!drag || e.pointerId !== drag.id) return;
@@ -958,7 +1004,7 @@ addEventListener('pointermove', e => {
     if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 8) return;
     if (!myTurn() || G.swap) { drag = null; return; }
     drag.on = true;
-    const g = document.createElement('div'); g.className = 'ghost'; g.textContent = G.st.racks[myP()][drag.ri];
+    const g = document.createElement('div'); g.className = 'ghost'; g.textContent = G.st.sim ? G.st.tiles[drag.tid] : G.st.racks[myP()][drag.ri];
     document.body.appendChild(g); drag.ghost = g; drag.b.classList.add('lift');
     G.selTile = null;
   }
@@ -978,7 +1024,7 @@ function endDrag(e, cancel) {
   const d = drag; drag = null;
   if (!d.on) { if (!cancel) tapTile(d.ri); return; }
   d.ghost.remove(); d.b.classList.remove('lift');
-  if (d.over != null) { G.els.get(d.over).el.classList.remove('drop'); if (!cancel && myTurn() && isEmpty(d.over)) placeTile(d.ri, d.over); }
+  if (d.over != null) { G.els.get(d.over).el.classList.remove('drop'); if (!cancel && myTurn() && isEmpty(d.over)) placeTile(d.ri, d.over, d.tid); }
   paint();
 }
 addEventListener('pointerup', e => endDrag(e, false));
@@ -1026,8 +1072,99 @@ function commit(mv) {
   if (G.st.over) setTimeout(() => same() && showResults(), 1400);
   else if (G.st.np === 2 && myTurn()) setTimeout(() => same() && toast(`${rivalName()} nie ma już kafelków, grasz dalej.`, 3600), 3700);
 }
+/* ---------- together at the same time: every tile is a move of its own ---------- */
+function commitSim(mv) {
+  if (!G || !G.st || !G.st.sim || G.st.over || !isSeat(G.seat)) return null;
+  const last = G.moves.length ? G.moves[G.moves.length - 1].ts : -1;
+  mv.p = G.seat; mv.ts = Math.max(Math.floor(simNow()), last + 1);
+  if (mv.ts >= G.st.limit) { simRefresh(); return null; }
+  G.moves = K.mergeCoop(G.moves, [mv]);
+  G.st = K.replayCoop(G.puz, G.def, G.moves, simNow());
+  const res = G.st.history.find(r => r.p === mv.p && r.ts === mv.ts) || null;
+  saveSim(); queueCoop();
+  G.selTile = null; if (mv.t !== 2) G.hintK = null;
+  if (res && res.t === 0) {
+    flash(res.cells, res.missCells, []);
+    if (res.words.length) toast(`${res.words.length > 1 ? 'Hasła' : 'Hasło'} ${res.words.map(id => G.puz.byId.get(id).ans).join(', ')}! +${res.pts}`, 2200);
+    else if (res.miss) toast(`Nie pasuje: −${K.WRONG_COST}`, 1500);
+  } else if (res && res.t === 1) toast(`Wymiana: ${res.swapped} ${plural(res.swapped, 'kafelek', 'kafelki', 'kafelków')}`, 1800);
+  if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
+  paint();
+  if (G.st.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1200);
+  return res;
+}
+function saveSim() {
+  G.code = K.encodeGame(BANK, G.def, G.moves); G.n = G.moves.length;
+  const r = store.room(G.rid) || {};
+  Object.assign(r, { code: G.code, at: G.at, n: G.n, names: G.names, seat: G.seat });
+  store.saveRoom(G.rid, r);
+}
+// the team clock ran out (or a late move came in): recompute and show the result once
+function simRefresh() {
+  if (!G || !G.st || !G.st.sim) return;
+  const was = G.st.over;
+  G.st = K.replayCoop(G.puz, G.def, G.moves, simNow());
+  paint();
+  if (G.st.over && !was) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 600);
+}
+// moves from the other phone: merge, replay, show what changed
+function simMerge(moves, fromPoll) {
+  if (!G || !G.st || !G.st.sim) return;
+  const beforeKeys = new Set(G.moves.map(K.coopKey)), oldSt = G.st, oldDrop = new Set(oldSt.dropped.map(K.coopKey));
+  const merged = K.mergeCoop(G.moves, moves);
+  if (merged.length === G.moves.length) return;
+  G.moves = merged;
+  G.st = K.replayCoop(G.puz, G.def, G.moves, simNow());
+  saveSim();
+  const fresh = G.st.history.filter(r => !beforeKeys.has(r.p + ':' + r.ts));
+  const lost = G.st.dropped.filter(m => m.p === G.seat && beforeKeys.has(K.coopKey(m)) && !oldDrop.has(K.coopKey(m)));
+  const pop = [], miss = [];
+  for (const r of fresh) { pop.push(...r.cells); miss.push(...r.missCells); }
+  if (pop.length || miss.length) flash(pop, miss, pop);
+  if (G.selTile != null && G.st.rack[G.selTile] !== oldSt.rack[G.selTile]) G.selTile = null;
+  if (G.swap) G.swapSel.clear();
+  if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
+  paint();
+  if (!fromPoll) {
+    for (const r of fresh) if (r.p !== G.seat && r.t === 0) flyTile(r);
+    const words = fresh.filter(r => r.p !== G.seat).flatMap(r => r.words);
+    if (lost.length) toast(`Ten kafelek wziął już ${rivalName()}.`, 2200);
+    else if (words.length) toast(`${rivalName()}: ${words.map(id => G.puz.byId.get(id).ans).join(', ')}!`, 2200);
+  }
+  if (G.st.over && !oldSt.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1400);
+}
+// the partner's tile flies from its place on the shared rack to the cell
+function flyTile(r) {
+  const k = r.cells.length ? r.cells[0] : r.missCells[0];
+  const slot = r.slot != null && $('rack').children[r.slot], cell = k != null && G.els.get(k);
+  if (!slot || !cell) return;
+  const a = slot.getBoundingClientRect(), b = cell.el.getBoundingClientRect();
+  if (!a.width || !b.width) return;
+  const g = document.createElement('div'); g.className = 'fly'; g.textContent = G.st.tiles[r.id] || '';
+  g.style.left = a.left + 'px'; g.style.top = a.top + 'px'; g.style.width = a.width + 'px'; g.style.height = a.height + 'px';
+  document.body.appendChild(g);
+  requestAnimationFrame(() => requestAnimationFrame(() => { g.style.transform = `translate(${b.left - a.left}px,${b.top - a.top}px) scale(${b.width / a.width})`; }));
+  setTimeout(() => { g.style.opacity = '0'; }, r.miss ? 650 : 480);
+  setTimeout(() => g.remove(), 900);
+}
+// my moves go out in small packets: the first one at once, then at most one packet every 1.5 s (the free server
+// allows about 250 messages a day per phone)
+function queueCoop() {
+  const n = NET; if (!n || G.kind !== 'room' || n.coopT) return;
+  n.coopT = setTimeout(sendCoop, Math.max(120, (n.coopLast || 0) + 1500 - Date.now()));
+}
+function sendCoop() {
+  const n = NET; if (!n) return;
+  n.coopT = 0;
+  if (!G || !G.st || !G.st.sim || G.rid !== n.rid) return;
+  const out = G.moves.filter(m => m.p === G.seat && !n.sentKeys.has(K.coopKey(m)));
+  if (!out.length) return;
+  out.forEach(m => n.sentKeys.add(K.coopKey(m)));
+  n.coopLast = Date.now();
+  publish(n, { v: 1, t: 'cm', at: G.at, m: K.encodeCoopMoves(G.def.seed, out), cid: CID });
+}
 function submit() {
-  if (!G || !G.st || !myTurn()) return;
+  if (!G || !G.st || !myTurn() || G.st.sim) return;
   if (!G.tent.size) { pass(); return; }
   commit({ t: 0, h: G.hints, pl: [...G.tent.entries()] });
 }
@@ -1043,16 +1180,35 @@ function toggleSwap() {
 function doSwap() {
   if (!G.swapSel.size) { toast('Zaznacz kafelki do wymiany.'); return; }
   if (G.swapSel.size > G.st.deck.length) { toast(`W worku są tylko ${G.st.deck.length}.`); return; }
+  // a swap never brings back a letter that is given away
+  if (G.st.sim || G.st.sw2) {
+    const give = new Set([...G.swapSel].map(i => (G.st.sim ? G.st.tiles[G.st.rack[i]] : G.st.racks[myP()][i])));
+    const avail = (G.st.sim ? G.st.deck.map(id => G.st.tiles[id]) : G.st.deck).filter(ch => !give.has(ch)).length;
+    if (avail < G.swapSel.size) { toast(avail ? `W worku nie ma tylu innych liter (${avail}).` : 'W worku nie ma innych liter.', 3000); return; }
+  }
+  if (G.st.sim) { const ids = [...G.swapSel].map(i => G.st.rack[i]).filter(id => id != null); G.swap = false; G.swapSel.clear(); commitSim({ t: 1, ids }); return; }
   let mask = 0; for (const i of G.swapSel) mask |= 1 << i;
   commit({ t: 1, h: G.hints, mask });
 }
 async function pass() {
-  if (!G || !myTurn()) return;
+  if (!G || !myTurn() || G.st.sim) return;
   if (!await ask('Spasować?', 'Oddajesz ruch bez kładzenia kafelków.', 'Pas')) return;
   commit({ t: 2, h: G.hints });
 }
 function hint() {
   if (!G || !myTurn() || G.swap) return;
+  if (G.st.sim) {
+    const hs = K.findCoopHint(G.puz, G.st, G.sel);
+    if (!hs) { toast('Brak podpowiedzi dla tych kafelków.'); return; }
+    if (!commitSim({ t: 2 })) return;
+    const ri = G.st.rack.indexOf(hs.id); if (ri < 0) return;
+    const x = G.puz.letters.get(hs.k);
+    G.hintK = hs.k; G.selTile = ri;
+    G.sel = (G.sel && (x.a === G.sel || x.d === G.sel)) ? G.sel : (x.a || x.d); G.selCell = hs.k;
+    paint();
+    toast(`Ten kafelek pasuje w zaznaczone pole (−${K.HINT_COST} pkt dla drużyny).`);
+    return;
+  }
   const h = K.findHint(G.puz, G.st, myP(), new Set(G.tent.values()), new Set(G.tent.keys()), G.sel);
   if (!h) { toast('Brak podpowiedzi dla tych kafelków.'); return; }
   if (G.hints >= 31) return;
@@ -1088,6 +1244,12 @@ function clockNow() {
 const fmtClock = x => { x = Math.max(0, Math.ceil(x)); return Math.floor(x / 60) + ':' + String(x % 60).padStart(2, '0'); };
 setInterval(() => {
   if (!G || G.kind !== 'room' || !G.st || G.st.over || !(G.def && G.def.tc > 0)) return;
+  if (G.st.sim) {
+    const left = simLeft();
+    for (const el of document.querySelectorAll('[data-clk]')) { el.textContent = fmtClock(left / 1000); el.classList.toggle('low', left < 30000); }
+    if (left <= 0) simRefresh();
+    return;
+  }
   const ck = clockNow(); if (!ck) return;
   for (const el of document.querySelectorAll('[data-clk]')) { const p = +el.dataset.clk; el.textContent = fmtClock(ck.left[p]); el.classList.toggle('low', ck.left[p] < 30); }
   if (!ck.run || !isSeat(G.seat)) return;
@@ -1096,6 +1258,12 @@ setInterval(() => {
 }, 1000);
 function scoresHTML() {
   const st = G.st;
+  if (st.sim) {
+    const left = G.def.tc > 0 ? simLeft() : 0;
+    const clk = G.def.tc > 0 ? `<span class="clk${left < 30000 ? ' low' : ''}" data-clk="t">${fmtClock(left / 1000)}</span>` : '';
+    return (G.seat === 1 ? [1, 0] : [0, 1]).map(p => `<div class="pl" style="--pc:var(--p${p})"><span class="dot"></span><span class="nm">${esc(nameOfP(p))}${p === G.seat ? ' (Ty)' : ''}</span></div>`).join('')
+      + `<div class="bag team">razem<b>${st.scores[0] + st.scores[1]}</b>${clk}</div><div class="bag">worek<b>${st.deck.length}</b></div>`;
+  }
   if (st.np === 1) return `<div class="pl turn" style="--pc:var(--p0)"><span class="dot"></span><span class="nm">${esc(nameOfP(0))}</span><b>${st.scores[0]}</b></div><div class="bag">worek<b>${st.deck.length}</b></div>`;
   const order = G.seat === 1 ? [1, 0] : [0, 1];
   const ck = clockNow();
@@ -1108,8 +1276,14 @@ function scoresHTML() {
 }
 function statusHTML() {
   const st = G.st;
-  if (st.over) return `<p>${st.end === 'time' ? `Koniec czasu: ${esc(nameOfP(st.flag))}.` : st.end === 'full' ? 'Plansza pełna, koniec gry.' : 'Koniec gry: od 6 tur nikt nie położył kafelka.'}</p><button class="btn pri" data-act="res" type="button">Wyniki</button>`;
+  if (st.over) return `<p>${st.end === 'time' ? (st.sim ? 'Koniec wspólnego czasu.' : `Koniec czasu: ${esc(nameOfP(st.flag))}.`) : st.end === 'full' ? 'Plansza pełna, koniec gry.' : st.end === 'quit' ? 'Gra zakończona.' : 'Koniec gry: od 6 tur nikt nie położył kafelka.'}</p><button class="btn pri" data-act="res" type="button">Wyniki</button>`;
   if (G.swap) return `<p>Zaznacz kafelki do wymiany. W worku: ${st.deck.length}.</p>`;
+  if (st.sim) {
+    if (G.seat === -1) return '<p>Oglądasz grę.</p><button class="btn" data-act="seat" type="button">Dołącz</button>';
+    if (G.seat == null) return '<p>Wybierz, kim jesteś w tej grze.</p><button class="btn pri" data-act="seat" type="button">Wybierz</button>';
+    if (G.seat === 0 && !(G.names && G.names[1])) return '<p>Gość jeszcze nie dołączył. Możesz zaczynać.</p><button class="btn" data-act="invite" type="button">Link</button>';
+    return G.moves.length ? '' : '<p><b>Razem:</b> wspólne kafelki, kładziecie kiedy chcecie. Najlepiej obok siebie albo przy rozmowie głosowej lub wideo.</p>';
+  }
   if (st.np === 1) return G.tent.size || G.moves.length ? '' : '<p>Przeciągnij kafelek na pole, gdzie pasuje.</p>';
   if (myTurn() && (G.tent.size || G.moves.length > 1)) return '';
   if (G.seat === -1) return `<p>Oglądasz grę. Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>.</p><button class="btn" data-act="seat" type="button">Dołącz</button>`;
@@ -1142,9 +1316,10 @@ function paint() {
   for (const [id, el] of G.hels) el.classList.toggle('on', id === G.sel);
   $('scores').innerHTML = scoresHTML();
   $('status').innerHTML = statusHTML();
-  const rack = st.racks[isSeat(myP()) ? myP() : 0], mine = myTurn(), hide = st.np === 2 && !isSeat(G.seat);
+  const sim = !!st.sim, rack = sim ? st.rack.map(id => st.tiles[id]) : st.racks[isSeat(myP()) ? myP() : 0], mine = myTurn(), hide = st.np === 2 && !sim && !isSeat(G.seat);
+  $('rack').classList.toggle('six', sim);
   let rh = '';
-  for (let i = 0; i < K.RACK; i++) {
+  for (let i = 0; i < (sim ? K.RACK_CO : K.RACK); i++) {
     if (hide || i >= rack.length) { rh += '<button class="tl gone" type="button" disabled aria-hidden="true"></button>'; continue; }
     const gone = G.tent.has(i), cls = ['tl'];
     if (gone) cls.push('gone');
@@ -1157,6 +1332,8 @@ function paint() {
   let ah;
   if (st.over) ah = `<button class="btn pri" data-act="res" type="button" style="grid-column:1/-1">Wyniki</button>`;
   else if (G.swap) ah = `<button class="btn" data-act="swapx" type="button" style="grid-column:span 2">Anuluj</button><button class="btn pri" data-act="swapgo" type="button" style="grid-column:span 2"${G.swapSel.size ? '' : ' disabled'}>Wymień (${G.swapSel.size})</button>`;
+  else if (sim) ah = `<button class="btn" data-act="swap" type="button" style="grid-column:span 2"${mine && st.deck.length ? '' : ' disabled'}>Wymień</button>
+    <button class="btn" data-act="hint" type="button" style="grid-column:span 2"${mine ? '' : ' disabled'}>Podpowiedź<small>−${K.HINT_COST} pkt</small></button>`;
   else ah = `<button class="btn" data-act="swap" type="button"${mine && st.deck.length ? '' : ' disabled'}>Wymień</button>
     <button class="btn" data-act="hint" type="button"${mine ? '' : ' disabled'}>Podpowiedź<small>−${K.HINT_COST} pkt</small></button>
     <button class="btn" data-act="undo" type="button"${mine && G.tent.size ? '' : ' disabled'}>Cofnij</button>
@@ -1175,7 +1352,7 @@ function inviteSheet(fresh) {
     <div class="stack">${canShare ? '<button class="btn pri" data-act="share" type="button">Udostępnij link</button>' : ''}
     <button class="btn${canShare ? '' : ' pri'}" data-act="copy" type="button">Kopiuj link</button>
     <button class="btn" data-act="close" type="button">${fresh ? 'Zaczynam grę' : 'Gotowe'}</button></div>
-    <p class="small">${fresh ? 'Zaczynasz Ty: możesz od razu zrobić pierwszy ruch. Druga osoba zobaczy go po dołączeniu.' : 'Ten sam link działa przez cały czas: kolejne gry rozgrywacie w tym samym pokoju.'}</p>`);
+    <p class="small">${isSim() ? 'Gracie razem, wspólnymi kafelkami. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo.' : fresh ? 'Zaczynasz Ty: możesz od razu zrobić pierwszy ruch. Druga osoba zobaczy go po dołączeniu.' : 'Ten sam link działa przez cały czas: kolejne gry rozgrywacie w tym samym pokoju.'}</p>`);
 }
 async function copyLink() {
   const text = roomLink();
@@ -1194,7 +1371,7 @@ function showResults() {
     const sum = st.scores[0] + st.scores[1], all = G.puz.entries.length;
     const done = G.puz.entries.filter(e => e.cells.every(k => st.owner.has(k))).length;
     openSheet('Wyniki', `<p class="big">${st.end === 'full' ? 'Ułożone! ' : ''}Razem ${sum} pkt</p>
-      <p>${st.end === 'time' ? `Czas minął: ${esc(nameOfP(st.flag))}. Ułożyliście ${done} z ${all} haseł.` : st.end === 'full' ? `Cała plansza ułożona: ${all} haseł.` : `Przez 6 tur nikt nie położył kafelka. Ułożyliście ${done} z ${all} haseł.`}</p>
+      <p>${st.end === 'time' ? `${st.sim ? 'Skończył się wspólny czas' : `Czas minął: ${esc(nameOfP(st.flag))}`}. Ułożyliście ${done} z ${all} haseł.` : st.end === 'full' ? `Cała plansza ułożona: ${all} haseł.` : st.end === 'quit' ? `Zakończyliście grę. Ułożone hasła: ${done} z ${all}.` : `Przez 6 tur nikt nie położył kafelka. Ułożyliście ${done} z ${all} haseł.`}</p>
       <ol class="res">${[0, 1].map(p => `<li style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${p === G.seat ? ' (Ty)' : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
       <div class="stack">${isSeat(G.seat) ? '<button class="btn pri" data-act="again" type="button">Nowa gra w tym pokoju</button>' : ''}
       <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
@@ -1217,8 +1394,8 @@ function newRoomSheet() {
   const draw = () => {
     $('sheetBody').innerHTML = `<div class="lbl">Kategoria</div><div class="chips" data-k="th">${choiceButtons(c)}</div>
       ${c.th ? '' : `<div class="lbl">Poziom</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${c.lv === v}">${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
-      <div class="lbl">Gra</div><div class="seg s2" data-k="co"><button type="button" data-v="0" aria-pressed="${!c.co}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.co}">Razem<small>wspólne punkty</small></button></div>
-      <div class="lbl">Czas (każdy gracz)</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
+      <div class="lbl">Gra</div><div class="seg s2" data-k="co"><button type="button" data-v="0" aria-pressed="${!c.co}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.co}">Razem<small>wspólne kafelki</small></button></div>
+      <div class="lbl">${c.co ? 'Czas (wspólny)' : 'Czas (każdy gracz)'}</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
       <div class="stack"><button class="btn pri" data-a="go" type="button">Zacznij nową grę</button></div>`;
   };
   openSheet('Nowa gra w tym pokoju', '', () => { $('sheetBody').onclick = null; });
@@ -1246,7 +1423,7 @@ async function newRoomGame(c) {
   setGame(g, { code: r.code, at: r.at, n: 0 });
   paint();
   if (NET) publish(NET, stMsg(G.rid, r), true);
-  toast(myTurn() ? 'Nowa gra! Zaczynasz Ty.' : `Nowa gra! Zaczyna ${nameOfP(K.toMove(G.st))}.`, 3200);
+  toast(G.st.sim ? 'Nowa gra! Gracie razem.' : myTurn() ? 'Nowa gra! Zaczynasz Ty.' : `Nowa gra! Zaczyna ${nameOfP(K.toMove(G.st))}.`, 3200);
 }
 $('backBtn').onclick = leaveGame;
 $('menuBtn').onclick = () => {
@@ -1254,7 +1431,8 @@ $('menuBtn').onclick = () => {
   const room = G.kind === 'room', playing = G.st && !G.st.over;
   openSheet('Więcej', `<div class="stack">
     ${room ? '<button class="btn" data-act="invite" type="button">Link do pokoju</button>' : ''}
-    ${G.st && myTurn() ? '<button class="btn" data-act="pass" type="button">Pas (oddaj ruch)</button>' : ''}
+    ${G.st && myTurn() && !G.st.sim ? '<button class="btn" data-act="pass" type="button">Pas (oddaj ruch)</button>' : ''}
+    ${room && G.st && G.st.sim && playing && isSeat(G.seat) ? '<button class="btn" data-act="quit" type="button">Zakończ grę (pokaż wynik)</button>' : ''}
     ${room && isSeat(G.seat) && G.st ? `<button class="btn" data-act="again" type="button">${playing ? 'Zakończ i zacznij nową grę' : 'Nowa gra w tym pokoju'}</button>` : ''}
     ${!room ? '<button class="btn" data-act="again" type="button">Nowy trening</button>' : ''}
     ${room && G.st ? '<button class="btn" data-act="seat" type="button">Zmień gracza na tym urządzeniu</button>' : ''}
@@ -1270,6 +1448,7 @@ document.addEventListener('click', async e => {
   else if (act === 'swapgo') doSwap();
   else if (act === 'hint') hint();
   else if (act === 'pass') { closeSheet(); pass(); }
+  else if (act === 'quit') { closeSheet(); if (await ask('Zakończyć grę?', 'Oboje zobaczycie wynik drużyny.', 'Zakończ')) commitSim({ t: 3 }); }
   else if (act === 'res') showResults();
   else if (act === 'invite') inviteSheet(false);
   else if (act === 'copy') copyLink();
@@ -1294,7 +1473,7 @@ document.addEventListener('keydown', e => {
   if (k.length === 1 && KEYRE.test(k) && !e.metaKey && !(e.ctrlKey && !e.altKey)) {
     e.preventDefault();
     if (!myTurn() || G.swap || G.selCell == null || !isEmpty(G.selCell)) return;
-    const L = k.toLocaleUpperCase('pl'), rack = G.st.racks[myP()];
+    const L = k.toLocaleUpperCase('pl'), rack = G.st.sim ? G.st.rack.map(id => G.st.tiles[id]) : G.st.racks[myP()];
     const ri = rack.findIndex((ch, i) => ch === L && !G.tent.has(i));
     if (ri < 0) { toast(`Nie masz kafelka ${L}.`); return; }
     placeTile(ri, G.selCell); paint();

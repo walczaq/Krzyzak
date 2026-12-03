@@ -66,6 +66,19 @@ for (const size of ['S', 'M', 'L']) {
     const dd = K.decodeGame(bank, K.encodeGame(bank, d0, mv));
     if ((dd.def.co || 0) !== co || (dd.def.tc || 0) !== tc || dd.moves.length !== mv.length) { console.log('coop/clock roundtrip FAIL', tc, co); rtFail++; }
   }
+  // the swap rule: games marked sw2 never give back a letter that was swapped away, and keep the mark in their code
+  for (const tc of [0, 300]) {
+    const d1 = { seed: 99, np: 2, first: 0, names: ['A', 'B'], lay: lay0, sw2: 1 };
+    if (tc) { d1.tc = tc; d1.t0 = 1800000000; }
+    const { puz: pz, st: s1 } = K.replay(bank, d1, []);
+    const before = s1.racks[0].slice(), give = new Set(before.slice(0, 3));
+    const mv = { t: 1, h: 0, mask: 7 }; if (tc) mv.dt = 3;
+    let okSwap = true;
+    try { K.applyMove(pz, s1, mv); } catch (e) { okSwap = !!e.badMove; }
+    if (okSwap && s1.racks[0].slice(2).some(ch => give.has(ch))) { console.log('swap gave a letter back'); rtFail++; }
+    const dd = K.decodeGame(bank, K.encodeGame(bank, d1, okSwap && s1.history.length ? [mv] : []));
+    if (dd.def.sw2 !== 1 || (dd.def.tc || 0) !== tc) { console.log('sw2 roundtrip FAIL', tc); rtFail++; }
+  }
   let soloCoop = 0; try { const c1 = K.encodeGame(bank, { seed: 1, np: 1, first: 0, names: ['A', ''], lay: lay0, co: 1 }, []); soloCoop = K.decodeGame(bank, c1).def.co || 0; } catch (e) { soloCoop = -1; }
   if (soloCoop !== 0) { console.log('solo must ignore co-op', soloCoop); rtFail++; }
 }
