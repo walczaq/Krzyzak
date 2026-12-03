@@ -1996,3 +1996,4 @@ ROPA|_ naftowa
 SITO|_ do mąki
 TROP|_ zwierzyny
 TURA|druga _ wyborów
+Ó|o kreskowane

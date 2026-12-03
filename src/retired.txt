@@ -669,3 +669,36 @@ ZBERESZNIK|psotnik
 SMAK|na ciebie
 GŁÓD|uczuć
 MOR|zaraza
+DE|nazwa litery D
+EL|nazwa litery L
+EN|nazwa litery N
+ER|nazwa litery R
+ER|_-ka, karetka
+ES|nazwa litery S
+EM|nazwa litery M
+EF|nazwa litery F
+TE|nazwa litery T
+KA|nazwa litery K
+PE|nazwa litery P
+BE|nazwa litery B
+CE|nazwa litery C
+WU|nazwa litery W
+JOT|nazwa litery J
+JOT|ani na _
+ZET|nazwa litery Z
+IKS|nazwa litery X
+IKS|_ i igrek
+IKS|niewiadoma
+ERKA|nazwa litery R
+Y|igrek
+J|jot
+K|litera ka
+R|litera er
+N|litera en
+T|litera te
+L|litera el
+D|litera de
+C|litera ce
+P|litera pe
+M|litera em
+Ó|u z kreską
