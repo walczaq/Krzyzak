@@ -79,6 +79,32 @@ for (const size of ['S', 'M', 'L']) {
     const dd = K.decodeGame(bank, K.encodeGame(bank, d1, okSwap && s1.history.length ? [mv] : []));
     if (dd.def.sw2 !== 1 || (dd.def.tc || 0) !== tc) { console.log('sw2 roundtrip FAIL', tc); rtFail++; }
   }
+  // decoys: once the bag is empty racks stay full with letters that fit nowhere; the ones kept are +1 each at the end
+  {
+    let zGames = 0, zOn = 0, zBad = 0, zBonus = 0;
+    for (let g = 0; g < 30; g++) {
+      const lay1 = K.generate(bank, ['S', 'M'][g % 2], 4000 + g);
+      const d2 = { seed: 4000 + g, np: g % 3 ? 2 : 1, first: 0, names: ['A', 'B'], lay: lay1, sw2: 1, zm: 1 };
+      const { puz: pz, st: s2 } = K.replay(bank, d2, []);
+      const rng = K.mulberry32(g * 77 + 1), moves = [];
+      for (let guard = 0; !s2.over && guard < 500; guard++) {
+        const p = K.toMove(s2), rack = s2.racks[p];
+        const pl = [], used = new Set();
+        for (let i = 0; i < rack.length; i++) {
+          const free = pz.keys.filter(k => !s2.owner.has(k) && !used.has(k) && pz.letters.get(k).ch === rack[i]);
+          if (free.length && rng() < 0.9) { used.add(free[0]); pl.push([i, free[0]]); }
+        }
+        const mv = pl.length ? { t: 0, h: 0, pl } : { t: 2, h: 0 };
+        K.applyMove(pz, s2, mv); moves.push(mv);
+        if (s2.zon && !s2.over && s2.racks.some(r => r.length !== K.RACK)) zBad++;
+      }
+      zGames++; if (s2.zon) zOn++; if (s2.zbonus) zBonus += s2.zbonus.reduce((a, b) => a + b, 0);
+      const dd = K.decodeGame(bank, K.encodeGame(bank, d2, moves)), r2 = K.replay(bank, dd.def, dd.moves);
+      if (dd.def.zm !== 1 || JSON.stringify(r2.st.scores) !== JSON.stringify(s2.scores)) { console.log('decoy roundtrip FAIL', g); rtFail++; }
+    }
+    console.log('decoys: games', zGames, 'with decoys', zOn, 'short racks', zBad, 'decoy points', zBonus);
+    if (zBad || zOn < zGames / 2) rtFail++;
+  }
   let soloCoop = 0; try { const c1 = K.encodeGame(bank, { seed: 1, np: 1, first: 0, names: ['A', ''], lay: lay0, co: 1 }, []); soloCoop = K.decodeGame(bank, c1).def.co || 0; } catch (e) { soloCoop = -1; }
   if (soloCoop !== 0) { console.log('solo must ignore co-op', soloCoop); rtFail++; }
 }

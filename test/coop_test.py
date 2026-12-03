@@ -25,6 +25,7 @@ async def main():
         phone = dict(viewport={'width': 390, 'height': 780}, is_mobile=True, has_touch=True, locale='pl-PL')
         A = await (await b.new_context(**phone)).new_page(); B = await (await b.new_context(**phone)).new_page()
         for nm, pg in (('A', A), ('B', B)): pg.on('pageerror', lambda e, nm=nm: errors.append(f'{nm}: {e}'))
+        await A.goto(BASE); await A.evaluate("() => { localStorage.setItem('krzk3:coTop', '10'); localStorage.setItem('krzk3:cl', '6'); }")
         await A.goto(BASE); await A.wait_for_timeout(300)
         await A.fill('#meName', 'Filip')
         await A.click('#coSeg [data-v="1"]'); await A.click('#tcSeg [data-v="5"]')

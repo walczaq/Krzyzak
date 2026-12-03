@@ -61,7 +61,17 @@
   const SIZES = {
     S: { R: 8, C: 7, max1: 6, max2: 8, q: 0.14 },
     M: { R: 10, C: 8, max1: 9, max2: 11, q: 0.15 },
-    L: { R: 10, C: 9, max1: 10, max2: 12, q: 0.15 }
+    L: { R: 10, C: 9, max1: 10, max2: 12, q: 0.15 },
+    // the ladder for playing together: tiny boards first (3 x 3 letters and up), then tall boards of 2, 3 and 4 times
+    // the large one (as wide as it, so they fit a phone and scroll down). Tall boards let clue cells stand in the first
+    // row and column (open) and the tallest are built from bands of 20 rows, each with its own top row of clues.
+    T3: { R: 4, C: 4, max1: 2, max2: 3, q: 0.15 },
+    T4: { R: 5, C: 5, max1: 3, max2: 4, q: 0.15 },
+    T5: { R: 6, C: 6, max1: 4, max2: 5, q: 0.15 },
+    T6: { R: 7, C: 7, max1: 5, max2: 7, q: 0.15 },
+    X2: { R: 20, C: 9, max1: 20, max2: 24, q: 0.15, open: true },
+    X3: { R: 30, C: 9, bands: [20, 10] },
+    X4: { R: 40, C: 9, bands: [20, 20] }
   };
   const idxCache = new WeakMap();
   // allow(i): which entries may be used; mult(i): how strongly the filler steers towards an entry (theme, difficulty);
@@ -123,8 +133,9 @@
     const vs = new Array(C).fill(1), vn = new Array(C).fill(null);
     let steps = 0, qCount = 0, ones = 0, twos = 0;
 
-    const canCloseH = (r, pos) => r !== 1 && g[r - 1][pos] !== '#' && !(r === R - 1 && pos === C - 1);
-    const canCloseV = (c, pos) => c !== 1 && pos !== 1 && !(pos === R - 1 && c === C - 1);
+    const open = !!cfg.open;
+    const canCloseH = (r, pos) => (open || r !== 1) && (r === 1 || g[r - 1][pos] !== '#') && !(r === R - 1 && pos === C - 1);
+    const canCloseV = (c, pos) => (open || (c !== 1 && pos !== 1)) && !(pos === R - 1 && c === C - 1);
     function feasible(node, s, L, N, canClose) {
       if (L === 1 && (s + 1 === N || canClose(s + 1))) return true;
       if (!node) return false;
@@ -140,6 +151,7 @@
       return false;
     }
     function closeRun(dir, r0, c0, L, node) {
+      if (L === 0) return open ? () => {} : null; // a clue cell right at the frame (open boards): no word to close
       if (L === 1) {
         if (ones >= cfg.max1) return null;
         const l = idx.single.get(g[r0][c0]);
@@ -163,7 +175,7 @@
       if (!u) return null;
       const clued = words.length > before, qc = hs - 1;
       if (qc >= 1) { qRight[r][qc] = clued; if (r === R - 1 && !clued) { u(); return null; } }
-      else if (!clued) { u(); return null; }
+      else if (!clued && cEnd > hs) { u(); return null; }
       if (clued) for (let c = hs; c < cEnd; c++) hClued[r][c] = true;
       return () => { if (clued) for (let c = hs; c < cEnd; c++) hClued[r][c] = false; if (qc >= 1) qRight[r][qc] = null; u(); };
     }
@@ -173,7 +185,7 @@
       if (!u) return null;
       const clued = words.length > before, qr = vsv - 1;
       if (qr >= 1) { if (!clued && !(c === C - 1 ? false : qRight[qr][c])) { u(); return null; } }
-      else if (!clued) { u(); return null; }
+      else if (!clued && rEnd > vsv) { u(); return null; }
       if (!clued) for (let r = vsv; r < rEnd; r++) if (!hClued[r][c]) { u(); return null; }
       return u;
     }
@@ -181,7 +193,7 @@
       if (++steps > budget) throw new Error('budget');
       if (c === C) { r++; c = 1; hs = 1; hn = null; }
       if (r === R) return true;
-      const qAllowed = r !== 1 && c !== 1 && g[r - 1][c] !== '#' && g[r][c - 1] !== '#' && !(r === R - 1 && c === C - 1);
+      const qAllowed = (open ? !(r === 1 && c === 1) : r !== 1 && c !== 1) && (r === 1 || g[r - 1][c] !== '#') && (c === 1 || g[r][c - 1] !== '#') && !(r === R - 1 && c === C - 1);
       const L = c - hs, vL = r - vs[c];
       const hRoot = L === 0, vRoot = vL === 0;
       const letters = [];
@@ -279,9 +291,12 @@
   // one with the most themed and on-level words.
   function generate(bank, size, seed, seen, opts) {
     const cfg = SIZES[size] || SIZES.M, o = opts || {};
+    if (cfg.bands) return generateBands(bank, cfg, seed, seen, o);
     const L = Math.max(0, Math.min(4, o.level | 0)), lvs = L ? o.levels : null, th = o.theme || null;
     const lvOf = i => (lvs && lvs[i]) || 3;
-    const lvOk = lvs ? i => lvOf(i) <= L : null;
+    const ex = o.exclude || null; // answers already used elsewhere on the same board (bands)
+    const lvOk0 = lvs ? i => lvOf(i) <= L : null;
+    const lvOk = ex ? (lvOk0 ? i => lvOk0(i) && !(bank[i].s.length >= 3 && ex.has(bank[i].s)) : i => !(bank[i].s.length >= 3 && ex.has(bank[i].s))) : lvOk0;
     const themed = th ? i => th[i] === 1 : null;
     const lean = lvs && L > 1;
     const mult = themed || lean ? i => (themed && themed(i) ? 12 : 1) * (lean ? [3, 1.6][L - lvOf(i)] || 1 : 1) : null;
@@ -296,7 +311,7 @@
       }
       return v;
     } : null;
-    const key = L + '|' + (o.key || '');
+    const key = L + '|' + (o.key || '') + (ex ? '|x' + seed : '');
     // a theme first tries grids where every word of 3+ letters (then 4+) comes from the theme; glue words may not
     const strict = themed ? [[i => bank[i].s.length <= 2 || themed(i), 's2'], [i => bank[i].s.length <= 3 || themed(i), 's3']] : [];
     const both = (a, b) => (a && b ? i => a(i) && b(i) : a || b);
@@ -334,12 +349,32 @@
     }
     return null;
   }
+  // tall boards: bands of rows filled one after another (no answer of 3+ letters twice), stacked into one board
+  function generateBands(bank, cfg, seed, seen, o) {
+    for (let att = 0; att < 3; att++) {
+      const ents = [], used = new Set(o.exclude || []);
+      let top = 0, ok = true;
+      for (let b = 0; b < cfg.bands.length && ok; b++) {
+        const R = cfg.bands[b], key = 'band' + R + 'x' + cfg.C;
+        SIZES[key] = SIZES[key] || { R, C: cfg.C, max1: Math.round(R * cfg.C / 9), max2: Math.round(R * cfg.C / 7.5), q: 0.15, open: R > 10 };
+        const lay = generate(bank, key, (seed + Math.imul(b + 1, 0x85EBCA6B) + att * 7919) >>> 0, seen, Object.assign({}, o, { exclude: used }));
+        if (!lay) { ok = false; break; }
+        for (const e of lay.ents) { ents.push({ bi: e.bi, r: e.r + top, c: e.c, dir: e.dir }); used.add(bank[e.bi].s); }
+        top += R;
+      }
+      if (ok) {
+        const lay = { rows: cfg.R, cols: cfg.C, ents };
+        if (buildPuzzle(bank, lay)) return lay;
+      }
+    }
+    return null;
+  }
   function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer) {
     let best = null, found = 0;
     const want = scorer ? 8 : 5;
     for (let att = 0; att < tries && found < want; att++) {
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
-      const res = fillGrid(bank, idx, cfg, rng, 6000, age, pref);
+      const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80)), age, pref);
       if (!res) continue;
       const words = pruneSingles(res.words, cfg.C);
       // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
@@ -377,7 +412,7 @@
   // Turns a layout into a playable puzzle. Cell index k = r * cols + c.
   function buildPuzzle(bank, lay) {
     const { rows, cols } = lay;
-    if (!(rows >= 3 && cols >= 3 && rows <= 16 && cols <= 16)) return null;
+    if (!(rows >= 3 && cols >= 3 && rows <= 48 && cols <= 24)) return null;
     const letters = new Map(), clues = new Map(), entries = [], byId = new Map();
     for (const en of lay.ents) {
       const w = bank[en.bi];
@@ -430,7 +465,8 @@
     if (def.sim) return newCoopState(puz, def);
     const { owner, deck } = dealBase(puz, def);
     const np = def.np === 1 ? 1 : 2;
-    const st = { np, first: np === 2 && def.first === 1 ? 1 : 0, turn: 0, owner, racks: [], deck, scores: new Array(np).fill(0), dry: 0, over: false, end: '', last: null, history: [], sw2: def.sw2 ? 1 : 0 };
+    const st = { np, first: np === 2 && def.first === 1 ? 1 : 0, turn: 0, owner, racks: [], deck, scores: new Array(np).fill(0), dry: 0, over: false, end: '', last: null, history: [],
+      sw2: def.sw2 ? 1 : 0, zm: def.zm ? 1 : 0, zon: 0, zbonus: null, seed: def.seed >>> 0 };
     for (let p = 0; p < np; p++) st.racks.push(st.deck.splice(0, RACK));
     return st;
   }
@@ -507,6 +543,25 @@
     return best;
   }
 
+  // Decoys ("zmyłki", an option at the start): once the bag is empty, racks are topped up to 5 with letters that fit no
+  // empty cell. Placing one is a miss (-1); each one still on the rack when the game ends is +1 and then crumbles.
+  // While they are in play, a komplet is every real tile of the rack placed right in one move (at least two).
+  const DECOY_POOL = 'AAEEIIOOYZZRRNNWWSSCCTTKKLLMMPPDDUJBGHŁĄĘÓŚŻ';
+  function neededLetters(puz, st) { const need = new Set(); for (const k of puz.keys) if (!st.owner.has(k)) need.add(puz.letters.get(k).ch); return need; }
+  function topUpDecoys(puz, st, p) {
+    const rack = st.racks[p]; if (rack.length >= RACK) return;
+    const need = neededLetters(puz, st), pool = [...DECOY_POOL].filter(ch => !need.has(ch));
+    if (!pool.length) return;
+    const rng = mulberry32((st.seed ^ Math.imul(st.turn + 1, 0x9E3779B1) ^ Math.imul(p + 1, 0x85EBCA6B)) >>> 0);
+    while (rack.length < RACK) rack.push(pool[Math.floor(rng() * pool.length)]);
+    st.zon = 1;
+  }
+  function decoyBonus(puz, st) {
+    if (!st.zm || st.zbonus) return;
+    const need = neededLetters(puz, st);
+    st.zbonus = st.racks.map(r => r.filter(ch => !need.has(ch)).length);
+    st.zbonus.forEach((b, p) => { st.scores[p] += b; });
+  }
   // takes n tiles from the bag, the first ones that pass ok() (a swap must bring letters other than the ones given back)
   function pickFromBag(deck, n, ok) {
     const pos = [];
@@ -535,6 +590,7 @@
         ri.add(i); ks.add(k);
       }
       const good = [];
+      const real = st.zon ? (need => rack.filter(ch => need.has(ch)).length)(neededLetters(puz, st)) : RACK;
       for (const [i, k] of pl) {
         if (rack[i] === puz.letters.get(k).ch) { good.push(i); st.owner.set(k, p); res.cells.push(k); res.tiles++; }
         else { res.miss++; res.missCells.push(k); }
@@ -546,7 +602,7 @@
         if (e.cells.every(k => st.owner.has(k))) { res.words.push(e.id); res.pts += e.ans.length; }
       }
       res.pts += res.tiles - res.miss * WRONG_COST;
-      if (pl.length === RACK && res.miss === 0) { res.all = true; res.pts += ALL_BONUS; }
+      if (res.miss === 0 && (st.zon ? pl.length === real && real >= 2 : pl.length === RACK)) { res.all = true; res.pts += ALL_BONUS; }
       good.sort((a, b) => b - a).forEach(i => rack.splice(i, 1));
     } else if (mv.t === 1) {
       const idx = [];
@@ -562,6 +618,7 @@
     } else if (mv.t === 3) {
       if (st.np !== 2) throw bad('flag');
       st.over = true; st.end = 'time'; st.flag = p; res.flag = true;
+      decoyBonus(puz, st);
       st.last = res; st.history.push(res);
       return res;
     } else if (mv.t !== 2) throw bad('type');
@@ -569,10 +626,12 @@
     st.scores[p] += res.pts;
     while (rack.length < RACK && st.deck.length) rack.push(st.deck.shift());
     st.dry = res.tiles > 0 ? 0 : st.dry + 1;
+    if (st.zm && !st.deck.length && st.owner.size < puz.letters.size) { const was = st.zon; topUpDecoys(puz, st, p); if (!was && st.zon) res.zon = true; }
     st.turn++;
     if (st.owner.size === puz.letters.size) { st.over = true; st.end = 'full'; }
     else if (st.dry >= (st.np === 2 ? 6 : 3)) { st.over = true; st.end = 'stuck'; }
     else if (st.np === 2 && !st.racks[toMove(st)].length) { st.turn++; res.skip = true; }
+    if (st.over) decoyBonus(puz, st);
     st.last = res; st.history.push(res);
     return res;
   }
@@ -709,8 +768,10 @@
     // 7 together at the same time (shared rack), 8 the same with a team clock, 9 and 10 = 3 and 4 with the swap rule
     // "new tiles never repeat a letter given back" (co-op 7 and 8 always have it)
     const w = writer(), n = bank.length, sig = bankSig(bank, n), timed = def.tc > 0, sim = !!def.sim && def.np === 2;
-    const coop = !sim && def.co === 1 && def.np === 2, sw2 = !sim && !coop && !!def.sw2;
-    w.u8(sim ? (timed ? 8 : 7) : coop ? (timed ? 6 : 5) : sw2 ? (timed ? 10 : 9) : (timed ? 4 : FMT)); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    // 11: plain or clocked games with a flags byte (1 clock, 2 new swap rule, 4 decoys) and cells as varints
+    const coop = !sim && def.co === 1 && def.np === 2, f11 = !sim && !coop;
+    w.u8(sim ? (timed ? 8 : 7) : coop ? (timed ? 6 : 5) : 11); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    if (f11) w.u8((timed ? 1 : 0) | (def.sw2 ? 2 : 0) | (def.zm ? 4 : 0));
     w.uv(def.seed >>> 0); w.u8(def.np); if (def.np === 2) w.u8(def.first === 1 ? 1 : 0);
     w.str(def.names[0]); if (def.np === 2) w.str(def.names[1]);
     if (timed) { w.uv(def.tc); w.uv(def.t0 || 0); } else if (sim) w.uv(def.t0 || 0);
@@ -720,7 +781,7 @@
     w.uv(moves.length);
     for (const m of moves) {
       w.u8((m.t & 3) | (Math.min(31, m.h | 0) << 2));
-      if (m.t === 0) { w.u8(m.pl.length); for (const [ri, k] of m.pl) { w.u8(ri); w.u8(k); } }
+      if (m.t === 0) { w.u8(m.pl.length); for (const [ri, k] of m.pl) { w.u8(ri); if (f11) w.uv(k); else w.u8(k); } }
       else if (m.t === 1) w.u8(m.mask);
       if (timed) w.uv(Math.max(0, m.dt | 0));
     }
@@ -734,9 +795,12 @@
     if (fnv16(body) !== sum) throw bad('checksum');
     const r = reader(body);
     const fmt = r.u8();
-    if (fmt < FMT || fmt > 10) { const e = bad('format'); if (fmt > 10 && fmt < 16) e.bankMismatch = true; throw e; }
-    const timed = fmt === 4 || fmt === 6 || fmt === 8 || fmt === 10, sim = fmt === 7 || fmt === 8, coop = fmt === 5 || fmt === 6, sw2 = fmt >= 9;
+    if (fmt < FMT || fmt > 11) { const e = bad('format'); if (fmt > 11 && fmt < 16) e.bankMismatch = true; throw e; }
     const n = r.uv(), sig = (r.u8() << 8) | r.u8();
+    const flags = fmt === 11 ? r.u8() : 0;
+    if (flags > 7) throw bad('flags');
+    const timed = fmt === 4 || fmt === 6 || fmt === 8 || fmt === 10 || !!(flags & 1), sim = fmt === 7 || fmt === 8, coop = fmt === 5 || fmt === 6;
+    const sw2 = fmt === 9 || fmt === 10 || !!(flags & 2), zm = !!(flags & 4), f11 = fmt === 11;
     if (n > bank.length || bankSig(bank, n) !== sig) { const e = bad('bank'); e.bankMismatch = true; throw e; }
     const seed = r.uv() >>> 0, np = r.u8();
     if (np !== 1 && np !== 2) throw bad('np');
@@ -748,7 +812,7 @@
     if (timed) { tc = r.uv(); t0 = r.uv(); if (!(tc > 0 && tc <= 86400) || np !== 2) throw bad('clock'); }
     else if (sim) t0 = r.uv();
     const rows = r.u8(), cols = r.u8(), ne = r.uv();
-    if (ne > (sim ? 400 : 80)) throw bad('entries');
+    if (ne > 400) throw bad('entries');
     const ents = [];
     for (let i = 0; i < ne; i++) { const bi = r.uv(); if (bi >= n) throw bad('bi'); ents.push({ bi, r: r.u8(), c: r.u8(), dir: r.u8() ? 'd' : 'a' }); }
     if (sim) {
@@ -759,11 +823,11 @@
       return { def, moves };
     }
     const nm = r.uv();
-    if (nm > 400) throw bad('moves');
+    if (nm > 3000) throw bad('moves');
     const moves = [];
     for (let i = 0; i < nm; i++) {
       const head = r.u8(), t = head & 3, h = head >> 2;
-      if (t === 0) { const k = r.u8(); if (k > 5) throw bad('pl'); const pl = []; for (let j = 0; j < k; j++) pl.push([r.u8(), r.u8()]); moves.push({ t, h, pl }); }
+      if (t === 0) { const k = r.u8(); if (k > 5) throw bad('pl'); const pl = []; for (let j = 0; j < k; j++) { const ri = r.u8(); pl.push([ri, f11 ? r.uv() : r.u8()]); } moves.push({ t, h, pl }); }
       else if (t === 1) moves.push({ t, h, mask: r.u8() });
       else if (t === 2 || (t === 3 && tc)) moves.push({ t, h });
       else throw bad('type');
@@ -774,6 +838,7 @@
     if (tc) { def.tc = tc; def.t0 = t0; }
     if (coop) def.co = 1;
     if (sw2) def.sw2 = 1;
+    if (zm) def.zm = 1;
     return { def, moves };
   }
   function sizeOf(lay) { for (const k of Object.keys(SIZES)) if (SIZES[k].R === lay.rows && SIZES[k].C === lay.cols) return k; return 'M'; }

@@ -70,7 +70,11 @@ body.ingame{overflow:hidden}
 .seg button small{font-weight:500;font-size:13px;color:var(--mut)}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .seg button[aria-pressed=true] small{color:inherit;opacity:.8}
-.seg.s2{grid-template-columns:repeat(2,minmax(0,1fr))}.seg.s4{grid-template-columns:repeat(4,minmax(0,1fr))}.seg.s5{grid-template-columns:repeat(5,minmax(0,1fr))}.seg.s4 button,.seg.s5 button{padding:6px 2px;font-size:14px}
+.seg.s2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.seg.lad{row-gap:8px}.seg.lad button{min-height:50px;font-size:17px}.seg.lad button small{font-size:11px}.seg.lad button:disabled{opacity:.45;border-style:dashed}
+.tag{margin:-2px 0 8px;font-size:14px;color:var(--mut);line-height:1.35}
+.status p.zm{font-size:13px;margin:0 0 4px;color:var(--bad);font-weight:600}
+.boardwrap.tall{place-items:start center}.seg.s4{grid-template-columns:repeat(4,minmax(0,1fr))}.seg.s5{grid-template-columns:repeat(5,minmax(0,1fr))}.seg.s4 button,.seg.s5 button{padding:6px 2px;font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 14px}
 .chips button{min-height:40px;border:2px solid var(--ink);border-radius:999px;padding:6px 13px;background:var(--bg);font-weight:700;font-size:14px}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -225,12 +229,20 @@ h4{margin:14px 0 6px;font-size:17px}
     <section class="card" aria-labelledby="hNew">
       <h2 id="hNew">Nowa gra</h2>
       <label class="fld"><span>Twoje imię</span><input id="meName" maxlength="16" autocomplete="nickname" placeholder="np. Filip" enterkeyhint="done"></label>
-      <div class="lbl">Plansza</div>
+      <div class="lbl">Gra</div>
+      <div class="seg s2" id="coSeg">
+        <button type="button" data-v="0">Przeciwko sobie<small>wygrywa lepszy</small></button>
+        <button type="button" data-v="1">Razem<small>wspólne kafelki</small></button>
+      </div>
+      <div id="ladBox" hidden><div class="lbl">Poziom drużyny</div>
+      <p class="tag">Połączcie umysły i wejdźcie na wyższe poziomy. Ułożona cała plansza otwiera następny.</p>
+      <div class="seg s5 lad" id="ladSeg"></div></div>
+      <div id="sizeBox"><div class="lbl">Plansza</div>
       <div class="seg" id="sizeSeg">
         <button type="button" data-v="S">Mała<small>7 × 8</small></button>
         <button type="button" data-v="M">Średnia<small>8 × 10</small></button>
         <button type="button" data-v="L">Duża<small>9 × 10</small></button>
-      </div>
+      </div></div>
       <div class="lbl">Kategoria</div>
       <div class="chips" id="themeSeg"></div>
       <div id="lvlBox"><div class="lbl">Poziom</div>
@@ -240,11 +252,6 @@ h4{margin:14px 0 6px;font-size:17px}
         <button type="button" data-v="3">Trudny<small>do 30</small></button>
         <button type="button" data-v="4">Ultra<small>do 50</small></button>
       </div></div>
-      <div class="lbl">Gra na żywo</div>
-      <div class="seg s2" id="coSeg">
-        <button type="button" data-v="0">Przeciwko sobie<small>wygrywa lepszy</small></button>
-        <button type="button" data-v="1">Razem<small>wspólne kafelki</small></button>
-      </div>
       <div class="lbl" id="tcLbl">Czas na grę na żywo (każdy gracz)</div>
       <div class="seg s5" id="tcSeg">
         <button type="button" data-v="0">Bez<small>limitu</small></button>
@@ -253,6 +260,11 @@ h4{margin:14px 0 6px;font-size:17px}
         <button type="button" data-v="7">7<small>min</small></button>
         <button type="button" data-v="5">5<small>min</small></button>
       </div>
+      <div id="zmBox"><div class="lbl">Końcówka</div>
+      <div class="seg s2" id="zmSeg">
+        <button type="button" data-v="0">Zwykła<small>bez niespodzianek</small></button>
+        <button type="button" data-v="1">Ze zmyłkami<small>kafelki-pułapki</small></button>
+      </div></div>
       <button class="primary" id="duoBtn" type="button">Zagraj z kimś na żywo</button>
       <button class="secondary" id="soloBtn" type="button">Trening solo</button>
       <p class="note">Dostaniesz link do pokoju. Wyślij go raz, np. na Instagramie. Potem każdy ruch pojawia się u drugiej osoby od razu.</p>
@@ -12354,7 +12366,17 @@ M|litera em
   const SIZES = {
     S: { R: 8, C: 7, max1: 6, max2: 8, q: 0.14 },
     M: { R: 10, C: 8, max1: 9, max2: 11, q: 0.15 },
-    L: { R: 10, C: 9, max1: 10, max2: 12, q: 0.15 }
+    L: { R: 10, C: 9, max1: 10, max2: 12, q: 0.15 },
+    // the ladder for playing together: tiny boards first (3 x 3 letters and up), then tall boards of 2, 3 and 4 times
+    // the large one (as wide as it, so they fit a phone and scroll down). Tall boards let clue cells stand in the first
+    // row and column (open) and the tallest are built from bands of 20 rows, each with its own top row of clues.
+    T3: { R: 4, C: 4, max1: 2, max2: 3, q: 0.15 },
+    T4: { R: 5, C: 5, max1: 3, max2: 4, q: 0.15 },
+    T5: { R: 6, C: 6, max1: 4, max2: 5, q: 0.15 },
+    T6: { R: 7, C: 7, max1: 5, max2: 7, q: 0.15 },
+    X2: { R: 20, C: 9, max1: 20, max2: 24, q: 0.15, open: true },
+    X3: { R: 30, C: 9, bands: [20, 10] },
+    X4: { R: 40, C: 9, bands: [20, 20] }
   };
   const idxCache = new WeakMap();
   // allow(i): which entries may be used; mult(i): how strongly the filler steers towards an entry (theme, difficulty);
@@ -12416,8 +12438,9 @@ M|litera em
     const vs = new Array(C).fill(1), vn = new Array(C).fill(null);
     let steps = 0, qCount = 0, ones = 0, twos = 0;
 
-    const canCloseH = (r, pos) => r !== 1 && g[r - 1][pos] !== '#' && !(r === R - 1 && pos === C - 1);
-    const canCloseV = (c, pos) => c !== 1 && pos !== 1 && !(pos === R - 1 && c === C - 1);
+    const open = !!cfg.open;
+    const canCloseH = (r, pos) => (open || r !== 1) && (r === 1 || g[r - 1][pos] !== '#') && !(r === R - 1 && pos === C - 1);
+    const canCloseV = (c, pos) => (open || (c !== 1 && pos !== 1)) && !(pos === R - 1 && c === C - 1);
     function feasible(node, s, L, N, canClose) {
       if (L === 1 && (s + 1 === N || canClose(s + 1))) return true;
       if (!node) return false;
@@ -12433,6 +12456,7 @@ M|litera em
       return false;
     }
     function closeRun(dir, r0, c0, L, node) {
+      if (L === 0) return open ? () => {} : null; // a clue cell right at the frame (open boards): no word to close
       if (L === 1) {
         if (ones >= cfg.max1) return null;
         const l = idx.single.get(g[r0][c0]);
@@ -12456,7 +12480,7 @@ M|litera em
       if (!u) return null;
       const clued = words.length > before, qc = hs - 1;
       if (qc >= 1) { qRight[r][qc] = clued; if (r === R - 1 && !clued) { u(); return null; } }
-      else if (!clued) { u(); return null; }
+      else if (!clued && cEnd > hs) { u(); return null; }
       if (clued) for (let c = hs; c < cEnd; c++) hClued[r][c] = true;
       return () => { if (clued) for (let c = hs; c < cEnd; c++) hClued[r][c] = false; if (qc >= 1) qRight[r][qc] = null; u(); };
     }
@@ -12466,7 +12490,7 @@ M|litera em
       if (!u) return null;
       const clued = words.length > before, qr = vsv - 1;
       if (qr >= 1) { if (!clued && !(c === C - 1 ? false : qRight[qr][c])) { u(); return null; } }
-      else if (!clued) { u(); return null; }
+      else if (!clued && rEnd > vsv) { u(); return null; }
       if (!clued) for (let r = vsv; r < rEnd; r++) if (!hClued[r][c]) { u(); return null; }
       return u;
     }
@@ -12474,7 +12498,7 @@ M|litera em
       if (++steps > budget) throw new Error('budget');
       if (c === C) { r++; c = 1; hs = 1; hn = null; }
       if (r === R) return true;
-      const qAllowed = r !== 1 && c !== 1 && g[r - 1][c] !== '#' && g[r][c - 1] !== '#' && !(r === R - 1 && c === C - 1);
+      const qAllowed = (open ? !(r === 1 && c === 1) : r !== 1 && c !== 1) && (r === 1 || g[r - 1][c] !== '#') && (c === 1 || g[r][c - 1] !== '#') && !(r === R - 1 && c === C - 1);
       const L = c - hs, vL = r - vs[c];
       const hRoot = L === 0, vRoot = vL === 0;
       const letters = [];
@@ -12572,9 +12596,12 @@ M|litera em
   // one with the most themed and on-level words.
   function generate(bank, size, seed, seen, opts) {
     const cfg = SIZES[size] || SIZES.M, o = opts || {};
+    if (cfg.bands) return generateBands(bank, cfg, seed, seen, o);
     const L = Math.max(0, Math.min(4, o.level | 0)), lvs = L ? o.levels : null, th = o.theme || null;
     const lvOf = i => (lvs && lvs[i]) || 3;
-    const lvOk = lvs ? i => lvOf(i) <= L : null;
+    const ex = o.exclude || null; // answers already used elsewhere on the same board (bands)
+    const lvOk0 = lvs ? i => lvOf(i) <= L : null;
+    const lvOk = ex ? (lvOk0 ? i => lvOk0(i) && !(bank[i].s.length >= 3 && ex.has(bank[i].s)) : i => !(bank[i].s.length >= 3 && ex.has(bank[i].s))) : lvOk0;
     const themed = th ? i => th[i] === 1 : null;
     const lean = lvs && L > 1;
     const mult = themed || lean ? i => (themed && themed(i) ? 12 : 1) * (lean ? [3, 1.6][L - lvOf(i)] || 1 : 1) : null;
@@ -12589,7 +12616,7 @@ M|litera em
       }
       return v;
     } : null;
-    const key = L + '|' + (o.key || '');
+    const key = L + '|' + (o.key || '') + (ex ? '|x' + seed : '');
     // a theme first tries grids where every word of 3+ letters (then 4+) comes from the theme; glue words may not
     const strict = themed ? [[i => bank[i].s.length <= 2 || themed(i), 's2'], [i => bank[i].s.length <= 3 || themed(i), 's3']] : [];
     const both = (a, b) => (a && b ? i => a(i) && b(i) : a || b);
@@ -12627,12 +12654,32 @@ M|litera em
     }
     return null;
   }
+  // tall boards: bands of rows filled one after another (no answer of 3+ letters twice), stacked into one board
+  function generateBands(bank, cfg, seed, seen, o) {
+    for (let att = 0; att < 3; att++) {
+      const ents = [], used = new Set(o.exclude || []);
+      let top = 0, ok = true;
+      for (let b = 0; b < cfg.bands.length && ok; b++) {
+        const R = cfg.bands[b], key = 'band' + R + 'x' + cfg.C;
+        SIZES[key] = SIZES[key] || { R, C: cfg.C, max1: Math.round(R * cfg.C / 9), max2: Math.round(R * cfg.C / 7.5), q: 0.15, open: R > 10 };
+        const lay = generate(bank, key, (seed + Math.imul(b + 1, 0x85EBCA6B) + att * 7919) >>> 0, seen, Object.assign({}, o, { exclude: used }));
+        if (!lay) { ok = false; break; }
+        for (const e of lay.ents) { ents.push({ bi: e.bi, r: e.r + top, c: e.c, dir: e.dir }); used.add(bank[e.bi].s); }
+        top += R;
+      }
+      if (ok) {
+        const lay = { rows: cfg.R, cols: cfg.C, ents };
+        if (buildPuzzle(bank, lay)) return lay;
+      }
+    }
+    return null;
+  }
   function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer) {
     let best = null, found = 0;
     const want = scorer ? 8 : 5;
     for (let att = 0; att < tries && found < want; att++) {
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
-      const res = fillGrid(bank, idx, cfg, rng, 6000, age, pref);
+      const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80)), age, pref);
       if (!res) continue;
       const words = pruneSingles(res.words, cfg.C);
       // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
@@ -12670,7 +12717,7 @@ M|litera em
   // Turns a layout into a playable puzzle. Cell index k = r * cols + c.
   function buildPuzzle(bank, lay) {
     const { rows, cols } = lay;
-    if (!(rows >= 3 && cols >= 3 && rows <= 16 && cols <= 16)) return null;
+    if (!(rows >= 3 && cols >= 3 && rows <= 48 && cols <= 24)) return null;
     const letters = new Map(), clues = new Map(), entries = [], byId = new Map();
     for (const en of lay.ents) {
       const w = bank[en.bi];
@@ -12723,7 +12770,8 @@ M|litera em
     if (def.sim) return newCoopState(puz, def);
     const { owner, deck } = dealBase(puz, def);
     const np = def.np === 1 ? 1 : 2;
-    const st = { np, first: np === 2 && def.first === 1 ? 1 : 0, turn: 0, owner, racks: [], deck, scores: new Array(np).fill(0), dry: 0, over: false, end: '', last: null, history: [], sw2: def.sw2 ? 1 : 0 };
+    const st = { np, first: np === 2 && def.first === 1 ? 1 : 0, turn: 0, owner, racks: [], deck, scores: new Array(np).fill(0), dry: 0, over: false, end: '', last: null, history: [],
+      sw2: def.sw2 ? 1 : 0, zm: def.zm ? 1 : 0, zon: 0, zbonus: null, seed: def.seed >>> 0 };
     for (let p = 0; p < np; p++) st.racks.push(st.deck.splice(0, RACK));
     return st;
   }
@@ -12800,6 +12848,25 @@ M|litera em
     return best;
   }
 
+  // Decoys ("zmyłki", an option at the start): once the bag is empty, racks are topped up to 5 with letters that fit no
+  // empty cell. Placing one is a miss (-1); each one still on the rack when the game ends is +1 and then crumbles.
+  // While they are in play, a komplet is every real tile of the rack placed right in one move (at least two).
+  const DECOY_POOL = 'AAEEIIOOYZZRRNNWWSSCCTTKKLLMMPPDDUJBGHŁĄĘÓŚŻ';
+  function neededLetters(puz, st) { const need = new Set(); for (const k of puz.keys) if (!st.owner.has(k)) need.add(puz.letters.get(k).ch); return need; }
+  function topUpDecoys(puz, st, p) {
+    const rack = st.racks[p]; if (rack.length >= RACK) return;
+    const need = neededLetters(puz, st), pool = [...DECOY_POOL].filter(ch => !need.has(ch));
+    if (!pool.length) return;
+    const rng = mulberry32((st.seed ^ Math.imul(st.turn + 1, 0x9E3779B1) ^ Math.imul(p + 1, 0x85EBCA6B)) >>> 0);
+    while (rack.length < RACK) rack.push(pool[Math.floor(rng() * pool.length)]);
+    st.zon = 1;
+  }
+  function decoyBonus(puz, st) {
+    if (!st.zm || st.zbonus) return;
+    const need = neededLetters(puz, st);
+    st.zbonus = st.racks.map(r => r.filter(ch => !need.has(ch)).length);
+    st.zbonus.forEach((b, p) => { st.scores[p] += b; });
+  }
   // takes n tiles from the bag, the first ones that pass ok() (a swap must bring letters other than the ones given back)
   function pickFromBag(deck, n, ok) {
     const pos = [];
@@ -12828,6 +12895,7 @@ M|litera em
         ri.add(i); ks.add(k);
       }
       const good = [];
+      const real = st.zon ? (need => rack.filter(ch => need.has(ch)).length)(neededLetters(puz, st)) : RACK;
       for (const [i, k] of pl) {
         if (rack[i] === puz.letters.get(k).ch) { good.push(i); st.owner.set(k, p); res.cells.push(k); res.tiles++; }
         else { res.miss++; res.missCells.push(k); }
@@ -12839,7 +12907,7 @@ M|litera em
         if (e.cells.every(k => st.owner.has(k))) { res.words.push(e.id); res.pts += e.ans.length; }
       }
       res.pts += res.tiles - res.miss * WRONG_COST;
-      if (pl.length === RACK && res.miss === 0) { res.all = true; res.pts += ALL_BONUS; }
+      if (res.miss === 0 && (st.zon ? pl.length === real && real >= 2 : pl.length === RACK)) { res.all = true; res.pts += ALL_BONUS; }
       good.sort((a, b) => b - a).forEach(i => rack.splice(i, 1));
     } else if (mv.t === 1) {
       const idx = [];
@@ -12855,6 +12923,7 @@ M|litera em
     } else if (mv.t === 3) {
       if (st.np !== 2) throw bad('flag');
       st.over = true; st.end = 'time'; st.flag = p; res.flag = true;
+      decoyBonus(puz, st);
       st.last = res; st.history.push(res);
       return res;
     } else if (mv.t !== 2) throw bad('type');
@@ -12862,10 +12931,12 @@ M|litera em
     st.scores[p] += res.pts;
     while (rack.length < RACK && st.deck.length) rack.push(st.deck.shift());
     st.dry = res.tiles > 0 ? 0 : st.dry + 1;
+    if (st.zm && !st.deck.length && st.owner.size < puz.letters.size) { const was = st.zon; topUpDecoys(puz, st, p); if (!was && st.zon) res.zon = true; }
     st.turn++;
     if (st.owner.size === puz.letters.size) { st.over = true; st.end = 'full'; }
     else if (st.dry >= (st.np === 2 ? 6 : 3)) { st.over = true; st.end = 'stuck'; }
     else if (st.np === 2 && !st.racks[toMove(st)].length) { st.turn++; res.skip = true; }
+    if (st.over) decoyBonus(puz, st);
     st.last = res; st.history.push(res);
     return res;
   }
@@ -13002,8 +13073,10 @@ M|litera em
     // 7 together at the same time (shared rack), 8 the same with a team clock, 9 and 10 = 3 and 4 with the swap rule
     // "new tiles never repeat a letter given back" (co-op 7 and 8 always have it)
     const w = writer(), n = bank.length, sig = bankSig(bank, n), timed = def.tc > 0, sim = !!def.sim && def.np === 2;
-    const coop = !sim && def.co === 1 && def.np === 2, sw2 = !sim && !coop && !!def.sw2;
-    w.u8(sim ? (timed ? 8 : 7) : coop ? (timed ? 6 : 5) : sw2 ? (timed ? 10 : 9) : (timed ? 4 : FMT)); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    // 11: plain or clocked games with a flags byte (1 clock, 2 new swap rule, 4 decoys) and cells as varints
+    const coop = !sim && def.co === 1 && def.np === 2, f11 = !sim && !coop;
+    w.u8(sim ? (timed ? 8 : 7) : coop ? (timed ? 6 : 5) : 11); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    if (f11) w.u8((timed ? 1 : 0) | (def.sw2 ? 2 : 0) | (def.zm ? 4 : 0));
     w.uv(def.seed >>> 0); w.u8(def.np); if (def.np === 2) w.u8(def.first === 1 ? 1 : 0);
     w.str(def.names[0]); if (def.np === 2) w.str(def.names[1]);
     if (timed) { w.uv(def.tc); w.uv(def.t0 || 0); } else if (sim) w.uv(def.t0 || 0);
@@ -13013,7 +13086,7 @@ M|litera em
     w.uv(moves.length);
     for (const m of moves) {
       w.u8((m.t & 3) | (Math.min(31, m.h | 0) << 2));
-      if (m.t === 0) { w.u8(m.pl.length); for (const [ri, k] of m.pl) { w.u8(ri); w.u8(k); } }
+      if (m.t === 0) { w.u8(m.pl.length); for (const [ri, k] of m.pl) { w.u8(ri); if (f11) w.uv(k); else w.u8(k); } }
       else if (m.t === 1) w.u8(m.mask);
       if (timed) w.uv(Math.max(0, m.dt | 0));
     }
@@ -13027,9 +13100,12 @@ M|litera em
     if (fnv16(body) !== sum) throw bad('checksum');
     const r = reader(body);
     const fmt = r.u8();
-    if (fmt < FMT || fmt > 10) { const e = bad('format'); if (fmt > 10 && fmt < 16) e.bankMismatch = true; throw e; }
-    const timed = fmt === 4 || fmt === 6 || fmt === 8 || fmt === 10, sim = fmt === 7 || fmt === 8, coop = fmt === 5 || fmt === 6, sw2 = fmt >= 9;
+    if (fmt < FMT || fmt > 11) { const e = bad('format'); if (fmt > 11 && fmt < 16) e.bankMismatch = true; throw e; }
     const n = r.uv(), sig = (r.u8() << 8) | r.u8();
+    const flags = fmt === 11 ? r.u8() : 0;
+    if (flags > 7) throw bad('flags');
+    const timed = fmt === 4 || fmt === 6 || fmt === 8 || fmt === 10 || !!(flags & 1), sim = fmt === 7 || fmt === 8, coop = fmt === 5 || fmt === 6;
+    const sw2 = fmt === 9 || fmt === 10 || !!(flags & 2), zm = !!(flags & 4), f11 = fmt === 11;
     if (n > bank.length || bankSig(bank, n) !== sig) { const e = bad('bank'); e.bankMismatch = true; throw e; }
     const seed = r.uv() >>> 0, np = r.u8();
     if (np !== 1 && np !== 2) throw bad('np');
@@ -13041,7 +13117,7 @@ M|litera em
     if (timed) { tc = r.uv(); t0 = r.uv(); if (!(tc > 0 && tc <= 86400) || np !== 2) throw bad('clock'); }
     else if (sim) t0 = r.uv();
     const rows = r.u8(), cols = r.u8(), ne = r.uv();
-    if (ne > (sim ? 400 : 80)) throw bad('entries');
+    if (ne > 400) throw bad('entries');
     const ents = [];
     for (let i = 0; i < ne; i++) { const bi = r.uv(); if (bi >= n) throw bad('bi'); ents.push({ bi, r: r.u8(), c: r.u8(), dir: r.u8() ? 'd' : 'a' }); }
     if (sim) {
@@ -13052,11 +13128,11 @@ M|litera em
       return { def, moves };
     }
     const nm = r.uv();
-    if (nm > 400) throw bad('moves');
+    if (nm > 3000) throw bad('moves');
     const moves = [];
     for (let i = 0; i < nm; i++) {
       const head = r.u8(), t = head & 3, h = head >> 2;
-      if (t === 0) { const k = r.u8(); if (k > 5) throw bad('pl'); const pl = []; for (let j = 0; j < k; j++) pl.push([r.u8(), r.u8()]); moves.push({ t, h, pl }); }
+      if (t === 0) { const k = r.u8(); if (k > 5) throw bad('pl'); const pl = []; for (let j = 0; j < k; j++) { const ri = r.u8(); pl.push([ri, f11 ? r.uv() : r.u8()]); } moves.push({ t, h, pl }); }
       else if (t === 1) moves.push({ t, h, mask: r.u8() });
       else if (t === 2 || (t === 3 && tc)) moves.push({ t, h });
       else throw bad('type');
@@ -13067,6 +13143,7 @@ M|litera em
     if (tc) { def.tc = tc; def.t0 = t0; }
     if (coop) def.co = 1;
     if (sw2) def.sw2 = 1;
+    if (zm) def.zm = 1;
     return { def, moves };
   }
   function sizeOf(lay) { for (const k of Object.keys(SIZES)) if (SIZES[k].R === lay.rows && SIZES[k].C === lay.cols) return k; return 'M'; }
@@ -13095,8 +13172,21 @@ const THEMES = (META && Array.isArray(META.th) ? META.th : []).map(t => {
 });
 const themeOf = id => THEMES.find(t => t.id === id) || null;
 const LVL = { 1: 'łatwy', 2: 'średni', 3: 'trudny', 4: 'ultra' };
+// playing together: a ladder of boards, harder clues as the boards grow; a fully solved board opens the next level
+const LADDER = [null,
+  { s: 'T3', lv: 1, name: '3 × 3' }, { s: 'T4', lv: 1, name: '4 × 4' }, { s: 'T5', lv: 1, name: '5 × 5' },
+  { s: 'T6', lv: 2, name: '6 × 6' }, { s: 'S', lv: 2, name: 'Mała' }, { s: 'M', lv: 2, name: 'Średnia' },
+  { s: 'L', lv: 3, name: 'Duża' }, { s: 'X2', lv: 3, name: '2× Duża' }, { s: 'X3', lv: 4, name: '3× Duża' }, { s: 'X4', lv: 4, name: '4× Duża' }];
+const LTOP = LADDER.length - 1;
+const coTop = () => Math.max(1, Math.min(LTOP, +LS.get('krzk3:coTop') || 1));
+const ladderOf = lay => { const k = K.sizeOf(lay), i = LADDER.findIndex(x => x && x.s === k); return i > 0 ? i : 0; };
+const ladderButtons = (cl, top) => LADDER.slice(1).map((x, j) => { const v = j + 1, open = v <= top; return `<button type="button" data-v="${v}" aria-pressed="${cl === v}"${open ? '' : ' disabled'}>${open ? v : '🔒'}<small>${x.name}</small></button>`; }).join('');
 const TCS = [0, 29, 13, 7, 5];
-const choiceLabel = c => (c && c.th && themeOf(c.th) ? themeOf(c.th).name : 'ogólna, ' + LVL[(c && c.lv) || 3]);
+const choiceLabel = c => {
+  const th = c && c.th && themeOf(c.th) ? themeOf(c.th).name : '';
+  if (c && c.co && c.cl) return 'poziom ' + c.cl + (th ? ' · ' + th : '');
+  return th || 'ogólna, ' + LVL[(c && c.lv) || 3];
+};
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
 const LS = {
@@ -13105,7 +13195,7 @@ const LS = {
   del(k) { try { localStorage.removeItem(k); } catch (e) {} },
   json(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
 };
-const SIZEL = { S: 'mała', M: 'średnia', L: 'duża' };
+const SIZEL = { S: 'mała', M: 'średnia', L: 'duża', T3: '3 × 3', T4: '4 × 4', T5: '5 × 5', T6: '6 × 6', X2: '2× duża', X3: '3× duża', X4: '4× duża' };
 const KEYRE = /^[a-ząćęłńóśźżqvx]$/i;
 const EMOJI_RE = (() => { try { return new RegExp('^(?:\\p{Extended_Pictographic}|\\uFE0F|\\u200D)+$', 'u'); } catch (e) { return new RegExp('^(?:' + K.PIC_SET + '|\\uFE0F|\\u200D)+$'); } })();
 const orv = (v, d) => (v != null ? v : d); // a ?? b for older iPhones
@@ -13122,9 +13212,11 @@ const me = {
   th: themeOf(LS.get('krzk3:th')) ? LS.get('krzk3:th') : '',
   lv: [1, 2, 3, 4].includes(+LS.get('krzk3:lv')) ? +LS.get('krzk3:lv') : 3,
   tc: TCS.includes(+LS.get('krzk3:tc')) ? +LS.get('krzk3:tc') : 0,
-  co: LS.get('krzk3:co') === '1' ? 1 : 0
+  co: LS.get('krzk3:co') === '1' ? 1 : 0,
+  cl: Math.max(1, Math.min(coTop(), +LS.get('krzk3:cl') || coTop())),
+  zm: LS.get('krzk3:zm') === '1' ? 1 : 0
 };
-const sel = () => ({ th: me.th, lv: me.lv, tc: me.tc, co: me.co });
+const sel = () => ({ th: me.th, lv: me.lv, tc: me.tc, co: me.co, cl: me.cl, zm: me.zm });
 const isCoop = () => !!(G && G.def && G.def.co === 1 && G.st && G.st.np === 2); // one team score (both co-op versions)
 const isSim = () => !!(G && G.st && G.st.sim); // together at the same time: shared rack, no turns
 const simNow = () => Date.now() - G.def.t0 * 1000;
@@ -13156,6 +13248,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Komplet:</b> wszystkie 5 kafelków dobrze w jednym ruchu daje <b>+10</b>.</li>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka (zawsze na inne litery niż oddane) i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
+<li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
 <li><b>Kategoria</b>: „Ogólna” albo temat (np. wyścigi). Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). W kategoriach są hasła z tematu na każdym poziomie.</li>
 <li><b>Razem</b> (gra na żywo): jeden wspólny stojak z 6 kafelkami i bez tur, kładziecie kiedy chcecie. Każdy kafelek sprawdza się od razu: dobry zostaje, zły wraca (−1). Punkty i czas są wspólne. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo. <b>Przeciwko sobie</b>: ruch na zmianę, wygrywa ten, kto ma więcej punktów.</li>
 <li><b>Czas</b> w grze na żywo działa jak zegar szachowy: każdy ma swoje minuty na całą grę, a odlicza się tylko w jego turze (pierwszy ruch każdego gracza jest za darmo). Komu skończy się czas, ten przegrywa, niezależnie od punktów.</li>
@@ -13259,7 +13352,11 @@ function choiceButtons(c) {
 function renderLobby() {
   for (const b of $('sizeSeg').children) b.setAttribute('aria-pressed', String(b.dataset.v === me.size));
   $('themeSeg').innerHTML = choiceButtons(me);
-  $('lvlBox').hidden = !!me.th;
+  $('lvlBox').hidden = !!me.th || !!me.co;
+  $('sizeBox').hidden = !!me.co; $('ladBox').hidden = !me.co; $('zmBox').hidden = !!me.co;
+  for (const b of $('zmSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.zm));
+  me.cl = Math.max(1, Math.min(coTop(), me.cl));
+  $('ladSeg').innerHTML = ladderButtons(me.cl, coTop());
   for (const b of $('lvlSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.lv));
   for (const b of $('tcSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.tc));
   for (const b of $('coSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.co));
@@ -13302,6 +13399,8 @@ $('themeSeg').onclick = e => { const b = e.target.closest('button'); if (!b) ret
 $('lvlSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.lv = +b.dataset.v; LS.set('krzk3:lv', String(me.lv)); renderLobby(); };
 $('tcSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.tc = +b.dataset.v; LS.set('krzk3:tc', String(me.tc)); renderLobby(); };
 $('coSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.co = +b.dataset.v ? 1 : 0; LS.set('krzk3:co', String(me.co)); renderLobby(); };
+$('zmSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.zm = +b.dataset.v ? 1 : 0; LS.set('krzk3:zm', String(me.zm)); renderLobby(); };
+$('ladSeg').onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; me.cl = +b.dataset.v; LS.set('krzk3:cl', String(me.cl)); renderLobby(); };
 $('meName').addEventListener('input', () => { me.name = cleanName($('meName').value); LS.set('krzk3:me', me.name); });
 $('duoBtn').onclick = () => createRoom();
 $('soloBtn').onclick = () => createSolo();
@@ -13309,19 +13408,22 @@ $('soloBtn').onclick = () => createSolo();
 // c: { th: theme id ('' = general), lv: difficulty 1-4 (only for the general category), tc: minutes per player (0 = no clock),
 //      co: 1 = together (one team score, live games only) }
 async function makeDef(np, first, names, size, c) {
-  toast('Układam krzyżówkę z nowych haseł…', 8000);
+  const lad = c && c.co && LADDER[c.cl] ? LADDER[c.cl] : null;
+  if (lad) size = lad.s;
+  toast(K.SIZES[size] && K.SIZES[size].R > 12 ? 'Układam dużą krzyżówkę, to potrwa kilka sekund…' : 'Układam krzyżówkę z nowych haseł…', 15000);
   await new Promise(r => setTimeout(r, 30));
   const seen = seenMap();
   for (let i = 0; i < 6; i++) {
     const seed = crypto.getRandomValues(new Uint32Array(1))[0];
     const t = c && c.th ? themeOf(c.th) : null;
-    const opts = t ? { theme: t.mask, key: t.id } : { level: (c && c.lv) || 3, levels: LEVELS, key: 'lv' };
+    const opts = t ? { theme: t.mask, key: t.id } : { level: lad ? lad.lv : (c && c.lv) || 3, levels: LEVELS, key: 'lv' };
     const lay = K.generate(BANK, size, seed, seen, opts);
     if (lay) {
       $('toast').classList.remove('on');
       const def = { seed, np, first, names, lay, sw2: 1 };
       if (np === 2 && c && c.tc) { def.tc = c.tc * 60; def.t0 = Math.floor(Date.now() / 1000); }
       if (np === 2 && c && c.co) { def.co = 1; def.sim = 1; def.t0 = Math.floor(Date.now() / 1000); }
+      else if (c && c.zm) def.zm = 1;
       return def;
     }
   }
@@ -13334,7 +13436,7 @@ async function createSolo() {
   const def = await makeDef(1, 0, [me.name || 'Ty', ''], me.size, c);
   $('duoBtn').disabled = $('soloBtn').disabled = false;
   if (!def) return;
-  store.saveSolo(K.encodeGame(BANK, def, []), { th: c.th, lv: c.th ? 0 : c.lv });
+  store.saveSolo(K.encodeGame(BANK, def, []), c.co ? { th: c.th, lv: 0, co: 1, cl: c.cl } : { th: c.th, lv: c.th ? 0 : c.lv });
   if (location.hash === '#trening') openSolo(true); else location.hash = '#trening';
 }
 async function createRoom() {
@@ -13345,7 +13447,7 @@ async function createRoom() {
   $('duoBtn').disabled = $('soloBtn').disabled = false;
   if (!def) return;
   const rid = rid8(10);
-  const r = { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: [me.name, ''], seat: 0, fresh: true, c: { th: c.th, lv: c.th ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0 } };
+  const r = { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: [me.name, ''], seat: 0, fresh: true, c: { th: c.th, lv: c.th || c.co ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0, cl: c.co ? c.cl : 0, zm: c.co ? 0 : c.zm ? 1 : 0 } };
   store.saveRoom(rid, r);
   location.hash = '#pokoj-' + rid;
 }
@@ -13438,7 +13540,7 @@ async function flushPending(n) {
   if (G && G.kind === 'room') paintSub();
 }
 function stMsg(rid, r) { return { v: 1, t: 'st', g: r.code, at: r.at, n: r.n, nm: r.names, s: r.seat, cid: CID, c: r.c || undefined }; }
-const cleanChoice = c => (c && typeof c === 'object' ? { th: themeOf(c.th) ? c.th : '', lv: [1, 2, 3, 4].includes(c.lv) ? c.lv : 0, tc: TCS.includes(c.tc) ? c.tc : 0, co: c.co === 1 ? 1 : 0 } : null);
+const cleanChoice = c => (c && typeof c === 'object' ? { th: themeOf(c.th) ? c.th : '', lv: [1, 2, 3, 4].includes(c.lv) ? c.lv : 0, tc: TCS.includes(c.tc) ? c.tc : 0, co: c.co === 1 ? 1 : 0, cl: c.cl >= 1 && c.cl <= LTOP ? c.cl | 0 : 0, zm: c.zm === 1 ? 1 : 0 } : null);
 function afterFirstPoll(n) {
   const r = store.room(n.rid);
   if (!r) return;
@@ -13634,6 +13736,7 @@ function remoteState(g, prev, d, fromPoll) {
   if (r && !mineSent && !fromPoll) {
     flash(r.cells, r.missCells, r.cells);
     toast(summary(r), 4200);
+    if (r.zon) setTimeout(() => toast(ZM_TXT, 7000), 4300);
     if (myTurn()) { notifyTurn(); if (navigator.vibrate) try { navigator.vibrate(60); } catch (e) {} }
   }
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
@@ -13684,7 +13787,9 @@ function sizeBoard() {
   if (!G || !G.puz) return;
   const w = $('boardWrap'), p = G.puz;
   const fitW = Math.floor((w.clientWidth - 16 - p.cols) / p.cols), fitH = Math.floor((w.clientHeight - 12 - p.rows) / p.rows);
-  const cs = Math.max(30, Math.min(66, Math.min(fitW, Math.max(fitH, 36))));
+  const tall = p.rows > 12;
+  w.classList.toggle('tall', tall);
+  const cs = tall ? Math.max(30, Math.min(60, fitW)) : Math.max(30, Math.min(66, Math.min(fitW, Math.max(fitH, 36))));
   if (G.cs !== cs) { G.cs = cs; $('board').style.setProperty('--cs', cs + 'px'); fitClues($('board')); }
 }
 new ResizeObserver(() => sizeBoard()).observe($('boardWrap'));
@@ -13849,6 +13954,7 @@ function commit(mv) {
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
   toast((res.all ? 'KOMPLET! ' : '') + summary(res), 3600);
+  if (res.zon) setTimeout(() => toast(ZM_TXT, 7000), 3700);
   const mine = G, n = G.moves.length;
   const same = () => G === mine && G.moves.length === n;
   if (G.st.over) setTimeout(() => same() && showResults(), 1400);
@@ -14006,7 +14112,7 @@ function paintSub() {
   if (!G) return;
   const sub = $('gSub');
   const so = G.kind === 'solo' ? store.solo() : null, rc = G.kind === 'room' ? (store.room(G.rid) || {}).c : so && so.c;
-  const lab = (rc ? ' · ' + esc(choiceLabel(rc)) : '') + (isCoop() ? ' · razem' : '');
+  const lab = (rc ? ' · ' + esc(choiceLabel(rc)) : '') + (isCoop() ? ' · razem' : '') + (G.def && G.def.zm ? ' · zmyłki' : '');
   if (G.kind === 'solo') { sub.innerHTML = `Trening · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}${lab}`; return; }
   const n = NET;
   let dot = 'wait', txt = 'Łączenie…';
@@ -14056,7 +14162,12 @@ function scoresHTML() {
     return `<div class="pl${turn ? ' turn' : ''}" style="--pc:var(--${turn ? 'q' : 'p'}${p})"><span class="dot"></span><span class="nm">${label}</span>${clk}${isCoop() ? '' : `<b>${st.scores[p]}</b>`}</div>`;
   }).join('') + (isCoop() ? `<div class="bag team">razem<b>${st.scores[0] + st.scores[1]}</b></div>` : '') + `<div class="bag">worek<b>${st.deck.length}</b></div>`;
 }
+const ZM_TXT = 'Końcówka ze zmyłkami: worek jest pusty, a na stojakach są litery, które nigdzie nie pasują. Zostaw je: każda da +1 na koniec. Położona to −1.';
 function statusHTML() {
+  const s = statusCore();
+  return G.st && G.st.zon && !G.st.over ? '<p class="zm">Zmyłki w grze: zostawiona +1, położona −1.</p>' + s : s;
+}
+function statusCore() {
   const st = G.st;
   if (st.over) return `<p>${st.end === 'time' ? (st.sim ? 'Koniec wspólnego czasu.' : `Koniec czasu: ${esc(nameOfP(st.flag))}.`) : st.end === 'full' ? 'Plansza pełna, koniec gry.' : st.end === 'quit' ? 'Gra zakończona.' : 'Koniec gry: od 6 tur nikt nie położył kafelka.'}</p><button class="btn pri" data-act="res" type="button">Wyniki</button>`;
   if (G.swap) return `<p>Zaznacz kafelki do wymiany. W worku: ${st.deck.length}.</p>`;
@@ -14096,6 +14207,7 @@ function paint() {
     if (sp.textContent !== txt) sp.textContent = txt;
   }
   for (const [id, el] of G.hels) el.classList.toggle('on', id === G.sel);
+  if (G.puz.rows > 12 && G.selCell != null && G.selCell !== G.shownCell) { G.shownCell = G.selCell; const c = G.els.get(G.selCell); if (c) c.el.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
   $('scores').innerHTML = scoresHTML();
   $('status').innerHTML = statusHTML();
   const sim = !!st.sim, rack = sim ? st.rack.map(id => st.tiles[id]) : st.racks[isSeat(myP()) ? myP() : 0], mine = myTurn(), hide = st.np === 2 && !sim && !isSeat(G.seat);
@@ -14152,10 +14264,13 @@ function showResults() {
   if (isCoop()) {
     const sum = st.scores[0] + st.scores[1], all = G.puz.entries.length;
     const done = G.puz.entries.filter(e => e.cells.every(k => st.owner.has(k))).length;
-    openSheet('Wyniki', `<p class="big">${st.end === 'full' ? 'Ułożone! ' : ''}Razem ${sum} pkt</p>
+    const lvNow = ((store.room(G.rid) || {}).c || {}).cl || ladderOf(G.def.lay);
+    if (st.end === 'full' && lvNow && lvNow >= coTop() && lvNow < LTOP) { LS.set('krzk3:coTop', String(lvNow + 1)); me.cl = lvNow + 1; LS.set('krzk3:cl', String(me.cl)); }
+    const nextBtn = st.end === 'full' && lvNow && lvNow < LTOP && isSeat(G.seat) ? `<button class="btn pri" data-act="next" data-v="${lvNow + 1}" type="button">Poziom ${lvNow + 1}: ${LADDER[lvNow + 1].name}</button>` : '';
+    openSheet('Wyniki', `${st.end === 'full' && lvNow ? `<p class="big">Poziom ${lvNow} ukończony!</p>` : ''}<p class="big">${st.end === 'full' && !lvNow ? 'Ułożone! ' : ''}Razem ${sum} pkt</p>
       <p>${st.end === 'time' ? `${st.sim ? 'Skończył się wspólny czas' : `Czas minął: ${esc(nameOfP(st.flag))}`}. Ułożyliście ${done} z ${all} haseł.` : st.end === 'full' ? `Cała plansza ułożona: ${all} haseł.` : st.end === 'quit' ? `Zakończyliście grę. Ułożone hasła: ${done} z ${all}.` : `Przez 6 tur nikt nie położył kafelka. Ułożyliście ${done} z ${all} haseł.`}</p>
       <ol class="res">${[0, 1].map(p => `<li style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${p === G.seat ? ' (Ty)' : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
-      <div class="stack">${isSeat(G.seat) ? '<button class="btn pri" data-act="again" type="button">Nowa gra w tym pokoju</button>' : ''}
+      <div class="stack">${nextBtn}${isSeat(G.seat) ? `<button class="btn${nextBtn ? '' : ' pri'}" data-act="again" type="button">Nowa gra w tym pokoju</button>` : ''}
       <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
     return;
   }
@@ -14165,19 +14280,22 @@ function showResults() {
   else title = ps[0] === G.seat ? 'Wygrywasz!' : `Wygrywa ${nameOfP(ps[0])}!`;
   openSheet('Wyniki', `<p class="big">${esc(title)}</p>
     <p>${st.end === 'time' ? `Czas minął: ${esc(nameOfP(st.flag))}. Przegrywa niezależnie od punktów.` : st.end === 'full' ? 'Plansza jest pełna.' : 'Przez 6 tur nikt nie położył kafelka.'}</p>
-    <ol class="res">${ps.map((p, i) => `<li class="${i === 0 && (st.np === 1 || st.scores[0] !== st.scores[1]) ? 'top' : ''}" style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${st.np === 2 && p === G.seat ? ' (Ty)' : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
+    <ol class="res">${ps.map((p, i) => `<li class="${i === 0 && (st.np === 1 || st.scores[0] !== st.scores[1]) ? 'top' : ''}" style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${st.np === 2 && p === G.seat ? ' (Ty)' : ''}${st.zbonus && st.zbonus[p] ? ` <small>(w tym zmyłki +${st.zbonus[p]})</small>` : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
     <div class="stack">${G.kind === 'solo' || isSeat(G.seat) ? `<button class="btn pri" data-act="again" type="button">${st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowy trening'}</button>` : ''}
     <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
 }
 function newRoomSheet() {
   if (!G || G.kind !== 'room' || !isSeat(G.seat)) return;
   const rc = (store.room(G.rid) || {}).c || {};
-  const c = { th: themeOf(rc.th) ? rc.th : '', lv: rc.lv || me.lv, tc: TCS.includes(rc.tc) ? rc.tc : 0, co: (G.def ? G.def.co === 1 : rc.co === 1) ? 1 : 0 };
+  const c = { th: themeOf(rc.th) ? rc.th : '', lv: rc.lv || me.lv, tc: TCS.includes(rc.tc) ? rc.tc : 0, co: (G.def ? G.def.co === 1 : rc.co === 1) ? 1 : 0,
+    cl: Math.max(1, Math.min(coTop(), rc.cl || (G.def ? ladderOf(G.def.lay) : 0) || me.cl)), zm: G.def && G.def.zm ? 1 : rc.zm ? 1 : 0 };
   const draw = () => {
     $('sheetBody').innerHTML = `<div class="lbl">Kategoria</div><div class="chips" data-k="th">${choiceButtons(c)}</div>
-      ${c.th ? '' : `<div class="lbl">Poziom</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${c.lv === v}">${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
+      ${c.co ? `<div class="lbl">Poziom drużyny</div><div class="seg s5 lad" data-k="cl">${ladderButtons(c.cl, coTop())}</div>` : ''}
+      ${c.th || c.co ? '' : `<div class="lbl">Poziom</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${c.lv === v}">${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
       <div class="lbl">Gra</div><div class="seg s2" data-k="co"><button type="button" data-v="0" aria-pressed="${!c.co}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.co}">Razem<small>wspólne kafelki</small></button></div>
       <div class="lbl">${c.co ? 'Czas (wspólny)' : 'Czas (każdy gracz)'}</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
+      ${c.co ? '' : `<div class="lbl">Końcówka</div><div class="seg s2" data-k="zm"><button type="button" data-v="0" aria-pressed="${!c.zm}">Zwykła<small>bez niespodzianek</small></button><button type="button" data-v="1" aria-pressed="${!!c.zm}">Ze zmyłkami<small>kafelki-pułapki</small></button></div>`}
       <div class="stack"><button class="btn pri" data-a="go" type="button">Zacznij nową grę</button></div>`;
   };
   openSheet('Nowa gra w tym pokoju', '', () => { $('sheetBody').onclick = null; });
@@ -14186,7 +14304,8 @@ function newRoomSheet() {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.a === 'go') { $('sheetBody').onclick = null; newRoomGame(c); return; }
     const k = b.parentElement && b.parentElement.dataset.k;
-    if (k === 'th') c.th = b.dataset.th; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'co') c.co = +b.dataset.v ? 1 : 0; else return;
+    if (b.disabled) return;
+    if (k === 'th') c.th = b.dataset.th; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'co') c.co = +b.dataset.v ? 1 : 0; else if (k === 'cl') c.cl = +b.dataset.v; else if (k === 'zm') c.zm = +b.dataset.v ? 1 : 0; else return;
     draw();
   };
 }
@@ -14198,7 +14317,7 @@ async function newRoomGame(c) {
   const def = await makeDef(2, first, [G.names[0] || '', G.names[1] || ''], size, c);
   if (!def || !G || G.kind !== 'room') return;
   const r = store.room(G.rid) || {};
-  Object.assign(r, { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: G.names, seat: G.seat, c: { th: c.th, lv: c.th ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0 } });
+  Object.assign(r, { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: G.names, seat: G.seat, c: { th: c.th, lv: c.th || c.co ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0, cl: c.co ? c.cl : 0, zm: c.co ? 0 : c.zm ? 1 : 0 } });
   store.saveRoom(G.rid, r);
   const g = decodeSafe(r.code);
   G.def = null;
@@ -14230,6 +14349,7 @@ document.addEventListener('click', async e => {
   else if (act === 'swapgo') doSwap();
   else if (act === 'hint') hint();
   else if (act === 'pass') { closeSheet(); pass(); }
+  else if (act === 'next') { const rc = (store.room(G.rid) || {}).c || {}; closeSheet(); newRoomGame({ th: rc.th || '', lv: 0, tc: rc.tc || 0, co: 1, cl: +a.dataset.v }); }
   else if (act === 'quit') { closeSheet(); if (await ask('Zakończyć grę?', 'Oboje zobaczycie wynik drużyny.', 'Zakończ')) commitSim({ t: 3 }); }
   else if (act === 'res') showResults();
   else if (act === 'invite') inviteSheet(false);
