@@ -1,0 +1,89 @@
+@ Motoryzacja
+# Samochody i motocykle: marki, modele, części, jazda, przepisy, drogi, PRL-owskie auta. W tej kategorii plansza ma tylko hasła z tematu.
+=! Motoryzacja
+AUTO|samochód
+SAMOCHÓD|auto
+MOTOR|silnik
+SILNIK|motor
+MOTOCYKL|motor
+SKUTER|motorower
+OPONA|guma na kole
+OPONA|koło
+GARAŻ|dla auta
+BENZYNA|paliwo
+BENZYNA|tankowanie
+PALIWO|benzyna
+BAK|zbiornik paliwa
+WLEW|_ paliwa
+GAZ|pedał w aucie
+GAZ|pedał
+SPRZĘGŁO|pedał
+BAGAŻNIK|kufer auta
+MECHANIK|naprawia auta
+PRAWKO|prawo jazdy
+JECHAĆ|autem
+TAKSÓWKA|drogo nocą
+TAXI|taksówka
+TIR|ciężarówka
+TIR|🚚
+PKS|autobusy
+PKS|autobus
+TRAKTOR|ciągnik
+WALEC|maszyna drogowa
+OBWODNICA|droga wokół miasta
+SZOSA|droga
+RUCH|_ drogowy
+ZNAK|_ drogowy
+P|parking (znak)
+ZIMA|zaskakuje drogowców
+SÓL|na drogach
+OŚ|koła
+TYŁ|_em do kierunku jazdy
+RYK|_ silnika
+MOC|_ silnika
+KM|moc silnika (skrót)
+A|prawo jazdy na motocykl
+B|prawo jazdy na auto
+L|litera nauki jazdy
+ELKA|auto nauki jazdy
+KR|Kraków na rejestracji
+NO|Olsztyn na rejestracji
+PO|Poznań na rejestracji
+NE|Elbląg na rejestracji
+EL|Łódź na rejestracji
+WA|Warszawa na rejestracji
+GD|Gdańsk na rejestracji
+DW|Wrocław na rejestracji
+SK|Katowice na rejestracji
+LU|Lublin na rejestracji
+BI|Białystok na rejestracji
+RZ|Rzeszów na rejestracji
+TK|Kielce na rejestracji
+OP|Opole na rejestracji
+ZS|Szczecin na rejestracji
+CB|Bydgoszcz na rejestracji
+CT|Toruń na rejestracji
+GA|Gdynia na rejestracji
+SUV|miejska terenówka
+VAN|dostawczy bus
+LPG|gaz do aut
+ABS|układ przeciwblokujący
+ESP|stabilizacja toru jazdy
+BMW|bawarska marka aut
+KIA|koreańska marka aut
+FSO|fabryka Polonezów
+FSM|fabryka Maluchów
+WSK|motocykl ze Świdnika
+SHL|kielecki motocykl
+VW|Volkswagen (skrót)
+AUDI|marka z czterema kółkami
+FORD|marka z Detroit
+OPEL|marka z błyskawicą
+SAAB|szwedzka marka aut
+SEAT|hiszpańska marka aut
+MERC|auto z gwiazdą (pot.)
+JEEP|wojskowa terenówka
+DŻIP|terenówka (pot.)
+ŁADA|radziecka marka aut
+QUAD|czterokołowiec
+ERKA|karetka (pot.)

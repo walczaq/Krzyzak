@@ -1,0 +1,59 @@
+# Krzyżak: instrukcje dla Claude Code
+
+Krzyżak to polska skandynawka na kafelkach dla dwojga (gra na żywo w przeglądarce telefonu), którą Filip gra ze znajomymi.
+Strona: https://walczaq.github.io/Krzyzak/ (GitHub Pages z gałęzi `main`, plik `index.html`). Opis gry: `README.md`.
+Plan pracy w segmentach: `docs/ROADMAP.md`. Przed pracą przeczytaj swój segment i odhacz go po skończeniu.
+
+## Zasady współpracy z Filipem
+
+- Odpowiadaj po polsku, krótko (czyta na telefonie), najpierw wynik, potem szczegóły.
+- Przy twierdzeniach dodawaj pewność: [Certain] / [Likely] / [Guessing]. Skróty rozwijaj przy pierwszym użyciu.
+- Fakty (sport, nauka, historia) sprawdzaj w źródłach, gdy nie masz pewności. Lepiej pominąć hasło niż wpisać błędne.
+- Commity po polsku; na końcu wiadomości commita dwie linie atrybucji, jakie podaje sesja (Co-Authored-By i Claude-Session).
+- Wypychaj na `main` (strona aktualizuje się sama po ok. minucie). Nigdy nie wypychaj do `walczaq/guideapp`.
+
+## Budowanie i testy
+
+```
+python3 build.py                     # src/ -> index.html (cała gra w jednym pliku; obok sw.js do powiadomień)
+node tools/meta.js                   # poziomy i kategorie: liczności, ostrzeżenia (musi być bez UWAGA)
+python3 tools/check_bank.py          # kontrola całego banku
+python3 -I tools/new_pairs_check.py KATALOG   # nowe pary przed dopisaniem do banku
+node test/engine_test.js             # generator, zasady, kody gier (rtFail: 0, fails: 0)
+# testy w przeglądarce: najpierw serwery
+python3 -m http.server 8765 --bind 127.0.0.1 &  python3 test/mock_ntfy.py &
+python3 test/live_test.py; python3 test/clock_test.py; python3 test/coop_test.py; python3 test/ladder_test.py
+python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py
+```
+
+Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome`. Błędy ładowania fontów Google (ERR_TUNNEL) są normalne w piaskownicy.
+
+## Bank haseł: zasady, które chronią trwające gry
+
+- `src/bank/NN_nazwa.txt`, linie `ODPOWIEDŹ|hasło`. Linia `# Nagłówek` zaczyna sekcję (nagłówek = nazwa sekcji używana przez kategorie). Każdy `#` zaczyna nową sekcję, więc w środku pliku nie pisz innych komentarzy.
+- Kolejność wszystkich linii jest częścią kodu gry. **Dopisuj tylko na końcu ostatniego pliku albo w nowym pliku o wyższym numerze.** Nie zmieniaj i nie usuwaj istniejących linii.
+- Złe hasło wycofujesz: przepisz linię bez zmian do `src/retired.txt` (generator przestaje jej używać), a poprawioną wersję dopisz na końcu banku.
+- Odpowiedź: tylko wielkie litery polskiego alfabetu (A–Z i ĄĆĘŁŃÓŚŹŻ), bez cyfr, spacji i myślników. Na planszę trafiają odpowiedzi do 9 liter (dłuższe nie mają sensu).
+- Hasło: do 24 znaków (wyjątek: hasło zaczynające się od `_`). `_` w środku hasła oznacza brakujący fragment (uzupełnianka).
+
+## Jakość haseł (stare błędy, których nie powtarzamy)
+
+- Żadnych nazw liter i ich zapisów fonetycznych jako odpowiedzi (EM, EL, KA, IKS, ES...) ani odwrotnie.
+- Żadnych fragmentów słów bez kontekstu i haseł bez sensu ("? Nie", luźne końcówki). Jeśli hasło jest uzupełnianką, musi mieć `_` i jednoznaczny kontekst.
+- Odpowiedź (ani jej rdzeń) nie może występować w haśle (`new_pairs_check.py` zgłasza LEAK).
+- Fakty muszą się zgadzać i być aktualne na dziś; daty i liczby tylko te pewne. Nic, co się szybko zmienia (np. "aktualny mistrz"), bez roku.
+- Hasło ma pasować do odpowiedzi w mianowniku liczby pojedynczej, chyba że wyraźnie wskazuje inaczej ("(pot.)", "_", liczba mnoga).
+- Nie powtarzaj par z banku ani z `retired.txt`. Ta sama odpowiedź może mieć wiele różnych haseł, to dobrze.
+
+## Kategorie
+
+- Pliki `src/tematy/NN_id.txt`: `@ Nazwa`, potem `ODPOWIEDŹ|hasło` (para z banku), `= Nagłówek` (cała sekcja banku) albo `=! Nagłówek` (sekcja tylko dla tej kategorii: jej hasła nie trafiają do gry ogólnej, poziom 5).
+- W grze z kategorią **cała plansza składa się wyłącznie z haseł tej kategorii** (`generate` w `src/core.js`). Hasło w kategorii musi dotyczyć tematu, ogólne łączniki się nie liczą.
+- Kategoria jest do wyboru, gdy ma co najmniej 3000 par (`THEME_MIN` w `src/index.src.html`); wcześniej widać licznik X/3000.
+- Do zapełnienia plansz kategoria potrzebuje dużo krótkich odpowiedzi (1–4 litery) z hasłami z tematu: skróty, symbole, uzupełnianki, kody.
+- Nowe hasła kategorii dopisuj w nowym pliku banku (np. `src/bank/27_kuchnia.txt` z nagłówkiem `# Kuchnia`) i dodaj `=! Kuchnia` do pliku kategorii.
+- Sprawdzenie zapełniania: `node tools/theme_fill.js ID` (ile plansz S/M/L i drabinki da się ułożyć z samej kategorii).
+
+## Kod gry (skrót)
+
+`src/core.js`: bank, generator, zasady, kody gier (formaty 3–11, opis przy `encodeGame`). Formaty: 3/4 zwykła/z zegarem (stare), 5/6 Razem na zmianę (stare), 7/8 Razem jednocześnie, 11 z bajtem flag (zegar, nowa wymiana, zmyłki). Zmiany zasad wprowadzaj tak, by stare kody grały po staremu (flaga albo nowy format).

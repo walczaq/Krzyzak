@@ -78,6 +78,7 @@ body.ingame{overflow:hidden}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 14px}
 .chips button{min-height:40px;border:2px solid var(--ink);border-radius:999px;padding:6px 13px;background:var(--bg);font-weight:700;font-size:14px}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chips button:disabled{opacity:.5;border-style:dashed}.chips button small{font-weight:500;font-size:11px}
 .pl .clk{font-variant-numeric:tabular-nums;font-size:13px;font-weight:700;opacity:.85;margin-left:4px}
 .pl .clk.low{color:var(--bad);opacity:1}
 .primary{width:100%;height:54px;border:0;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:800;font-size:18px}
@@ -264,9 +265,10 @@ h4{margin:14px 0 6px;font-size:17px}
       <div class="seg s2" id="zmSeg">
         <button type="button" data-v="0">Zwykła<small>bez niespodzianek</small></button>
         <button type="button" data-v="1">Ze zmyłkami<small>kafelki-pułapki</small></button>
-      </div></div>
+      </div>
+      <p class="tag">Zmyłki: gdy worek się skończy, część kafelków nigdzie nie pasuje. Zostawiona +1, położona −1. <button class="link" type="button" data-zmhelp="1">Jak to działa?</button></p></div>
       <button class="primary" id="duoBtn" type="button">Zagraj z kimś na żywo</button>
-      <button class="secondary" id="soloBtn" type="button">Trening solo</button>
+      <button class="secondary" id="soloBtn" type="button">Rozwiązywanie solo</button>
       <p class="note">Dostaniesz link do pokoju. Wyślij go raz, np. na Instagramie. Potem każdy ruch pojawia się u drugiej osoby od razu.</p>
     </section>
     <section class="card" aria-labelledby="hList">
@@ -11594,6 +11596,1512 @@ ROPA|_ naftowa
 SITO|_ do mąki
 TROP|_ zwierzyny
 TURA|druga _ wyborów
+# Motorsport
+SENNA|Ayrton z Brazylii
+SENNA|zginął na Imoli w 1994
+SENNA|mistrz F1 1988
+SENNA|mistrz F1 1990 i 1991
+SENNA|rekordzista Monako
+SENNA|rywal Prosta
+SENNA|hipersamochód McLarena
+PROST|Alain, Francuz z F1
+PROST|czterokrotny mistrz F1
+PROST|mistrz z Williamsem 1993
+PROST|rywal Senny
+LAUDA|Niki z Austrii
+LAUDA|przeżył pożar w 1976
+LAUDA|mistrz z Ferrari 1975
+LAUDA|mistrz z McLarenem 1984
+LAUDA|trzykrotny mistrz F1
+HUNT|James z McLarena
+HUNT|rywal Laudy w 1976
+HUNT|playboy, mistrz F1
+HAMILTON|Lewis, Brytyjczyk z F1
+HAMILTON|rekordzista wygranych GP
+HAMILTON|kierowca Ferrari od 2025
+HAMILTON|mistrz z McLarenem 2008
+HAMILTON|sir Lewis z F1
+SCHUMI|Michael z Ferrari (pot.)
+SCHUMI|siedem tytułów (pot.)
+MICK|_ Schumacher z Haasa
+RALF|brat Schumiego
+MICHAEL|_ Schumacher
+VETTEL|Sebastian z Niemiec
+VETTEL|mistrz 2010–2013
+VETTEL|najmłodszy mistrz F1
+VETTEL|Monza 2008 w Toro Rosso
+VETTEL|Seb z Red Bulla
+ALONSO|Fernando z Asturii
+ALONSO|Hiszpan z Astona Martina
+ALONSO|mistrz z Renault
+ALONSO|wygrał Le Mans z Toyotą
+RAIKKONEN|Kimi, mistrz 2007
+RAIKKONEN|Fin zwany Icemanem
+RAIKKONEN|Iceman z Ferrari
+HAKKINEN|Mika, mistrz 1998 i 1999
+HAKKINEN|latający Fin z McLarena
+ROSBERG|Nico z Mercedesa
+ROSBERG|Keke, mistrz 1982
+ROSBERG|ojciec i syn, mistrzowie
+NORRIS|Lando z McLarena
+NORRIS|Brytyjczyk z McLarena
+PIASTRI|Oscar z Australii
+PIASTRI|Australijczyk z McLarena
+LECLERC|Charles z Monako
+LECLERC|Monakijczyk z Ferrari
+SAINZ|Carlos z rajdów i F1
+SAINZ|dwukrotny mistrz WRC
+SAINZ|zwycięzca Dakaru 2024
+SAINZ|Hiszpan z Williamsa
+RUSSELL|George z Mercedesa
+ALBON|Alex z Williamsa
+ALBON|Taj z Williamsa
+GASLY|Pierre z Alpine
+GASLY|zwycięzca Monzy 2020
+OCON|Esteban z Haasa
+OCON|wygrał GP Węgier 2021
+STROLL|Lance z Astona
+STROLL|Lance z Kanady
+BOTTAS|Valtteri z Finlandii
+BOTTAS|Fin, partner Hamiltona
+MAGNUSSEN|Kevin z Danii
+TSUNODA|Yuki z Japonii
+PEREZ|Sergio z Meksyku
+PEREZ|Checo z Red Bulla
+RICCIARDO|Daniel z Australii
+RICCIARDO|pił szampana z buta
+BUTTON|Jenson, mistrz 2009
+MASSA|Felipe z Brazylii
+MASSA|wicemistrz 2008
+WEBBER|Mark z Red Bulla
+WEBBER|Mark z Australii
+COULTHARD|David ze Szkocji
+IRVINE|Eddie z Ferrari
+BERGER|Gerhard z Austrii
+ALESI|Jean z Ferrari
+PATRESE|Riccardo z Włoch
+GILLES|_ Villeneuve
+JACQUES|syn Gillesa
+MANSELL|Nigel z wąsem
+MANSELL|Nigel z Williamsa
+PIQUET|Nelson z Brazylii
+EMERSON|_ Fittipaldi
+JONES|Alan, mistrz 1980
+SCHECKTER|Jody, mistrz 1979
+ANDRETTI|Mario, mistrz 1978
+ANDRETTI|Mario z Indy 500
+RINDT|mistrz pośmiertny 1970
+HULME|Denny z Nowej Zelandii
+HULME|Denny, mistrz 1967
+SURTEES|mistrz na 2 i 4 kołach
+HAWTHORN|Mike, mistrz 1958
+BRABHAM|mistrz w swoim bolidzie
+CLARK|Jim, mistrz 1963 i 1965
+STEWART|Jackie z Tyrrella
+FANGIO|Juan Manuel z Argentyny
+ASCARI|Alberto, mistrz 1952
+ASCARI|mistrz 1952 i 1953
+FARINA|Nino, pierwszy mistrz F1
+MOSS|Stirling bez tytułu F1
+MOSS|Stirling z Anglii
+GURNEY|szampanem polał podium
+ICKX|Jacky z Belgii
+ICKX|6 zwycięstw w Le Mans
+PETERSON|Ronnie ze Szwecji
+REGAZZONI|Clay ze Szwajcarii
+LAFFITE|Jacques z Ligiera
+CEVERT|François z Tyrrella
+TRULLI|Jarno z Włoch
+MONTOYA|Juan Pablo z Kolumbii
+HEIDFELD|Nick, partner Kubicy
+KUBICA|Robert z Krakowa
+KUBICA|pierwszy Polak w F1
+KUBICA|kierowca BMW Sauber
+KUBICA|Polak z Williamsa 2019
+KUBICA|wypadek w Montrealu 2007
+KUBICA|Robert z F1 i Le Mans
+KUBICA|zwycięzca GP Kanady
+ZANARDI|Alex, paraolimpijczyk
+SATO|Takuma z Japonii
+WOLFF|Toto z Mercedesa
+HORNER|Christian z Red Bulla
+HORNER|były szef Red Bulla
+BRIATORE|Flavio z Benettona
+TODT|Jean, szef Ferrari
+TODT|prezydent FIA 2009–2021
+BERNIE|_ Ecclestone
+MOSLEY|Max, szef FIA
+VASSEUR|Fred, szef Ferrari
+BINOTTO|Mattia z Ferrari
+BRAWN|Ross, strateg Schumiego
+NEWEY|projektant Red Bulla
+NEWEY|Adrian z Astona Martina
+CHAPMAN|Colin, twórca Lotusa
+TYRRELL|Ken, szef zespołu
+TYRRELL|stajnia Stewarta
+WILLIAMS|Frank _, szef zespołu
+WILLIAMS|zespół Kubicy w 2019
+DENNIS|Ron z McLarena
+JORDAN|Eddie, zespół F1
+MINARDI|zespół z Faenzy
+SAUBER|szwajcarski zespół F1
+SAUBER|zespół z Hinwil
+HAAS|amerykański zespół F1
+ALPINE|zespół z Enstone
+RENAULT|mistrz F1 2005 i 2006
+MATRA|mistrz F1 1969
+COOPER|mistrz F1 1959 i 1960
+COOPER|Mini _, Monte Carlo 1964
+VANWALL|mistrz F1 1958 (zespół)
+BRM|mistrz F1 1962 (zespół)
+BRM|zespół Grahama Hilla
+LIGIER|francuski zespół F1
+ARROWS|zespół Damona Hilla 1997
+JAGUAR|zespół F1 2000–2004
+TOYOTA|zespół F1 2002–2009
+HONDA|silniki Astona od 2026
+HONDA|silniki do Red Bulla
+BENETTON|stajnia z Enstone
+STEWART|zespół Jackiego, 1997–99
+MCLAREN|Bruce z Nowej Zelandii
+MCLAREN|tytuł zespołów 2024
+MERCEDES|8 tytułów z rzędu
+FERRARI|Enzo, il Commendatore
+FERRARI|czerwony zespół F1
+BMW|_ Sauber, zespół Kubicy
+AUDI|zespół F1 od 2026
+CADILLAC|11. zespół F1 od 2026
+FORD|_ Cosworth DFV
+COSWORTH|producent silnika DFV
+GROSJEAN|pożar w Bahrajnie 2020
+BIANCHI|Jules, Suzuka 2014
+ZHOU|pierwszy Chińczyk w F1
+KVYAT|Daniił z Rosji
+KVYAT|Torpeda z F1
+LAWSON|Liam z Nowej Zelandii
+HADJAR|Isack, debiutant 2025
+ANTONELLI|Kimi z Mercedesa
+BEARMAN|Oliver z Haasa
+BORTOLETO|Gabriel z Brazylii
+COLAPINTO|Franco z Argentyny
+DOOHAN|Jack z Alpine
+LATIFI|Nicholas z Kanady
+ERICSSON|Marcus, Indy 500 2022
+MALDONADO|Pastor z Wenezueli
+PETROV|Witalij z Rosji
+GLOCK|Timo z Niemiec
+FRENTZEN|Heinz-Harald z Niemiec
+PANIS|Olivier, Monako 1996
+HERBERT|Johnny z Benettona
+NANNINI|Alessandro z Benettona
+WATSON|John z McLarena
+PIRONI|Didier z Ferrari
+TAMBAY|Patrick z Ferrari
+ARNOUX|René z Renault
+JABOUILLE|Jean-Pierre z Renault
+REUTEMANN|Carlos z Argentyny
+AMON|Chris, pechowiec z F1
+COLLINS|Peter z Ferrari
+NUVOLARI|Tazio z Mantui
+ROSEMEYER|Bernd z Auto Union
+CHIRON|Louis z Monako
+ROBERT|_ Kubica
+FERNANDO|_ Alonso
+SEBASTIAN|_ Vettel
+CHARLES|_ Leclerc
+CARLOS|_ Sainz
+OSCAR|_ Piastri
+GEORGE|_ Russell
+NICO|_ Rosberg
+KEKE|_ Rosberg
+JENSON|_ Button
+FELIPE|_ Massa
+RUBENS|_ Barrichello
+NELSON|_ Piquet
+JACKIE|_ Stewart
+JIM|_ Clark
+GRAHAM|_ Hill
+JOCHEN|_ Rindt
+JUAN|_ Manuel Fangio
+JODY|_ Scheckter
+MARIO|_ Andretti
+ALAN|_ Jones
+DENNY|_ Hulme
+JOHN|_ Surtees
+STIRLING|_ Moss
+JAMES|_ Hunt
+VALTTERI|_ Bottas
+DANIEL|_ Ricciardo
+SERGIO|_ Pérez
+ESTEBAN|_ Ocon
+PIERRE|_ Gasly
+LANCE|_ Stroll
+KEVIN|_ Magnussen
+YUKI|_ Tsunoda
+ALEX|_ Albon
+ALEX|_ Zanardi
+DAVID|_ Coulthard
+MARK|_ Webber
+GERHARD|_ Berger
+RONNIE|_ Peterson
+CLAY|_ Regazzoni
+NINO|_ Farina
+ALBERTO|_ Ascari
+TAZIO|_ Nuvolari
+JARNO|_ Trulli
+ROMAIN|_ Grosjean
+FLAVIO|_ Briatore
+ADRIAN|_ Newey
+COLIN|_ Chapman
+FRANK|_ Williams
+RON|_ Dennis
+ROSS|_ Brawn
+JEAN|_ Todt
+JEAN|_ Alesi
+B|grupa rajdowa z lat 80.
+GP|wyścig Formuły 1 (skrót)
+OS|odcinek rajdu (skrót)
+PO|jechać _ bandzie
+OES|odcinek specjalny rajdu
+WRC|rajdowe MŚ
+ERC|rajdowe ME
+DTM|niemieckie wyścigi aut
+LMP|prototyp z Le Mans
+FIA|federacja z Paryża
+ROW|klub żużlowy z Rybnika
+TOR|Monza lub Spa
+TOR|miejsce wyścigu
+BAR|zespół F1 1999–2005
+HRT|hiszpański zespół F1
+GKM|żużel w Grudziądzu
+SPA|_-Francorchamps
+VSC|wirtualny safety car
+DRS|otwierana klapa (F1)
+ERS|system energii F1
+MGU|_-K, generator w F1
+PIT|_ lane, aleja
+BOX|stanowisko zespołu
+LEC|Leclerc w tabeli F1
+SAI|Sainz w tabeli F1
+RUS|Russell w tabeli F1
+PIA|Piastri w tabeli F1
+BOT|Bottas w tabeli F1
+PER|Pérez w tabeli F1
+GAS|Gasly w tabeli F1
+OCO|Ocon w tabeli F1
+STR|Stroll w tabeli F1
+ALB|Albon w tabeli F1
+TSU|Tsunoda w tabeli F1
+HUL|Hülkenberg w tabeli F1
+MAG|Magnussen w tabeli F1
+RIC|Ricciardo w tabeli F1
+VET|Vettel w tabeli F1
+RAI|Räikkönen w tabeli F1
+MSC|Schumacher w tabeli F1
+BUT|Button w tabeli F1
+MAS|Massa w tabeli F1
+ANT|Antonelli w tabeli F1
+BEA|Bearman w tabeli F1
+LAW|Lawson w tabeli F1
+HAD|Hadjar w tabeli F1
+BOR|Bortoleto w tabeli F1
+COL|Colapinto w tabeli F1
+DOO|Doohan w tabeli F1
+ZHO|Zhou w tabeli F1
+SSV|klasa w Dakarze
+BIEG|wyścig na żużlu
+META|tam pada flaga
+HANS|ochrona szyi kierowcy
+KART|mały bolid na tor
+SKRZYDŁO|tylne w bolidzie
+DYFUZOR|pod tyłem bolidu
+PODŁOGA|daje docisk w F1
+KOKPIT|tu siedzi kierowca
+MONOKOK|skorupa bolidu
+RĘKAWICE|na dłoniach kierowcy
+BALAKLAWA|kominiarka pod kask
+KLATKA|_ bezpieczeństwa
+DOCISK|_ aerodynamiczny
+LOEB|Sébastien, 9 tytułów WRC
+LOEB|kierowca Citroëna w WRC
+OGIER|Sébastien z Gap
+OGIER|mistrz WRC, Volkswagen
+MCRAE|Colin, mistrz 1995
+MCRAE|Szkot z Subaru
+KANKKUNEN|Juha, 4 tytuły WRC
+MAKINEN|Tommi, 4 tytuły WRC
+SOLBERG|Petter, mistrz 2003
+TANAK|Ott, mistrz 2019
+NEUVILLE|Thierry, mistrz 2024
+ROVANPERA|Kalle, najmłodszy mistrz
+EVANS|Elfyn z Walii
+BURNS|Richard, mistrz 2001
+AURIOL|Didier, mistrz 1994
+BIASION|Miki, mistrz 1988 i 1989
+ROHRL|Walter, dwa tytuły WRC
+VATANEN|Ari, mistrz 1981
+VATANEN|Ari, cztery razy Dakar
+MIKKOLA|Hannu, mistrz 1983
+BLOMQVIST|Stig, mistrz 1984
+SALONEN|Timo, mistrz 1985
+TOIVONEN|Henri, legenda grupy B
+MOUTON|Michèle, wicemistrzyni
+KAJETAN|imię rajdowca Kajto
+HOŁOWCZYC|Krzysztof, Dakar i WRC
+HOŁOWCZYC|mistrz Europy 1997
+ZASADA|Sobiesław, rajdowiec
+ZASADA|trzykrotny mistrz Europy
+KULIG|Janusz, rajdowiec
+BUBLEWICZ|Marian, rajdowiec
+KUZAJ|Leszek, mistrz Polski
+SOŁOWOW|Michał, rajdowiec
+MONTE|Rajd _ Carlo
+CARLO|Monte _
+SAFARI|Rajd _ w Kenii
+KORSYKA|asfaltowy rajd WRC
+AKROPOL|Rajd _ w Grecji
+SZWECJA|zimowy rajd WRC
+FINLANDIA|rajd tysiąca jezior
+BARBÓRKA|grudniowy rajd w stolicy
+KAROWA|ulica Barbórki
+MIKOŁAJKI|baza Rajdu Polski
+DAKAR|rajd z Paryża
+PARYŻ|start pierwszego Dakaru
+SABINE|Thierry, twórca Dakaru
+STEPHANE|_ Peterhansel
+NASSER|_ Al-Attiyah
+SONIK|Rafał, Dakar na quadzie
+CZACHOR|Jacek, Dakar motocyklem
+DĄBROWSKI|Marek, Dakar
+KUBA|_ Przygoński
+GOCZAŁ|Eryk, zwycięzca Dakaru
+KAMAZ|ciężarówka z Dakaru
+LOPRAIS|Karel, Tatrą na Dakarze
+QUAD|pojazd Sonika
+PUSTYNIA|teren Dakaru
+WYDMA|przeszkoda w Dakarze
+ROADBOOK|książka trasy rajdu
+BIWAK|nocleg w Dakarze
+ETAP|dzień rajdu
+PROLOG|krótki odcinek na start
+SERWIS|strefa mechaników
+PARK|_ zamknięty
+NOTATKI|opis trasy pilota
+PILOT|czyta opis w rajdzie
+HOPA|skok na odcinku
+SZUTER|nawierzchnia rajdu
+ASFALT|nawierzchnia toru
+ŚNIEG|nawierzchnia w Szwecji
+ZAKRĘT|łuk na trasie
+AGRAFKA|zakręt o 180 stopni
+NAWRÓT|ciasny zakręt
+WIRAŻ|pochylony zakręt
+OWAL|tor w Indianapolis
+PROSTA|odcinek bez zakrętu
+TARKA|krawężnik toru (pot.)
+ŻWIR|pułapka poza torem
+BANDA|bariera toru
+BANDA|dmuchana na żużlu
+SARTHE|departament toru Le Mans
+MULSANNE|prosta w Le Mans
+ARNAGE|zakręt w Le Mans
+DUNLOP|most w Le Mans
+TOM|_ Kristensen z Danii
+BELL|Derek, 5 x Le Mans
+AUDI|13 zwycięstw w Le Mans
+PORSCHE|rekordzista Le Mans
+TOYOTA|Le Mans 2018–2022
+FERRARI|Le Mans 2023–2025
+DAYTONA|24 h na Florydzie
+DAYTONA|_ 500 w NASCAR
+SEBRING|12 h na Florydzie
+PIEKŁO|Zielone _ (Nordschleife)
+BATHURST|tor w Australii
+MACAU|uliczne GP F3
+PAU|uliczny tor we Francji
+INDY|_ 500
+INDY|wyścig w Indianapolis
+MLEKO|napój zwycięzcy Indy 500
+CEGIELNIA|przydomek Indianapolis
+FOYT|A.J., 4 x Indy 500
+MEARS|Rick, 4 x Indy 500
+UNSER|Al, 4 x Indy 500
+HELIO|_ Castroneves
+PALOU|Alex, Indy 500 2025
+NEWGARDEN|Josef, Indy 500 2023
+DIXON|Scott z Nowej Zelandii
+DARIO|_ Franchitti
+PENSKE|Roger, szef zespołu
+GANASSI|Chip, szef zespołu
+NASCAR|amerykańskie wyścigi aut
+PETTY|Richard, Król NASCAR
+EARNHARDT|Dale, legenda NASCAR
+GORDON|Jeff z NASCAR
+BUSCH|Kyle z NASCAR
+JOHNSON|Jimmie, 7 tytułów NASCAR
+TALLADEGA|tor NASCAR
+FORMUŁA|_ 1
+FORMUŁA|_ E (elektryczna)
+BOLID|jednomiejscowe auto
+PITSTOP|zmiana opon w boksie
+STRATEG|planuje pit stopy
+Q|kwalifikacje F1 (litera)
+PODIUM|dla trzech najlepszych
+LAUR|wieniec zwycięzcy
+FLAGA|szachownica na mecie
+FLAGA|żółta lub czerwona
+SAFETY|_ car
+DUBLET|1. i 2. miejsce zespołu
+KARA|_ pięciu sekund
+OKRĄŻENIE|pełne kółko toru
+KÓŁKO|okrążenie (pot.)
+DYSTANS|długość wyścigu
+SPRINT|krótki wyścig w sobotę
+TRENING|sesja przed czasówką
+TEMPO|_ wyścigowe
+CIEŃ|_ aerodynamiczny
+UNDERCUT|wcześniejszy pit stop
+OVERCUT|późniejszy pit stop
+MIESZANKA|_ opon (miękka)
+MIĘKKIE|czerwone opony F1
+TWARDE|białe opony F1
+POŚREDNIE|zielone opony F1
+DESZCZOWE|niebieskie opony F1
+KOCE|grzeją opony w boksie
+ZESPÓŁ|stajnia F1
+STAJNIA|zespół wyścigowy
+KIEROWCA|_ wyścigowy
+ROSSI|Valentino, Doktor
+ROSSI|46 na motocyklu
+VALENTINO|_ Rossi
+MARQUEZ|Marc z Hondy i Ducati
+LORENZO|Jorge, 3 tytuły MotoGP
+STONER|Casey, mistrz z Ducati
+DOOHAN|Mick, pięć tytułów
+AGOSTINI|Giacomo, 15 tytułów
+BAGNAIA|Pecco z Ducati
+PECCO|_ Bagnaia
+MARTIN|Jorge, mistrz 2024
+FABIO|_ Quartararo
+MIR|Joan, mistrz 2020
+HAYDEN|Nicky, mistrz 2006
+PEDROSA|Dani z Hondy
+SCHWANTZ|Kevin, mistrz 1993
+RAINEY|Wayne, trzy tytuły
+LAWSON|Eddie, cztery tytuły
+SPENCER|Freddie, mistrz 500
+SHEENE|Barry, mistrz 1976
+ROBERTS|Kenny, mistrz 1978
+NIETO|Ángel, 12+1 tytułów
+HAILWOOD|Mike the Bike
+MARCO|_ Simoncelli
+BIAGGI|Max z Rzymu
+CAPIROSSI|Loris z Ducati
+GIBERNAU|Sete z Hiszpanii
+CRIVILLE|Àlex, mistrz 1999
+DUNLOP|Joey z Isle of Man
+MOTO|_2 lub _3 (klasy)
+SLIDER|nakładka na kolano
+ZŁOŻENIE|pochylenie w zakręcie
+GUMA|jazda na tylnym kole
+MUGELLO|tor MotoGP w Toskanii
+ASSEN|Katedra motocyklowa
+JEREZ|tor w Andaluzji
+SEPANG|tor w Malezji
+MOTEGI|tor Hondy w Japonii
+VALENCIA|tor Ricardo Tormo
+BRNO|tor na Morawach
+PHILLIP|_ Island
+LUSAIL|tor w Katarze
+ŻUŻEL|motocykle bez hamulców
+ŻUŻEL|nawierzchnia toru
+ŻUŻLOWIEC|jeździec na owalu
+GOLLOB|Tomasz z Bydgoszczy
+ZMARZLIK|Bartosz, mistrz świata
+SZCZAKIEL|Jerzy, mistrz 1973
+JANCARZ|Edward, legenda żużla
+PLECH|Zenon, legenda żużla
+HANCOCK|Greg, 4 tytuły na żużlu
+PEDERSEN|Nicki, trzy tytuły
+TONY|_ Rickardsson
+MAUGER|Ivan, sześć tytułów
+CRUMP|Jason, trzy tytuły
+NIELSEN|Hans, cztery tytuły
+FUNDIN|Ove, pięć tytułów
+BRIGGS|Barry, cztery tytuły
+OLSEN|Ole, trzy tytuły
+PENHALL|Bruce, mistrz 1981
+WOFFINDEN|Tai, trzy tytuły
+DOYLE|Jason, mistrz 2017
+HOLDER|Chris, mistrz 2012
+EMIL|_ Sajfutdinow
+JANOWSKI|Maciej, żużlowiec
+DUDEK|Patryk, żużlowiec
+KOŁODZIEJ|Janusz, żużlowiec
+PAWLICKI|Piotr lub Przemysław
+KASPRZAK|Krzysztof, żużlowiec
+HAMPEL|Jarosław, żużlowiec
+HOLTA|Rune, żużlowiec
+WALASEK|Grzegorz, żużlowiec
+UNIA|_ Leszno
+UNIA|_ Tarnów
+STAL|_ Gorzów
+STAL|_ Rzeszów
+FALUBAZ|klub z Zielonej Góry
+APATOR|klub z Torunia
+SPARTA|_ Wrocław
+WŁÓKNIARZ|klub z Częstochowy
+POLONIA|_ Bydgoszcz
+MOTOR|_ Lublin
+START|_ Gniezno
+WYBRZEŻE|_ Gdańsk
+ORZEŁ|_ Łódź
+KOLEJARZ|_ Opole
+WANDA|_ Kraków
+OSTROVIA|klub żużlowy z Wlkp.
+TAŚMA|start w żużlu
+KEVLAR|strój żużlowca
+PLASTRON|numer na żużlowcu
+ZRYWKI|folie na goglach
+GOGLE|osłona oczu żużlowca
+DEFEKT|awaria w biegu
+KASK|Złoty _ (turniej)
+GOKART|mały pojazd na tor
+KARTING|wyścigi gokartów
+KARTODROM|tor dla małych bolidów
+DRAG|_ racing
+NITRO|podtlenek azotu (pot.)
+NOS|podtlenek azotu (tuning)
+BURNOUT|palenie gumy
+GÓRSKI|wyścig _
+SENNA|Ayrton, 41 wygranych GP
+LAUDA|Niki, Ferrari i McLaren
+MONZA|tor w Lombardii
+MONZA|GP Włoch
+IMOLA|tor San Marino
+SPA|tor w Ardenach
+SUZUKA|tor Hondy
+ZANDVOORT|tor nad Morzem Północnym
+MONAKO|GP w księstwie
+BAKU|tor w Azerbejdżanie
+AUSTIN|tor w Teksasie
+MIAMI|GP na Florydzie
+VEGAS|GP Las _
+DŻUDDA|nocne GP w Arabii
+SAKHIR|tor w Bahrajnie
+YAS|_ Marina, Abu Zabi
+MELBOURNE|tor Albert Park
+ALBERT|_ Park, Melbourne
+MONTREAL|tor na wyspie
+SZANGHAJ|GP Chin
+SPIELBERG|GP Austrii
+KATAR|GP na torze Lusail
+SINGAPUR|GP pod światłami
+MEKSYK|GP na wysokości
+ESTORIL|tor w Portugalii
+PORTIMAO|tor w Algarve
+NURBURG|ring w Eifel
+MAGNY|_-Cours
+JARAMA|tor pod Madrytem
+KYALAMI|tor w RPA
+ADELAIDE|dawne GP Australii
+FUJI|tor pod świętą górą
+SOCZI|dawne GP Rosji
+ISTANBUL|tor z zakrętem nr 8
+POZNAŃ|Tor _ w Przeźmierowie
+# Motoryzacja
+LOTUS|marka z Hethel
+LOTUS|pływające auto Bonda
+CHIRON|hipersamochód Bugatti
+VEYRON|Bugatti z 2005
+PITT|Brad w filmie F1
+HAYES|Sonny, bohater filmu F1
+CRUISE|Szybki jak błyskawica
+ZYGZAK|_ McQueen z Aut
+ZŁOMEK|holownik z Aut
+AUTA|Zygzak McQueen i Złomek
+TORETTO|Dominic, Vin Diesel
+DIESEL|Vin, aktor
+TAXI|film z Peugeotem 406
+BULLITT|pościg Mustangiem
+CHRISTINE|auto-zabójca Kinga
+HERBIE|Garbus z numerem 53
+KITT|gadające auto z serialu
+KITT|Pontiac Nieustraszonego
+DELOREAN|wehikuł czasu Marty'ego
+BATMOBIL|auto Mrocznego Rycerza
+FORZA|_ Horizon (gra)
+TURISMO|Gran _ (gra)
+SPEED|Need for _ (gra)
+CLARKSON|Jeremy z Top Gear
+HAMMOND|Richard z Top Gear
+MAY|James z Top Gear
+STIG|tajny kierowca Top Gear
+A|klasa najmniejszych aut
+A|litera numerów autostrad
+B|segment małych aut
+C|kategoria na ciężarówki
+C|segment kompaktów
+D|kategoria na autobusy
+D|tryb jazdy w automacie
+D|segment klasy średniej
+E|segment klasy wyższej
+E|litera tras europejskich
+F|segment luksusowych aut
+H|kształt kulisy biegów
+L|litera na dachu elki
+N|luz w automacie
+P|parkowanie w automacie
+P|znak parkingu
+R|bieg wsteczny
+S|tryb sport w automacie
+S|litera dróg ekspresowych
+T|kategoria na ciągnik
+T|Ford model _
+V|układ cylindrów (litera)
+W|_16, silnik Bugatti
+M|sportowe BMW (litera)
+W|tablice z Mazowsza
+K|tablice z Małopolski
+S|tablice ze Śląska
+P|tablice z Wielkopolski
+G|tablice z Pomorza
+D|tablice z Dolnego Śląska
+E|tablice z Łódzkiego
+L|tablice z Lubelszczyzny
+B|tablice z Podlasia
+R|tablice z Podkarpacia
+T|tablice z Kielc
+O|tablice z Opolszczyzny
+Z|tablice ze Szczecina
+C|tablice z Kujaw
+N|tablice z Warmii
+F|tablice z Lubuskiego
+OC|obowiązkowa polisa
+OC|polisa każdego auta
+AC|autocasco (skrót)
+AC|dobrowolna polisa auta
+ON|olej napędowy
+ON|dystrybutor z dieslem
+KM|moc w koniach (skrót)
+PB|benzyna na dystrybutorze
+MZ|motocykl z NRD
+CZ|czeski motocykl
+DS|Bogini Citroëna
+MG|brytyjska marka aut
+VW|auto z Wolfsburga
+GT|gran turismo (skrót)
+TT|Audi z Győr
+UP|najmniejszy Volkswagen
+KA|mały Ford
+IQ|miejska Toyota
+EV|auto elektryczne (skrót)
+AX|mały Citroën z lat 80.
+BX|Citroën z lat 80.
+CX|duży Citroën
+ZX|Citroën z lat 90.
+XM|limuzyna Citroëna
+SM|Citroën z Maserati V6
+GS|Citroën z lat 70.
+RS|sportowe Audi (skrót)
+ST|sportowy Ford (skrót)
+RR|Rolls-Royce (skrót)
+BP|brytyjska stacja paliw
+PS|KM po niemiecku
+HP|KM po angielsku
+KW|kilowat (moc silnika)
+NM|niutonometr (moment)
+CB|radio tirowców
+OŚ|łączy dwa koła
+OŚ|przednia lub tylna
+AS|_ kierownicy
+ZA|siedzieć _ kółkiem
+DO|gaz _ dechy
+NA|jazda _ suwak
+NA|jechać _ luzie
+NA|przejazd _ czerwonym
+W|stać _ korku
+OD|_ zera do setki
+Z|ruszać _ piskiem opon
+WA|Warszawa na tablicy
+KR|Kraków na tablicy
+PO|Poznań na tablicy
+GD|Gdańsk na tablicy
+DW|Wrocław na tablicy
+EL|Łódź na tablicy
+LU|Lublin na tablicy
+BI|Białystok na tablicy
+RZ|Rzeszów na tablicy
+TK|Kielce na tablicy
+OP|Opole na tablicy
+ZS|Szczecin na tablicy
+CB|Bydgoszcz na tablicy
+CT|Toruń na tablicy
+NO|Olsztyn na tablicy
+FZ|Zielona Góra na tablicy
+GA|Gdynia na tablicy
+SK|Katowice na tablicy
+SG|Gliwice na tablicy
+SC|Częstochowa na tablicy
+SO|Sosnowiec na tablicy
+SZ|Zabrze na tablicy
+SY|Bytom na tablicy
+ST|Tychy na tablicy
+SR|Rybnik na tablicy
+KT|Tarnów na tablicy
+KN|Nowy Sącz na tablicy
+PK|Kalisz na tablicy
+PN|Konin na tablicy
+PL|Leszno na tablicy
+PP|Piła na tablicy
+RK|Krosno na tablicy
+RP|Przemyśl na tablicy
+LC|Chełm na tablicy
+LZ|Zamość na tablicy
+BL|Łomża na tablicy
+BS|Suwałki na tablicy
+CG|Grudziądz na tablicy
+CW|Włocławek na tablicy
+DB|Wałbrzych na tablicy
+DL|Legnica na tablicy
+NE|Elbląg na tablicy
+WO|Ostrołęka na tablicy
+WP|Płock na tablicy
+WR|Radom na tablicy
+WS|Siedlce na tablicy
+ZK|Koszalin na tablicy
+GS|Słupsk na tablicy
+FG|Gorzów na tablicy
+ABS|hamulce bez blokady kół
+ESP|chroni przed poślizgiem
+ASR|kontrola trakcji (skrót)
+EBD|rozdział siły hamowania
+ACC|aktywny tempomat
+VIN|numer nadwozia
+VIN|17 znaków auta
+DPF|filtr cząstek stałych
+EGR|recyrkulacja spalin
+LPG|autogaz (skrót)
+CNG|sprężony gaz ziemny
+NNW|polisa od wypadków
+SUV|auto sportowo-użytkowe
+MPV|minivan (skrót)
+TIR|ciężarówka z naczepą
+BUS|dostawczak (pot.)
+BUS|_-pas dla autobusów
+VAN|auto dostawcze
+KIA|ma fabrykę w Żylinie
+KIA|Ceed lub Sportage
+BMW|marka z Monachium
+KTM|austriacki motocykl
+WSK|motocykl zwany wueską
+WFM|producent skutera Osa
+FSO|fabryka na Żeraniu
+FSM|fabryka z Bielska
+ZIŁ|radziecka ciężarówka
+GAZ|pedał po prawej
+GAZ|fabryka Wołgi
+UAZ|radziecka terenówka
+DAF|holenderska ciężarówka
+MAN|niemiecka ciężarówka
+BYD|chiński producent aut
+NIO|chińska marka aut
+DKW|marka z Auto Union
+AMG|sportowy Mercedes
+GTI|sportowy Golf
+PZM|Polski Związek Motorowy
+ITD|kontroluje ciężarówki
+GPS|nawigacja satelitarna
+OBD|złącze diagnostyczne
+LED|dioda w reflektorze
+ROW|przy poboczu
+BAK|tankuje się go
+PAS|_ ruchu
+PAS|_ rozrządu
+HOL|wziąć auto na _
+LUZ|bieg neutralny
+WAŁ|_ korbowy
+WAŁ|_ napędowy
+ŻUK|lubelski dostawczak
+UNO|Fiat z lat 80.
+EOS|kabriolet Volkswagena
+FOX|mały Volkswagen
+MII|najmniejszy Seat
+ZOE|elektryczne Renault
+RIO|mała Kia
+ATU|Polonez z bagażnikiem
+NSU|marka Ro 80
+TVR|marka z Blackpool
+OSA|skuter z WFM
+SAN|autobus z Sanoka
+MAZ|białoruska ciężarówka
+IFA|ciężarówka z NRD
+ZAZ|producent Zaporożca
+VAZ|fabryka Łady
+TOP|_ Gear, program o autach
+ATV|quad (skrót)
+MPK|miejski przewoźnik
+PKS|autobus międzymiastowy
+CPN|stacje paliw w PRL
+MOL|węgierska stacja paliw
+OMV|austriacka stacja paliw
+AUDI|marka z Ingolstadt
+FIAT|marka z Turynu
+FORD|marka z Dearborn
+OPEL|marka z Rüsselsheim
+SEAT|marka z Martorell
+JEEP|Wrangler lub Cherokee
+ŁADA|Niva lub Samara
+SAAB|marka z Trollhättan
+MINI|auto z Oksfordu
+ARAL|niemiecka stacja paliw
+ESSO|stacja z tygrysem
+AVIA|czeska ciężarówka
+AZLK|fabryka Moskwicza
+KRAZ|ukraińska ciężarówka
+LIAZ|czeska ciężarówka
+GEAR|Top _
+WORD|tu zdaje się na prawko
+ELKA|auto szkoły jazdy
+PLAC|_ manewrowy
+ŁUK|zadanie na placu
+OPIS|notatki pilota
+KASK|zakłada go motocyklista
+BIEG|wrzuca się go
+BIEG|wsteczny lub luz
+KOŁO|_ zapasowe
+KOŁO|_ zamachowe
+DACH|otwierany w kabriolecie
+TŁOK|pracuje w cylindrze
+OLEJ|wymienia się co rok
+OLEJ|_ silnikowy
+PŁYN|_ hamulcowy
+PŁYN|_ do spryskiwaczy
+PRÓG|pod drzwiami auta
+PRÓG|_ zwalniający
+MOST|_ napędowy
+OGAR|motorower Rometu
+PONY|Romet zwany motorynką
+JAWA|czeski motocykl
+URAL|rosyjski motocykl
+KOSZ|boczny wózek motocykla
+LUPO|mały VW z lat 90.
+POLO|mniejszy brat Golfa
+GOLF|kompakt Volkswagena
+AYGO|najmniejsza Toyota
+CEED|kompakt Kii
+LEON|kompakt Seata
+CLIO|małe Renault
+SAXO|mały Citroën
+CARO|Polonez z lat 90.
+NYSA|dostawczak z Nysy
+STAR|polska ciężarówka z PRL
+TICO|najmniejsze Daewoo
+JAZZ|mała Honda
+LEAF|elektryczny Nissan
+JUKE|crossover Nissana
+NIVA|terenowa Łada
+ZETA|minivan Lancii
+SILNIK|serce auta
+SILNIK|_ spalinowy
+SILNIK|_ wysokoprężny
+SILNIK|_ elektryczny
+DIESEL|silnik wysokoprężny
+DIESEL|Rudolf, twórca silnika
+BENZYNA|paliwo z dystrybutora
+BENZYNA|Pb 95 lub 98
+ETYLINA|benzyna z ołowiem (PRL)
+OKTANY|95 lub 98 przy benzynie
+TŁOK|porusza się góra-dół
+CYLINDER|w nim tłok
+CYLINDER|V8 ma ich osiem
+GŁOWICA|nad cylindrami
+GŁOWICA|_ silnika
+USZCZELKA|_ pod głowicą
+KORBOWÓD|łączy tłok z wałem
+PANEWKA|łożysko wału
+ROZRZĄD|steruje zaworami
+WAŁEK|_ rozrządu
+ZAWÓR|ssący lub wydechowy
+ZAWÓR|w głowicy silnika
+ŚWIECA|_ zapłonowa
+ŚWIECA|daje iskrę w silniku
+ŚWIECA|_ żarowa w dieslu
+CEWKA|_ zapłonowa
+ZAPŁON|iskra w cylindrze
+ZAPŁON|stacyjka go włącza
+STACYJKA|tu wkłada się kluczyk
+KLUCZYK|do stacyjki
+ALARM|wyje przy włamaniu
+PRĄDNICA|ładuje akumulator
+KLEMA|zacisk akumulatora
+KABLE|_ rozruchowe
+GAŹNIK|w starym silniku
+GAŹNIK|przed wtryskiem
+SSANIE|ułatwia zimny start
+WTRYSK|_ bezpośredni
+WTRYSK|zastąpił gaźnik
+TURBO|_ dziura
+TURBO|doładowanie spalinami
+TURBINA|serce turbosprężarki
+KOMPRESOR|pompuje opony
+KOMPRESOR|mechaniczne doładowanie
+KOLEKTOR|_ wydechowy
+KOLEKTOR|_ ssący
+TŁUMIK|wycisza wydech
+WYDECH|rura z tyłu auta
+SONDA|_ lambda
+LAMBDA|sonda _
+FILTR|_ powietrza
+FILTR|_ oleju
+FILTR|_ kabinowy
+SMAR|do łożysk
+TOWOT|smar stały (pot.)
+MISKA|_ olejowa
+KARTER|osłona wału korbowego
+BAGNET|miarka oleju
+CHŁODNICA|przed silnikiem
+TERMOSTAT|steruje chłodzeniem
+POMPA|_ wody w silniku
+POMPA|_ paliwa
+GLIKOL|w płynie chłodniczym
+BORYGO|płyn chłodniczy z PRL
+ZBIORNIK|_ wyrównawczy
+KLIMA|chłodzi kabinę (pot.)
+DMUCHAWA|nawiew w aucie
+NAWIEW|_ na szybę
+MOC|liczona w koniach
+MOMENT|_ obrotowy
+OBROTY|_ na minutę
+POJEMNOŚĆ|_ skokowa silnika
+LITRAŻ|pojemność silnika (pot.)
+SKOK|_ tłoka
+SUW|ruch tłoka w cylindrze
+SUW|silnik dwu_owy
+SSANIE|pierwszy suw silnika
+SPRĘŻANIE|drugi suw silnika
+PRACA|trzeci suw silnika
+WYDECH|czwarty suw silnika
+OTTO|cykl silnika benzynowego
+WANKEL|silnik z wirnikiem
+WANKEL|silnik Mazdy RX-8
+BOKSER|silnik Subaru i Porsche
+RZĘDOWY|silnik _ (R4)
+WIDLASTY|silnik w układzie V
+HYBRYDA|auto z dwoma silnikami
+ELEKTRYK|auto na prąd (pot.)
+BATERIA|akumulator elektryka
+OGNIWO|cząstka baterii
+LIT|metal w bateriach aut
+KOBALT|metal w akumulatorach
+NIKIEL|metal w bateriach
+ZASIĘG|ile km na baterii
+ŁADOWARKA|tankuje elektryka
+WALLBOX|domowa ładowarka
+ODZYSK|_ energii przy hamowaniu
+PRĄD|paliwo elektryka
+WODÓR|paliwo Toyoty Mirai
+MIRAI|wodorowa Toyota
+METANOL|paliwo żużlowców
+ETANOL|alkohol w benzynie
+PROPAN|składnik LPG
+BUTAN|składnik LPG
+ADBLUE|płyn do diesla
+MOCZNIK|składnik AdBlue
+SPRZĘGŁO|pedał po lewej
+DOCISK|_ sprzęgła
+SKRZYNIA|_ biegów
+DŹWIGNIA|_ zmiany biegów
+GAŁKA|_ zmiany biegów
+LEWAREK|do zmiany koła
+PÓŁOŚ|napęd do koła
+PRZEGUB|_ homokinetyczny
+KARDAN|wał napędowy (pot.)
+NAPĘD|_ na cztery koła
+NAPĘD|_ na przód
+QUATTRO|napęd 4x4 Audi
+XDRIVE|napęd 4x4 BMW
+AUTOMAT|skrzynia bez sprzęgła
+MANUAL|skrzynia ręczna
+DSG|skrzynia dwusprzęgłowa
+CVT|skrzynia bezstopniowa
+REDUKTOR|biegi terenowe
+DYFER|mechanizm różnicowy
+BLOKADA|_ dyferu
+WAHACZ|część zawieszenia
+SPRĘŻYNA|w zawieszeniu
+RESOR|piórowy w ciężarówce
+TULEJA|gumowa w zawieszeniu
+SWORZEŃ|_ wahacza
+KOLUMNA|_ McPhersona
+DRĄŻEK|_ kierowniczy
+ŁOŻYSKO|_ koła
+PIASTA|środek koła
+FELGA|aluminiowa obręcz
+OBRĘCZ|felga koła
+KOŁPAK|osłona felgi
+OPONA|zimowa lub letnia
+DĘTKA|w starych oponach
+BIEŻNIK|rzeźba opony
+WENTYL|do pompowania opony
+CIŚNIENIE|_ w oponach
+KOLCE|w oponach na lód
+ŁAŃCUCHY|na koła w górach
+ZIMÓWKI|opony na zimę
+ZAPAS|koło w bagażniku (pot.)
+HAMULEC|pedał na środku
+HAMULEC|_ ręczny
+RĘCZNY|hamulec postojowy
+KLOCEK|_ hamulcowy
+TARCZA|_ hamulcowa
+TARCZA|_ sprzęgła
+BĘBEN|hamulec starszych aut
+ZACISK|_ hamulcowy
+SZCZĘKA|_ hamulcowa
+SERWO|wspomaganie hamulców
+KAROSERIA|nadwozie auta
+NADWOZIE|karoseria
+PODWOZIE|spód auta
+RAMA|_ ciężarówki
+BLACHA|nadwozie (pot.)
+MASKA|nad silnikiem
+KLAPA|_ bagażnika
+BAGAŻNIK|_ dachowy
+DRZWI|pięcioro w hatchbacku
+SZYBA|czołowa w aucie
+LUSTERKO|_ we wnętrzu auta
+LUSTERKO|_ boczne
+ZDERZAK|przód lub tył auta
+BŁOTNIK|nad kołem
+KLAKSON|trąbi
+ANTENA|na dachu auta
+SPOILER|skrzydło na tyle auta
+GRILL|atrapa chłodnicy
+ATRAPA|grill auta
+REFLEKTOR|przednie światło
+MIGACZ|kierunkowskaz (pot.)
+ŚWIATŁA|_ mijania
+DŁUGIE|światła drogowe (pot.)
+KSENON|białe światła auta
+HALOGEN|żarówka reflektora
+ŻARÓWKA|_ w reflektorze
+STOP|światło hamowania
+COFANIA|światła _
+KABRIOLET|auto bez dachu
+PIÓRO|_ wycieraczki
+TABLICA|_ rejestracyjna
+LAKIER|farba na karoserii
+LAKIER|_ metalik
+METALIK|rodzaj lakieru
+RDZA|wróg starych aut
+OKLEINA|folia na aucie
+HAK|do przyczepy
+RELINGI|belki na dachu
+FOTEL|_ kubełkowy
+FOTEL|_ kierowcy
+KANAPA|tylne siedzenie
+ZAGŁÓWEK|chroni kark
+PASY|zapinamy przed jazdą
+PODUSZKA|_ powietrzna
+KURTYNA|_ powietrzna (boczna)
+ISOFIX|mocowanie fotelika
+FOTELIK|dla dziecka w aucie
+DESKA|_ rozdzielcza
+ZEGARY|przed kierowcą
+LICZNIK|pokazuje kilometry
+KONTROLKA|świeci na desce
+SCHOWEK|przed pasażerem
+DYWANIK|na podłodze auta
+PEDAŁ|_ gazu
+RADIO|CB _
+NAWIGACJA|GPS w aucie
+TEMPOMAT|trzyma prędkość
+KAMERA|_ cofania
+CZUJNIK|_ parkowania
+ASYSTENT|_ pasa ruchu
+AUTOPILOT|asystent jazdy Tesli
+WIĄZKA|_ elektryczna
+MASA|minus w instalacji
+CAN|magistrala w aucie
+ECU|sterownik silnika
+CHIP|_ tuning
+TUNING|przeróbki auta
+GAŚNICA|obowiązkowa w aucie
+TRÓJKĄT|_ ostrzegawczy
+APTECZKA|pierwsza pomoc w aucie
+PODNOŚNIK|w warsztacie
+KANAŁ|w warsztacie pod autem
+KLUCZ|_ do kół
+NASADKA|na grzechotkę
+TACHOGRAF|rejestrator czasu jazdy
+ZBIEŻNOŚĆ|ustawienie kół
+GEOMETRIA|ustawienie zawieszenia
+WYWAŻANIE|kół z ciężarkami
+PRZEGLĄD|badanie techniczne
+PRZEGLĄD|co rok na stacji
+SPALANIE|litry na sto
+PRZEBIEG|kilometry na liczniku
+SETKA|przyspieszenie do 100
+OPÓR|_ powietrza
+POŚLIZG|utrata przyczepności
+KONTRA|skręt przy poślizgu
+BĄCZEK|kręcenie w kółko autem
+DRIFT|jazda bokiem
+HAMOWANIE|droga _
+ALFA|_ Romeo z Mediolanu
+ROMEO|Alfa _
+LANCIA|Delta lub Stratos
+LANCIA|marka z Turynu
+MASERATI|marka z trójzębem
+MASERATI|marka z Modeny
+FERRARI|czerwone auto z koniem
+LAMBO|auto z bykiem (pot.)
+BUGATTI|marka z Molsheim
+BUGATTI|Veyron lub Chiron
+PAGANI|Zonda lub Huayra
+PORSCHE|marka ze Stuttgartu
+PORSCHE|Ferdinand, konstruktor
+MERCEDES|imię córki Jellinka
+BENZ|Karl, pierwszy samochód
+DAIMLER|Gottlieb, pionier aut
+MAYBACH|luksusowy Mercedes
+SMART|dwuosobowy miejski
+SKODA|Octavia lub Fabia
+SKODA|marka z Mladej Boleslavi
+TATRA|czeska ciężarówka
+TATRA|auto z Kopřivnic
+DACIA|Duster lub Logan
+DACIA|rumuńska marka aut
+WOŁGA|radziecka limuzyna
+MOSKWICZ|radzieckie auto
+ZAPOROŻEC|radzieckie małe auto
+TRABANT|plastikowe auto z NRD
+WARTBURG|auto z Eisenach
+RENAULT|marka z rombem
+PEUGEOT|marka z lwem
+CITROEN|marka z szewronami
+VOLVO|szwedzka marka aut
+VOLVO|marka z Göteborga
+SCANIA|szwedzka ciężarówka
+IVECO|włoska ciężarówka
+JAGUAR|brytyjska marka z kotem
+ROVER|brytyjska marka aut
+LAND|_ Rover
+BENTLEY|brytyjska limuzyna
+ROLLS|_-Royce
+ROYCE|Rolls-_
+ASTON|_ Martin
+MARTIN|Aston _
+MORGAN|ręcznie robiony roadster
+TOYOTA|Corolla lub Yaris
+TOYOTA|japoński gigant aut
+LEXUS|luksusowa Toyota
+HONDA|Civic lub Accord
+ACURA|luksusowa Honda
+NISSAN|Qashqai lub Micra
+INFINITI|luksusowy Nissan
+DATSUN|dawna nazwa Nissana
+MAZDA|marka z Hiroszimy
+MAZDA|MX-5 lub CX-5
+SUBARU|Plejady po japońsku
+SUBARU|Impreza lub Forester
+DAIHATSU|mała japońska marka
+ISUZU|japońskie pikapy
+HYUNDAI|koreańska marka aut
+HYUNDAI|i30 lub Tucson
+GENESIS|luksusowy Hyundai
+DAEWOO|Lanos z Żerania
+SSANGYONG|koreańskie SUV-y
+TESLA|Model S lub Y
+TESLA|elektryczna marka Muska
+CHEVROLET|Corvette lub Camaro
+CADILLAC|amerykańska limuzyna
+BUICK|marka General Motors
+PONTIAC|Firebird lub Trans Am
+DODGE|Viper lub Challenger
+CHRYSLER|Voyager lub 300C
+PLYMOUTH|marka Christine
+LINCOLN|luksusowy Ford
+HUMMER|cywilny Humvee
+RAM|amerykańskie pikapy
+GMC|pikapy General Motors
+MUSTANG|Ford z koniem
+MUSTANG|kultowy Ford
+CORVETTE|sportowy Chevrolet
+CAMARO|rywal Mustanga
+VIPER|Dodge z V10
+CHARGER|muscle car Dodge'a
+FIREBIRD|Pontiac z ptakiem
+GEELY|chiński właściciel Volvo
+CHERY|chińska marka aut
+POLESTAR|elektryczna marka Volvo
+CUPRA|sportowa marka Seata
+ALPINE|francuskie auto sportowe
+VAUXHALL|brytyjski Opel
+HOLDEN|australijska marka GM
+PROTON|malezyjska marka aut
+TATA|indyjska marka aut
+MAHINDRA|indyjskie SUV-y
+SPYKER|holenderska marka aut
+RIMAC|chorwackie hiperauto
+BERTONE|włoskie studio designu
+ZAGATO|włoskie studio nadwozi
+GIUGIARO|projektant Golfa I
+ISSIGONIS|twórca Mini
+FERRUCCIO|_ Lamborghini
+HORCH|kółko Audi
+WANDERER|jedno z kółek Audi
+BORGWARD|marka z Bremy
+SIMCA|francuska marka aut
+POLONEZ|auto z Żerania
+POLONEZ|auto Borewicza
+SYRENA|auto z PRL, model 105
+WARSZAWA|polska Pobieda
+MALUCH|Fiat 126p
+MALUCH|auto z Tychów
+KASZLAK|Maluch (pot.)
+MIKRUS|mikrosamochód z Mielca
+TARPAN|pikap z Poznania
+HONKER|terenówka wojska
+LUBLIN|następca Żuka
+JELCZ|ogórek z PRL
+OGÓREK|stary Jelcz (pot.)
+OGÓREK|VW T1 (pot.)
+AUTOSAN|autobusy z Sanoka
+SOLARIS|autobusy z Bolechowa
+URSUS|polski ciągnik
+BESKID|prototyp z FSM
+ARRINERA|polski supersamochód
+IZERA|polskie auto elektryczne
+ROMET|polskie motorowery
+CWS|producent Sokoła
+PASSAT|średni Volkswagen
+PASSAT|rodzinne kombi VW
+JETTA|sedan z Golfa
+BORA|Jetta z lat 90.
+VENTO|sedan VW z lat 90.
+SCIROCCO|sportowy VW
+CORRADO|coupé VW z lat 90.
+TOUAREG|duży SUV VW
+TIGUAN|SUV Volkswagena
+TOURAN|minivan VW
+SHARAN|duży van VW
+ARTEON|fastback VW
+AMAROK|pikap Volkswagena
+CADDY|dostawczy VW
+GARBUS|VW Käfer po polsku
+GARBUS|Herbie
+BEETLE|Garbus po angielsku
+CARAVELLE|osobowy Transporter
+MULTIVAN|van VW na wyjazdy
+PHAETON|luksusowy VW
+AVANT|kombi Audi
+ISETTA|jajko na kołach BMW
+BEEMKA|BMW (pot.)
+GELENDA|Mercedes klasy G (pot.)
+BECZKA|Mercedes W123 (pot.)
+OKULARNIK|Mercedes W210 (pot.)
+SPRINTER|dostawczy Mercedes
+VITO|van Mercedesa
+UNIMOG|terenowa ciężarówka
+CAYENNE|SUV Porsche
+MACAN|mały SUV Porsche
+PANAMERA|limuzyna Porsche
+TAYCAN|elektryczne Porsche
+BOXSTER|roadster Porsche
+CAYMAN|coupé Porsche
+CARRERA|Porsche 911
+ENZO|hipersamochód Ferrari
+DINO|Ferrari dla syna Enza
+ROMA|Ferrari z 2020
+MIURA|Lamborghini z 1966
+COUNTACH|klinowe Lamborghini
+DIABLO|Lamborghini z lat 90.
+GALLARDO|Lamborghini z V10
+HURACAN|następca Gallardo
+URUS|SUV Lamborghini
+AVENTADOR|Lamborghini z V12
+ZONDA|Pagani z 1999
+HUAYRA|Pagani, bóg wiatru
+PANDA|mały Fiat
+PUNTO|Fiat z lat 90.
+TIPO|kompaktowy Fiat
+BRAVO|kompakt Fiata
+MULTIPLA|dziwny van Fiata
+SEICENTO|następca Cinquecento
+CROMA|duży Fiat
+STILO|kompakt Fiata z 2001
+DUCATO|dostawczy Fiat
+DOBLO|dostawczy Fiat
+ABARTH|sportowy Fiat
+MEGANE|kompakt Renault
+LAGUNA|duże Renault z lat 90.
+ESPACE|pierwszy minivan Europy
+SCENIC|minivan Renault
+KANGOO|dostawcze Renault
+TWINGO|najmniejsze Renault
+CAPTUR|crossover Renault
+KADJAR|SUV Renault
+TRAFIC|van Renault
+MASTER|duży dostawczy Renault
+LOGAN|tani sedan Dacii
+SANDERO|hatchback Dacii
+DUSTER|SUV Dacii
+SPRING|elektryczna Dacia
+JOGGER|siedmioosobowa Dacia
+PARTNER|dostawczy Peugeot
+BOXER|duży dostawczy Peugeot
+XSARA|kompakt Citroëna
+PICASSO|minivan Citroëna
+BERLINGO|dostawczy Citroën
+JUMPER|dostawczy Citroën
+ASTRA|kompakt Opla
+CORSA|mały Opel
+VECTRA|średni Opel
+KADETT|Opel przed Astrą
+MANTA|sportowy Opel z lat 70.
+ASCONA|Opel z lat 70.
+CALIBRA|coupé Opla
+OMEGA|duży Opel
+ZAFIRA|minivan Opla
+MERIVA|mały van Opla
+INSIGNIA|następca Vectry
+MOKKA|crossover Opla
+AGILA|mały Opel
+TIGRA|małe coupé Opla
+FRONTERA|terenowy Opel
+MOVANO|dostawczy Opel
+VIVARO|van Opla
+ADAM|miejski Opel
+FIESTA|mały Ford
+FOCUS|kompakt Forda
+MONDEO|średni Ford
+ESCORT|Ford z lat 80.
+SIERRA|Ford z lat 80.
+SCORPIO|duży Ford
+PUMA|crossover Forda
+KUGA|SUV Forda
+TRANSIT|dostawczy Ford
+CAPRI|sportowy Ford z lat 70.
+TAUNUS|Ford z lat 70.
+GALAXY|van Forda
+RANGER|pikap Forda
+BRONCO|terenowy Ford
+COROLLA|bestseller Toyoty
+YARIS|mała Toyota
+AURIS|kompakt Toyoty
+PRIUS|hybryda Toyoty
+CAMRY|sedan Toyoty
+CELICA|sportowa Toyota
+SUPRA|sportowa Toyota
+HILUX|pikap Toyoty
+AVENSIS|średnia Toyota
+CARINA|Toyota z lat 80.
+STARLET|mała Toyota z lat 90.
+CIVIC|kompakt Hondy
+ACCORD|średnia Honda
+PRELUDE|coupé Hondy
+NSX|supersamochód Hondy
+INTEGRA|sportowa Honda
+MICRA|mały Nissan
+PRIMERA|średni Nissan
+ALMERA|kompakt Nissana
+QASHQAI|crossover Nissana
+PATROL|terenowy Nissan
+NAVARA|pikap Nissana
+SKYLINE|GT-R Nissana
+SILVIA|Nissan do driftu
+SUNNY|Nissan z lat 80.
+TERRANO|terenowy Nissan
+MIATA|Mazda MX-5 w USA
+IMPREZA|rajdowe Subaru
+FORESTER|SUV Subaru
+OUTBACK|kombi Subaru
+LEGACY|średnie Subaru
+JUSTY|małe Subaru
+LANCER|rajdowy Mitsubishi
+PAJERO|terenowy Mitsubishi
+GALANT|średni Mitsubishi
+COLT|mały Mitsubishi
+OUTLANDER|SUV Mitsubishi
+EVO|Lancer _ (Evolution)
+SWIFT|mały Suzuki
+VITARA|SUV Suzuki
+JIMNY|mała terenówka Suzuki
+IGNIS|mały crossover Suzuki
+SAMURAI|terenowy Suzuki
+ALTO|najmniejszy Suzuki
+BALENO|Suzuki z lat 90.
+TUCSON|SUV Hyundaia
+SANTA|_ Fe, SUV Hyundaia
+GETZ|mały Hyundai
+ACCENT|Hyundai z lat 90.
+PONY|pierwszy Hyundai
+KONA|crossover Hyundaia
+IONIQ|elektryczny Hyundai
+SPORTAGE|SUV Kii
+PICANTO|najmniejsza Kia
+SORENTO|duży SUV Kii
+STINGER|sportowa Kia
+NIRO|hybrydowa Kia
+OCTAVIA|bestseller Skody
+FABIA|mała Skoda
+SUPERB|duża Skoda
+KODIAQ|duży SUV Skody
+KAROQ|SUV Skody
+FELICIA|Skoda z lat 90.
+FAVORIT|Skoda z lat 80.
+RAPID|Skoda z 2012
+YETI|SUV Skody
+ENYAQ|elektryczna Skoda
+ROOMSTER|van Skody
+IBIZA|mały Seat
+TOLEDO|sedan Seata
+ATECA|SUV Seata
+ARONA|mały SUV Seata
+ALHAMBRA|van Seata
+MARBELLA|mały Seat z lat 80.
+CORDOBA|sedan z Ibizy
+AMAZON|Volvo z lat 60.
+SAMARA|Łada z lat 80.
+KALINA|Łada z 2004
+VESTA|Łada z 2015
+GRANTA|tania Łada
+TRUCK|Polonez pikap
+DELTA|rajdowa Lancia
+STRATOS|Lancia z lat 70.
+FULVIA|Lancia z lat 60.
+YPSILON|mała Lancia
+THEMA|limuzyna Lancii
+GIULIA|sedan Alfy
+GIULIETTA|kompakt Alfy
+SPIDER|roadster Alfy
+MITO|mała Alfa
+STELVIO|SUV Alfy
+BRERA|coupé Alfy
+GHIBLI|sedan Maserati
+LEVANTE|SUV Maserati
+WRANGLER|kultowy Jeep
+CHEROKEE|SUV Jeepa
+WILLYS|pierwszy Jeep
+RENEGADE|mały Jeep
+COMPASS|SUV Jeepa
+DEFENDER|terenowy Land Rover
+DISCOVERY|SUV Land Rovera
+EVOQUE|mały Range Rover
+RANGE|_ Rover
+ROADSTER|pierwsza Tesla
+IMPALA|Chevrolet z lat 60.
+AVEO|mały Chevrolet
+SPARK|najmniejszy Chevrolet
+CRUZE|kompakt Chevroleta
+LACETTI|kompakt Daewoo
+MATIZ|mały Daewoo
+LANOS|Daewoo z Żerania
+NUBIRA|Daewoo z lat 90.
+ESPERO|Daewoo z lat 90.
+LEGANZA|duże Daewoo
+NEXIA|Daewoo z lat 90.
 </script>
 <script type="text/plain" id="retired">
 # Wycofane hasła: zostają w banku (indeksy starych gier się nie zmieniają),
@@ -12301,7 +13809,7 @@ P|litera pe
 M|litera em
 Ó|u z kreską
 </script>
-<script type="application/json" id="meta">{"n":10803,"lv":"222222222131212314322122121121211111111113111111112111111121102111111111111221122222222222122222222233322333311322222212222222222211111111111111121111111111111111112111002121222233333333332212121221211233432041323332211211411111111222222222222222222223332421111211111122110234213211111102102211111122210111121111111211112223223222112222011113130221111221112221213222211212220231101122212121222222121122222221111341112310122212224221111111122111222211203222221112211011011122223311322222333312220220322320212302334230311230422102222233112412111302221121221232233020232131212211033222121103411220201011213111300114222222212112233110202223143112223322201022212111222232122222122222122221131121113132221211113113222222232211222221222222223111011111133223332142222112212113210231301122301111210113132121112012213102113131121221112211122021122211222222321121200122121113231132111211213122131322121143342212231023031122121123311322122121331331331142312122221112022111222111301121111223322212211222021121111213212321120122332202102222224213222311113223443322133113122121112122222113322121131121331312213111033132331121211211311110412111032231431113111221120121331113111120221132441011102233211111212322313210211122221111110210322111111222111423133221121011121111331112122122131414212212131332132121321112201130343132111133222312111121131314141232132123202131340421313112121331211121113113111221322132131113131222332213121222402111101111121210211114111332111111121113212123221111243224211121112103312222111321332122221212222222301111122012202312131114111133111132311223111222111232232112131122222132213221123212231212311142221111211013131011113211111124111111111111131111211321111112222222121211121110123211211121111211111232102111421111121112111111101123241112311011111122221221221021021122322222121112111012112121011211112211222110222122111432221211121222121112220102231310221121222111231211222212112222122202222312222112122111112121211221211110022113321111113222111211112232221111121112121320312221121121011212121113222012111321212111111322212322221112222121123232113121122212112022112231133113232111211111211131213321123214111121112221120212130011121220222110121122114302222211003112212112131212211112121221112232122322112112220112221113211222211123122212132210211231101111411112221322112221211312222323123222212230232232030311210112131221223101010223022222311122212112221313002110112122132113222231202112212111120130132101011321011301133221011111223201011121201122212213112321231312201122221121123212232211211223022221111212123211211321111230112121222011121112111111111212132112122212331212220222121212222111111121122222312211111212121110110223222211211121231212111222223211121002211211101212111012221212221111111111122221112100211231113221231221211110211213111111212122122114122111112111230121112221212322210121112211131101121122222111311211112000012121411223211222222211232311212211112122112211112131112123112112211121213132111122222111121121101113012112322111211122112122211222132222112111132211013111111111013011112211121113212212221132021212212111011122110311213222121201121213120222111102113201212222210213212312122111312112211211222120120111111111111111111111111111112211111111111111111111111111111211111112211211121111111111011111111111111112211121111111111111111111111111111111111111111111111111111111111111112211211112111111111111111111111121111111111111112111111112122112111111111112111111111122111111111112211112211113121103112121221211211222211211211111112212221312224212212111132212211220212220112111123222222223330020222222222332222000022222222232222222222222222222222222222222333222222232222244222233000022220201111111110011112222211212222222222202222222222222202202222202202222222023022222222223222222222222222222222222222222222222232222222222222222220222222222222302223222222222222222000202232233322222222220222222222222002222322222222222022202222222222222232322222232222222022222222222222223222222222200222222232222222222220220222222223322222222222022222222022222222022222432222222222202220220320222222222322322222222222222200000022223222222233333333333333333333333330333333333333333333330333333333333333333303333333333333333333333333330330300303333333303333333033333333330300333333333333033333333303033330303333333333333330300033333333333333333003343330333333333333333333333333003333333300000333333343333303333033333333333030300033333333333333333222321111111212111130342442221211122213021221211122221211112111222211111231111132223411321122211122012113322121111111211112112321144411212022112233224223222241211112122321322223212022302112113233211221211111121111210121212121321211122133111011132121111122113202112114122230122223111121222122331222222113333112121221311121313223101211112111121021012201013210222233110224212231011101301122121221112322122321413111222111121221111111210221211122121131113223111112122111211122121011122311212111122111111222131111222122200221111311122211111111111111211111122222222200313211021212221111111112112211111221122241211111112222112112121121111102222112112111121131231112122121211101000222013121221111121111011122112111111111111121111320111111110111100101311111211112111111122231221121211111221212211111021201222111101021212122111221112010121122022221232111113222111202221122111210121110110102101011231101202222022311111102212312211111111111102121212100210211111111011111111112212111211222121112111111112222202012222322121112111211102212211111211110111111011111111011111222101112111211011111112101212012111123011111112211222112114213111111111111110111111111111111221121111110101111312211111113011111111112111111111121111111111111211111111111011111121111211111111111111211111111121122111110122111111112111121112111111211122211222222221111111213222222232211232231231122111122122222133212221222222220222200222220222212212333211012000233203333333221332332323303210011121021000200021111100211002020102303334220312132232322212221322220022222434421111211114121222112222220222221112221111120102031100120100211112111122420211222200030012120000002222000000210000110022220122111223100011111111122112202222222211001122122120000000000110121110002011111111101111111111111111121111110101100001210221001212122111121200211211111111111221111111121111221311200021122221101021101100000001001001111111010000000000000011211111121110000001000000000020010101111103000000001000020020001000000000000001120002223020002001032100000200000000012200000111110022322333333322112121211232020311122111211333202232322221232232234400004202230032111111112022200022221400000002222222223222222232200200222222022222202222222222222222222222222200000233322332222200000002222222332200022222333000002101021111111132111220121021112111021212111221121121222112122222222222222222222222222222322222202022022200222202220222222222232002222222222222322223222223222220222222200222222222202232022202222022222022222222220022200222222220222220022222220222220222222223232222222222332222222223222000033333333333333333333303333333033043033333333333330333333333303333003300333333033333330030033003333303333333003333333330330033333333033043333333333333000003333330030333333333333330433330302323231222212112112222212111122233213231112112111221111312111112122112211112213232112212111113122131211212213221122211122311111222221232232332211321222132111112221111111111121112112212221222223122221111121111112211111222232321222222232222214212123323213333433444444444333344333343333333333433333333333333334334433433433333333333344333444343343333343333343434444433444444333333344443333434443333333334444444444443443443343333433333444243444424344422322242232244222223222224344424222222223422334243222222234222232242333232243223222243224423223222323242222324422334233222233322223242324444223222444233243242422432442324424232222222232434323324224232322323222244222223422224323223232222333234222323222434222333322222333322333224432232322224322222223322232222223323322222222322224432334234322232222234322222222222322422322233222332232224232232322323332223222324242222222232232242424224244222223422223322422224422322223344222422322242422442222332422444442443244222222232232222433422222242222422222322242333222342343224233333332243324443332222222224222422434422222332434333344334343434434333344333333433443333333343333222222422422442444233423322423222222223422222424243322424222222424424244344234224422233222222224232222222222232224322232222222423344422222222223222222322322222222234224233333322222232233234333344333343344334333224422232422222332222232222222224224443242322322442222244222344444342422242222223233422222223232223232324222243324343433343434343344334333344334444434434441212211111111111111111111111111112111111111111111111122221224211221212122221111112232111211112222112112212221111111211221121122211122221111111222222222222122321111222212211121211112111111112112122222121121222121222321221212131321111112112131212211121121221122121212211111211111111212111111111111111211111111112111111021112112220131011101103112111110212012120210122022112111111122112111110121111211121011112111111111111112212221122222242211321111112221111341121113213111243111111142131312221123111111111111211111211211112112211112331111331113112323221122112211211113111221111222221113322242211121111221012123111221111111111121111111111142322222222212111120322220111104002440003113010203013042211322222223343323433333313323332421423333333331331442324234141143214241222423222412111111111111111113322222222222111212221121223211121212111222112211122121111112122211211222221121111111221112222111232333322222431112122223333323222222244333322311333222222222311210022111332223112334222221223333113311222113322222221332222311122333212211332311322224332233331211304144433122444433222223223333334443444444443342322232332322332222322222323322223222233223443444331133333322223233332322234244421133334231342234333122232422444222223232331223333333333331111222432222111233222112222221222112222223323222113222322043322321132212221112222221122211122221121222221123112112123222323443332321344231233311121122221113311223322333222233333333333333334444444444444434434444444222333322333333232323423333322222332323344212322223222212221121221222223233232223242212221222224122243223343224114222421134312212112313223221321113432421222322322222231421332412421111342333332333442244322222432223333422211232432244122323214334422123112212243132324243342222122244232412222121222332422213311424322233233211222412222224312222212441222413111442211412222242224222213222234314222122443221121112222312222122312444322422322212222212213222142222213221221432222221232211221344124222222222232122231222221222324222424334212223231222222122221121222244232121123322222111214224232341411333333323312222223332323342322343333332234232232433211213122324222122322412220322242221224222111212133433122222232423211223312122414122122321222210413222213121121112321322111122232222112232212223421221212221211132","th":[{"id":"kino","name":"Kino i seriale","n":250,"ix":"1s.3g.6.5e.2r.6m.18.3b.9i.1w.4.2r.1s.cs.10.55.5b.10w.20.1u.5p.1.wk.1.1.ck.5d.1.e.1.18.e1.96.21.lc.4f.2a.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.t.l.l.n.1.1.hj.5q.l.cv.4d.24.1.1.6.1.1j.1.1.r.1.1.c.d.n.1.43.7.2g.1.14.5l.s.8y.1.1.1.1.1.1.9.1.1.2.v.x.y.1j.1"},{"id":"gry","name":"Gry i internet","n":247,"ix":"1m.1.1.8.3f.1v.af.23.3i.jk.1b.37.92.2a.14.aj.a5.f.32.9.1r.go.4z.6.15.l.11.g.fz.g8.1p.9q.26.4l.2.31.3w.20.1.5.3.38.47.d8.2.ix.1i.o.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1z.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.s.41.2d.hz.o.1.3s.z.r.9.w.s.v.5.k.6.y.1c.1d.2.p.l.1.7.9.12.1.c.1a.9.a.7.1.1.1.1l.6.1.1.g.z.r.1.f.18.1q.1.1.2.1.1.e.1.1.1.1.z.1.1.b.g.u.1.5.1.1.1.z.9.11.2.46.1.2.2.2.1.1.1.1.15.2.3.16.4.3.1.v.2.4.2h.u.1a.5.s.1j.3h.20.1.1.1.1.1"},{"id":"moto","name":"Wyścigi i motoryzacja","n":171,"ix":"ai.1d.r.62.2l.3a.z.j.3o.1b.41.4p.v.bb.35.8p.1o.6a.45.3e.5n.1x.4e.bp.2d.no.bb.2v.e.rl.n.3.8.2y.fj.mb.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.3c.jh.7q.1r.z.2i.k.1i.8.19.1u.1b.1.2.1.2.2.2.1.1.1.2.1.3.2o.l.4w.2l.a.7.1.1.8.1.1.1.e.1.1.1.1.1.2.z.e.1.4n.e.t.3l.23.b.2.2.h.1h.1u.1d.19.k.3.17.1g.y.13.1"},{"id":"psyche","name":"Psychologia i filozofia","n":232,"ix":"3q.65.1o.3m.5u.dg.51.iq.4x.g2.oz.4w.13d.4.8.l.1.1.25.a.cr.5o.ip.ep.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1u.2.v.5m.2p.4.4.m.3g.1b.6c.1q.t.i.9v.7m.9l.13.5a.4.3k.4k.ba.e.1e.1c.8a.l"},{"id":"nauka","name":"Nauka i kosmos","n":388,"ix":"7.9.c.a.j.35.52.o.1p.g.y.2.1f.13.1.9.1r.4q.6.e.4f.2k.w.4b.3e.19.2v.1s.s.7.u.2n.l.14.4o.k.r.d.z.h.3v.67.i.v.2t.h.3a.3.1d.3m.1o.g.jn.15b.30.4.6.3y.4d.i.2j.1g.6y.1.2q.1.1.1.3.6.16.5v.6u.46.2.7p.23.c.p.y.8.23.17.13.2b.b.2.1.k.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.x.1a.3.1q.v.1.i.14.1h.7.2u.2g.l.1m.3g.6.26.a.3j.38.3h.s.k.1.f.b.8.9.3.1.4.5.3.d.3.5.3.3.8.8.5.2.3.3.m.8.6.3.2.f.f.1.9.5.u.f.d.1.5.g.7.5.7.1.3.1.j.r.1.4.1.1.4.7.1.d.5.4.3.2.4.3.2.5.a.5.2.b.2.3.2.1.1.1.2.1.2.1.1.1.2.1.4.3.2.3.1.1.2.2.5.2.1.3.g.2m.3.a.6.1.p.b.1.o.1.1o.e.b.1v.7.1.1y.o.1.z.k.7.3.g.11.r.8.d.1l.1.8.13.a.3.s.11.1z.w.q.1v.3.6.f.i.18.s.w.2z.1i.8.9.m.d.1c.1r.3"},{"id":"historia","name":"Historia i mity","n":344,"ix":"77.4m.4f.28.1d.2.u.9.1o.w.1b.11.b.p.76.f.l.3z.l.j.w.1u.1f.k.3x.l.33.4k.1n.w.2m.2l.7.v.1.1v.q.1g.4y.r.4.7.o.r.w.f.19.7.c.4.7.19.19.1.d6.55.m.jx.n8.1.d1.2i.5.18.a.2.3.b.i.ft.4v.1f.dz.j.67.8.b.3.6.15.4q.4v.c.o.p.1e.1d.9.c.j.1m.9.1t.1.1o.2.1.d.q.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.l.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.2.8.3.1.6.5.5.2h.37.l.29.9.f.x.3g.1.3b.2.9.12.14.y.l.49.1.1.5.2i.1w.4.16.j.1.1.1.1.2b.3y.2.3s.21.8.53.1w.2o.4g.1.1.1.4.4.1.x.1i.4.g.z.1.j.1"},{"id":"kultura","name":"Książki, sztuka, muzyka","n":529,"ix":"1u.1a.1.1.1.1.1.25.l.1v.2h.4g.s.2b.i.5.j.p.1.4.b.1.1g.1q.18.3.e.16.a.2.r.b.1c.4.1i.e.u.l.q.1l.1.b.r.e.3.x.39.w.c.9.c.7.1.f.6.m.f.6.22.1v.d.2r.6.29.2.2.3e.10.10.2.2v.1d.26.19.h.9.l.33.2t.z.12.t.2.3f.s.6.2.o.7.n.j.n.h.r.8.q.bc.7.2.1.4.cg.1j.9h.jq.2q.1.3.1.34.31.1.4t.1s.31.3q.7.1.4.1.9.5.5.2.2.b.2h.d.l.9r.a.cg.1.61.p.1v.3.n.h.4v.n.c.1f.h.1.c.42.2.1g.x.h.1d.b.17.1.1.9.2h.1.b.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.27.19.6h.5k.1e.u.5.9.d.3.22.q.2o.y.19.e.6.1e.1u.m.5.1.14.1.u.y.i.1j.2.16.1f.5.f.1e.9.5.i.1c.4.1i.u.2a.1t.n.1.1j.g.13.14.s.2.c.r.13.q.o.11.a.j.u.3.16.1o.1l.1.1.4.13.15.5.1b.9.h"},{"id":"sport","name":"Sport","n":198,"ix":"6c.11.1t.3a.4.4.1.j.3a.2k.y.g.o.k.2y.1b.39.x.o.3i.j.37.n.58.69.1r.c.o.1j.5j.2.b.26.i.5q.f.o.d.16.1.7.l.19.9.1l.r.25.12.1j.9.1h.12.1s.x.g8.5z.1k.1.e6.le.3.5.8x.5t.4q.3.5.5.2.1.3.f.i.6.8.1.1.1.3.1.1.x.3b.2.4f.2.2.9d.22.22.7y.3r.o.2.y.b.9m.1g.k.1g.13.2g.fp.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.2y.2p.1.e.3k.a.9.m.o.g.1b.4a.1s.49.32.t.1j.o.9.28.1.1.1.2.1.p.8.k.6n.7.1.1.1.1.1.1.1.1.1.1.19.1.16.b.1.b.d.1g.g.4.1e.1t.5j.3v.l.s.y.1.2g"},{"id":"kuchnia","name":"Kuchnia","n":394,"ix":"11.46.w.23.1.1.1.2.2.2.27.5.1c.13.1i.48.e.r.2.1c.c.d.h.b.18.1y.v.16.1c.r.10.o.5.r.v.g.j.6.6.6.h.s.1e.6.1.7.7.6.s.m.p.8.k.8.a.o.r.4.d.o.1e.10.v.1b.1.4.15.8.i.j.a.k.6.4.j.u.1.5.4.2.1.k.e.q.j.e.s.b.28.2.1a.d.17.f.c.6.8.3.7.1h.g.8.e.q.4.o.8.6.2.1.9.b.a.9.6.6.e.m.4.10.4.2.7.2.5.t.b.b.1d.5.6.a.20.m.y.6.2.g.5.1h.i.1.7.19.a.8.f.7.1.4.7.p.m.3.8r.10.8.5v.8.e.13.1.q.b.f.l.g.3.3.a.o.2.d.1l.bf.r.b.28.7.u.b.p.1c.5.1.6.h.2.f.2.e.1.1.2.2.2i.2.2.3.2.1.2.e.1.1.1.6.5.2.3.2.a.3.5.4.1.9.3.2.4.2.1.1.b.7.5.1.1.1.2.4.3.1.1.9.1.1.1.1.3.4.3.3.1.4.c.h.6.9.4.4.1.e.3.5.1.2.1.1.2.1.2.1.1.2.1.1.8.4a.1.1.1.6m.1.2t.m.3.5.1.1.23.13.2.2.8.a.3.3.22.e0.2.14.30.5y.p.3.1.1.1.2.1.4.b.n.2.q.b.l.p.1.w.80.5.3.4.b.4.2.5.5.6.v.v.2l.1f.5m.1f.54.m.2t.r.l.1z.2g.7.p.m.h.6l.1b.22.u.2.1.1d.z.1j.1p.6.b.11.57.6k.46.4.v.1.3o.2n.22.2y.b.m.f.7.i.43.2.l.5.18.1k.4.8.s.3.j.x.j.k.c.g.1.o.u.h.11.8.2b.2u.5.2d.2.l"},{"id":"przyroda","name":"Przyroda","n":586,"ix":"1b.33.2t.3.1.1.4.1.1.3.1.1.3.1.2.2.2.2.3.1.e.3.n.13.h.e.2.10.5.t.f.m.3.g.4.1.9.5.l.1.e.6.q.1.t.2.j.4.b.a.r.8.c.e.a.8.8.b.11.3.8.k.10.h.1.1g.h.b.12.g.2.2.a.2.2.4.h.j.1.i.4.f.3.e.6.5.2.j.3.7.9.8.3.3.8.6.1b.3.2.e.7.1.6.1.p.4.q.1.2.5.e.b.w.1.f.1.1.7.5.3.3.x.11.4.8.9.16.3.f.1.4.6.6.h.8.g.c.6.q.i.h.3.e.l.3.1.9.b.1.2.6.4.6.b.f.5.h.d.1.6.2.3.w.k.c.b.4.4.11.3.6.2.9.3.m.2.i.i.k.1l.d.2.7.9.13.m.2.1r.2.2.s.1.9.g.15.3.c.7.c.d.c.3.9.9.k.6.1.5.7.7.1.6.a.f.e.5.8.2.a.4.7.l.2.3.g.9.9.l.15.8.1.2.8.b.2.9.c.2.c.g.2.15.b.z.2.2.8.q.w.q.m.4.5.e.4.3.2.9.3.8y.g.e.8.2.n.3.4.4i.1b.1w.8.b.1.m.d.4.9.1z.4.13.1.1m.9b.1.2.1.2.1.4.7.3.1.1.1.1.1.1.1.2.1.4.1.1.4.1.1.1.5.3.1.8.1.3.6.9.2.1.1.3.6.t.2.6.1.g.2.3.2.1.2.2.3.b.6.7.7.1.4.a.1.5.j.8.3.2.i.1.c.1.d.1.8.5.p.d.4.1.2.4.o.e.1.1.7.4.d.7a.5.9.3.f.9.y.e.2q.5h.1.1f.1j.o.14.k.1t.q.d.14.d.16.i.n.1.b.2.1.2k.3v.2.7.3.1i.2.w.1g.1w.6.f.1.s.n.28.3r.8.5.e.i.z.16.7.1c.88.g.4.9.m.4.7.8.8.k.d.t.2.1k.10.4.c.2v.9.1c.4.1s.q.7.1.18.23.q.1j.n.1t.c.h.1.1a.1.1.b.i.g.k.3.m.f.i.2.r.19.a.21.14.2r.1u.6.2.2.1.1.7.7.27.1.q.d.6.5j.3.16.1.8.2.a.8.9.5.7.3.1s.3.1.5.32.8.x.e.16.e.1i.56.14.c.12.j.l.f.9.8.8.2.e.26.1.l.a.i.8.1.15.1.n.1.6.3.13.8.1.e.5.1.7.c.e.25.2v.7.q.b.e.b.o.i.a.g.5.l.n.6.r.7.5.q.7.f.1.5.3.4.e.15.b.1k.q.o.9.1.1.h.e.j.17.3.1b.q.h.6.h.9"},{"id":"swiat","name":"Świat i podróże","n":598,"ix":"1q.b.f.2b.1.a.1u.2.1y.1.1.1.1.1.1.w.1f.n.1p.1x.2.1.1.1.1.2q.1.a.b.9.a.a.c.5.m.t.l.b.3.l.2.1.c.p.4.b.1.3.4.18.15.1m.16.b.8.1g.b.q.6.4.q.7.e.4.b.2.a.6.4.5.a.b.a.1.3.2.d.2.1.16.i.6.1.c.1.2.1.q.2.d.e.4.d.1.15.16.4.6.m.5.8.3s.2.6.6.1.2.d.3.r.g.1.h.4.c.e.4.1.15.6.1.t.r.3.5.6.6.9.3.i.2.d.2.5.5.6.4.6.8.4.2.x.x.3.d.e.1.1.2.2.6.l.7.b.1.m.5.4.2.3.e.5.k.2.b.5.9.a.3.b.8.m.k.l.5.4.2.q.6.29.7.5.h.6.2.q.1.4.g.7.6.1.d.4.s.3.4.2.6.2.2.8.c.b.9.8.1.h.h.b.g.3.9.a.4.9.1.8.2.p.6.1.1.6.j.12.7.9.7.9.2.1.1.1.a.2.b.5.3.9.6.6.2.a.t.ax.38.6v.g.df.7.1.3.o.y.t.3.a.1n.2b.2h.4.5.1.9.5.3.5.2.1.8.c.1m.a.1c.1g.5c.98.5c.a.2.4.3.1.8.8.1.y.1.1.2.6.6.2.5.6.1.6.6.c.4.1u.2.1.i.1.c.16.12.27.3a.6b.h.7.1.4.3.1.1.2.1.1.1.8.1.1.1.5.1.2.1.1.3.5o.1x.c.2.d.3.1.9c.e.1.9.16.g.29.1.2.y.1.1.1.1.1.1.j.4.a.3.v.37.1b.4q.b.f.1x.t.7.19.1.o.v.e.d.6.5.9.1h.a.2.a.c.k.2.1.l.1w.l.2p.4.c.a.1g.l.15.a.1.r.w.28.1k.1u.2o.1n.1g.o.j.g.a.1.4.d.d.1.h.1.1.6.4.d.6.h.8.8.1.o.8.u.u.2.5.b.e.l.7.1.1.3.1.2.1.1.1.2.2.1.1.1.2.1.3.2.d.8.4.u.h.2.13.1.1.2.25.9.3.2.1.1.f.e.3.20.b.u.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.2.1.u.4.14.g.3.3.j.g.18.7.1.8.1.4.4.8.b.9.o.b.a.e.2.4.7.d.4.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1a.4.e.3.6.7.l.8.4.m.f.1n.n.h.j.18.l.o.1b.d.7.5.1.g.1.2.8.1b.t.n.7.s.b.1.h.6.6.3.r.2.c.o.b.3.j.4.b.f.c.4.l"}]}</script>
+<script type="application/json" id="meta">{"n":12307,"lv":"2222222221312123143221221211212111111111131111111121111111211021111111111112211222222222221222222222333223333113222222122222222222111111111111111211111111111111111121110021212222333333333322121212212112334320413233322112114111111112222222222222222222233324211112111111221102342132111111021022111111222101111211111112111122232232221122220111131302211112211122212132222112122202311011222121212222221211222222211113411123101222122242211111111221112222112032222211122110110111222233113222223333122202203223202123023342303112304221022222331124121113022211212212322330202321312122110332221211034112202010112131113001142222222121122331102022231431122233222010222121112222321222221222221222211311211131322212111131132222222322112222212222222231110111111332233321422221122121132102313011223011112101131321211120122131021131311212211122111220211222112222223211212001221211132311321112112131221313221211433422122310230311221211233113221221213313313311423121222211120221112221113011211112233222122112220211211112132123211201223322021022222242132223111132234433221331131221211121222221133221211311213313122131110331323311212112113111104121110322314311131112211201213311131111202211324410111022332111112123223132102111222211111102103221111112221114231332211210111211113311121221221314142122121313321321213211122011303431321111332223121111211313141412321321232021313404213131121213312111211131131112213221321311131312223322131212224021111011111212102111141113321111111211132121232211112432242111211121033122221113213321222212122222223011111220122023121311141111331111323112231112221112322321121311222221322132211232122312123111422211112110131310111132111111241111111111111311112113211111122222221212111211101232112111211112111112321021114211111211121111111011232411123110111111222212212210210211223222221211121110121121210112111122112221102221221114322212111212221211122201022313102211212221112312112222121122221222022223122221121221111121212112212111100221133211111132221112111122322211111211121213203122211211210112121211132220121113212121111113222123222211122221211232321131211222121120221122311331132321112111112111312133211232141111211122211202121300111212202221101211221143022222110031122121121312122111121212211122321223221121122201122211132112222111231222121322102112311011114111122213221122212113122223231232222122302322320303112101121312212231010102230222223111222121122213130021101121221321132222312021122121111201301321010113210113011332210111112232010111212011222122131123212313122011222211211232122322112112230222211112121232112113211112301121212220111211121111111112121321121222123312122202221212122221111111211222223122111112121211101102232222112111212312121112222232111210022112111012121110122212122211111111111222211121002112311132212312212111102112131111112121221221141221111121112301211122212123222101211122111311011211222221113112111120000121214112232112222222112323112122111121221122111121311121231121122111212131321111222221111211211011130121123221112111221121222112221322221121111322110131111111110130111122111211132122122211320212122121110111221103112132221212011212131202221111021132012122222102132123121221113121122112112221201201111111111111111111111111111122111111111111111111111111111112111111122112111211111111110111111111111111122111211111111111111111111111111111111111111111111111111111111111111122112111121111111111111111111111211111111111111121111111121221121111111111121111111111221111111111122111122111131211031121212212112112222112112111111122122213122242122121111322122112202122201121111232222222233300202222222223322220000222222222322222222222222222222222222222223332222222322222442222330000222202011111111100111122222112122222222222022222222222222022022222022022222220230222222222232222222222222222222222222222222222222322222222222222222202222222222223022232222222222222220002022322333222222222202222222222220022223222222222220222022222222222222323222222322222220222222222222222232222222222002222222322222222222202202222222233222222222220222222220222222220222224322222222222022202203202222222223223222222222222222000000222232222222333333333333333333333333303333333333333333333303333333333333333333033333333333333333333333333303303003033333333033333330333333333303003333333333330333333333030333303033333333333333303000333333333333333330033433303333333333333333333333330033333333000003333333433333033330333333333330303000333333333333333332223211111112121111303424422212111222130212212111222212111121112222111112311111322234113211222111220121133221211111112111121123211444112120221122332242232222412111121223213222232120223021121132332112212111111211112101212121213212111221331110111321211111221132021121141222301222231111212221223312222221133331121212213111213132231012111121111210210122010132102222331102242122310111013011221212211123221223214131112221111212211111112102212111221211311132231111121221112111221210111223112121111221111112221311112221222002211113111222111111111111112111111222222222003132110212122211111111121122111112211222412111111122221121121211211111022221121121111211312311121221212111010002220131212211111211110111221121111111111111211113201111111101111001013111112111121111111222312211212111112212122111110212012221111010212121221112211120101211220222212321111132221112022211221112101211101101021010112311012022220223111111022123122111111111111021212121002102111111110111111111122121112112221211121111111122222020122223221211121112111022122111112111101111110111111110111112221011121112110111111121012120121111230111111122112221121142131111111111111101111111111111112211211111101011113122111111130111111111121111111111211111111111112111111111110111111211112111111111111112111111111211221111101221111111121111211121111112111222112222222211111112132222222322112322312311221111221222221332122212222222202222002222202222122123332110120002332033333332213323323233032100111210210002000211111002110020201023033342203121322323222122213222200222224344211112111141212221122222202222211122211111201020311001201002111121111224202112222000300121200000022220000002100001100222201221112231000111111111221122022222222110011221221200000000001101211100020111111111011111111111111111211111101011000012102210012121221111212002112111111111112211111111211112213112000211222211010211011000000010010011111110100000000000000112111111211100000010000000000200101011111030000000010000200200010000000000000011200022230200020010321000002000000000122000001111100223223333333221121212112320203111221112113332022323222212322322344000042022300321111111120222000222214000000022222222232222222322002002222220222222022222222222222222222222222000002333223322222000000022222223322000222223330000021010211111111321112201210211121110212121112211211212221121222222222222222222222222222223222222020220222002222022202222222222320022222222222223222232222232222202222222002222222222022320222022220222220222222222200222002222222202222200222222202222202222222232322222222223322222222232220000333333333333333333333033333330330430333333333333303333333333033330033003333330333333300300330033333033333330033333333303300333333330330433333333333330000033333300303333333333333304333303023232312222121121122222121111222332132311121121112211113121111121221122111122132321122121111131221312112122132211222111223111112222212322323322113212221321111122211111111111211121122122212222231222211111211111122111112222323212222222322222142121233232133334334444444443333443333433333333334333333333333333343344334334333333333333443334443433433333433333434344444334444443333333444433334344433333333344444444444434434433433334333334442434444243444223222422322442222232222243444242222222234223342432222222342222322423332322432232222432244232232223232422223244223342332222333222232423244442232224442332432424224324423244242322222222324343233242242323223232222442222234222243232232322223332342223232224342223333222223333223332244322323222243222222233222322222233233222222223222244323342343222322222343222222222223224223222332223322322242322323223233322232223242422222222322322424242242442222234222233224222244223222233442224223222424224422223324224444424432442222222322322224334222222422224222223222423332223423432242333333322433244433322222222242224224344222223324343333443343434344343333443333334334433333333433332222224224224424442334233224232222222234222224242433224242222224244242443442342244222332222222242322222222222322243222322222224233444222222222232222223223222222222342242333333222222322332343333443333433443343332244222324222223322222322222222242244432423223224422222442223444443424222422222232334222222232322232323242222433243434333434343433443343333443344444344344412122111111111111111111111111111121111111111111111111222212242112212121222211111122321112111122221121122122211111112112211211222111222211111112222222222221223211112222122111212111121111111121121222221211212221212223212212121313211111121121312122111211212211221212122111112111111112121111111111111112111111111121111110211121122201310111011031121111102120121202101220221121111111221121111101211112111210111121111111111111122122211222222422113211111122211113411211132131112431111111421313122211231111111111112111112112111121122111123311113311131123232211221122112111131112211112222211133222422111211112210121231112211111111111211111111111423222222222121111203222201111040024400031130102030130422113222222233433234333333133233324214233333333313314423242341411432142412224232224121111111111111111133222222222221112122211212232111212121112221122111221211111121222112112222211211111112211122221112323333222224311121222233333232222222443333223113332222222223112100221113322231123342222212233331133112221133222222213322223111223332122113323113222243322333312113041444331224444332222232233333344434444444433423222323323223322223222223233222232222332234434443311333333222232333323222342444211333342313422343331222324224442222232323312233333333333311112224322221112332221122222212221122222233232221132223220433223211322122211122222211222111222211212222211231121121232223234433323213442312333111211222211133112233223332222333333333333333344444444444444344344444442223333223333332323234233333222223323233442123222232222122211212212222232332322232422122212222241222432233432241142224211343122121123132232213211134324212223223222222314213324124211113423333323334422443222224322233334222112324322441223232143344221231122122431323242433422221222442324122221212223324222133114243222332332112224122222243122222124412224131114422114122222422242222132222343142221224432211211122223122221223124443224223222122222122132221422222132212214322222212322112213441242222222222321222312222212223242224243342122232312222221222211212222442321211233222221112142242323414113333333233122222233323233423223433333322342322324332112131223242221223224122203222422212242221112121334331222222324232112233121224141221223212222104132222131211211123213221111222322221122322122234212212122212111325555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555","th":[{"id":"kino","name":"Kino i seriale","n":250,"ix":"1s.3g.6.5e.2r.6m.18.3b.9i.1w.4.2r.1s.cs.10.55.5b.10w.20.1u.5p.1.wk.1.1.ck.5d.1.e.1.18.e1.96.21.lc.4f.2a.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.t.l.l.n.1.1.hj.5q.l.cv.4d.24.1.1.6.1.1j.1.1.r.1.1.c.d.n.1.43.7.2g.1.14.5l.s.8y.1.1.1.1.1.1.9.1.1.2.v.x.y.1j.1"},{"id":"gry","name":"Gry i internet","n":247,"ix":"1m.1.1.8.3f.1v.af.23.3i.jk.1b.37.92.2a.14.aj.a5.f.32.9.1r.go.4z.6.15.l.11.g.fz.g8.1p.9q.26.4l.2.31.3w.20.1.5.3.38.47.d8.2.ix.1i.o.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1z.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.s.41.2d.hz.o.1.3s.z.r.9.w.s.v.5.k.6.y.1c.1d.2.p.l.1.7.9.12.1.c.1a.9.a.7.1.1.1.1l.6.1.1.g.z.r.1.f.18.1q.1.1.2.1.1.e.1.1.1.1.z.1.1.b.g.u.1.5.1.1.1.z.9.11.2.46.1.2.2.2.1.1.1.1.15.2.3.16.4.3.1.v.2.4.2h.u.1a.5.s.1j.3h.20.1.1.1.1.1"},{"id":"motorsport","name":"Motorsport","n":699,"ix":"oj.6h.41.3vv.11u.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.19m.l.7r.y.1.1.1.1.1.11.bx.c4.1.5c.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1"},{"id":"psyche","name":"Psychologia i filozofia","n":232,"ix":"3q.65.1o.3m.5u.dg.51.iq.4x.g2.oz.4w.13d.4.8.l.1.1.25.a.cr.5o.ip.ep.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1u.2.v.5m.2p.4.4.m.3g.1b.6c.1q.t.i.9v.7m.9l.13.5a.4.3k.4k.ba.e.1e.1c.8a.l"},{"id":"nauka","name":"Nauka i kosmos","n":388,"ix":"7.9.c.a.j.35.52.o.1p.g.y.2.1f.13.1.9.1r.4q.6.e.4f.2k.w.4b.3e.19.2v.1s.s.7.u.2n.l.14.4o.k.r.d.z.h.3v.67.i.v.2t.h.3a.3.1d.3m.1o.g.jn.15b.30.4.6.3y.4d.i.2j.1g.6y.1.2q.1.1.1.3.6.16.5v.6u.46.2.7p.23.c.p.y.8.23.17.13.2b.b.2.1.k.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.x.1a.3.1q.v.1.i.14.1h.7.2u.2g.l.1m.3g.6.26.a.3j.38.3h.s.k.1.f.b.8.9.3.1.4.5.3.d.3.5.3.3.8.8.5.2.3.3.m.8.6.3.2.f.f.1.9.5.u.f.d.1.5.g.7.5.7.1.3.1.j.r.1.4.1.1.4.7.1.d.5.4.3.2.4.3.2.5.a.5.2.b.2.3.2.1.1.1.2.1.2.1.1.1.2.1.4.3.2.3.1.1.2.2.5.2.1.3.g.2m.3.a.6.1.p.b.1.o.1.1o.e.b.1v.7.1.1y.o.1.z.k.7.3.g.11.r.8.d.1l.1.8.13.a.3.s.11.1z.w.q.1v.3.6.f.i.18.s.w.2z.1i.8.9.m.d.1c.1r.3"},{"id":"historia","name":"Historia i mity","n":344,"ix":"77.4m.4f.28.1d.2.u.9.1o.w.1b.11.b.p.76.f.l.3z.l.j.w.1u.1f.k.3x.l.33.4k.1n.w.2m.2l.7.v.1.1v.q.1g.4y.r.4.7.o.r.w.f.19.7.c.4.7.19.19.1.d6.55.m.jx.n8.1.d1.2i.5.18.a.2.3.b.i.ft.4v.1f.dz.j.67.8.b.3.6.15.4q.4v.c.o.p.1e.1d.9.c.j.1m.9.1t.1.1o.2.1.d.q.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.l.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.2.8.3.1.6.5.5.2h.37.l.29.9.f.x.3g.1.3b.2.9.12.14.y.l.49.1.1.5.2i.1w.4.16.j.1.1.1.1.2b.3y.2.3s.21.8.53.1w.2o.4g.1.1.1.4.4.1.x.1i.4.g.z.1.j.1"},{"id":"kultura","name":"Książki, sztuka, muzyka","n":529,"ix":"1u.1a.1.1.1.1.1.25.l.1v.2h.4g.s.2b.i.5.j.p.1.4.b.1.1g.1q.18.3.e.16.a.2.r.b.1c.4.1i.e.u.l.q.1l.1.b.r.e.3.x.39.w.c.9.c.7.1.f.6.m.f.6.22.1v.d.2r.6.29.2.2.3e.10.10.2.2v.1d.26.19.h.9.l.33.2t.z.12.t.2.3f.s.6.2.o.7.n.j.n.h.r.8.q.bc.7.2.1.4.cg.1j.9h.jq.2q.1.3.1.34.31.1.4t.1s.31.3q.7.1.4.1.9.5.5.2.2.b.2h.d.l.9r.a.cg.1.61.p.1v.3.n.h.4v.n.c.1f.h.1.c.42.2.1g.x.h.1d.b.17.1.1.9.2h.1.b.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.27.19.6h.5k.1e.u.5.9.d.3.22.q.2o.y.19.e.6.1e.1u.m.5.1.14.1.u.y.i.1j.2.16.1f.5.f.1e.9.5.i.1c.4.1i.u.2a.1t.n.1.1j.g.13.14.s.2.c.r.13.q.o.11.a.j.u.3.16.1o.1l.1.1.4.13.15.5.1b.9.h"},{"id":"sport","name":"Sport","n":198,"ix":"6c.11.1t.3a.4.4.1.j.3a.2k.y.g.o.k.2y.1b.39.x.o.3i.j.37.n.58.69.1r.c.o.1j.5j.2.b.26.i.5q.f.o.d.16.1.7.l.19.9.1l.r.25.12.1j.9.1h.12.1s.x.g8.5z.1k.1.e6.le.3.5.8x.5t.4q.3.5.5.2.1.3.f.i.6.8.1.1.1.3.1.1.x.3b.2.4f.2.2.9d.22.22.7y.3r.o.2.y.b.9m.1g.k.1g.13.2g.fp.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.2y.2p.1.e.3k.a.9.m.o.g.1b.4a.1s.49.32.t.1j.o.9.28.1.1.1.2.1.p.8.k.6n.7.1.1.1.1.1.1.1.1.1.1.19.1.16.b.1.b.d.1g.g.4.1e.1t.5j.3v.l.s.y.1.2g"},{"id":"kuchnia","name":"Kuchnia","n":394,"ix":"11.46.w.23.1.1.1.2.2.2.27.5.1c.13.1i.48.e.r.2.1c.c.d.h.b.18.1y.v.16.1c.r.10.o.5.r.v.g.j.6.6.6.h.s.1e.6.1.7.7.6.s.m.p.8.k.8.a.o.r.4.d.o.1e.10.v.1b.1.4.15.8.i.j.a.k.6.4.j.u.1.5.4.2.1.k.e.q.j.e.s.b.28.2.1a.d.17.f.c.6.8.3.7.1h.g.8.e.q.4.o.8.6.2.1.9.b.a.9.6.6.e.m.4.10.4.2.7.2.5.t.b.b.1d.5.6.a.20.m.y.6.2.g.5.1h.i.1.7.19.a.8.f.7.1.4.7.p.m.3.8r.10.8.5v.8.e.13.1.q.b.f.l.g.3.3.a.o.2.d.1l.bf.r.b.28.7.u.b.p.1c.5.1.6.h.2.f.2.e.1.1.2.2.2i.2.2.3.2.1.2.e.1.1.1.6.5.2.3.2.a.3.5.4.1.9.3.2.4.2.1.1.b.7.5.1.1.1.2.4.3.1.1.9.1.1.1.1.3.4.3.3.1.4.c.h.6.9.4.4.1.e.3.5.1.2.1.1.2.1.2.1.1.2.1.1.8.4a.1.1.1.6m.1.2t.m.3.5.1.1.23.13.2.2.8.a.3.3.22.e0.2.14.30.5y.p.3.1.1.1.2.1.4.b.n.2.q.b.l.p.1.w.80.5.3.4.b.4.2.5.5.6.v.v.2l.1f.5m.1f.54.m.2t.r.l.1z.2g.7.p.m.h.6l.1b.22.u.2.1.1d.z.1j.1p.6.b.11.57.6k.46.4.v.1.3o.2n.22.2y.b.m.f.7.i.43.2.l.5.18.1k.4.8.s.3.j.x.j.k.c.g.1.o.u.h.11.8.2b.2u.5.2d.2.l"},{"id":"przyroda","name":"Przyroda","n":586,"ix":"1b.33.2t.3.1.1.4.1.1.3.1.1.3.1.2.2.2.2.3.1.e.3.n.13.h.e.2.10.5.t.f.m.3.g.4.1.9.5.l.1.e.6.q.1.t.2.j.4.b.a.r.8.c.e.a.8.8.b.11.3.8.k.10.h.1.1g.h.b.12.g.2.2.a.2.2.4.h.j.1.i.4.f.3.e.6.5.2.j.3.7.9.8.3.3.8.6.1b.3.2.e.7.1.6.1.p.4.q.1.2.5.e.b.w.1.f.1.1.7.5.3.3.x.11.4.8.9.16.3.f.1.4.6.6.h.8.g.c.6.q.i.h.3.e.l.3.1.9.b.1.2.6.4.6.b.f.5.h.d.1.6.2.3.w.k.c.b.4.4.11.3.6.2.9.3.m.2.i.i.k.1l.d.2.7.9.13.m.2.1r.2.2.s.1.9.g.15.3.c.7.c.d.c.3.9.9.k.6.1.5.7.7.1.6.a.f.e.5.8.2.a.4.7.l.2.3.g.9.9.l.15.8.1.2.8.b.2.9.c.2.c.g.2.15.b.z.2.2.8.q.w.q.m.4.5.e.4.3.2.9.3.8y.g.e.8.2.n.3.4.4i.1b.1w.8.b.1.m.d.4.9.1z.4.13.1.1m.9b.1.2.1.2.1.4.7.3.1.1.1.1.1.1.1.2.1.4.1.1.4.1.1.1.5.3.1.8.1.3.6.9.2.1.1.3.6.t.2.6.1.g.2.3.2.1.2.2.3.b.6.7.7.1.4.a.1.5.j.8.3.2.i.1.c.1.d.1.8.5.p.d.4.1.2.4.o.e.1.1.7.4.d.7a.5.9.3.f.9.y.e.2q.5h.1.1f.1j.o.14.k.1t.q.d.14.d.16.i.n.1.b.2.1.2k.3v.2.7.3.1i.2.w.1g.1w.6.f.1.s.n.28.3r.8.5.e.i.z.16.7.1c.88.g.4.9.m.4.7.8.8.k.d.t.2.1k.10.4.c.2v.9.1c.4.1s.q.7.1.18.23.q.1j.n.1t.c.h.1.1a.1.1.b.i.g.k.3.m.f.i.2.r.19.a.21.14.2r.1u.6.2.2.1.1.7.7.27.1.q.d.6.5j.3.16.1.8.2.a.8.9.5.7.3.1s.3.1.5.32.8.x.e.16.e.1i.56.14.c.12.j.l.f.9.8.8.2.e.26.1.l.a.i.8.1.15.1.n.1.6.3.13.8.1.e.5.1.7.c.e.25.2v.7.q.b.e.b.o.i.a.g.5.l.n.6.r.7.5.q.7.f.1.5.3.4.e.15.b.1k.q.o.9.1.1.h.e.j.17.3.1b.q.h.6.h.9"},{"id":"swiat","name":"Świat i podróże","n":598,"ix":"1q.b.f.2b.1.a.1u.2.1y.1.1.1.1.1.1.w.1f.n.1p.1x.2.1.1.1.1.2q.1.a.b.9.a.a.c.5.m.t.l.b.3.l.2.1.c.p.4.b.1.3.4.18.15.1m.16.b.8.1g.b.q.6.4.q.7.e.4.b.2.a.6.4.5.a.b.a.1.3.2.d.2.1.16.i.6.1.c.1.2.1.q.2.d.e.4.d.1.15.16.4.6.m.5.8.3s.2.6.6.1.2.d.3.r.g.1.h.4.c.e.4.1.15.6.1.t.r.3.5.6.6.9.3.i.2.d.2.5.5.6.4.6.8.4.2.x.x.3.d.e.1.1.2.2.6.l.7.b.1.m.5.4.2.3.e.5.k.2.b.5.9.a.3.b.8.m.k.l.5.4.2.q.6.29.7.5.h.6.2.q.1.4.g.7.6.1.d.4.s.3.4.2.6.2.2.8.c.b.9.8.1.h.h.b.g.3.9.a.4.9.1.8.2.p.6.1.1.6.j.12.7.9.7.9.2.1.1.1.a.2.b.5.3.9.6.6.2.a.t.ax.38.6v.g.df.7.1.3.o.y.t.3.a.1n.2b.2h.4.5.1.9.5.3.5.2.1.8.c.1m.a.1c.1g.5c.98.5c.a.2.4.3.1.8.8.1.y.1.1.2.6.6.2.5.6.1.6.6.c.4.1u.2.1.i.1.c.16.12.27.3a.6b.h.7.1.4.3.1.1.2.1.1.1.8.1.1.1.5.1.2.1.1.3.5o.1x.c.2.d.3.1.9c.e.1.9.16.g.29.1.2.y.1.1.1.1.1.1.j.4.a.3.v.37.1b.4q.b.f.1x.t.7.19.1.o.v.e.d.6.5.9.1h.a.2.a.c.k.2.1.l.1w.l.2p.4.c.a.1g.l.15.a.1.r.w.28.1k.1u.2o.1n.1g.o.j.g.a.1.4.d.d.1.h.1.1.6.4.d.6.h.8.8.1.o.8.u.u.2.5.b.e.l.7.1.1.3.1.2.1.1.1.2.2.1.1.1.2.1.3.2.d.8.4.u.h.2.13.1.1.2.25.9.3.2.1.1.f.e.3.20.b.u.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.2.1.u.4.14.g.3.3.j.g.18.7.1.8.1.4.4.8.b.9.o.b.a.e.2.4.7.d.4.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1a.4.e.3.6.7.l.8.4.m.f.1n.n.h.j.18.l.o.1b.d.7.5.1.g.1.2.8.1b.t.n.7.s.b.1.h.6.6.3.r.2.c.o.b.3.j.4.b.f.c.4.l"},{"id":"motoryzacja","name":"Motoryzacja","n":978,"ix":"9.4n.5m.w.h.3e.3f.l2.v.3w.7f.7w.4.3u.9t.2a.3e.6q.58.gq.180.j5.1.m.1.2.3.1.4.3.d.4u.9v.2.1m1.1r.z.2i.k.1i.8.19.1u.1b.1.2.1.2.2.2.1.1.1.2.1.3.3u.4b.2l.h.1.1.8.1.1.1.1y.1.4n.e.3g.y.2e.2.2.h.1h.1u.1d.19.k.3.17.1g.y.56.ia.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1"},{"id":"ai","name":"AI","n":32,"ix":"1w.gv.x.j1.39.3b6.91.1.15c.o.a.1.5.30.5.1d.g.3q.1.a.ps.d2.1v.6.1.1.5m.3.4d.9.5e.z"}]}</script>
 <script>
 /* Krzyżak core: word bank, Scandinavian crossword generator, tile-game rules and game codes. Pure functions, no DOM. */
 (function (root) {
@@ -12617,15 +14125,13 @@ M|litera em
       return v;
     } : null;
     const key = L + '|' + (o.key || '') + (ex ? '|x' + seed : '');
-    // a theme first tries grids where every word of 3+ letters (then 4+) comes from the theme; glue words may not
-    const strict = themed ? [[i => bank[i].s.length <= 2 || themed(i), 's2'], [i => bank[i].s.length <= 3 || themed(i), 's3']] : [];
+    // a category (theme) board uses only the category's own clues, every word of it; nothing from outside
     const both = (a, b) => (a && b ? i => a(i) && b(i) : a || b);
+    const base = themed ? both(themed, lvOk) : lvOk;
     if (!seen || !seen.size) {
-      for (const [ok, k] of strict) {
-        const lay = generateWith(bank, cfg, seed, bankIndex(bank, both(ok, lvOk), mult, key + k), both(ok, lvOk), null, 40, pref, scorer);
-        if (lay) { Object.defineProperty(lay, 'strict', { value: k }); return lay; }
-      }
-      return generateWith(bank, cfg, seed, bankIndex(bank, lvOk, mult, key), lvOk, null, 240, pref, scorer);
+      const lay = generateWith(bank, cfg, seed, bankIndex(bank, base, mult, key + (themed ? 'T' : '')), base, null, 240, pref, scorer);
+      if (lay && themed) Object.defineProperty(lay, 'strict', { value: 'all' });
+      return lay;
     }
     let now = 0;
     const ansSeen = new Set();
@@ -12641,16 +14147,11 @@ M|litera em
       [i => glue(i) || !(seen.get(i) > now - 10), 4, 40],
       [null, 5, 240]
     ];
-    for (const [ok, k] of strict) for (const [tierOk, tier] of tiers.slice(0, 3)) {
-      const allow = both(both(ok, lvOk), tierOk);
-      const lay = generateWith(bank, cfg, seed, bankIndex(bank, allow, mult), allow, age, 25, pref, scorer);
-      if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); Object.defineProperty(lay, 'strict', { value: k }); return lay; }
-    }
     for (const [tierOk, tier, tries] of tiers) {
-      const allow = both(tierOk, lvOk);
-      const idx = tierOk ? bankIndex(bank, allow, mult) : bankIndex(bank, lvOk, mult, key);
+      const allow = both(tierOk, base);
+      const idx = tierOk ? bankIndex(bank, allow, mult) : bankIndex(bank, base, mult, key + (themed ? 'T' : ''));
       const lay = generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer);
-      if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); return lay; }
+      if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); if (themed) Object.defineProperty(lay, 'strict', { value: 'all' }); return lay; }
     }
     return null;
   }
@@ -13168,9 +14669,12 @@ if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < 
 const THEMES = (META && Array.isArray(META.th) ? META.th : []).map(t => {
   const mask = new Uint8Array(BANK.length); let i = 0;
   for (const d of String(t.ix || '').split('.')) { if (!d) continue; i += parseInt(d, 36); if (i < mask.length) mask[i] = 1; }
-  return { id: String(t.id), name: String(t.name), mask };
+  return { id: String(t.id), name: String(t.name), mask, n: +t.n || 0 };
 });
-const themeOf = id => THEMES.find(t => t.id === id) || null;
+// a category is playable once it has enough clues of its own to fill whole boards with them alone
+const THEME_MIN = 3000;
+const themeAny = id => THEMES.find(t => t.id === id) || null;
+const themeOf = id => { const t = themeAny(id); return t && t.n >= THEME_MIN ? t : null; };
 const LVL = { 1: 'łatwy', 2: 'średni', 3: 'trudny', 4: 'ultra' };
 // playing together: a ladder of boards, harder clues as the boards grow; a fully solved board opens the next level
 const LADDER = [null,
@@ -13249,14 +14753,15 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka (zawsze na inne litery niż oddane) i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
-<li><b>Kategoria</b>: „Ogólna” albo temat (np. wyścigi). Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). W kategoriach są hasła z tematu na każdym poziomie.</li>
+<li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria włącza się, gdy ma co najmniej 3000 haseł (wcześniej widać, ile już jest). Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50).</li>
 <li><b>Razem</b> (gra na żywo): jeden wspólny stojak z 6 kafelkami i bez tur, kładziecie kiedy chcecie. Każdy kafelek sprawdza się od razu: dobry zostaje, zły wraca (−1). Punkty i czas są wspólne. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo. <b>Przeciwko sobie</b>: ruch na zmianę, wygrywa ten, kto ma więcej punktów.</li>
 <li><b>Czas</b> w grze na żywo działa jak zegar szachowy: każdy ma swoje minuty na całą grę, a odlicza się tylko w jego turze (pierwszy ruch każdego gracza jest za darmo). Komu skończy się czas, ten przegrywa, niezależnie od punktów.</li>
 <li>Telefon pamięta hasła z Waszych gier (wymieniacie się tą pamięcią w pokoju), więc nowa plansza bierze słowa, których jeszcze nie było. Wracają tylko krótkie łączniki typu „i”, „na”, „AR”, za każdym razem z inną podpowiedzią.</li></ul>
 <h4>Gra na żywo</h4><ul>
 <li>Utwórz grę i wyślij link raz. Druga osoba otwiera go w przeglądarce telefonu, bez konta i instalacji.</li>
 <li>Ruchy przesyła darmowy serwer ntfy.sh. Pokój pamięta grę przez około 12 godzin na serwerze, a Wasze telefony dłużej: gdy ktoś otworzy grę, telefon odświeży stan.</li>
-<li>W jednym pokoju możecie rozegrać dowolnie wiele gier: po końcu wybierz <b>Nowa gra</b>.</li></ul>`;
+<li>W jednym pokoju możecie rozegrać dowolnie wiele gier: po końcu wybierz <b>Nowa gra</b>.</li>
+<li>Ruch drugiej osoby słychać i widać od razu (na Androidzie także wibracja). W menu ⋯ możesz wyłączyć dźwięk albo włączyć powiadomienia, gdy gra jest w tle (Android i komputer; na iPhonie tylko po dodaniu gry do ekranu początkowego).</li></ul>`;
 $('helpBtn').onclick = () => openSheet('Zasady', HELP);
 
 /* ---------- saved games ---------- */
@@ -13347,7 +14852,9 @@ function roomSummary(r) {
   return { st, size: K.sizeOf(g.def.lay), tc: g.def.tc || 0, co: g.def.co === 1, mine: isSeat(seat) && !st.over && (st.sim ? true : K.toMove(st) === seat) };
 }
 function choiceButtons(c) {
-  return `<button type="button" data-th="" aria-pressed="${!c.th}">Ogólna</button>` + THEMES.map(t => `<button type="button" data-th="${esc(t.id)}" aria-pressed="${c.th === t.id}">${esc(t.name)}</button>`).join('');
+  return `<button type="button" data-th="" aria-pressed="${!c.th}">Ogólna</button>` + THEMES.map(t => t.n >= THEME_MIN
+    ? `<button type="button" data-th="${esc(t.id)}" aria-pressed="${c.th === t.id}">${esc(t.name)}</button>`
+    : `<button type="button" data-th="${esc(t.id)}" disabled title="Dopisujemy hasła">${esc(t.name)} <small>${t.n}/${THEME_MIN}</small></button>`).join('');
 }
 function renderLobby() {
   for (const b of $('sizeSeg').children) b.setAttribute('aria-pressed', String(b.dataset.v === me.size));
@@ -13371,8 +14878,8 @@ function renderLobby() {
   $('gameList').innerHTML = items.map(it => {
     if (it.kind === 'solo') {
       const st = it.g.st;
-      return `<li><div class="gi"><b>Trening solo</b><span class="st${st.over ? '' : ' go'}">${st.over ? `Koniec: ${st.scores[0]} pkt` : 'W toku'}</span><span>${SIZEL[K.sizeOf(it.g.def.lay)]}${solo.c ? ' · ' + esc(choiceLabel(solo.c)) : ''} · ${ago(it.upd)}</span></div>
-        <button class="gbtn" data-open="solo" type="button">Otwórz</button><button class="del" data-del="solo" type="button" aria-label="Usuń trening">×</button></li>`;
+      return `<li><div class="gi"><b>Rozwiązywanie solo</b><span class="st${st.over ? '' : ' go'}">${st.over ? `Koniec: ${st.scores[0]} pkt` : 'W toku'}</span><span>${SIZEL[K.sizeOf(it.g.def.lay)]}${solo.c ? ' · ' + esc(choiceLabel(solo.c)) : ''} · ${ago(it.upd)}</span></div>
+        <button class="gbtn" data-open="solo" type="button">Otwórz</button><button class="del" data-del="solo" type="button" aria-label="Usuń krzyżówkę solo">×</button></li>`;
     }
     const r = it.r, s = it.sum, names = r.names || [], seat = r.seat;
     const other = seat === 0 ? names[1] : seat === 1 ? names[0] : '';
@@ -13388,17 +14895,18 @@ function renderLobby() {
 }
 $('gameList').addEventListener('click', async e => {
   const o = e.target.closest('[data-open]'), d = e.target.closest('[data-del]');
-  if (o) { if (o.dataset.open === 'solo') location.hash = '#trening'; else location.hash = '#pokoj-' + o.dataset.open; }
-  if (d && await ask('Usunąć grę z listy?', d.dataset.del === 'solo' ? 'Trening zniknie z tego urządzenia.' : 'Zniknie tylko z tego urządzenia. Link do pokoju nadal działa.', 'Usuń')) {
+  if (o) { if (o.dataset.open === 'solo') location.hash = '#solo'; else location.hash = '#pokoj-' + o.dataset.open; }
+  if (d && await ask('Usunąć grę z listy?', d.dataset.del === 'solo' ? 'Krzyżówka solo zniknie z tego urządzenia.' : 'Zniknie tylko z tego urządzenia. Link do pokoju nadal działa.', 'Usuń')) {
     if (d.dataset.del === 'solo') LS.del('krzk3:solo'); else store.delRoom(d.dataset.del);
     renderLobby();
   }
 });
 $('sizeSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.size = b.dataset.v; LS.set('krzk3:size', me.size); renderLobby(); };
-$('themeSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.th = b.dataset.th; LS.set('krzk3:th', me.th); renderLobby(); };
+$('themeSeg').onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; me.th = b.dataset.th; LS.set('krzk3:th', me.th); renderLobby(); };
 $('lvlSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.lv = +b.dataset.v; LS.set('krzk3:lv', String(me.lv)); renderLobby(); };
 $('tcSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.tc = +b.dataset.v; LS.set('krzk3:tc', String(me.tc)); renderLobby(); };
 $('coSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.co = +b.dataset.v ? 1 : 0; LS.set('krzk3:co', String(me.co)); renderLobby(); };
+$('zmBox').addEventListener('click', e => { if (e.target.closest('[data-zmhelp]')) openSheet('Końcówka ze zmyłkami', ZM_HELP); });
 $('zmSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.zm = +b.dataset.v ? 1 : 0; LS.set('krzk3:zm', String(me.zm)); renderLobby(); };
 $('ladSeg').onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; me.cl = +b.dataset.v; LS.set('krzk3:cl', String(me.cl)); renderLobby(); };
 $('meName').addEventListener('input', () => { me.name = cleanName($('meName').value); LS.set('krzk3:me', me.name); });
@@ -13437,7 +14945,7 @@ async function createSolo() {
   $('duoBtn').disabled = $('soloBtn').disabled = false;
   if (!def) return;
   store.saveSolo(K.encodeGame(BANK, def, []), c.co ? { th: c.th, lv: 0, co: 1, cl: c.cl } : { th: c.th, lv: c.th ? 0 : c.lv });
-  if (location.hash === '#trening') openSolo(true); else location.hash = '#trening';
+  if (location.hash === '#solo') openSolo(true); else location.hash = '#solo';
 }
 async function createRoom() {
   if (!me.name) { toast('Wpisz najpierw swoje imię.'); $('meName').focus(); return; }
@@ -13598,7 +15106,7 @@ function roomMessage(rid, d, fromPoll) {
   } else if (d.t === 'hi' && d.cid !== CID) { setName(d.s, d.nm); if (d.h) mergeSeenBits(d.h); }
   if (dirty) store.saveRoom(rid, r);
   if (!(G && G.kind === 'room' && G.rid === rid)) return;
-  if (namesChanged) { G.names = r.names.slice(); if (d.t === 'hi' && !fromPoll) toast(`${cleanName(d.nm)} jest w grze!`, 3000); }
+  if (namesChanged) { G.names = r.names.slice(); if (d.t === 'hi' && !fromPoll) { toast(`${cleanName(d.nm)} jest w grze!`, 3000); moveAlert(`${cleanName(d.nm)} jest w grze!`, true); } }
   if (adopted) remoteState(adopted, prev, d, fromPoll);
   else if (simIn && G.st && G.st.sim && G.at === r.at) simMerge(simIn, fromPoll);
   else if (namesChanged) paint();
@@ -13630,7 +15138,7 @@ function openSolo(fresh) {
   closeNet();
   const s = store.solo();
   const g = s && decodeSafe(s.code);
-  if (!g || g.err) { toast('Nie ma zapisanego treningu.'); leaveGame(); return; }
+  if (!g || g.err) { toast('Nie ma zapisanej krzyżówki solo.'); leaveGame(); return; }
   closeSheet(); show('game');
   G = null;
   setGame(g, { kind: 'solo', seat: 0, code: s.code });
@@ -13724,7 +15232,7 @@ function remoteState(g, prev, d, fromPoll) {
     setGame(g, { code: d.g, at: d.at, n: d.n });
     G.at = d.at; G.n = d.n; G.code = d.g;
     paint();
-    if (!firstLoad && !mineSent && !fromPoll) { closeSheet(); toast(`Nowa gra! ${G.st.sim ? 'Gracie razem.' : myTurn() ? 'Zaczynasz Ty.' : 'Zaczyna: ' + nameOfP(K.toMove(G.st)) + '.'}`, 3600); }
+    if (!firstLoad && !mineSent && !fromPoll) { closeSheet(); const t = `Nowa gra! ${G.st.sim ? 'Gracie razem.' : myTurn() ? 'Zaczynasz Ty.' : 'Zaczyna: ' + nameOfP(K.toMove(G.st)) + '.'}`; toast(t, 3600); moveAlert(t, true); }
     return;
   }
   if (d.n <= G.n) return;
@@ -13737,11 +15245,49 @@ function remoteState(g, prev, d, fromPoll) {
     flash(r.cells, r.missCells, r.cells);
     toast(summary(r), 4200);
     if (r.zon) setTimeout(() => toast(ZM_TXT, 7000), 4300);
-    if (myTurn()) { notifyTurn(); if (navigator.vibrate) try { navigator.vibrate(60); } catch (e) {} }
+    moveAlert(summary(r) + (myTurn() ? '. Twój ruch!' : ''), myTurn());
+    if (myTurn()) notifyTurn();
   }
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
   if (G.st.over && !mineSent && !fromPoll) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1600);
+}
+/* ---------- telling the player about the other player's move: sound, vibration, notification in the background ---------- */
+let actx = null, swReg = null;
+const soundOn = () => LS.get('krzk3:snd') !== '0';
+addEventListener('pointerdown', () => { try { if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)(); if (actx.state === 'suspended') actx.resume(); } catch (e) {} }, { passive: true });
+function ding(hi) {
+  if (!soundOn() || !actx) return;
+  try {
+    const t = actx.currentTime;
+    for (const [f, d] of hi ? [[660, 0], [990, 0.13]] : [[880, 0]]) {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.type = 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t + d); g.gain.exponentialRampToValueAtTime(0.22, t + d + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + d + 0.3);
+      o.connect(g); g.connect(actx.destination); o.start(t + d); o.stop(t + d + 0.32);
+    }
+  } catch (e) {}
+}
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname))) {
+  navigator.serviceWorker.register('sw.js').then(r => { swReg = r; }).catch(() => {});
+}
+const canNotify = () => typeof Notification !== 'undefined';
+const notifOn = () => canNotify() && Notification.permission === 'granted' && LS.get('krzk3:ntf') !== '0';
+// strong: it is now my move (or a new game / the other player joined); quiet: a move while playing together
+function moveAlert(text, strong, quiet) {
+  ding(strong);
+  if (strong && navigator.vibrate) try { navigator.vibrate([60, 40, 60]); } catch (e) {}
+  if (document.visibilityState !== 'visible' && notifOn()) {
+    const opts = { body: text, tag: 'krzyzak-' + ((G && G.rid) || ''), renotify: !quiet, data: { url: location.href } };
+    try { if (swReg && swReg.showNotification) swReg.showNotification('Krzyżak', opts); else new Notification('Krzyżak', opts); } catch (e) {}
+  }
+}
+async function askNotify() {
+  if (!canNotify()) { toast('Ta przeglądarka nie pokazuje powiadomień. Na iPhonie działają tylko po dodaniu gry do ekranu początkowego (iOS 16.4+).', 6000); return; }
+  let p = Notification.permission;
+  if (p !== 'granted') { try { p = await Notification.requestPermission(); } catch (e) {} }
+  LS.set('krzk3:ntf', p === 'granted' ? '1' : '0');
+  toast(p === 'granted' ? 'Gdy gra jest w tle, dostaniesz powiadomienie o ruchu.' : 'Powiadomienia są zablokowane w ustawieniach przeglądarki.', 4000);
 }
 function notifyTurn() { if (document.visibilityState !== 'visible') document.title = '● Twój ruch · Krzyżak'; }
 document.addEventListener('visibilitychange', () => {
@@ -13782,7 +15328,7 @@ function buildBoard() {
   G.cs = 0;
   sizeBoard();
 }
-function cornerLabel() { return G && G.st && G.st.np === 2 ? 'KRZY<br>ŻAK' : 'TRE<br>NING'; }
+function cornerLabel() { return G && G.st && G.st.np === 2 ? 'KRZY<br>ŻAK' : 'SO<br>LO'; }
 function sizeBoard() {
   if (!G || !G.puz) return;
   const w = $('boardWrap'), p = G.puz;
@@ -14015,6 +15561,8 @@ function simMerge(moves, fromPoll) {
   paint();
   if (!fromPoll) {
     for (const r of fresh) if (r.p !== G.seat && r.t === 0) flyTile(r);
+    const theirs = fresh.filter(r => r.p !== G.seat && r.t === 0);
+    if (theirs.length) moveAlert(`${rivalName()}: ${theirs.filter(r => r.tiles).length} ${plural(theirs.filter(r => r.tiles).length, 'kafelek', 'kafelki', 'kafelków')} na planszy`, false, true);
     const words = fresh.filter(r => r.p !== G.seat).flatMap(r => r.words);
     if (lost.length) toast(`Ten kafelek wziął już ${rivalName()}.`, 2200);
     else if (words.length) toast(`${rivalName()}: ${words.map(id => G.puz.byId.get(id).ans).join(', ')}!`, 2200);
@@ -14113,7 +15661,7 @@ function paintSub() {
   const sub = $('gSub');
   const so = G.kind === 'solo' ? store.solo() : null, rc = G.kind === 'room' ? (store.room(G.rid) || {}).c : so && so.c;
   const lab = (rc ? ' · ' + esc(choiceLabel(rc)) : '') + (isCoop() ? ' · razem' : '') + (G.def && G.def.zm ? ' · zmyłki' : '');
-  if (G.kind === 'solo') { sub.innerHTML = `Trening · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}${lab}`; return; }
+  if (G.kind === 'solo') { sub.innerHTML = `Solo · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}${lab}`; return; }
   const n = NET;
   let dot = 'wait', txt = 'Łączenie…';
   if (n && n.status === 'ok') { dot = 'ok'; txt = 'Na żywo'; }
@@ -14162,6 +15710,14 @@ function scoresHTML() {
     return `<div class="pl${turn ? ' turn' : ''}" style="--pc:var(--${turn ? 'q' : 'p'}${p})"><span class="dot"></span><span class="nm">${label}</span>${clk}${isCoop() ? '' : `<b>${st.scores[p]}</b>`}</div>`;
   }).join('') + (isCoop() ? `<div class="bag team">razem<b>${st.scores[0] + st.scores[1]}</b></div>` : '') + `<div class="bag">worek<b>${st.deck.length}</b></div>`;
 }
+const ZM_HELP = `<p>Końcówka ze zmyłkami zmniejsza rolę szczęścia na koniec gry.</p><ul>
+<li>Do pustego worka gra idzie normalnie.</li>
+<li>Gdy worek się skończy, stojaki nie maleją: zawsze macie po 5 kafelków. Brakujące miejsca zajmują <b>zmyłki</b>, czyli litery, których nie ma w żadnym wolnym polu. Wyglądają jak zwykłe kafelki, więc trzeba znać hasła, żeby je rozpoznać.</li>
+<li>Położona zmyłka to pudło: <b>−1</b> i kafelek wraca na stojak.</li>
+<li>Każda zmyłka, która zostanie na stojaku do końca gry, daje <b>+1</b> i znika przed liczeniem punktów.</li>
+<li>W końcówce <b>komplet (+10)</b> to wszystkie prawdziwe kafelki ze stojaka, co najmniej 2, położone dobrze w jednym ruchu.</li>
+<li>Gdy zmyłki wchodzą do gry, zobaczycie przypomnienie.</li></ul>
+<p><b>Przykład:</b> masz A, K, O, Ż, Ź. Wolne pola potrzebują tylko A, K i O, więc Ż i Ź to zmyłki. Kładziesz A, K i O dobrze w jednym ruchu: +3 za kafelki i +10 za komplet. Na koniec gry Ż i Ź dają jeszcze +2.</p>`;
 const ZM_TXT = 'Końcówka ze zmyłkami: worek jest pusty, a na stojakach są litery, które nigdzie nie pasują. Zostaw je: każda da +1 na koniec. Położona to −1.';
 function statusHTML() {
   const s = statusCore();
@@ -14188,7 +15744,7 @@ function statusCore() {
 function paint() {
   if (!G || !G.puz) { paintSub(); return; }
   const st = G.st, puz = G.puz, now = Date.now(), fl = G.flash;
-  $('gTitle').textContent = st.np === 1 ? 'Trening solo' : `${nameOfP(0)} i ${nameOfP(1)}`;
+  $('gTitle').textContent = st.np === 1 ? 'Rozwiązywanie solo' : `${nameOfP(0)} i ${nameOfP(1)}`;
   paintSub();
   const e = G.sel ? puz.byId.get(G.sel) : null, selCells = new Set(e ? e.cells : []);
   for (const [k, { el, sp }] of G.els) {
@@ -14274,14 +15830,14 @@ function showResults() {
       <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
     return;
   }
-  if (st.np === 1) title = `Koniec treningu: ${st.scores[0]} pkt`;
+  if (st.np === 1) title = `${st.end === 'full' ? 'Rozwiązane! ' : 'Koniec: '}${st.scores[0]} pkt`;
   else if (st.end === 'time') title = 1 - st.flag === G.seat ? 'Wygrywasz na czas!' : `Wygrywa ${nameOfP(1 - st.flag)}!`;
   else if (st.scores[0] === st.scores[1]) title = 'Remis!';
   else title = ps[0] === G.seat ? 'Wygrywasz!' : `Wygrywa ${nameOfP(ps[0])}!`;
   openSheet('Wyniki', `<p class="big">${esc(title)}</p>
     <p>${st.end === 'time' ? `Czas minął: ${esc(nameOfP(st.flag))}. Przegrywa niezależnie od punktów.` : st.end === 'full' ? 'Plansza jest pełna.' : 'Przez 6 tur nikt nie położył kafelka.'}</p>
     <ol class="res">${ps.map((p, i) => `<li class="${i === 0 && (st.np === 1 || st.scores[0] !== st.scores[1]) ? 'top' : ''}" style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${st.np === 2 && p === G.seat ? ' (Ty)' : ''}${st.zbonus && st.zbonus[p] ? ` <small>(w tym zmyłki +${st.zbonus[p]})</small>` : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
-    <div class="stack">${G.kind === 'solo' || isSeat(G.seat) ? `<button class="btn pri" data-act="again" type="button">${st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowy trening'}</button>` : ''}
+    <div class="stack">${G.kind === 'solo' || isSeat(G.seat) ? `<button class="btn pri" data-act="again" type="button">${st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowa krzyżówka solo'}</button>` : ''}
     <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
 }
 function newRoomSheet() {
@@ -14295,7 +15851,8 @@ function newRoomSheet() {
       ${c.th || c.co ? '' : `<div class="lbl">Poziom</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${c.lv === v}">${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
       <div class="lbl">Gra</div><div class="seg s2" data-k="co"><button type="button" data-v="0" aria-pressed="${!c.co}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.co}">Razem<small>wspólne kafelki</small></button></div>
       <div class="lbl">${c.co ? 'Czas (wspólny)' : 'Czas (każdy gracz)'}</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
-      ${c.co ? '' : `<div class="lbl">Końcówka</div><div class="seg s2" data-k="zm"><button type="button" data-v="0" aria-pressed="${!c.zm}">Zwykła<small>bez niespodzianek</small></button><button type="button" data-v="1" aria-pressed="${!!c.zm}">Ze zmyłkami<small>kafelki-pułapki</small></button></div>`}
+      ${c.co ? '' : `<div class="lbl">Końcówka</div><div class="seg s2" data-k="zm"><button type="button" data-v="0" aria-pressed="${!c.zm}">Zwykła<small>bez niespodzianek</small></button><button type="button" data-v="1" aria-pressed="${!!c.zm}">Ze zmyłkami<small>kafelki-pułapki</small></button></div>
+      <p class="tag">Zmyłki: gdy worek się skończy, część kafelków nigdzie nie pasuje. Zostawiona +1, położona −1. Szczegóły w Zasadach.</p>`}
       <div class="stack"><button class="btn pri" data-a="go" type="button">Zacznij nową grę</button></div>`;
   };
   openSheet('Nowa gra w tym pokoju', '', () => { $('sheetBody').onclick = null; });
@@ -14335,8 +15892,10 @@ $('menuBtn').onclick = () => {
     ${G.st && myTurn() && !G.st.sim ? '<button class="btn" data-act="pass" type="button">Pas (oddaj ruch)</button>' : ''}
     ${room && G.st && G.st.sim && playing && isSeat(G.seat) ? '<button class="btn" data-act="quit" type="button">Zakończ grę (pokaż wynik)</button>' : ''}
     ${room && isSeat(G.seat) && G.st ? `<button class="btn" data-act="again" type="button">${playing ? 'Zakończ i zacznij nową grę' : 'Nowa gra w tym pokoju'}</button>` : ''}
-    ${!room ? '<button class="btn" data-act="again" type="button">Nowy trening</button>' : ''}
+    ${!room ? '<button class="btn" data-act="again" type="button">Nowa krzyżówka solo</button>' : ''}
     ${room && G.st ? '<button class="btn" data-act="seat" type="button">Zmień gracza na tym urządzeniu</button>' : ''}
+    ${room ? `<button class="btn" data-act="snd" type="button">Dźwięk ruchów: ${soundOn() ? 'włączony' : 'wyłączony'}</button>` : ''}
+    ${room ? `<button class="btn" data-act="ntf" type="button">${notifOn() ? 'Powiadomienia w tle: włączone' : 'Włącz powiadomienia w tle'}</button>` : ''}
     <button class="btn" data-act="rules" type="button">Zasady</button>
     <button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
 };
@@ -14352,6 +15911,8 @@ document.addEventListener('click', async e => {
   else if (act === 'next') { const rc = (store.room(G.rid) || {}).c || {}; closeSheet(); newRoomGame({ th: rc.th || '', lv: 0, tc: rc.tc || 0, co: 1, cl: +a.dataset.v }); }
   else if (act === 'quit') { closeSheet(); if (await ask('Zakończyć grę?', 'Oboje zobaczycie wynik drużyny.', 'Zakończ')) commitSim({ t: 3 }); }
   else if (act === 'res') showResults();
+  else if (act === 'snd') { LS.set('krzk3:snd', soundOn() ? '0' : '1'); closeSheet(); toast(soundOn() ? 'Dźwięk ruchów włączony.' : 'Dźwięk ruchów wyłączony.'); if (soundOn()) ding(true); }
+  else if (act === 'ntf') { closeSheet(); if (notifOn()) { LS.set('krzk3:ntf', '0'); toast('Powiadomienia w tle wyłączone.'); } else askNotify(); }
   else if (act === 'invite') inviteSheet(false);
   else if (act === 'copy') copyLink();
   else if (act === 'share') shareLink();
@@ -14392,7 +15953,7 @@ function route() {
   const h = location.hash;
   const m = h.match(/^#pokoj-([a-z0-9]{6,16})$/);
   if (m) { if (!G || G.rid !== m[1]) openRoom(m[1]); return; }
-  if (h === '#trening') { if (!G || G.kind !== 'solo') openSolo(false); return; }
+  if (h === '#solo' || h === '#trening') { if (!G || G.kind !== 'solo') openSolo(false); return; }
   if (G) leaveGame();
 }
 addEventListener('hashchange', route);

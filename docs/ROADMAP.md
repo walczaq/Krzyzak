@@ -1,0 +1,77 @@
+# Plan pracy w segmentach
+
+Każdy segment da się zrobić w osobnej sesji Claude Code. Zasady banku, jakości i budowania: `CLAUDE.md`.
+Po skończeniu segmentu: testy, commit, push na `main`, odhacz segment tutaj (z datą i liczbami).
+
+Stan na 2026-12-03. Liczby par w kategoriach: `node tools/meta.js` (linie `theme`).
+
+## A. Kategorie do 3000 par (każda osobno)
+
+Cel każdego segmentu: kategoria ma co najmniej 3000 par z hasłami o temacie, a `node tools/theme_fill.js ID 6`
+układa wszystkie plansze S, M i L (6/6) i większość drabinki Razem. Najpierw krótkie odpowiedzi (1–4 litery:
+skróty, kody, symbole, uzupełnianki z `_`), bo bez nich plansza z samej kategorii się nie ułoży.
+
+Przy okazji: przejrzyj obecną listę par w pliku kategorii i usuń te, które nie dotyczą tematu (stary
+automatyczny przydział wrzucał np. krokusy do motoryzacji). Para w kategorii musi mieć hasło o temacie.
+
+| Segment | Kategoria (plik) | Teraz | Uwagi |
+|---|---|---|---|
+| A1 | Motorsport (`03_motorsport.txt`) | 699 | F1, rajdy, Dakar, Le Mans, Indy, NASCAR, MotoGP, żużel; brakuje 2-literowych |
+| A2 | Motoryzacja (`13_motoryzacja.txt`) | 978 | marki, modele, części, przepisy, drogi, PRL; S już się układa |
+| A3 | AI (`14_ai.txt`) | 32 | SI i uczenie maszynowe, informatyka, roboty, ludzie nauki, SF (Lem, Asimov, Dick, Gibson, Čapek), filmy |
+| A4 | Kino i seriale (`01_kino.txt`) | 250 | |
+| A5 | Gry i internet (`02_gry.txt`) | 247 | |
+| A6 | Psychologia i filozofia (`04_psyche.txt`) | 232 | |
+| A7 | Nauka i kosmos (`05_nauka.txt`) | 388 | symbole pierwiastków i jednostek to dobre krótkie odpowiedzi |
+| A8 | Historia i mity (`06_historia.txt`) | 344 | |
+| A9 | Książki, sztuka, muzyka (`07_kultura.txt`) | 529 | |
+| A10 | Sport (`08_sport.txt`) | 198 | kody krajów i klubów, skróty federacji |
+| A11 | Kuchnia (`09_kuchnia.txt`) | 394 | |
+| A12 | Przyroda (`10_przyroda.txt`) | 586 | |
+| A13 | Świat i podróże (`11_swiat.txt`) | 598 | kody lotnisk, walut, krajów |
+
+Duża kategoria to kilka sesji: dopisuj partiami po 300–500 par (nowy plik banku albo koniec ostatniego),
+każdą partię sprawdź `new_pairs_check.py` i ręcznie (fakty!), potem `meta.js`, build, testy, commit.
+
+## B. Przegląd wszystkich par
+
+Cel: w grze nie ma złych par. Każdy segment to część banku; złe pary idą do `src/retired.txt`, poprawki na koniec banku.
+Sprawdzaj: nazwy liter i zapisy fonetyczne, fragmenty bez kontekstu, hasła bez sensu, błędy faktów i dat,
+nieaktualne fakty ("obecny...", "najnowszy..."), hasło niepasujące do formy odpowiedzi, przecieki odpowiedzi, literówki,
+powtórzone pary, obraźliwe treści.
+
+| Segment | Pliki |
+|---|---|
+| B1 | `01_krotkie` – `05_szesc` |
+| B2 | `06_siedem` – `10_smieszne` |
+| B3 | `11_podtekst` – `16_swiat` |
+| B4 | `17_sport_szkola` – `21_podtekst2` |
+| B5 | `22_poprawki` – `25_wiecej` |
+| B6 | `26_moto` i nowsze (nowe kategorie) |
+
+## C. Wersja angielska (pełne angielskie krzyżówki)
+
+| Segment | Zakres |
+|---|---|
+| C1 | Infrastruktura: przełącznik języka PL/EN w lobby, teksty interfejsu w słowniku, osobny bank `src/bank_en/`, osobne poziomy i kategorie, kod gry z oznaczeniem języka (podpis banku i tak się różni), pamięć haseł osobno dla języka |
+| C2 | Bank EN: krótkie słowa 1–3 litery z hasłami (ok. 1500 par) |
+| C3 | Bank EN: słowa 4–6 liter (ok. 4000 par) |
+| C4 | Bank EN: słowa 7–9 liter (ok. 3000 par) |
+| C5 | Poziomy trudności EN (łatwy...ultra) i testy generatora na samym banku EN |
+| C6 | Kategorie EN (najpierw kilka, każda do 3000 par) |
+
+Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znaków), w stylu skandynawki.
+
+## D. Inne
+
+| Segment | Zakres |
+|---|---|
+| D1 | iPhone: manifest strony, żeby po dodaniu do ekranu początkowego działały powiadomienia (iOS 16.4+) |
+| D2 | Duże plansze Razem: generator w Web Workerze (telefon nie przycina się przy 4× Dużej) |
+| D3 | Pomysł A z końcówki gry przeciwko sobie: premia za hasło dzielona według liter (czeka na decyzję Filipa) |
+
+## Zrobione
+
+- 2026-12-03: kategorie tylko z hasłami tematu (próg 3000), Motorsport + Motoryzacja + AI jako osobne kategorie,
+  1504 pary wyścigów i motoryzacji, Razem jednocześnie z drabinką 3×3 → 4× Duża, zmyłki, powiadomienia o ruchu,
+  „Rozwiązywanie solo”, działa na starszych iPhone'ach.

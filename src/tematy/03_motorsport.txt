@@ -1,0 +1,22 @@
+@ Motorsport
+# Wyścigi: F1, rajdy, Dakar, Le Mans, MotoGP, żużel, kierowcy, tory i zespoły. W tej kategorii plansza ma tylko hasła z tematu.
+# Linia: ODPOWIEDŹ|hasło (para z banku), = nagłówek (cała sekcja banku), =! nagłówek (sekcja tylko dla tej kategorii)
+=! Motorsport
+= F1 i motorsport
+RAJD|wyścig
+META|koniec wyścigu
+BOLID|samochód wyścigowy
+TOR|wyścigowy
+GP|Grand Prix (skrót)
+TT|wyścig _ na wyspie Man
+MAN|wyspa wyścigu TT
+FIA|federacja rządząca F1
+BOX|wezwanie na pit stop
+VER|Verstappen w tabeli F1
+HAM|Hamilton w tabeli F1
+NOR|Norris w tabeli F1
+ALO|Alonso w tabeli F1
+KUB|Kubica w tabeli F1
+HUNT|James _, mistrz F1 1976
+HILL|Damon lub Graham _
+DRYF|kontrolowany poślizg

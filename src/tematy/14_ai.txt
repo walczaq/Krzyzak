@@ -1,0 +1,34 @@
+@ AI
+# Sztuczna inteligencja w nauce i literaturze: uczenie maszynowe, komputery, roboty, ludzie nauki, książki i filmy o maszynach. W tej kategorii plansza ma tylko hasła z tematu.
+AI|sztuczna inteligencja
+SI|AI (pol.)
+BOT|program do czatu
+BOT|automat w sieci
+BOT|gracz sterowany przez AI
+ROBOT|automat
+DRON|latający robot
+ANDROID|robot jak człowiek
+ALGORYTM|przepis dla komputera
+ASIMOV|trzy prawa robotyki
+ENIAC|lampowy komputer USA
+HAL|komputer z Odysei
+SKYNET|SI z Terminatora
+GLADOS|zła SI z Portalu
+CORTANA|SI z Halo
+REPLIKANT|android z Blade Runnera
+RUNNER|Blade _
+LEM|Cyberiada
+LEM|Solaris
+ADA|pierwsza programistka
+PYTHON|język programowania
+C|język programowania
+API|interfejs programisty
+CPU|procesor (skrót)
+PROCESOR|mózg komputera
+KOMPUTER|procesor
+AMD|twórca procesorów Ryzen
+BUG|błąd w programie
+BIT|ósma część bajtu
+BAJT|osiem bitów
+KRZEM|Si
+ERA|_ komputerów

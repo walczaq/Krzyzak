@@ -21,20 +21,19 @@ async def main():
         lv = await A.evaluate("() => window.__krz.G.def.lay.ents.map(e => window.__krz.LEVELS[e.bi])")
         print('easy grid levels', sorted(set(lv))); ok &= max(lv) == 1
         sub = await A.inner_text('#gSub'); print('header:', sub); ok &= 'łatwy' in sub
-        # a category hides the level and leans on its clues
+        # categories with fewer than 3000 clues of their own are shown with their count and cannot be picked yet
         await A.goto(BASE); await A.wait_for_timeout(300)
-        await A.click('#themeSeg [data-th="kino"]')
-        hidden = await A.evaluate("() => document.getElementById('lvlBox').hidden"); print('level hidden in category', hidden); ok &= hidden
+        dis = await A.evaluate("() => { const b = document.querySelector('#themeSeg [data-th=\"kino\"]'); return [b.disabled, b.textContent]; }")
+        print('small category chip', dis); ok &= dis[0] and '/3000' in dis[1]
         await A.click('#tcSeg [data-v="5"]')
         await A.click('#duoBtn')
         await A.wait_for_selector('#lnk', timeout=20000); await A.wait_for_timeout(500)
         link = await A.inner_text('#lnk')
-        th = await A.evaluate("() => { const t = window.__krz.THEMES.find(t => t.id === 'kino'); return window.__krz.G.def.lay.ents.filter(e => t.mask[e.bi] && window.__krz.BANK[e.bi].s.length >= 3).length }")
-        tc = await A.evaluate("() => window.__krz.G.def.tc"); print('themed words', th, 'clock seconds', tc); ok &= th >= 3 and tc == 300
+        tc = await A.evaluate("() => window.__krz.G.def.tc"); print('clock seconds', tc); ok &= tc == 300
         await A.keyboard.press('Escape')
         await B.goto(link); await B.wait_for_selector('#joinName', timeout=15000)
         await B.fill('#joinName', 'Angie'); await B.click('[data-a=join]'); await B.wait_for_timeout(1500)
-        bsub = await B.inner_text('#gSub'); print('guest header:', bsub); ok &= 'Kino' in bsub
+        bsub = await B.inner_text('#gSub'); print('guest header:', bsub); ok &= 'ogólna' in bsub
         clk = await B.evaluate("() => [...document.querySelectorAll('[data-clk]')].map(e => e.textContent)"); print('clocks', clk); ok &= clk == ['5:00', '5:00']
         # both players pass once (first moves are free), then A's clock runs; jump A and B 6 minutes ahead
         async def pass_(pg):

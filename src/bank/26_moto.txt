@@ -1,0 +1,1506 @@
+# Motorsport
+SENNA|Ayrton z Brazylii
+SENNA|zginął na Imoli w 1994
+SENNA|mistrz F1 1988
+SENNA|mistrz F1 1990 i 1991
+SENNA|rekordzista Monako
+SENNA|rywal Prosta
+SENNA|hipersamochód McLarena
+PROST|Alain, Francuz z F1
+PROST|czterokrotny mistrz F1
+PROST|mistrz z Williamsem 1993
+PROST|rywal Senny
+LAUDA|Niki z Austrii
+LAUDA|przeżył pożar w 1976
+LAUDA|mistrz z Ferrari 1975
+LAUDA|mistrz z McLarenem 1984
+LAUDA|trzykrotny mistrz F1
+HUNT|James z McLarena
+HUNT|rywal Laudy w 1976
+HUNT|playboy, mistrz F1
+HAMILTON|Lewis, Brytyjczyk z F1
+HAMILTON|rekordzista wygranych GP
+HAMILTON|kierowca Ferrari od 2025
+HAMILTON|mistrz z McLarenem 2008
+HAMILTON|sir Lewis z F1
+SCHUMI|Michael z Ferrari (pot.)
+SCHUMI|siedem tytułów (pot.)
+MICK|_ Schumacher z Haasa
+RALF|brat Schumiego
+MICHAEL|_ Schumacher
+VETTEL|Sebastian z Niemiec
+VETTEL|mistrz 2010–2013
+VETTEL|najmłodszy mistrz F1
+VETTEL|Monza 2008 w Toro Rosso
+VETTEL|Seb z Red Bulla
+ALONSO|Fernando z Asturii
+ALONSO|Hiszpan z Astona Martina
+ALONSO|mistrz z Renault
+ALONSO|wygrał Le Mans z Toyotą
+RAIKKONEN|Kimi, mistrz 2007
+RAIKKONEN|Fin zwany Icemanem
+RAIKKONEN|Iceman z Ferrari
+HAKKINEN|Mika, mistrz 1998 i 1999
+HAKKINEN|latający Fin z McLarena
+ROSBERG|Nico z Mercedesa
+ROSBERG|Keke, mistrz 1982
+ROSBERG|ojciec i syn, mistrzowie
+NORRIS|Lando z McLarena
+NORRIS|Brytyjczyk z McLarena
+PIASTRI|Oscar z Australii
+PIASTRI|Australijczyk z McLarena
+LECLERC|Charles z Monako
+LECLERC|Monakijczyk z Ferrari
+SAINZ|Carlos z rajdów i F1
+SAINZ|dwukrotny mistrz WRC
+SAINZ|zwycięzca Dakaru 2024
+SAINZ|Hiszpan z Williamsa
+RUSSELL|George z Mercedesa
+ALBON|Alex z Williamsa
+ALBON|Taj z Williamsa
+GASLY|Pierre z Alpine
+GASLY|zwycięzca Monzy 2020
+OCON|Esteban z Haasa
+OCON|wygrał GP Węgier 2021
+STROLL|Lance z Astona
+STROLL|Lance z Kanady
+BOTTAS|Valtteri z Finlandii
+BOTTAS|Fin, partner Hamiltona
+MAGNUSSEN|Kevin z Danii
+TSUNODA|Yuki z Japonii
+PEREZ|Sergio z Meksyku
+PEREZ|Checo z Red Bulla
+RICCIARDO|Daniel z Australii
+RICCIARDO|pił szampana z buta
+BUTTON|Jenson, mistrz 2009
+MASSA|Felipe z Brazylii
+MASSA|wicemistrz 2008
+WEBBER|Mark z Red Bulla
+WEBBER|Mark z Australii
+COULTHARD|David ze Szkocji
+IRVINE|Eddie z Ferrari
+BERGER|Gerhard z Austrii
+ALESI|Jean z Ferrari
+PATRESE|Riccardo z Włoch
+GILLES|_ Villeneuve
+JACQUES|syn Gillesa
+MANSELL|Nigel z wąsem
+MANSELL|Nigel z Williamsa
+PIQUET|Nelson z Brazylii
+EMERSON|_ Fittipaldi
+JONES|Alan, mistrz 1980
+SCHECKTER|Jody, mistrz 1979
+ANDRETTI|Mario, mistrz 1978
+ANDRETTI|Mario z Indy 500
+RINDT|mistrz pośmiertny 1970
+HULME|Denny z Nowej Zelandii
+HULME|Denny, mistrz 1967
+SURTEES|mistrz na 2 i 4 kołach
+HAWTHORN|Mike, mistrz 1958
+BRABHAM|mistrz w swoim bolidzie
+CLARK|Jim, mistrz 1963 i 1965
+STEWART|Jackie z Tyrrella
+FANGIO|Juan Manuel z Argentyny
+ASCARI|Alberto, mistrz 1952
+ASCARI|mistrz 1952 i 1953
+FARINA|Nino, pierwszy mistrz F1
+MOSS|Stirling bez tytułu F1
+MOSS|Stirling z Anglii
+GURNEY|szampanem polał podium
+ICKX|Jacky z Belgii
+ICKX|6 zwycięstw w Le Mans
+PETERSON|Ronnie ze Szwecji
+REGAZZONI|Clay ze Szwajcarii
+LAFFITE|Jacques z Ligiera
+CEVERT|François z Tyrrella
+TRULLI|Jarno z Włoch
+MONTOYA|Juan Pablo z Kolumbii
+HEIDFELD|Nick, partner Kubicy
+KUBICA|Robert z Krakowa
+KUBICA|pierwszy Polak w F1
+KUBICA|kierowca BMW Sauber
+KUBICA|Polak z Williamsa 2019
+KUBICA|wypadek w Montrealu 2007
+KUBICA|Robert z F1 i Le Mans
+KUBICA|zwycięzca GP Kanady
+ZANARDI|Alex, paraolimpijczyk
+SATO|Takuma z Japonii
+WOLFF|Toto z Mercedesa
+HORNER|Christian z Red Bulla
+HORNER|były szef Red Bulla
+BRIATORE|Flavio z Benettona
+TODT|Jean, szef Ferrari
+TODT|prezydent FIA 2009–2021
+BERNIE|_ Ecclestone
+MOSLEY|Max, szef FIA
+VASSEUR|Fred, szef Ferrari
+BINOTTO|Mattia z Ferrari
+BRAWN|Ross, strateg Schumiego
+NEWEY|projektant Red Bulla
+NEWEY|Adrian z Astona Martina
+CHAPMAN|Colin, twórca Lotusa
+TYRRELL|Ken, szef zespołu
+TYRRELL|stajnia Stewarta
+WILLIAMS|Frank _, szef zespołu
+WILLIAMS|zespół Kubicy w 2019
+DENNIS|Ron z McLarena
+JORDAN|Eddie, zespół F1
+MINARDI|zespół z Faenzy
+SAUBER|szwajcarski zespół F1
+SAUBER|zespół z Hinwil
+HAAS|amerykański zespół F1
+ALPINE|zespół z Enstone
+RENAULT|mistrz F1 2005 i 2006
+MATRA|mistrz F1 1969
+COOPER|mistrz F1 1959 i 1960
+COOPER|Mini _, Monte Carlo 1964
+VANWALL|mistrz F1 1958 (zespół)
+BRM|mistrz F1 1962 (zespół)
+BRM|zespół Grahama Hilla
+LIGIER|francuski zespół F1
+ARROWS|zespół Damona Hilla 1997
+JAGUAR|zespół F1 2000–2004
+TOYOTA|zespół F1 2002–2009
+HONDA|silniki Astona od 2026
+HONDA|silniki do Red Bulla
+BENETTON|stajnia z Enstone
+STEWART|zespół Jackiego, 1997–99
+MCLAREN|Bruce z Nowej Zelandii
+MCLAREN|tytuł zespołów 2024
+MERCEDES|8 tytułów z rzędu
+FERRARI|Enzo, il Commendatore
+FERRARI|czerwony zespół F1
+BMW|_ Sauber, zespół Kubicy
+AUDI|zespół F1 od 2026
+CADILLAC|11. zespół F1 od 2026
+FORD|_ Cosworth DFV
+COSWORTH|producent silnika DFV
+GROSJEAN|pożar w Bahrajnie 2020
+BIANCHI|Jules, Suzuka 2014
+ZHOU|pierwszy Chińczyk w F1
+KVYAT|Daniił z Rosji
+KVYAT|Torpeda z F1
+LAWSON|Liam z Nowej Zelandii
+HADJAR|Isack, debiutant 2025
+ANTONELLI|Kimi z Mercedesa
+BEARMAN|Oliver z Haasa
+BORTOLETO|Gabriel z Brazylii
+COLAPINTO|Franco z Argentyny
+DOOHAN|Jack z Alpine
+LATIFI|Nicholas z Kanady
+ERICSSON|Marcus, Indy 500 2022
+MALDONADO|Pastor z Wenezueli
+PETROV|Witalij z Rosji
+GLOCK|Timo z Niemiec
+FRENTZEN|Heinz-Harald z Niemiec
+PANIS|Olivier, Monako 1996
+HERBERT|Johnny z Benettona
+NANNINI|Alessandro z Benettona
+WATSON|John z McLarena
+PIRONI|Didier z Ferrari
+TAMBAY|Patrick z Ferrari
+ARNOUX|René z Renault
+JABOUILLE|Jean-Pierre z Renault
+REUTEMANN|Carlos z Argentyny
+AMON|Chris, pechowiec z F1
+COLLINS|Peter z Ferrari
+NUVOLARI|Tazio z Mantui
+ROSEMEYER|Bernd z Auto Union
+CHIRON|Louis z Monako
+ROBERT|_ Kubica
+FERNANDO|_ Alonso
+SEBASTIAN|_ Vettel
+CHARLES|_ Leclerc
+CARLOS|_ Sainz
+OSCAR|_ Piastri
+GEORGE|_ Russell
+NICO|_ Rosberg
+KEKE|_ Rosberg
+JENSON|_ Button
+FELIPE|_ Massa
+RUBENS|_ Barrichello
+NELSON|_ Piquet
+JACKIE|_ Stewart
+JIM|_ Clark
+GRAHAM|_ Hill
+JOCHEN|_ Rindt
+JUAN|_ Manuel Fangio
+JODY|_ Scheckter
+MARIO|_ Andretti
+ALAN|_ Jones
+DENNY|_ Hulme
+JOHN|_ Surtees
+STIRLING|_ Moss
+JAMES|_ Hunt
+VALTTERI|_ Bottas
+DANIEL|_ Ricciardo
+SERGIO|_ Pérez
+ESTEBAN|_ Ocon
+PIERRE|_ Gasly
+LANCE|_ Stroll
+KEVIN|_ Magnussen
+YUKI|_ Tsunoda
+ALEX|_ Albon
+ALEX|_ Zanardi
+DAVID|_ Coulthard
+MARK|_ Webber
+GERHARD|_ Berger
+RONNIE|_ Peterson
+CLAY|_ Regazzoni
+NINO|_ Farina
+ALBERTO|_ Ascari
+TAZIO|_ Nuvolari
+JARNO|_ Trulli
+ROMAIN|_ Grosjean
+FLAVIO|_ Briatore
+ADRIAN|_ Newey
+COLIN|_ Chapman
+FRANK|_ Williams
+RON|_ Dennis
+ROSS|_ Brawn
+JEAN|_ Todt
+JEAN|_ Alesi
+B|grupa rajdowa z lat 80.
+GP|wyścig Formuły 1 (skrót)
+OS|odcinek rajdu (skrót)
+PO|jechać _ bandzie
+OES|odcinek specjalny rajdu
+WRC|rajdowe MŚ
+ERC|rajdowe ME
+DTM|niemieckie wyścigi aut
+LMP|prototyp z Le Mans
+FIA|federacja z Paryża
+ROW|klub żużlowy z Rybnika
+TOR|Monza lub Spa
+TOR|miejsce wyścigu
+BAR|zespół F1 1999–2005
+HRT|hiszpański zespół F1
+GKM|żużel w Grudziądzu
+SPA|_-Francorchamps
+VSC|wirtualny safety car
+DRS|otwierana klapa (F1)
+ERS|system energii F1
+MGU|_-K, generator w F1
+PIT|_ lane, aleja
+BOX|stanowisko zespołu
+LEC|Leclerc w tabeli F1
+SAI|Sainz w tabeli F1
+RUS|Russell w tabeli F1
+PIA|Piastri w tabeli F1
+BOT|Bottas w tabeli F1
+PER|Pérez w tabeli F1
+GAS|Gasly w tabeli F1
+OCO|Ocon w tabeli F1
+STR|Stroll w tabeli F1
+ALB|Albon w tabeli F1
+TSU|Tsunoda w tabeli F1
+HUL|Hülkenberg w tabeli F1
+MAG|Magnussen w tabeli F1
+RIC|Ricciardo w tabeli F1
+VET|Vettel w tabeli F1
+RAI|Räikkönen w tabeli F1
+MSC|Schumacher w tabeli F1
+BUT|Button w tabeli F1
+MAS|Massa w tabeli F1
+ANT|Antonelli w tabeli F1
+BEA|Bearman w tabeli F1
+LAW|Lawson w tabeli F1
+HAD|Hadjar w tabeli F1
+BOR|Bortoleto w tabeli F1
+COL|Colapinto w tabeli F1
+DOO|Doohan w tabeli F1
+ZHO|Zhou w tabeli F1
+SSV|klasa w Dakarze
+BIEG|wyścig na żużlu
+META|tam pada flaga
+HANS|ochrona szyi kierowcy
+KART|mały bolid na tor
+SKRZYDŁO|tylne w bolidzie
+DYFUZOR|pod tyłem bolidu
+PODŁOGA|daje docisk w F1
+KOKPIT|tu siedzi kierowca
+MONOKOK|skorupa bolidu
+RĘKAWICE|na dłoniach kierowcy
+BALAKLAWA|kominiarka pod kask
+KLATKA|_ bezpieczeństwa
+DOCISK|_ aerodynamiczny
+LOEB|Sébastien, 9 tytułów WRC
+LOEB|kierowca Citroëna w WRC
+OGIER|Sébastien z Gap
+OGIER|mistrz WRC, Volkswagen
+MCRAE|Colin, mistrz 1995
+MCRAE|Szkot z Subaru
+KANKKUNEN|Juha, 4 tytuły WRC
+MAKINEN|Tommi, 4 tytuły WRC
+SOLBERG|Petter, mistrz 2003
+TANAK|Ott, mistrz 2019
+NEUVILLE|Thierry, mistrz 2024
+ROVANPERA|Kalle, najmłodszy mistrz
+EVANS|Elfyn z Walii
+BURNS|Richard, mistrz 2001
+AURIOL|Didier, mistrz 1994
+BIASION|Miki, mistrz 1988 i 1989
+ROHRL|Walter, dwa tytuły WRC
+VATANEN|Ari, mistrz 1981
+VATANEN|Ari, cztery razy Dakar
+MIKKOLA|Hannu, mistrz 1983
+BLOMQVIST|Stig, mistrz 1984
+SALONEN|Timo, mistrz 1985
+TOIVONEN|Henri, legenda grupy B
+MOUTON|Michèle, wicemistrzyni
+KAJETAN|imię rajdowca Kajto
+HOŁOWCZYC|Krzysztof, Dakar i WRC
+HOŁOWCZYC|mistrz Europy 1997
+ZASADA|Sobiesław, rajdowiec
+ZASADA|trzykrotny mistrz Europy
+KULIG|Janusz, rajdowiec
+BUBLEWICZ|Marian, rajdowiec
+KUZAJ|Leszek, mistrz Polski
+SOŁOWOW|Michał, rajdowiec
+MONTE|Rajd _ Carlo
+CARLO|Monte _
+SAFARI|Rajd _ w Kenii
+KORSYKA|asfaltowy rajd WRC
+AKROPOL|Rajd _ w Grecji
+SZWECJA|zimowy rajd WRC
+FINLANDIA|rajd tysiąca jezior
+BARBÓRKA|grudniowy rajd w stolicy
+KAROWA|ulica Barbórki
+MIKOŁAJKI|baza Rajdu Polski
+DAKAR|rajd z Paryża
+PARYŻ|start pierwszego Dakaru
+SABINE|Thierry, twórca Dakaru
+STEPHANE|_ Peterhansel
+NASSER|_ Al-Attiyah
+SONIK|Rafał, Dakar na quadzie
+CZACHOR|Jacek, Dakar motocyklem
+DĄBROWSKI|Marek, Dakar
+KUBA|_ Przygoński
+GOCZAŁ|Eryk, zwycięzca Dakaru
+KAMAZ|ciężarówka z Dakaru
+LOPRAIS|Karel, Tatrą na Dakarze
+QUAD|pojazd Sonika
+PUSTYNIA|teren Dakaru
+WYDMA|przeszkoda w Dakarze
+ROADBOOK|książka trasy rajdu
+BIWAK|nocleg w Dakarze
+ETAP|dzień rajdu
+PROLOG|krótki odcinek na start
+SERWIS|strefa mechaników
+PARK|_ zamknięty
+NOTATKI|opis trasy pilota
+PILOT|czyta opis w rajdzie
+HOPA|skok na odcinku
+SZUTER|nawierzchnia rajdu
+ASFALT|nawierzchnia toru
+ŚNIEG|nawierzchnia w Szwecji
+ZAKRĘT|łuk na trasie
+AGRAFKA|zakręt o 180 stopni
+NAWRÓT|ciasny zakręt
+WIRAŻ|pochylony zakręt
+OWAL|tor w Indianapolis
+PROSTA|odcinek bez zakrętu
+TARKA|krawężnik toru (pot.)
+ŻWIR|pułapka poza torem
+BANDA|bariera toru
+BANDA|dmuchana na żużlu
+SARTHE|departament toru Le Mans
+MULSANNE|prosta w Le Mans
+ARNAGE|zakręt w Le Mans
+DUNLOP|most w Le Mans
+TOM|_ Kristensen z Danii
+BELL|Derek, 5 x Le Mans
+AUDI|13 zwycięstw w Le Mans
+PORSCHE|rekordzista Le Mans
+TOYOTA|Le Mans 2018–2022
+FERRARI|Le Mans 2023–2025
+DAYTONA|24 h na Florydzie
+DAYTONA|_ 500 w NASCAR
+SEBRING|12 h na Florydzie
+PIEKŁO|Zielone _ (Nordschleife)
+BATHURST|tor w Australii
+MACAU|uliczne GP F3
+PAU|uliczny tor we Francji
+INDY|_ 500
+INDY|wyścig w Indianapolis
+MLEKO|napój zwycięzcy Indy 500
+CEGIELNIA|przydomek Indianapolis
+FOYT|A.J., 4 x Indy 500
+MEARS|Rick, 4 x Indy 500
+UNSER|Al, 4 x Indy 500
+HELIO|_ Castroneves
+PALOU|Alex, Indy 500 2025
+NEWGARDEN|Josef, Indy 500 2023
+DIXON|Scott z Nowej Zelandii
+DARIO|_ Franchitti
+PENSKE|Roger, szef zespołu
+GANASSI|Chip, szef zespołu
+NASCAR|amerykańskie wyścigi aut
+PETTY|Richard, Król NASCAR
+EARNHARDT|Dale, legenda NASCAR
+GORDON|Jeff z NASCAR
+BUSCH|Kyle z NASCAR
+JOHNSON|Jimmie, 7 tytułów NASCAR
+TALLADEGA|tor NASCAR
+FORMUŁA|_ 1
+FORMUŁA|_ E (elektryczna)
+BOLID|jednomiejscowe auto
+PITSTOP|zmiana opon w boksie
+STRATEG|planuje pit stopy
+Q|kwalifikacje F1 (litera)
+PODIUM|dla trzech najlepszych
+LAUR|wieniec zwycięzcy
+FLAGA|szachownica na mecie
+FLAGA|żółta lub czerwona
+SAFETY|_ car
+DUBLET|1. i 2. miejsce zespołu
+KARA|_ pięciu sekund
+OKRĄŻENIE|pełne kółko toru
+KÓŁKO|okrążenie (pot.)
+DYSTANS|długość wyścigu
+SPRINT|krótki wyścig w sobotę
+TRENING|sesja przed czasówką
+TEMPO|_ wyścigowe
+CIEŃ|_ aerodynamiczny
+UNDERCUT|wcześniejszy pit stop
+OVERCUT|późniejszy pit stop
+MIESZANKA|_ opon (miękka)
+MIĘKKIE|czerwone opony F1
+TWARDE|białe opony F1
+POŚREDNIE|zielone opony F1
+DESZCZOWE|niebieskie opony F1
+KOCE|grzeją opony w boksie
+ZESPÓŁ|stajnia F1
+STAJNIA|zespół wyścigowy
+KIEROWCA|_ wyścigowy
+ROSSI|Valentino, Doktor
+ROSSI|46 na motocyklu
+VALENTINO|_ Rossi
+MARQUEZ|Marc z Hondy i Ducati
+LORENZO|Jorge, 3 tytuły MotoGP
+STONER|Casey, mistrz z Ducati
+DOOHAN|Mick, pięć tytułów
+AGOSTINI|Giacomo, 15 tytułów
+BAGNAIA|Pecco z Ducati
+PECCO|_ Bagnaia
+MARTIN|Jorge, mistrz 2024
+FABIO|_ Quartararo
+MIR|Joan, mistrz 2020
+HAYDEN|Nicky, mistrz 2006
+PEDROSA|Dani z Hondy
+SCHWANTZ|Kevin, mistrz 1993
+RAINEY|Wayne, trzy tytuły
+LAWSON|Eddie, cztery tytuły
+SPENCER|Freddie, mistrz 500
+SHEENE|Barry, mistrz 1976
+ROBERTS|Kenny, mistrz 1978
+NIETO|Ángel, 12+1 tytułów
+HAILWOOD|Mike the Bike
+MARCO|_ Simoncelli
+BIAGGI|Max z Rzymu
+CAPIROSSI|Loris z Ducati
+GIBERNAU|Sete z Hiszpanii
+CRIVILLE|Àlex, mistrz 1999
+DUNLOP|Joey z Isle of Man
+MOTO|_2 lub _3 (klasy)
+SLIDER|nakładka na kolano
+ZŁOŻENIE|pochylenie w zakręcie
+GUMA|jazda na tylnym kole
+MUGELLO|tor MotoGP w Toskanii
+ASSEN|Katedra motocyklowa
+JEREZ|tor w Andaluzji
+SEPANG|tor w Malezji
+MOTEGI|tor Hondy w Japonii
+VALENCIA|tor Ricardo Tormo
+BRNO|tor na Morawach
+PHILLIP|_ Island
+LUSAIL|tor w Katarze
+ŻUŻEL|motocykle bez hamulców
+ŻUŻEL|nawierzchnia toru
+ŻUŻLOWIEC|jeździec na owalu
+GOLLOB|Tomasz z Bydgoszczy
+ZMARZLIK|Bartosz, mistrz świata
+SZCZAKIEL|Jerzy, mistrz 1973
+JANCARZ|Edward, legenda żużla
+PLECH|Zenon, legenda żużla
+HANCOCK|Greg, 4 tytuły na żużlu
+PEDERSEN|Nicki, trzy tytuły
+TONY|_ Rickardsson
+MAUGER|Ivan, sześć tytułów
+CRUMP|Jason, trzy tytuły
+NIELSEN|Hans, cztery tytuły
+FUNDIN|Ove, pięć tytułów
+BRIGGS|Barry, cztery tytuły
+OLSEN|Ole, trzy tytuły
+PENHALL|Bruce, mistrz 1981
+WOFFINDEN|Tai, trzy tytuły
+DOYLE|Jason, mistrz 2017
+HOLDER|Chris, mistrz 2012
+EMIL|_ Sajfutdinow
+JANOWSKI|Maciej, żużlowiec
+DUDEK|Patryk, żużlowiec
+KOŁODZIEJ|Janusz, żużlowiec
+PAWLICKI|Piotr lub Przemysław
+KASPRZAK|Krzysztof, żużlowiec
+HAMPEL|Jarosław, żużlowiec
+HOLTA|Rune, żużlowiec
+WALASEK|Grzegorz, żużlowiec
+UNIA|_ Leszno
+UNIA|_ Tarnów
+STAL|_ Gorzów
+STAL|_ Rzeszów
+FALUBAZ|klub z Zielonej Góry
+APATOR|klub z Torunia
+SPARTA|_ Wrocław
+WŁÓKNIARZ|klub z Częstochowy
+POLONIA|_ Bydgoszcz
+MOTOR|_ Lublin
+START|_ Gniezno
+WYBRZEŻE|_ Gdańsk
+ORZEŁ|_ Łódź
+KOLEJARZ|_ Opole
+WANDA|_ Kraków
+OSTROVIA|klub żużlowy z Wlkp.
+TAŚMA|start w żużlu
+KEVLAR|strój żużlowca
+PLASTRON|numer na żużlowcu
+ZRYWKI|folie na goglach
+GOGLE|osłona oczu żużlowca
+DEFEKT|awaria w biegu
+KASK|Złoty _ (turniej)
+GOKART|mały pojazd na tor
+KARTING|wyścigi gokartów
+KARTODROM|tor dla małych bolidów
+DRAG|_ racing
+NITRO|podtlenek azotu (pot.)
+NOS|podtlenek azotu (tuning)
+BURNOUT|palenie gumy
+GÓRSKI|wyścig _
+SENNA|Ayrton, 41 wygranych GP
+LAUDA|Niki, Ferrari i McLaren
+MONZA|tor w Lombardii
+MONZA|GP Włoch
+IMOLA|tor San Marino
+SPA|tor w Ardenach
+SUZUKA|tor Hondy
+ZANDVOORT|tor nad Morzem Północnym
+MONAKO|GP w księstwie
+BAKU|tor w Azerbejdżanie
+AUSTIN|tor w Teksasie
+MIAMI|GP na Florydzie
+VEGAS|GP Las _
+DŻUDDA|nocne GP w Arabii
+SAKHIR|tor w Bahrajnie
+YAS|_ Marina, Abu Zabi
+MELBOURNE|tor Albert Park
+ALBERT|_ Park, Melbourne
+MONTREAL|tor na wyspie
+SZANGHAJ|GP Chin
+SPIELBERG|GP Austrii
+KATAR|GP na torze Lusail
+SINGAPUR|GP pod światłami
+MEKSYK|GP na wysokości
+ESTORIL|tor w Portugalii
+PORTIMAO|tor w Algarve
+NURBURG|ring w Eifel
+MAGNY|_-Cours
+JARAMA|tor pod Madrytem
+KYALAMI|tor w RPA
+ADELAIDE|dawne GP Australii
+FUJI|tor pod świętą górą
+SOCZI|dawne GP Rosji
+ISTANBUL|tor z zakrętem nr 8
+POZNAŃ|Tor _ w Przeźmierowie
+# Motoryzacja
+LOTUS|marka z Hethel
+LOTUS|pływające auto Bonda
+CHIRON|hipersamochód Bugatti
+VEYRON|Bugatti z 2005
+PITT|Brad w filmie F1
+HAYES|Sonny, bohater filmu F1
+CRUISE|Szybki jak błyskawica
+ZYGZAK|_ McQueen z Aut
+ZŁOMEK|holownik z Aut
+AUTA|Zygzak McQueen i Złomek
+TORETTO|Dominic, Vin Diesel
+DIESEL|Vin, aktor
+TAXI|film z Peugeotem 406
+BULLITT|pościg Mustangiem
+CHRISTINE|auto-zabójca Kinga
+HERBIE|Garbus z numerem 53
+KITT|gadające auto z serialu
+KITT|Pontiac Nieustraszonego
+DELOREAN|wehikuł czasu Marty'ego
+BATMOBIL|auto Mrocznego Rycerza
+FORZA|_ Horizon (gra)
+TURISMO|Gran _ (gra)
+SPEED|Need for _ (gra)
+CLARKSON|Jeremy z Top Gear
+HAMMOND|Richard z Top Gear
+MAY|James z Top Gear
+STIG|tajny kierowca Top Gear
+A|klasa najmniejszych aut
+A|litera numerów autostrad
+B|segment małych aut
+C|kategoria na ciężarówki
+C|segment kompaktów
+D|kategoria na autobusy
+D|tryb jazdy w automacie
+D|segment klasy średniej
+E|segment klasy wyższej
+E|litera tras europejskich
+F|segment luksusowych aut
+H|kształt kulisy biegów
+L|litera na dachu elki
+N|luz w automacie
+P|parkowanie w automacie
+P|znak parkingu
+R|bieg wsteczny
+S|tryb sport w automacie
+S|litera dróg ekspresowych
+T|kategoria na ciągnik
+T|Ford model _
+V|układ cylindrów (litera)
+W|_16, silnik Bugatti
+M|sportowe BMW (litera)
+W|tablice z Mazowsza
+K|tablice z Małopolski
+S|tablice ze Śląska
+P|tablice z Wielkopolski
+G|tablice z Pomorza
+D|tablice z Dolnego Śląska
+E|tablice z Łódzkiego
+L|tablice z Lubelszczyzny
+B|tablice z Podlasia
+R|tablice z Podkarpacia
+T|tablice z Kielc
+O|tablice z Opolszczyzny
+Z|tablice ze Szczecina
+C|tablice z Kujaw
+N|tablice z Warmii
+F|tablice z Lubuskiego
+OC|obowiązkowa polisa
+OC|polisa każdego auta
+AC|autocasco (skrót)
+AC|dobrowolna polisa auta
+ON|olej napędowy
+ON|dystrybutor z dieslem
+KM|moc w koniach (skrót)
+PB|benzyna na dystrybutorze
+MZ|motocykl z NRD
+CZ|czeski motocykl
+DS|Bogini Citroëna
+MG|brytyjska marka aut
+VW|auto z Wolfsburga
+GT|gran turismo (skrót)
+TT|Audi z Győr
+UP|najmniejszy Volkswagen
+KA|mały Ford
+IQ|miejska Toyota
+EV|auto elektryczne (skrót)
+AX|mały Citroën z lat 80.
+BX|Citroën z lat 80.
+CX|duży Citroën
+ZX|Citroën z lat 90.
+XM|limuzyna Citroëna
+SM|Citroën z Maserati V6
+GS|Citroën z lat 70.
+RS|sportowe Audi (skrót)
+ST|sportowy Ford (skrót)
+RR|Rolls-Royce (skrót)
+BP|brytyjska stacja paliw
+PS|KM po niemiecku
+HP|KM po angielsku
+KW|kilowat (moc silnika)
+NM|niutonometr (moment)
+CB|radio tirowców
+OŚ|łączy dwa koła
+OŚ|przednia lub tylna
+AS|_ kierownicy
+ZA|siedzieć _ kółkiem
+DO|gaz _ dechy
+NA|jazda _ suwak
+NA|jechać _ luzie
+NA|przejazd _ czerwonym
+W|stać _ korku
+OD|_ zera do setki
+Z|ruszać _ piskiem opon
+WA|Warszawa na tablicy
+KR|Kraków na tablicy
+PO|Poznań na tablicy
+GD|Gdańsk na tablicy
+DW|Wrocław na tablicy
+EL|Łódź na tablicy
+LU|Lublin na tablicy
+BI|Białystok na tablicy
+RZ|Rzeszów na tablicy
+TK|Kielce na tablicy
+OP|Opole na tablicy
+ZS|Szczecin na tablicy
+CB|Bydgoszcz na tablicy
+CT|Toruń na tablicy
+NO|Olsztyn na tablicy
+FZ|Zielona Góra na tablicy
+GA|Gdynia na tablicy
+SK|Katowice na tablicy
+SG|Gliwice na tablicy
+SC|Częstochowa na tablicy
+SO|Sosnowiec na tablicy
+SZ|Zabrze na tablicy
+SY|Bytom na tablicy
+ST|Tychy na tablicy
+SR|Rybnik na tablicy
+KT|Tarnów na tablicy
+KN|Nowy Sącz na tablicy
+PK|Kalisz na tablicy
+PN|Konin na tablicy
+PL|Leszno na tablicy
+PP|Piła na tablicy
+RK|Krosno na tablicy
+RP|Przemyśl na tablicy
+LC|Chełm na tablicy
+LZ|Zamość na tablicy
+BL|Łomża na tablicy
+BS|Suwałki na tablicy
+CG|Grudziądz na tablicy
+CW|Włocławek na tablicy
+DB|Wałbrzych na tablicy
+DL|Legnica na tablicy
+NE|Elbląg na tablicy
+WO|Ostrołęka na tablicy
+WP|Płock na tablicy
+WR|Radom na tablicy
+WS|Siedlce na tablicy
+ZK|Koszalin na tablicy
+GS|Słupsk na tablicy
+FG|Gorzów na tablicy
+ABS|hamulce bez blokady kół
+ESP|chroni przed poślizgiem
+ASR|kontrola trakcji (skrót)
+EBD|rozdział siły hamowania
+ACC|aktywny tempomat
+VIN|numer nadwozia
+VIN|17 znaków auta
+DPF|filtr cząstek stałych
+EGR|recyrkulacja spalin
+LPG|autogaz (skrót)
+CNG|sprężony gaz ziemny
+NNW|polisa od wypadków
+SUV|auto sportowo-użytkowe
+MPV|minivan (skrót)
+TIR|ciężarówka z naczepą
+BUS|dostawczak (pot.)
+BUS|_-pas dla autobusów
+VAN|auto dostawcze
+KIA|ma fabrykę w Żylinie
+KIA|Ceed lub Sportage
+BMW|marka z Monachium
+KTM|austriacki motocykl
+WSK|motocykl zwany wueską
+WFM|producent skutera Osa
+FSO|fabryka na Żeraniu
+FSM|fabryka z Bielska
+ZIŁ|radziecka ciężarówka
+GAZ|pedał po prawej
+GAZ|fabryka Wołgi
+UAZ|radziecka terenówka
+DAF|holenderska ciężarówka
+MAN|niemiecka ciężarówka
+BYD|chiński producent aut
+NIO|chińska marka aut
+DKW|marka z Auto Union
+AMG|sportowy Mercedes
+GTI|sportowy Golf
+PZM|Polski Związek Motorowy
+ITD|kontroluje ciężarówki
+GPS|nawigacja satelitarna
+OBD|złącze diagnostyczne
+LED|dioda w reflektorze
+ROW|przy poboczu
+BAK|tankuje się go
+PAS|_ ruchu
+PAS|_ rozrządu
+HOL|wziąć auto na _
+LUZ|bieg neutralny
+WAŁ|_ korbowy
+WAŁ|_ napędowy
+ŻUK|lubelski dostawczak
+UNO|Fiat z lat 80.
+EOS|kabriolet Volkswagena
+FOX|mały Volkswagen
+MII|najmniejszy Seat
+ZOE|elektryczne Renault
+RIO|mała Kia
+ATU|Polonez z bagażnikiem
+NSU|marka Ro 80
+TVR|marka z Blackpool
+OSA|skuter z WFM
+SAN|autobus z Sanoka
+MAZ|białoruska ciężarówka
+IFA|ciężarówka z NRD
+ZAZ|producent Zaporożca
+VAZ|fabryka Łady
+TOP|_ Gear, program o autach
+ATV|quad (skrót)
+MPK|miejski przewoźnik
+PKS|autobus międzymiastowy
+CPN|stacje paliw w PRL
+MOL|węgierska stacja paliw
+OMV|austriacka stacja paliw
+AUDI|marka z Ingolstadt
+FIAT|marka z Turynu
+FORD|marka z Dearborn
+OPEL|marka z Rüsselsheim
+SEAT|marka z Martorell
+JEEP|Wrangler lub Cherokee
+ŁADA|Niva lub Samara
+SAAB|marka z Trollhättan
+MINI|auto z Oksfordu
+ARAL|niemiecka stacja paliw
+ESSO|stacja z tygrysem
+AVIA|czeska ciężarówka
+AZLK|fabryka Moskwicza
+KRAZ|ukraińska ciężarówka
+LIAZ|czeska ciężarówka
+GEAR|Top _
+WORD|tu zdaje się na prawko
+ELKA|auto szkoły jazdy
+PLAC|_ manewrowy
+ŁUK|zadanie na placu
+OPIS|notatki pilota
+KASK|zakłada go motocyklista
+BIEG|wrzuca się go
+BIEG|wsteczny lub luz
+KOŁO|_ zapasowe
+KOŁO|_ zamachowe
+DACH|otwierany w kabriolecie
+TŁOK|pracuje w cylindrze
+OLEJ|wymienia się co rok
+OLEJ|_ silnikowy
+PŁYN|_ hamulcowy
+PŁYN|_ do spryskiwaczy
+PRÓG|pod drzwiami auta
+PRÓG|_ zwalniający
+MOST|_ napędowy
+OGAR|motorower Rometu
+PONY|Romet zwany motorynką
+JAWA|czeski motocykl
+URAL|rosyjski motocykl
+KOSZ|boczny wózek motocykla
+LUPO|mały VW z lat 90.
+POLO|mniejszy brat Golfa
+GOLF|kompakt Volkswagena
+AYGO|najmniejsza Toyota
+CEED|kompakt Kii
+LEON|kompakt Seata
+CLIO|małe Renault
+SAXO|mały Citroën
+CARO|Polonez z lat 90.
+NYSA|dostawczak z Nysy
+STAR|polska ciężarówka z PRL
+TICO|najmniejsze Daewoo
+JAZZ|mała Honda
+LEAF|elektryczny Nissan
+JUKE|crossover Nissana
+NIVA|terenowa Łada
+ZETA|minivan Lancii
+SILNIK|serce auta
+SILNIK|_ spalinowy
+SILNIK|_ wysokoprężny
+SILNIK|_ elektryczny
+DIESEL|silnik wysokoprężny
+DIESEL|Rudolf, twórca silnika
+BENZYNA|paliwo z dystrybutora
+BENZYNA|Pb 95 lub 98
+ETYLINA|benzyna z ołowiem (PRL)
+OKTANY|95 lub 98 przy benzynie
+TŁOK|porusza się góra-dół
+CYLINDER|w nim tłok
+CYLINDER|V8 ma ich osiem
+GŁOWICA|nad cylindrami
+GŁOWICA|_ silnika
+USZCZELKA|_ pod głowicą
+KORBOWÓD|łączy tłok z wałem
+PANEWKA|łożysko wału
+ROZRZĄD|steruje zaworami
+WAŁEK|_ rozrządu
+ZAWÓR|ssący lub wydechowy
+ZAWÓR|w głowicy silnika
+ŚWIECA|_ zapłonowa
+ŚWIECA|daje iskrę w silniku
+ŚWIECA|_ żarowa w dieslu
+CEWKA|_ zapłonowa
+ZAPŁON|iskra w cylindrze
+ZAPŁON|stacyjka go włącza
+STACYJKA|tu wkłada się kluczyk
+KLUCZYK|do stacyjki
+ALARM|wyje przy włamaniu
+PRĄDNICA|ładuje akumulator
+KLEMA|zacisk akumulatora
+KABLE|_ rozruchowe
+GAŹNIK|w starym silniku
+GAŹNIK|przed wtryskiem
+SSANIE|ułatwia zimny start
+WTRYSK|_ bezpośredni
+WTRYSK|zastąpił gaźnik
+TURBO|_ dziura
+TURBO|doładowanie spalinami
+TURBINA|serce turbosprężarki
+KOMPRESOR|pompuje opony
+KOMPRESOR|mechaniczne doładowanie
+KOLEKTOR|_ wydechowy
+KOLEKTOR|_ ssący
+TŁUMIK|wycisza wydech
+WYDECH|rura z tyłu auta
+SONDA|_ lambda
+LAMBDA|sonda _
+FILTR|_ powietrza
+FILTR|_ oleju
+FILTR|_ kabinowy
+SMAR|do łożysk
+TOWOT|smar stały (pot.)
+MISKA|_ olejowa
+KARTER|osłona wału korbowego
+BAGNET|miarka oleju
+CHŁODNICA|przed silnikiem
+TERMOSTAT|steruje chłodzeniem
+POMPA|_ wody w silniku
+POMPA|_ paliwa
+GLIKOL|w płynie chłodniczym
+BORYGO|płyn chłodniczy z PRL
+ZBIORNIK|_ wyrównawczy
+KLIMA|chłodzi kabinę (pot.)
+DMUCHAWA|nawiew w aucie
+NAWIEW|_ na szybę
+MOC|liczona w koniach
+MOMENT|_ obrotowy
+OBROTY|_ na minutę
+POJEMNOŚĆ|_ skokowa silnika
+LITRAŻ|pojemność silnika (pot.)
+SKOK|_ tłoka
+SUW|ruch tłoka w cylindrze
+SUW|silnik dwu_owy
+SSANIE|pierwszy suw silnika
+SPRĘŻANIE|drugi suw silnika
+PRACA|trzeci suw silnika
+WYDECH|czwarty suw silnika
+OTTO|cykl silnika benzynowego
+WANKEL|silnik z wirnikiem
+WANKEL|silnik Mazdy RX-8
+BOKSER|silnik Subaru i Porsche
+RZĘDOWY|silnik _ (R4)
+WIDLASTY|silnik w układzie V
+HYBRYDA|auto z dwoma silnikami
+ELEKTRYK|auto na prąd (pot.)
+BATERIA|akumulator elektryka
+OGNIWO|cząstka baterii
+LIT|metal w bateriach aut
+KOBALT|metal w akumulatorach
+NIKIEL|metal w bateriach
+ZASIĘG|ile km na baterii
+ŁADOWARKA|tankuje elektryka
+WALLBOX|domowa ładowarka
+ODZYSK|_ energii przy hamowaniu
+PRĄD|paliwo elektryka
+WODÓR|paliwo Toyoty Mirai
+MIRAI|wodorowa Toyota
+METANOL|paliwo żużlowców
+ETANOL|alkohol w benzynie
+PROPAN|składnik LPG
+BUTAN|składnik LPG
+ADBLUE|płyn do diesla
+MOCZNIK|składnik AdBlue
+SPRZĘGŁO|pedał po lewej
+DOCISK|_ sprzęgła
+SKRZYNIA|_ biegów
+DŹWIGNIA|_ zmiany biegów
+GAŁKA|_ zmiany biegów
+LEWAREK|do zmiany koła
+PÓŁOŚ|napęd do koła
+PRZEGUB|_ homokinetyczny
+KARDAN|wał napędowy (pot.)
+NAPĘD|_ na cztery koła
+NAPĘD|_ na przód
+QUATTRO|napęd 4x4 Audi
+XDRIVE|napęd 4x4 BMW
+AUTOMAT|skrzynia bez sprzęgła
+MANUAL|skrzynia ręczna
+DSG|skrzynia dwusprzęgłowa
+CVT|skrzynia bezstopniowa
+REDUKTOR|biegi terenowe
+DYFER|mechanizm różnicowy
+BLOKADA|_ dyferu
+WAHACZ|część zawieszenia
+SPRĘŻYNA|w zawieszeniu
+RESOR|piórowy w ciężarówce
+TULEJA|gumowa w zawieszeniu
+SWORZEŃ|_ wahacza
+KOLUMNA|_ McPhersona
+DRĄŻEK|_ kierowniczy
+ŁOŻYSKO|_ koła
+PIASTA|środek koła
+FELGA|aluminiowa obręcz
+OBRĘCZ|felga koła
+KOŁPAK|osłona felgi
+OPONA|zimowa lub letnia
+DĘTKA|w starych oponach
+BIEŻNIK|rzeźba opony
+WENTYL|do pompowania opony
+CIŚNIENIE|_ w oponach
+KOLCE|w oponach na lód
+ŁAŃCUCHY|na koła w górach
+ZIMÓWKI|opony na zimę
+ZAPAS|koło w bagażniku (pot.)
+HAMULEC|pedał na środku
+HAMULEC|_ ręczny
+RĘCZNY|hamulec postojowy
+KLOCEK|_ hamulcowy
+TARCZA|_ hamulcowa
+TARCZA|_ sprzęgła
+BĘBEN|hamulec starszych aut
+ZACISK|_ hamulcowy
+SZCZĘKA|_ hamulcowa
+SERWO|wspomaganie hamulców
+KAROSERIA|nadwozie auta
+NADWOZIE|karoseria
+PODWOZIE|spód auta
+RAMA|_ ciężarówki
+BLACHA|nadwozie (pot.)
+MASKA|nad silnikiem
+KLAPA|_ bagażnika
+BAGAŻNIK|_ dachowy
+DRZWI|pięcioro w hatchbacku
+SZYBA|czołowa w aucie
+LUSTERKO|_ we wnętrzu auta
+LUSTERKO|_ boczne
+ZDERZAK|przód lub tył auta
+BŁOTNIK|nad kołem
+KLAKSON|trąbi
+ANTENA|na dachu auta
+SPOILER|skrzydło na tyle auta
+GRILL|atrapa chłodnicy
+ATRAPA|grill auta
+REFLEKTOR|przednie światło
+MIGACZ|kierunkowskaz (pot.)
+ŚWIATŁA|_ mijania
+DŁUGIE|światła drogowe (pot.)
+KSENON|białe światła auta
+HALOGEN|żarówka reflektora
+ŻARÓWKA|_ w reflektorze
+STOP|światło hamowania
+COFANIA|światła _
+KABRIOLET|auto bez dachu
+PIÓRO|_ wycieraczki
+TABLICA|_ rejestracyjna
+LAKIER|farba na karoserii
+LAKIER|_ metalik
+METALIK|rodzaj lakieru
+RDZA|wróg starych aut
+OKLEINA|folia na aucie
+HAK|do przyczepy
+RELINGI|belki na dachu
+FOTEL|_ kubełkowy
+FOTEL|_ kierowcy
+KANAPA|tylne siedzenie
+ZAGŁÓWEK|chroni kark
+PASY|zapinamy przed jazdą
+PODUSZKA|_ powietrzna
+KURTYNA|_ powietrzna (boczna)
+ISOFIX|mocowanie fotelika
+FOTELIK|dla dziecka w aucie
+DESKA|_ rozdzielcza
+ZEGARY|przed kierowcą
+LICZNIK|pokazuje kilometry
+KONTROLKA|świeci na desce
+SCHOWEK|przed pasażerem
+DYWANIK|na podłodze auta
+PEDAŁ|_ gazu
+RADIO|CB _
+NAWIGACJA|GPS w aucie
+TEMPOMAT|trzyma prędkość
+KAMERA|_ cofania
+CZUJNIK|_ parkowania
+ASYSTENT|_ pasa ruchu
+AUTOPILOT|asystent jazdy Tesli
+WIĄZKA|_ elektryczna
+MASA|minus w instalacji
+CAN|magistrala w aucie
+ECU|sterownik silnika
+CHIP|_ tuning
+TUNING|przeróbki auta
+GAŚNICA|obowiązkowa w aucie
+TRÓJKĄT|_ ostrzegawczy
+APTECZKA|pierwsza pomoc w aucie
+PODNOŚNIK|w warsztacie
+KANAŁ|w warsztacie pod autem
+KLUCZ|_ do kół
+NASADKA|na grzechotkę
+TACHOGRAF|rejestrator czasu jazdy
+ZBIEŻNOŚĆ|ustawienie kół
+GEOMETRIA|ustawienie zawieszenia
+WYWAŻANIE|kół z ciężarkami
+PRZEGLĄD|badanie techniczne
+PRZEGLĄD|co rok na stacji
+SPALANIE|litry na sto
+PRZEBIEG|kilometry na liczniku
+SETKA|przyspieszenie do 100
+OPÓR|_ powietrza
+POŚLIZG|utrata przyczepności
+KONTRA|skręt przy poślizgu
+BĄCZEK|kręcenie w kółko autem
+DRIFT|jazda bokiem
+HAMOWANIE|droga _
+ALFA|_ Romeo z Mediolanu
+ROMEO|Alfa _
+LANCIA|Delta lub Stratos
+LANCIA|marka z Turynu
+MASERATI|marka z trójzębem
+MASERATI|marka z Modeny
+FERRARI|czerwone auto z koniem
+LAMBO|auto z bykiem (pot.)
+BUGATTI|marka z Molsheim
+BUGATTI|Veyron lub Chiron
+PAGANI|Zonda lub Huayra
+PORSCHE|marka ze Stuttgartu
+PORSCHE|Ferdinand, konstruktor
+MERCEDES|imię córki Jellinka
+BENZ|Karl, pierwszy samochód
+DAIMLER|Gottlieb, pionier aut
+MAYBACH|luksusowy Mercedes
+SMART|dwuosobowy miejski
+SKODA|Octavia lub Fabia
+SKODA|marka z Mladej Boleslavi
+TATRA|czeska ciężarówka
+TATRA|auto z Kopřivnic
+DACIA|Duster lub Logan
+DACIA|rumuńska marka aut
+WOŁGA|radziecka limuzyna
+MOSKWICZ|radzieckie auto
+ZAPOROŻEC|radzieckie małe auto
+TRABANT|plastikowe auto z NRD
+WARTBURG|auto z Eisenach
+RENAULT|marka z rombem
+PEUGEOT|marka z lwem
+CITROEN|marka z szewronami
+VOLVO|szwedzka marka aut
+VOLVO|marka z Göteborga
+SCANIA|szwedzka ciężarówka
+IVECO|włoska ciężarówka
+JAGUAR|brytyjska marka z kotem
+ROVER|brytyjska marka aut
+LAND|_ Rover
+BENTLEY|brytyjska limuzyna
+ROLLS|_-Royce
+ROYCE|Rolls-_
+ASTON|_ Martin
+MARTIN|Aston _
+MORGAN|ręcznie robiony roadster
+TOYOTA|Corolla lub Yaris
+TOYOTA|japoński gigant aut
+LEXUS|luksusowa Toyota
+HONDA|Civic lub Accord
+ACURA|luksusowa Honda
+NISSAN|Qashqai lub Micra
+INFINITI|luksusowy Nissan
+DATSUN|dawna nazwa Nissana
+MAZDA|marka z Hiroszimy
+MAZDA|MX-5 lub CX-5
+SUBARU|Plejady po japońsku
+SUBARU|Impreza lub Forester
+DAIHATSU|mała japońska marka
+ISUZU|japońskie pikapy
+HYUNDAI|koreańska marka aut
+HYUNDAI|i30 lub Tucson
+GENESIS|luksusowy Hyundai
+DAEWOO|Lanos z Żerania
+SSANGYONG|koreańskie SUV-y
+TESLA|Model S lub Y
+TESLA|elektryczna marka Muska
+CHEVROLET|Corvette lub Camaro
+CADILLAC|amerykańska limuzyna
+BUICK|marka General Motors
+PONTIAC|Firebird lub Trans Am
+DODGE|Viper lub Challenger
+CHRYSLER|Voyager lub 300C
+PLYMOUTH|marka Christine
+LINCOLN|luksusowy Ford
+HUMMER|cywilny Humvee
+RAM|amerykańskie pikapy
+GMC|pikapy General Motors
+MUSTANG|Ford z koniem
+MUSTANG|kultowy Ford
+CORVETTE|sportowy Chevrolet
+CAMARO|rywal Mustanga
+VIPER|Dodge z V10
+CHARGER|muscle car Dodge'a
+FIREBIRD|Pontiac z ptakiem
+GEELY|chiński właściciel Volvo
+CHERY|chińska marka aut
+POLESTAR|elektryczna marka Volvo
+CUPRA|sportowa marka Seata
+ALPINE|francuskie auto sportowe
+VAUXHALL|brytyjski Opel
+HOLDEN|australijska marka GM
+PROTON|malezyjska marka aut
+TATA|indyjska marka aut
+MAHINDRA|indyjskie SUV-y
+SPYKER|holenderska marka aut
+RIMAC|chorwackie hiperauto
+BERTONE|włoskie studio designu
+ZAGATO|włoskie studio nadwozi
+GIUGIARO|projektant Golfa I
+ISSIGONIS|twórca Mini
+FERRUCCIO|_ Lamborghini
+HORCH|kółko Audi
+WANDERER|jedno z kółek Audi
+BORGWARD|marka z Bremy
+SIMCA|francuska marka aut
+POLONEZ|auto z Żerania
+POLONEZ|auto Borewicza
+SYRENA|auto z PRL, model 105
+WARSZAWA|polska Pobieda
+MALUCH|Fiat 126p
+MALUCH|auto z Tychów
+KASZLAK|Maluch (pot.)
+MIKRUS|mikrosamochód z Mielca
+TARPAN|pikap z Poznania
+HONKER|terenówka wojska
+LUBLIN|następca Żuka
+JELCZ|ogórek z PRL
+OGÓREK|stary Jelcz (pot.)
+OGÓREK|VW T1 (pot.)
+AUTOSAN|autobusy z Sanoka
+SOLARIS|autobusy z Bolechowa
+URSUS|polski ciągnik
+BESKID|prototyp z FSM
+ARRINERA|polski supersamochód
+IZERA|polskie auto elektryczne
+ROMET|polskie motorowery
+CWS|producent Sokoła
+PASSAT|średni Volkswagen
+PASSAT|rodzinne kombi VW
+JETTA|sedan z Golfa
+BORA|Jetta z lat 90.
+VENTO|sedan VW z lat 90.
+SCIROCCO|sportowy VW
+CORRADO|coupé VW z lat 90.
+TOUAREG|duży SUV VW
+TIGUAN|SUV Volkswagena
+TOURAN|minivan VW
+SHARAN|duży van VW
+ARTEON|fastback VW
+AMAROK|pikap Volkswagena
+CADDY|dostawczy VW
+GARBUS|VW Käfer po polsku
+GARBUS|Herbie
+BEETLE|Garbus po angielsku
+CARAVELLE|osobowy Transporter
+MULTIVAN|van VW na wyjazdy
+PHAETON|luksusowy VW
+AVANT|kombi Audi
+ISETTA|jajko na kołach BMW
+BEEMKA|BMW (pot.)
+GELENDA|Mercedes klasy G (pot.)
+BECZKA|Mercedes W123 (pot.)
+OKULARNIK|Mercedes W210 (pot.)
+SPRINTER|dostawczy Mercedes
+VITO|van Mercedesa
+UNIMOG|terenowa ciężarówka
+CAYENNE|SUV Porsche
+MACAN|mały SUV Porsche
+PANAMERA|limuzyna Porsche
+TAYCAN|elektryczne Porsche
+BOXSTER|roadster Porsche
+CAYMAN|coupé Porsche
+CARRERA|Porsche 911
+ENZO|hipersamochód Ferrari
+DINO|Ferrari dla syna Enza
+ROMA|Ferrari z 2020
+MIURA|Lamborghini z 1966
+COUNTACH|klinowe Lamborghini
+DIABLO|Lamborghini z lat 90.
+GALLARDO|Lamborghini z V10
+HURACAN|następca Gallardo
+URUS|SUV Lamborghini
+AVENTADOR|Lamborghini z V12
+ZONDA|Pagani z 1999
+HUAYRA|Pagani, bóg wiatru
+PANDA|mały Fiat
+PUNTO|Fiat z lat 90.
+TIPO|kompaktowy Fiat
+BRAVO|kompakt Fiata
+MULTIPLA|dziwny van Fiata
+SEICENTO|następca Cinquecento
+CROMA|duży Fiat
+STILO|kompakt Fiata z 2001
+DUCATO|dostawczy Fiat
+DOBLO|dostawczy Fiat
+ABARTH|sportowy Fiat
+MEGANE|kompakt Renault
+LAGUNA|duże Renault z lat 90.
+ESPACE|pierwszy minivan Europy
+SCENIC|minivan Renault
+KANGOO|dostawcze Renault
+TWINGO|najmniejsze Renault
+CAPTUR|crossover Renault
+KADJAR|SUV Renault
+TRAFIC|van Renault
+MASTER|duży dostawczy Renault
+LOGAN|tani sedan Dacii
+SANDERO|hatchback Dacii
+DUSTER|SUV Dacii
+SPRING|elektryczna Dacia
+JOGGER|siedmioosobowa Dacia
+PARTNER|dostawczy Peugeot
+BOXER|duży dostawczy Peugeot
+XSARA|kompakt Citroëna
+PICASSO|minivan Citroëna
+BERLINGO|dostawczy Citroën
+JUMPER|dostawczy Citroën
+ASTRA|kompakt Opla
+CORSA|mały Opel
+VECTRA|średni Opel
+KADETT|Opel przed Astrą
+MANTA|sportowy Opel z lat 70.
+ASCONA|Opel z lat 70.
+CALIBRA|coupé Opla
+OMEGA|duży Opel
+ZAFIRA|minivan Opla
+MERIVA|mały van Opla
+INSIGNIA|następca Vectry
+MOKKA|crossover Opla
+AGILA|mały Opel
+TIGRA|małe coupé Opla
+FRONTERA|terenowy Opel
+MOVANO|dostawczy Opel
+VIVARO|van Opla
+ADAM|miejski Opel
+FIESTA|mały Ford
+FOCUS|kompakt Forda
+MONDEO|średni Ford
+ESCORT|Ford z lat 80.
+SIERRA|Ford z lat 80.
+SCORPIO|duży Ford
+PUMA|crossover Forda
+KUGA|SUV Forda
+TRANSIT|dostawczy Ford
+CAPRI|sportowy Ford z lat 70.
+TAUNUS|Ford z lat 70.
+GALAXY|van Forda
+RANGER|pikap Forda
+BRONCO|terenowy Ford
+COROLLA|bestseller Toyoty
+YARIS|mała Toyota
+AURIS|kompakt Toyoty
+PRIUS|hybryda Toyoty
+CAMRY|sedan Toyoty
+CELICA|sportowa Toyota
+SUPRA|sportowa Toyota
+HILUX|pikap Toyoty
+AVENSIS|średnia Toyota
+CARINA|Toyota z lat 80.
+STARLET|mała Toyota z lat 90.
+CIVIC|kompakt Hondy
+ACCORD|średnia Honda
+PRELUDE|coupé Hondy
+NSX|supersamochód Hondy
+INTEGRA|sportowa Honda
+MICRA|mały Nissan
+PRIMERA|średni Nissan
+ALMERA|kompakt Nissana
+QASHQAI|crossover Nissana
+PATROL|terenowy Nissan
+NAVARA|pikap Nissana
+SKYLINE|GT-R Nissana
+SILVIA|Nissan do driftu
+SUNNY|Nissan z lat 80.
+TERRANO|terenowy Nissan
+MIATA|Mazda MX-5 w USA
+IMPREZA|rajdowe Subaru
+FORESTER|SUV Subaru
+OUTBACK|kombi Subaru
+LEGACY|średnie Subaru
+JUSTY|małe Subaru
+LANCER|rajdowy Mitsubishi
+PAJERO|terenowy Mitsubishi
+GALANT|średni Mitsubishi
+COLT|mały Mitsubishi
+OUTLANDER|SUV Mitsubishi
+EVO|Lancer _ (Evolution)
+SWIFT|mały Suzuki
+VITARA|SUV Suzuki
+JIMNY|mała terenówka Suzuki
+IGNIS|mały crossover Suzuki
+SAMURAI|terenowy Suzuki
+ALTO|najmniejszy Suzuki
+BALENO|Suzuki z lat 90.
+TUCSON|SUV Hyundaia
+SANTA|_ Fe, SUV Hyundaia
+GETZ|mały Hyundai
+ACCENT|Hyundai z lat 90.
+PONY|pierwszy Hyundai
+KONA|crossover Hyundaia
+IONIQ|elektryczny Hyundai
+SPORTAGE|SUV Kii
+PICANTO|najmniejsza Kia
+SORENTO|duży SUV Kii
+STINGER|sportowa Kia
+NIRO|hybrydowa Kia
+OCTAVIA|bestseller Skody
+FABIA|mała Skoda
+SUPERB|duża Skoda
+KODIAQ|duży SUV Skody
+KAROQ|SUV Skody
+FELICIA|Skoda z lat 90.
+FAVORIT|Skoda z lat 80.
+RAPID|Skoda z 2012
+YETI|SUV Skody
+ENYAQ|elektryczna Skoda
+ROOMSTER|van Skody
+IBIZA|mały Seat
+TOLEDO|sedan Seata
+ATECA|SUV Seata
+ARONA|mały SUV Seata
+ALHAMBRA|van Seata
+MARBELLA|mały Seat z lat 80.
+CORDOBA|sedan z Ibizy
+AMAZON|Volvo z lat 60.
+SAMARA|Łada z lat 80.
+KALINA|Łada z 2004
+VESTA|Łada z 2015
+GRANTA|tania Łada
+TRUCK|Polonez pikap
+DELTA|rajdowa Lancia
+STRATOS|Lancia z lat 70.
+FULVIA|Lancia z lat 60.
+YPSILON|mała Lancia
+THEMA|limuzyna Lancii
+GIULIA|sedan Alfy
+GIULIETTA|kompakt Alfy
+SPIDER|roadster Alfy
+MITO|mała Alfa
+STELVIO|SUV Alfy
+BRERA|coupé Alfy
+GHIBLI|sedan Maserati
+LEVANTE|SUV Maserati
+WRANGLER|kultowy Jeep
+CHEROKEE|SUV Jeepa
+WILLYS|pierwszy Jeep
+RENEGADE|mały Jeep
+COMPASS|SUV Jeepa
+DEFENDER|terenowy Land Rover
+DISCOVERY|SUV Land Rovera
+EVOQUE|mały Range Rover
+RANGE|_ Rover
+ROADSTER|pierwsza Tesla
+IMPALA|Chevrolet z lat 60.
+AVEO|mały Chevrolet
+SPARK|najmniejszy Chevrolet
+CRUZE|kompakt Chevroleta
+LACETTI|kompakt Daewoo
+MATIZ|mały Daewoo
+LANOS|Daewoo z Żerania
+NUBIRA|Daewoo z lat 90.
+ESPERO|Daewoo z lat 90.
+LEGANZA|duże Daewoo
+NEXIA|Daewoo z lat 90.

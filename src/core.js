@@ -312,15 +312,13 @@
       return v;
     } : null;
     const key = L + '|' + (o.key || '') + (ex ? '|x' + seed : '');
-    // a theme first tries grids where every word of 3+ letters (then 4+) comes from the theme; glue words may not
-    const strict = themed ? [[i => bank[i].s.length <= 2 || themed(i), 's2'], [i => bank[i].s.length <= 3 || themed(i), 's3']] : [];
+    // a category (theme) board uses only the category's own clues, every word of it; nothing from outside
     const both = (a, b) => (a && b ? i => a(i) && b(i) : a || b);
+    const base = themed ? both(themed, lvOk) : lvOk;
     if (!seen || !seen.size) {
-      for (const [ok, k] of strict) {
-        const lay = generateWith(bank, cfg, seed, bankIndex(bank, both(ok, lvOk), mult, key + k), both(ok, lvOk), null, 40, pref, scorer);
-        if (lay) { Object.defineProperty(lay, 'strict', { value: k }); return lay; }
-      }
-      return generateWith(bank, cfg, seed, bankIndex(bank, lvOk, mult, key), lvOk, null, 240, pref, scorer);
+      const lay = generateWith(bank, cfg, seed, bankIndex(bank, base, mult, key + (themed ? 'T' : '')), base, null, 240, pref, scorer);
+      if (lay && themed) Object.defineProperty(lay, 'strict', { value: 'all' });
+      return lay;
     }
     let now = 0;
     const ansSeen = new Set();
@@ -336,16 +334,11 @@
       [i => glue(i) || !(seen.get(i) > now - 10), 4, 40],
       [null, 5, 240]
     ];
-    for (const [ok, k] of strict) for (const [tierOk, tier] of tiers.slice(0, 3)) {
-      const allow = both(both(ok, lvOk), tierOk);
-      const lay = generateWith(bank, cfg, seed, bankIndex(bank, allow, mult), allow, age, 25, pref, scorer);
-      if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); Object.defineProperty(lay, 'strict', { value: k }); return lay; }
-    }
     for (const [tierOk, tier, tries] of tiers) {
-      const allow = both(tierOk, lvOk);
-      const idx = tierOk ? bankIndex(bank, allow, mult) : bankIndex(bank, lvOk, mult, key);
+      const allow = both(tierOk, base);
+      const idx = tierOk ? bankIndex(bank, allow, mult) : bankIndex(bank, base, mult, key + (themed ? 'T' : ''));
       const lay = generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer);
-      if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); return lay; }
+      if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); if (themed) Object.defineProperty(lay, 'strict', { value: 'all' }); return lay; }
     }
     return null;
   }

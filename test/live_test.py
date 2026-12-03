@@ -148,7 +148,7 @@ async def main():
         # desktop
         ctxE = await browser.new_context(viewport={'width': 1280, 'height': 860})
         E = await ctxE.new_page(); E.on('pageerror', lambda e: errors.append(f'E pageerror: {e}'))
-        await E.goto(BASE + '#trening'); await E.wait_for_timeout(300)
+        await E.goto(BASE + '#solo'); await E.wait_for_timeout(300)
         await E.goto(BASE); await E.fill('#meName', 'Ola'); await E.click('#soloBtn'); await E.wait_for_timeout(1200)
         await shot(E, '15_desktop_solo')
         await browser.close()

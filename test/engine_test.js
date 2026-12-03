@@ -105,6 +105,19 @@ for (const size of ['S', 'M', 'L']) {
     console.log('decoys: games', zGames, 'with decoys', zOn, 'short racks', zBad, 'decoy points', zBonus);
     if (zBad || zOn < zGames / 2) rtFail++;
   }
+  // a category board takes every word from the category, nothing from outside
+  {
+    const mask = new Uint8Array(bank.length), rng = K.mulberry32(5);
+    for (let i = 0; i < bank.length; i++) if (rng() < 0.7) mask[i] = 1;
+    let bad = 0, made = 0;
+    for (let g = 0; g < 6; g++) {
+      const lay = K.generate(bank, ['S', 'M'][g % 2], 9100 + g, null, { theme: mask, key: 'mask70' });
+      if (!lay) continue; made++;
+      if (lay.ents.some(e => !mask[e.bi])) bad++;
+    }
+    console.log('category boards', made, 'with outside words', bad);
+    if (bad || made < 4) rtFail++;
+  }
   let soloCoop = 0; try { const c1 = K.encodeGame(bank, { seed: 1, np: 1, first: 0, names: ['A', ''], lay: lay0, co: 1 }, []); soloCoop = K.decodeGame(bank, c1).def.co || 0; } catch (e) { soloCoop = -1; }
   if (soloCoop !== 0) { console.log('solo must ignore co-op', soloCoop); rtFail++; }
 }

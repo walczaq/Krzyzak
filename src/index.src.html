@@ -78,6 +78,7 @@ body.ingame{overflow:hidden}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 14px}
 .chips button{min-height:40px;border:2px solid var(--ink);border-radius:999px;padding:6px 13px;background:var(--bg);font-weight:700;font-size:14px}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chips button:disabled{opacity:.5;border-style:dashed}.chips button small{font-weight:500;font-size:11px}
 .pl .clk{font-variant-numeric:tabular-nums;font-size:13px;font-weight:700;opacity:.85;margin-left:4px}
 .pl .clk.low{color:var(--bad);opacity:1}
 .primary{width:100%;height:54px;border:0;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:800;font-size:18px}
@@ -264,9 +265,10 @@ h4{margin:14px 0 6px;font-size:17px}
       <div class="seg s2" id="zmSeg">
         <button type="button" data-v="0">Zwykła<small>bez niespodzianek</small></button>
         <button type="button" data-v="1">Ze zmyłkami<small>kafelki-pułapki</small></button>
-      </div></div>
+      </div>
+      <p class="tag">Zmyłki: gdy worek się skończy, część kafelków nigdzie nie pasuje. Zostawiona +1, położona −1. <button class="link" type="button" data-zmhelp="1">Jak to działa?</button></p></div>
       <button class="primary" id="duoBtn" type="button">Zagraj z kimś na żywo</button>
-      <button class="secondary" id="soloBtn" type="button">Trening solo</button>
+      <button class="secondary" id="soloBtn" type="button">Rozwiązywanie solo</button>
       <p class="note">Dostaniesz link do pokoju. Wyślij go raz, np. na Instagramie. Potem każdy ruch pojawia się u drugiej osoby od razu.</p>
     </section>
     <section class="card" aria-labelledby="hList">
@@ -321,9 +323,12 @@ if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < 
 const THEMES = (META && Array.isArray(META.th) ? META.th : []).map(t => {
   const mask = new Uint8Array(BANK.length); let i = 0;
   for (const d of String(t.ix || '').split('.')) { if (!d) continue; i += parseInt(d, 36); if (i < mask.length) mask[i] = 1; }
-  return { id: String(t.id), name: String(t.name), mask };
+  return { id: String(t.id), name: String(t.name), mask, n: +t.n || 0 };
 });
-const themeOf = id => THEMES.find(t => t.id === id) || null;
+// a category is playable once it has enough clues of its own to fill whole boards with them alone
+const THEME_MIN = 3000;
+const themeAny = id => THEMES.find(t => t.id === id) || null;
+const themeOf = id => { const t = themeAny(id); return t && t.n >= THEME_MIN ? t : null; };
 const LVL = { 1: 'łatwy', 2: 'średni', 3: 'trudny', 4: 'ultra' };
 // playing together: a ladder of boards, harder clues as the boards grow; a fully solved board opens the next level
 const LADDER = [null,
@@ -402,14 +407,15 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka (zawsze na inne litery niż oddane) i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
-<li><b>Kategoria</b>: „Ogólna” albo temat (np. wyścigi). Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). W kategoriach są hasła z tematu na każdym poziomie.</li>
+<li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria włącza się, gdy ma co najmniej 3000 haseł (wcześniej widać, ile już jest). Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50).</li>
 <li><b>Razem</b> (gra na żywo): jeden wspólny stojak z 6 kafelkami i bez tur, kładziecie kiedy chcecie. Każdy kafelek sprawdza się od razu: dobry zostaje, zły wraca (−1). Punkty i czas są wspólne. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo. <b>Przeciwko sobie</b>: ruch na zmianę, wygrywa ten, kto ma więcej punktów.</li>
 <li><b>Czas</b> w grze na żywo działa jak zegar szachowy: każdy ma swoje minuty na całą grę, a odlicza się tylko w jego turze (pierwszy ruch każdego gracza jest za darmo). Komu skończy się czas, ten przegrywa, niezależnie od punktów.</li>
 <li>Telefon pamięta hasła z Waszych gier (wymieniacie się tą pamięcią w pokoju), więc nowa plansza bierze słowa, których jeszcze nie było. Wracają tylko krótkie łączniki typu „i”, „na”, „AR”, za każdym razem z inną podpowiedzią.</li></ul>
 <h4>Gra na żywo</h4><ul>
 <li>Utwórz grę i wyślij link raz. Druga osoba otwiera go w przeglądarce telefonu, bez konta i instalacji.</li>
 <li>Ruchy przesyła darmowy serwer ntfy.sh. Pokój pamięta grę przez około 12 godzin na serwerze, a Wasze telefony dłużej: gdy ktoś otworzy grę, telefon odświeży stan.</li>
-<li>W jednym pokoju możecie rozegrać dowolnie wiele gier: po końcu wybierz <b>Nowa gra</b>.</li></ul>`;
+<li>W jednym pokoju możecie rozegrać dowolnie wiele gier: po końcu wybierz <b>Nowa gra</b>.</li>
+<li>Ruch drugiej osoby słychać i widać od razu (na Androidzie także wibracja). W menu ⋯ możesz wyłączyć dźwięk albo włączyć powiadomienia, gdy gra jest w tle (Android i komputer; na iPhonie tylko po dodaniu gry do ekranu początkowego).</li></ul>`;
 $('helpBtn').onclick = () => openSheet('Zasady', HELP);
 
 /* ---------- saved games ---------- */
@@ -500,7 +506,9 @@ function roomSummary(r) {
   return { st, size: K.sizeOf(g.def.lay), tc: g.def.tc || 0, co: g.def.co === 1, mine: isSeat(seat) && !st.over && (st.sim ? true : K.toMove(st) === seat) };
 }
 function choiceButtons(c) {
-  return `<button type="button" data-th="" aria-pressed="${!c.th}">Ogólna</button>` + THEMES.map(t => `<button type="button" data-th="${esc(t.id)}" aria-pressed="${c.th === t.id}">${esc(t.name)}</button>`).join('');
+  return `<button type="button" data-th="" aria-pressed="${!c.th}">Ogólna</button>` + THEMES.map(t => t.n >= THEME_MIN
+    ? `<button type="button" data-th="${esc(t.id)}" aria-pressed="${c.th === t.id}">${esc(t.name)}</button>`
+    : `<button type="button" data-th="${esc(t.id)}" disabled title="Dopisujemy hasła">${esc(t.name)} <small>${t.n}/${THEME_MIN}</small></button>`).join('');
 }
 function renderLobby() {
   for (const b of $('sizeSeg').children) b.setAttribute('aria-pressed', String(b.dataset.v === me.size));
@@ -524,8 +532,8 @@ function renderLobby() {
   $('gameList').innerHTML = items.map(it => {
     if (it.kind === 'solo') {
       const st = it.g.st;
-      return `<li><div class="gi"><b>Trening solo</b><span class="st${st.over ? '' : ' go'}">${st.over ? `Koniec: ${st.scores[0]} pkt` : 'W toku'}</span><span>${SIZEL[K.sizeOf(it.g.def.lay)]}${solo.c ? ' · ' + esc(choiceLabel(solo.c)) : ''} · ${ago(it.upd)}</span></div>
-        <button class="gbtn" data-open="solo" type="button">Otwórz</button><button class="del" data-del="solo" type="button" aria-label="Usuń trening">×</button></li>`;
+      return `<li><div class="gi"><b>Rozwiązywanie solo</b><span class="st${st.over ? '' : ' go'}">${st.over ? `Koniec: ${st.scores[0]} pkt` : 'W toku'}</span><span>${SIZEL[K.sizeOf(it.g.def.lay)]}${solo.c ? ' · ' + esc(choiceLabel(solo.c)) : ''} · ${ago(it.upd)}</span></div>
+        <button class="gbtn" data-open="solo" type="button">Otwórz</button><button class="del" data-del="solo" type="button" aria-label="Usuń krzyżówkę solo">×</button></li>`;
     }
     const r = it.r, s = it.sum, names = r.names || [], seat = r.seat;
     const other = seat === 0 ? names[1] : seat === 1 ? names[0] : '';
@@ -541,17 +549,18 @@ function renderLobby() {
 }
 $('gameList').addEventListener('click', async e => {
   const o = e.target.closest('[data-open]'), d = e.target.closest('[data-del]');
-  if (o) { if (o.dataset.open === 'solo') location.hash = '#trening'; else location.hash = '#pokoj-' + o.dataset.open; }
-  if (d && await ask('Usunąć grę z listy?', d.dataset.del === 'solo' ? 'Trening zniknie z tego urządzenia.' : 'Zniknie tylko z tego urządzenia. Link do pokoju nadal działa.', 'Usuń')) {
+  if (o) { if (o.dataset.open === 'solo') location.hash = '#solo'; else location.hash = '#pokoj-' + o.dataset.open; }
+  if (d && await ask('Usunąć grę z listy?', d.dataset.del === 'solo' ? 'Krzyżówka solo zniknie z tego urządzenia.' : 'Zniknie tylko z tego urządzenia. Link do pokoju nadal działa.', 'Usuń')) {
     if (d.dataset.del === 'solo') LS.del('krzk3:solo'); else store.delRoom(d.dataset.del);
     renderLobby();
   }
 });
 $('sizeSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.size = b.dataset.v; LS.set('krzk3:size', me.size); renderLobby(); };
-$('themeSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.th = b.dataset.th; LS.set('krzk3:th', me.th); renderLobby(); };
+$('themeSeg').onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; me.th = b.dataset.th; LS.set('krzk3:th', me.th); renderLobby(); };
 $('lvlSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.lv = +b.dataset.v; LS.set('krzk3:lv', String(me.lv)); renderLobby(); };
 $('tcSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.tc = +b.dataset.v; LS.set('krzk3:tc', String(me.tc)); renderLobby(); };
 $('coSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.co = +b.dataset.v ? 1 : 0; LS.set('krzk3:co', String(me.co)); renderLobby(); };
+$('zmBox').addEventListener('click', e => { if (e.target.closest('[data-zmhelp]')) openSheet('Końcówka ze zmyłkami', ZM_HELP); });
 $('zmSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.zm = +b.dataset.v ? 1 : 0; LS.set('krzk3:zm', String(me.zm)); renderLobby(); };
 $('ladSeg').onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; me.cl = +b.dataset.v; LS.set('krzk3:cl', String(me.cl)); renderLobby(); };
 $('meName').addEventListener('input', () => { me.name = cleanName($('meName').value); LS.set('krzk3:me', me.name); });
@@ -590,7 +599,7 @@ async function createSolo() {
   $('duoBtn').disabled = $('soloBtn').disabled = false;
   if (!def) return;
   store.saveSolo(K.encodeGame(BANK, def, []), c.co ? { th: c.th, lv: 0, co: 1, cl: c.cl } : { th: c.th, lv: c.th ? 0 : c.lv });
-  if (location.hash === '#trening') openSolo(true); else location.hash = '#trening';
+  if (location.hash === '#solo') openSolo(true); else location.hash = '#solo';
 }
 async function createRoom() {
   if (!me.name) { toast('Wpisz najpierw swoje imię.'); $('meName').focus(); return; }
@@ -751,7 +760,7 @@ function roomMessage(rid, d, fromPoll) {
   } else if (d.t === 'hi' && d.cid !== CID) { setName(d.s, d.nm); if (d.h) mergeSeenBits(d.h); }
   if (dirty) store.saveRoom(rid, r);
   if (!(G && G.kind === 'room' && G.rid === rid)) return;
-  if (namesChanged) { G.names = r.names.slice(); if (d.t === 'hi' && !fromPoll) toast(`${cleanName(d.nm)} jest w grze!`, 3000); }
+  if (namesChanged) { G.names = r.names.slice(); if (d.t === 'hi' && !fromPoll) { toast(`${cleanName(d.nm)} jest w grze!`, 3000); moveAlert(`${cleanName(d.nm)} jest w grze!`, true); } }
   if (adopted) remoteState(adopted, prev, d, fromPoll);
   else if (simIn && G.st && G.st.sim && G.at === r.at) simMerge(simIn, fromPoll);
   else if (namesChanged) paint();
@@ -783,7 +792,7 @@ function openSolo(fresh) {
   closeNet();
   const s = store.solo();
   const g = s && decodeSafe(s.code);
-  if (!g || g.err) { toast('Nie ma zapisanego treningu.'); leaveGame(); return; }
+  if (!g || g.err) { toast('Nie ma zapisanej krzyżówki solo.'); leaveGame(); return; }
   closeSheet(); show('game');
   G = null;
   setGame(g, { kind: 'solo', seat: 0, code: s.code });
@@ -877,7 +886,7 @@ function remoteState(g, prev, d, fromPoll) {
     setGame(g, { code: d.g, at: d.at, n: d.n });
     G.at = d.at; G.n = d.n; G.code = d.g;
     paint();
-    if (!firstLoad && !mineSent && !fromPoll) { closeSheet(); toast(`Nowa gra! ${G.st.sim ? 'Gracie razem.' : myTurn() ? 'Zaczynasz Ty.' : 'Zaczyna: ' + nameOfP(K.toMove(G.st)) + '.'}`, 3600); }
+    if (!firstLoad && !mineSent && !fromPoll) { closeSheet(); const t = `Nowa gra! ${G.st.sim ? 'Gracie razem.' : myTurn() ? 'Zaczynasz Ty.' : 'Zaczyna: ' + nameOfP(K.toMove(G.st)) + '.'}`; toast(t, 3600); moveAlert(t, true); }
     return;
   }
   if (d.n <= G.n) return;
@@ -890,11 +899,49 @@ function remoteState(g, prev, d, fromPoll) {
     flash(r.cells, r.missCells, r.cells);
     toast(summary(r), 4200);
     if (r.zon) setTimeout(() => toast(ZM_TXT, 7000), 4300);
-    if (myTurn()) { notifyTurn(); if (navigator.vibrate) try { navigator.vibrate(60); } catch (e) {} }
+    moveAlert(summary(r) + (myTurn() ? '. Twój ruch!' : ''), myTurn());
+    if (myTurn()) notifyTurn();
   }
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
   if (G.st.over && !mineSent && !fromPoll) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1600);
+}
+/* ---------- telling the player about the other player's move: sound, vibration, notification in the background ---------- */
+let actx = null, swReg = null;
+const soundOn = () => LS.get('krzk3:snd') !== '0';
+addEventListener('pointerdown', () => { try { if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)(); if (actx.state === 'suspended') actx.resume(); } catch (e) {} }, { passive: true });
+function ding(hi) {
+  if (!soundOn() || !actx) return;
+  try {
+    const t = actx.currentTime;
+    for (const [f, d] of hi ? [[660, 0], [990, 0.13]] : [[880, 0]]) {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.type = 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t + d); g.gain.exponentialRampToValueAtTime(0.22, t + d + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + d + 0.3);
+      o.connect(g); g.connect(actx.destination); o.start(t + d); o.stop(t + d + 0.32);
+    }
+  } catch (e) {}
+}
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname))) {
+  navigator.serviceWorker.register('sw.js').then(r => { swReg = r; }).catch(() => {});
+}
+const canNotify = () => typeof Notification !== 'undefined';
+const notifOn = () => canNotify() && Notification.permission === 'granted' && LS.get('krzk3:ntf') !== '0';
+// strong: it is now my move (or a new game / the other player joined); quiet: a move while playing together
+function moveAlert(text, strong, quiet) {
+  ding(strong);
+  if (strong && navigator.vibrate) try { navigator.vibrate([60, 40, 60]); } catch (e) {}
+  if (document.visibilityState !== 'visible' && notifOn()) {
+    const opts = { body: text, tag: 'krzyzak-' + ((G && G.rid) || ''), renotify: !quiet, data: { url: location.href } };
+    try { if (swReg && swReg.showNotification) swReg.showNotification('Krzyżak', opts); else new Notification('Krzyżak', opts); } catch (e) {}
+  }
+}
+async function askNotify() {
+  if (!canNotify()) { toast('Ta przeglądarka nie pokazuje powiadomień. Na iPhonie działają tylko po dodaniu gry do ekranu początkowego (iOS 16.4+).', 6000); return; }
+  let p = Notification.permission;
+  if (p !== 'granted') { try { p = await Notification.requestPermission(); } catch (e) {} }
+  LS.set('krzk3:ntf', p === 'granted' ? '1' : '0');
+  toast(p === 'granted' ? 'Gdy gra jest w tle, dostaniesz powiadomienie o ruchu.' : 'Powiadomienia są zablokowane w ustawieniach przeglądarki.', 4000);
 }
 function notifyTurn() { if (document.visibilityState !== 'visible') document.title = '● Twój ruch · Krzyżak'; }
 document.addEventListener('visibilitychange', () => {
@@ -935,7 +982,7 @@ function buildBoard() {
   G.cs = 0;
   sizeBoard();
 }
-function cornerLabel() { return G && G.st && G.st.np === 2 ? 'KRZY<br>ŻAK' : 'TRE<br>NING'; }
+function cornerLabel() { return G && G.st && G.st.np === 2 ? 'KRZY<br>ŻAK' : 'SO<br>LO'; }
 function sizeBoard() {
   if (!G || !G.puz) return;
   const w = $('boardWrap'), p = G.puz;
@@ -1168,6 +1215,8 @@ function simMerge(moves, fromPoll) {
   paint();
   if (!fromPoll) {
     for (const r of fresh) if (r.p !== G.seat && r.t === 0) flyTile(r);
+    const theirs = fresh.filter(r => r.p !== G.seat && r.t === 0);
+    if (theirs.length) moveAlert(`${rivalName()}: ${theirs.filter(r => r.tiles).length} ${plural(theirs.filter(r => r.tiles).length, 'kafelek', 'kafelki', 'kafelków')} na planszy`, false, true);
     const words = fresh.filter(r => r.p !== G.seat).flatMap(r => r.words);
     if (lost.length) toast(`Ten kafelek wziął już ${rivalName()}.`, 2200);
     else if (words.length) toast(`${rivalName()}: ${words.map(id => G.puz.byId.get(id).ans).join(', ')}!`, 2200);
@@ -1266,7 +1315,7 @@ function paintSub() {
   const sub = $('gSub');
   const so = G.kind === 'solo' ? store.solo() : null, rc = G.kind === 'room' ? (store.room(G.rid) || {}).c : so && so.c;
   const lab = (rc ? ' · ' + esc(choiceLabel(rc)) : '') + (isCoop() ? ' · razem' : '') + (G.def && G.def.zm ? ' · zmyłki' : '');
-  if (G.kind === 'solo') { sub.innerHTML = `Trening · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}${lab}`; return; }
+  if (G.kind === 'solo') { sub.innerHTML = `Solo · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}${lab}`; return; }
   const n = NET;
   let dot = 'wait', txt = 'Łączenie…';
   if (n && n.status === 'ok') { dot = 'ok'; txt = 'Na żywo'; }
@@ -1315,6 +1364,14 @@ function scoresHTML() {
     return `<div class="pl${turn ? ' turn' : ''}" style="--pc:var(--${turn ? 'q' : 'p'}${p})"><span class="dot"></span><span class="nm">${label}</span>${clk}${isCoop() ? '' : `<b>${st.scores[p]}</b>`}</div>`;
   }).join('') + (isCoop() ? `<div class="bag team">razem<b>${st.scores[0] + st.scores[1]}</b></div>` : '') + `<div class="bag">worek<b>${st.deck.length}</b></div>`;
 }
+const ZM_HELP = `<p>Końcówka ze zmyłkami zmniejsza rolę szczęścia na koniec gry.</p><ul>
+<li>Do pustego worka gra idzie normalnie.</li>
+<li>Gdy worek się skończy, stojaki nie maleją: zawsze macie po 5 kafelków. Brakujące miejsca zajmują <b>zmyłki</b>, czyli litery, których nie ma w żadnym wolnym polu. Wyglądają jak zwykłe kafelki, więc trzeba znać hasła, żeby je rozpoznać.</li>
+<li>Położona zmyłka to pudło: <b>−1</b> i kafelek wraca na stojak.</li>
+<li>Każda zmyłka, która zostanie na stojaku do końca gry, daje <b>+1</b> i znika przed liczeniem punktów.</li>
+<li>W końcówce <b>komplet (+10)</b> to wszystkie prawdziwe kafelki ze stojaka, co najmniej 2, położone dobrze w jednym ruchu.</li>
+<li>Gdy zmyłki wchodzą do gry, zobaczycie przypomnienie.</li></ul>
+<p><b>Przykład:</b> masz A, K, O, Ż, Ź. Wolne pola potrzebują tylko A, K i O, więc Ż i Ź to zmyłki. Kładziesz A, K i O dobrze w jednym ruchu: +3 za kafelki i +10 za komplet. Na koniec gry Ż i Ź dają jeszcze +2.</p>`;
 const ZM_TXT = 'Końcówka ze zmyłkami: worek jest pusty, a na stojakach są litery, które nigdzie nie pasują. Zostaw je: każda da +1 na koniec. Położona to −1.';
 function statusHTML() {
   const s = statusCore();
@@ -1341,7 +1398,7 @@ function statusCore() {
 function paint() {
   if (!G || !G.puz) { paintSub(); return; }
   const st = G.st, puz = G.puz, now = Date.now(), fl = G.flash;
-  $('gTitle').textContent = st.np === 1 ? 'Trening solo' : `${nameOfP(0)} i ${nameOfP(1)}`;
+  $('gTitle').textContent = st.np === 1 ? 'Rozwiązywanie solo' : `${nameOfP(0)} i ${nameOfP(1)}`;
   paintSub();
   const e = G.sel ? puz.byId.get(G.sel) : null, selCells = new Set(e ? e.cells : []);
   for (const [k, { el, sp }] of G.els) {
@@ -1427,14 +1484,14 @@ function showResults() {
       <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
     return;
   }
-  if (st.np === 1) title = `Koniec treningu: ${st.scores[0]} pkt`;
+  if (st.np === 1) title = `${st.end === 'full' ? 'Rozwiązane! ' : 'Koniec: '}${st.scores[0]} pkt`;
   else if (st.end === 'time') title = 1 - st.flag === G.seat ? 'Wygrywasz na czas!' : `Wygrywa ${nameOfP(1 - st.flag)}!`;
   else if (st.scores[0] === st.scores[1]) title = 'Remis!';
   else title = ps[0] === G.seat ? 'Wygrywasz!' : `Wygrywa ${nameOfP(ps[0])}!`;
   openSheet('Wyniki', `<p class="big">${esc(title)}</p>
     <p>${st.end === 'time' ? `Czas minął: ${esc(nameOfP(st.flag))}. Przegrywa niezależnie od punktów.` : st.end === 'full' ? 'Plansza jest pełna.' : 'Przez 6 tur nikt nie położył kafelka.'}</p>
     <ol class="res">${ps.map((p, i) => `<li class="${i === 0 && (st.np === 1 || st.scores[0] !== st.scores[1]) ? 'top' : ''}" style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${st.np === 2 && p === G.seat ? ' (Ty)' : ''}${st.zbonus && st.zbonus[p] ? ` <small>(w tym zmyłki +${st.zbonus[p]})</small>` : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
-    <div class="stack">${G.kind === 'solo' || isSeat(G.seat) ? `<button class="btn pri" data-act="again" type="button">${st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowy trening'}</button>` : ''}
+    <div class="stack">${G.kind === 'solo' || isSeat(G.seat) ? `<button class="btn pri" data-act="again" type="button">${st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowa krzyżówka solo'}</button>` : ''}
     <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
 }
 function newRoomSheet() {
@@ -1448,7 +1505,8 @@ function newRoomSheet() {
       ${c.th || c.co ? '' : `<div class="lbl">Poziom</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${c.lv === v}">${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
       <div class="lbl">Gra</div><div class="seg s2" data-k="co"><button type="button" data-v="0" aria-pressed="${!c.co}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.co}">Razem<small>wspólne kafelki</small></button></div>
       <div class="lbl">${c.co ? 'Czas (wspólny)' : 'Czas (każdy gracz)'}</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
-      ${c.co ? '' : `<div class="lbl">Końcówka</div><div class="seg s2" data-k="zm"><button type="button" data-v="0" aria-pressed="${!c.zm}">Zwykła<small>bez niespodzianek</small></button><button type="button" data-v="1" aria-pressed="${!!c.zm}">Ze zmyłkami<small>kafelki-pułapki</small></button></div>`}
+      ${c.co ? '' : `<div class="lbl">Końcówka</div><div class="seg s2" data-k="zm"><button type="button" data-v="0" aria-pressed="${!c.zm}">Zwykła<small>bez niespodzianek</small></button><button type="button" data-v="1" aria-pressed="${!!c.zm}">Ze zmyłkami<small>kafelki-pułapki</small></button></div>
+      <p class="tag">Zmyłki: gdy worek się skończy, część kafelków nigdzie nie pasuje. Zostawiona +1, położona −1. Szczegóły w Zasadach.</p>`}
       <div class="stack"><button class="btn pri" data-a="go" type="button">Zacznij nową grę</button></div>`;
   };
   openSheet('Nowa gra w tym pokoju', '', () => { $('sheetBody').onclick = null; });
@@ -1488,8 +1546,10 @@ $('menuBtn').onclick = () => {
     ${G.st && myTurn() && !G.st.sim ? '<button class="btn" data-act="pass" type="button">Pas (oddaj ruch)</button>' : ''}
     ${room && G.st && G.st.sim && playing && isSeat(G.seat) ? '<button class="btn" data-act="quit" type="button">Zakończ grę (pokaż wynik)</button>' : ''}
     ${room && isSeat(G.seat) && G.st ? `<button class="btn" data-act="again" type="button">${playing ? 'Zakończ i zacznij nową grę' : 'Nowa gra w tym pokoju'}</button>` : ''}
-    ${!room ? '<button class="btn" data-act="again" type="button">Nowy trening</button>' : ''}
+    ${!room ? '<button class="btn" data-act="again" type="button">Nowa krzyżówka solo</button>' : ''}
     ${room && G.st ? '<button class="btn" data-act="seat" type="button">Zmień gracza na tym urządzeniu</button>' : ''}
+    ${room ? `<button class="btn" data-act="snd" type="button">Dźwięk ruchów: ${soundOn() ? 'włączony' : 'wyłączony'}</button>` : ''}
+    ${room ? `<button class="btn" data-act="ntf" type="button">${notifOn() ? 'Powiadomienia w tle: włączone' : 'Włącz powiadomienia w tle'}</button>` : ''}
     <button class="btn" data-act="rules" type="button">Zasady</button>
     <button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
 };
@@ -1505,6 +1565,8 @@ document.addEventListener('click', async e => {
   else if (act === 'next') { const rc = (store.room(G.rid) || {}).c || {}; closeSheet(); newRoomGame({ th: rc.th || '', lv: 0, tc: rc.tc || 0, co: 1, cl: +a.dataset.v }); }
   else if (act === 'quit') { closeSheet(); if (await ask('Zakończyć grę?', 'Oboje zobaczycie wynik drużyny.', 'Zakończ')) commitSim({ t: 3 }); }
   else if (act === 'res') showResults();
+  else if (act === 'snd') { LS.set('krzk3:snd', soundOn() ? '0' : '1'); closeSheet(); toast(soundOn() ? 'Dźwięk ruchów włączony.' : 'Dźwięk ruchów wyłączony.'); if (soundOn()) ding(true); }
+  else if (act === 'ntf') { closeSheet(); if (notifOn()) { LS.set('krzk3:ntf', '0'); toast('Powiadomienia w tle wyłączone.'); } else askNotify(); }
   else if (act === 'invite') inviteSheet(false);
   else if (act === 'copy') copyLink();
   else if (act === 'share') shareLink();
@@ -1545,7 +1607,7 @@ function route() {
   const h = location.hash;
   const m = h.match(/^#pokoj-([a-z0-9]{6,16})$/);
   if (m) { if (!G || G.rid !== m[1]) openRoom(m[1]); return; }
-  if (h === '#trening') { if (!G || G.kind !== 'solo') openSolo(false); return; }
+  if (h === '#solo' || h === '#trening') { if (!G || G.kind !== 'solo') openSolo(false); return; }
   if (G) leaveGame();
 }
 addEventListener('hashchange', route);
