@@ -6,7 +6,9 @@
   // Bank lines: "ANSWER|clue". The order is part of the game-code format: only ever append.
   // Retired lines (same format, separate text) stay in the bank so old game codes keep their
   // indices, but the generator no longer uses them.
-  const PIC = /\p{Extended_Pictographic}/u;
+  // Emoji test without regex syntax that older iPhones (Safari before 14) cannot parse; same result on our bank.
+  const PIC_SET = '[\\u00A9\\u00AE\\u203C\\u2049\\u2122\\u2139\\u2194-\\u21AA\\u231A-\\u23FF\\u24C2\\u25AA-\\u27BF\\u2934\\u2935\\u2B05-\\u2B55\\u3030\\u303D\\u3297\\u3299]|[\\uD83C-\\uD83E][\\uDC00-\\uDFFF]';
+  const PIC = (() => { try { return new RegExp('\\p{Extended_Pictographic}', 'u'); } catch (e) { return new RegExp(PIC_SET); } })();
   function parseLines(text, cb) {
     let head = '';
     for (const raw of String(text || '').split('\n')) {
@@ -527,14 +529,26 @@
   const B62 = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
   const FMT = 3;
   function fnv16(bytes) { let h = 0x811c9dc5; for (const b of bytes) { h ^= b; h = Math.imul(h, 16777619) >>> 0; } return (h ^ (h >>> 16)) & 0xffff; }
-  function toB62(bytes) { let n = 1n; for (const b of bytes) n = (n << 8n) | BigInt(b); let s = ''; while (n > 0n) { s = B62[Number(n % 62n)] + s; n /= 62n; } return s; }
+  // Base-62 of the number "1 followed by the bytes" (base 256). Plain arrays instead of BigInt, so older iPhones can run it.
+  function toB62(bytes) {
+    let num = [1].concat(Array.from(bytes, b => b & 255)), s = '';
+    while (num.length) {
+      const q = []; let rem = 0;
+      for (const x of num) { const cur = rem * 256 + x, d = Math.floor(cur / 62); rem = cur - d * 62; if (q.length || d) q.push(d); }
+      s = B62[rem] + s; num = q;
+    }
+    return s;
+  }
   function fromB62(s) {
-    let n = 0n;
-    for (const ch of s) { const v = B62.indexOf(ch); if (v < 0) throw bad('char'); n = n * 62n + BigInt(v); }
-    const out = [];
-    while (n > 1n) { out.unshift(Number(n & 255n)); n >>= 8n; }
-    if (n !== 1n) throw bad('sentinel');
-    return out;
+    const num = []; // base 256, least significant first
+    for (const ch of s) {
+      const v = B62.indexOf(ch); if (v < 0) throw bad('char');
+      let carry = v;
+      for (let i = 0; i < num.length; i++) { const cur = num[i] * 62 + carry; num[i] = cur & 255; carry = cur >>> 8; }
+      while (carry) { num.push(carry & 255); carry >>>= 8; }
+    }
+    if (num[num.length - 1] !== 1) throw bad('sentinel');
+    return num.slice(0, -1).reverse();
   }
   function writer() {
     const b = [];
@@ -613,7 +627,7 @@
   function sizeOf(lay) { for (const k of Object.keys(SIZES)) if (SIZES[k].R === lay.rows && SIZES[k].C === lay.cols) return k; return 'M'; }
 
   const api = { parseBank, bankSig, mulberry32, generate, buildPuzzle, SIZES, RACK, ALL_BONUS, HINT_COST, WRONG_COST,
-    newState, applyMove, replay, findHint, encodeGame, decodeGame, toMove, sizeOf, clocks };
+    newState, applyMove, replay, findHint, encodeGame, decodeGame, toMove, sizeOf, clocks, PIC_SET, toB62, fromB62 };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.KrzCore = api;
 })(this);

@@ -1,4 +1,4 @@
-# Poziom trudności każdego hasła: 1 = łatwy (zna 12-latek), 2 = średni (do 18 lat), 3 = trudny (do 30), 4 = ultra (do 50).
+# Poziom trudności każdego hasła: 1 = łatwy (zna 12-latek), 2 = średni (do 18 lat), 3 = trudny (do 30), 4 = ultra (do 50), 5 = tylko w swojej kategorii (nie trafia do ogólnej).
 # Format: POZIOM|ODPOWIEDŹ|hasło, kolejność jak w banku. Hasło bez wpisu liczy się jako poziom 3.
 # Gra o danym poziomie bierze tylko hasła z tym poziomem lub niższym, a najchętniej te z dokładnie tym poziomem.
 2|O|tlen

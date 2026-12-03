@@ -13,13 +13,12 @@ function compile() {
   const lv = new Uint8Array(bank.length);
   for (const raw of fs.readFileSync(path.join(SRC, 'poziomy.txt'), 'utf8').split('\n')) {
     if (!raw.trim() || raw[0] === '#') continue;
-    const m = raw.match(/^([1-4])\|([^|]+)\|(.+)$/);
+    const m = raw.match(/^([1-5])\|([^|]+)\|(.+)$/);
     if (!m) { warn.push('poziomy.txt: zły wiersz: ' + raw); continue; }
     const i = pairIdx.get(up(m[2]) + '|' + m[3].trim());
     if (i == null) warn.push('poziomy.txt: nie ma w banku: ' + raw); else lv[i] = +m[1];
   }
-  const lvStr = Array.from(lv, (x, i) => (bank[i].r ? 0 : x || 3)).join('');
-  const themes = [];
+  const themes = [], only = new Set();
   const dir = path.join(SRC, 'tematy');
   for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.txt')).sort()) {
     const id = f.replace(/^\d+_/, '').replace(/\.txt$/, '');
@@ -30,8 +29,9 @@ function compile() {
       if (!line || line[0] === '#') continue;
       if (line[0] === '@') { name = line.slice(1).trim(); continue; }
       if (line[0] === '=') {
-        const h = line.slice(1).trim(); let n = 0;
-        for (const w of bank) if (w.h === h && !w.r) { set.add(w.i); n++; }
+        // "= nagłówek" adds a whole bank section; "=! nagłówek" also keeps it out of the general category (level 5)
+        const excl = line[1] === '!', h = line.slice(excl ? 2 : 1).trim(); let n = 0;
+        for (const w of bank) if (w.h === h && !w.r) { set.add(w.i); if (excl) only.add(w.i); n++; }
         if (!n) warn.push(f + ': pusta sekcja: ' + h);
         continue;
       }
@@ -49,14 +49,16 @@ function compile() {
     let prev = 0;
     themes.push({ id, name, n: ix.length, ix: ix.map(i => { const d = i - prev; prev = i; return d.toString(36); }).join('.') });
   }
+  for (const i of only) if (!lv[i]) lv[i] = 5;
+  const lvStr = Array.from(lv, (x, i) => (bank[i].r ? 0 : x || 3)).join('');
   return { meta: { n: bank.length, lv: lvStr, th: themes }, warn, bank };
 }
 if (require.main === module) {
   const { meta, warn, bank } = compile();
   if (process.argv[2] === '--json') process.stdout.write(JSON.stringify(meta));
   else {
-    const cnt = [0, 0, 0, 0, 0]; for (const ch of meta.lv) cnt[+ch]++;
-    console.log('bank', bank.length, 'levels 1-4:', cnt.slice(1).join(' / '), 'retired', cnt[0]);
+    const cnt = [0, 0, 0, 0, 0, 0]; for (const ch of meta.lv) cnt[+ch]++;
+    console.log('bank', bank.length, 'levels 1-4:', cnt.slice(1, 5).join(' / '), 'only in a category:', cnt[5], 'retired', cnt[0]);
     for (const t of meta.th) console.log('theme', t.id, t.n, t.name);
     for (const w of warn) console.log('UWAGA', w);
     if (warn.length) process.exitCode = 1;

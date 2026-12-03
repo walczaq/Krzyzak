@@ -1,5 +1,5 @@
 @ Wyścigi i motoryzacja
-# Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji
+# Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji (=! nagłówek: sekcja tylko w tej kategorii, nie w ogólnej)
 = F1 i motorsport
 TIR|ciężarówka
 BAK|zbiornik paliwa
