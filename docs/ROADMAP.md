@@ -18,7 +18,7 @@ automatyczny przydział wrzucał np. krokusy do motoryzacji). Para w kategorii m
 |---|---|---|---|
 | A1 ✓ | Motorsport (`03_motorsport.txt`) | 3006 | zrobione 2026-12-04: S, M, L 4/4; 2× Duża i większe jeszcze nie (za mało 1–2-literowych), poziomy 8–10 Razem wyłączone |
 | A2 ✓ | Motoryzacja (`13_motoryzacja.txt`) | 3282 | zrobione 2026-12-04: S, M, L 4/4; X2–X4 2–3/4 (7–11 s na planszę, patrz D2) |
-| A3 ✓ | AI (`14_ai.txt`) | 3110 | zrobione 2026-12-04: S, M, L tak; 2× Duża i większe jeszcze nie (za mało 2–3-literowych), poziomy 8–10 Razem wyłączone |
+| A3 ✓ | Informatyka i AI (`14_ai.txt`) | 3110 | zrobione 2026-12-04: S, M, L tak; 2× Duża i większe jeszcze nie (za mało 2–3-literowych), poziomy 8–10 Razem wyłączone |
 | A4 ✓ | Kino i seriale (`01_kino.txt`) | 3079 | zrobione 2026-12-04: S, M, L 6/6; 2× Duża i większe jeszcze nie, poziomy 8–10 Razem wyłączone |
 | A5 | Gry i internet (`02_gry.txt`) | 247 | |
 | A6 ✓ | Psychologia i filozofia (`04_psyche.txt`) | 3304 | zrobione 2026-12-04: S 6/6, M 5/6, L 3/6; 2× Duża i większe jeszcze nie, poziomy 8–10 Razem wyłączone |
@@ -91,3 +91,4 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 - 2026-12-04: A4 Kino i seriale 3079 par (Gwiezdne wojny, Władca, Potter, Marvel i DC, Disney, Pixar, DreamWorks,
   bajki i anime, kino polskie i seriale TVP/TVN/Polsat, seriale HBO i Netflix, klasyka Hollywood i Europy, Bond,
   horrory, gatunki, żargon planu, festiwale i studia); z kategorii usunięte hasła spoza tematu (np. Japonia, telewizory).
+- 2026-12-04: kategoria AI przemianowana na „Informatyka i AI” (ma też hasła o programowaniu, sprzęcie i sieci, np. e-mail, HTML); identyfikator `ai` bez zmian, więc stare gry i pokoje działają.

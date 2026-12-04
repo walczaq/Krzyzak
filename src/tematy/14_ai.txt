@@ -1,5 +1,5 @@
-@ AI
-# Sztuczna inteligencja w nauce i literaturze: uczenie maszynowe, komputery, roboty, ludzie nauki, książki i filmy o maszynach. W tej kategorii plansza ma tylko hasła z tematu.
+@ Informatyka i AI
+# Informatyka i sztuczna inteligencja: uczenie maszynowe, programowanie, sprzęt, sieć i formaty plików, historia komputerów, roboty, ludzie nauki, książki i filmy o maszynach. W tej kategorii plansza ma tylko hasła z tematu.
 =! AI
 AI|sztuczna inteligencja
 SI|AI (pol.)
