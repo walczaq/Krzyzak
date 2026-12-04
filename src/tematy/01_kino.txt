@@ -1,32 +1,22 @@
 @ Kino i seriale
 # Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji
-= Filmy, seriale, kino
+=! Kino i seriale
 TV|telewizja
-RTV|radio i telewizja
 DVD|płyta z filmem
 OGR|Shrek
-MIR|stacja kosmiczna
 FILM|obraz kinowy
 KINO|seans
 ROLA|zadanie aktora
 AKTOR|odtwórca roli
-EKRAN|monitor
-FARSA|komedia
-LALKA|Barbie
 OSCAR|nagroda filmowa
 KAMERA|do filmowania
-KOMIKS|dymki i kadry
 SERIAL|tasiemiec
-DWORZEC|stacja kolejowa
 OSIOŁ|kolega Shreka
-LODÓWKA|kino nocne
-RANDKA|kino i kolacja
 ROMANSIDŁO|łzawy film
 SERIAL|jeszcze jeden odcinek
 AKTOR|rola
 AKTORKA|rola
 REŻYSER|film
-EKRAN|wyświetlacz
 SHREK|ogr
 FIONA|żona Shreka
 YODA|mistrz Jedi
@@ -34,13 +24,7 @@ JEDI|rycerz
 FILM|kino
 DVD|film na płycie
 KOC|i serial
-WAGARY|do kina
-ISS|stacja na orbicie
 RUSH|film o Laudzie i Huncie
-DANTE|Boska komedia
-BALZAK|Komedia ludzka
-NEMO|kapitan Nautilusa
-ROWLING|Harry Potter
 MARTIN|Gra o tron
 WESTEROS|kontynent z Gry o tron
 BOND|James _
@@ -53,8 +37,6 @@ ANA|_ de Armas
 KEN|chłopak Barbie
 LEO|DiCaprio zdrobniale
 ALF|kosmita z Melmac
-CNN|amerykańska stacja news
-MTV|muzyczna telewizja
 HBO|stacja Gry o tron
 GRU|szef Minionków
 EVE|ukochana WALL-E
@@ -63,13 +45,10 @@ SID|leniwiec z kreskówki
 FOX|amerykańska stacja TV
 TVN|prywatna stacja TV
 TVP|telewizja publiczna
-GIF|animowany obrazek
-MIM|aktor pantomimy
 ENT|drzewiec z Tolkiena
 MIA|Wallace z Pulp Fiction
 SAM|wierny druh Froda
 HULK|zielony olbrzym Marvela
-KLIP|teledysk
 YODA|zielony mistrz Jedi
 JEDI|rycerz Mocy
 SITH|mroczny władca Mocy
@@ -78,11 +57,318 @@ OLAF|bałwanek z Krainy lodu
 ELSA|królowa z Krainy lodu
 NALA|lwica z Króla Lwa
 TRON|film Disneya z 1982
-ANA|hiszpańska Anna
-ANA|_konda, wielki wąż
 ORK|wojownik Mordoru
-KEN|lalka-mężczyzna
 REY|uczennica Luke'a
 SALA|_ kinowa
 NEMO|rybka z kreskówki Pixara
 SNOW|Jon _ z Gry o tron
+MATRIX|czerwona pigułka
+NEO|Wybraniec z Matriksa
+MORFEUSZ|mentor Neo
+TRINITY|partnerka Neo
+INCEPCJA|sen we śnie
+MEMENTO|Nolan, tatuaże
+TENET|palindrom Nolana
+DIUNA|planeta Arrakis
+ARRAKIS|planeta przyprawy
+OBCY|ósmy pasażer Nostromo
+RIPLEY|bohaterka Obcego
+SKYNET|SI z Terminatora
+PSYCHOZA|Hitchcock, prysznic
+PTAKI|Hitchcock, 1963
+SZCZĘKI|rekin Spielberga
+ROCKY|Stallone, boks
+RAMBO|Pierwsza krew
+AVATAR|Pandora i Na'vi
+TITANIC|Cameron, góra lodowa
+CORLEONE|Ojciec chrzestny
+VITO|_ Corleone
+PARASITE|Oscar 2020
+AMADEUSZ|Forman o Mozarcie
+FORREST|_ Gump
+GUMP|Forrest _
+LŚNIENIE|Kubrick, hotel Overlook
+ODYSEJA|_ kosmiczna
+HAL|komputer z Odysei
+LOLITA|Nabokov i Kubrick
+MIŚ|komedia Barei
+REJS|Piwowski, 1970
+SEKSMISJA|komedia Machulskiego
+VABANK|Kwinto i Machulski
+KILER|Machulski, 1997
+PSY|Pasikowski, 1992
+DEKALOG|10 filmów Kieślowskiego
+IDA|Oscar dla Polski 2015
+PIANISTA|Oscar Polańskiego
+SPIELBERG|E.T. i Szczęki
+KUBRICK|Lśnienie i Odyseja
+NOLAN|Incepcja, Oppenheimer
+TARANTINO|Pulp Fiction
+SCORSESE|Taksówkarz
+HITCHCOCK|mistrz suspensu
+SUSPENS|napięcie w kinie
+LYNCH|Twin Peaks
+FINCHER|Podziemny krąg
+WAJDA|Człowiek z marmuru
+POLAŃSKI|Chinatown i Pianista
+BAREJA|Miś i Alternatywy
+MACHULSKI|Seksmisja, Kiler
+ZANUSSI|Barwy ochronne
+HOLLAND|Agnieszka, reżyserka
+KOMEDA|jazz i Dziecko Rosemary
+KILAR|muzyka do Draculi
+PREISNER|muzyka do Trzech kolorów
+KOLORY|Trzy _ Kieślowskiego
+KASKADER|dubler od wypadków
+KLAPS|deska na planie
+KADR|klatka filmu
+MONTAŻ|cięcie filmu
+ZWIASTUN|trailer
+SEQUEL|część druga
+PREQUEL|historia sprzed
+REMAKE|nowa wersja filmu
+SPOILER|zdradza zakończenie
+CAMEO|epizod gwiazdy
+NOIR|czarny kryminał
+WESTERN|kowboje i rewolwery
+HORROR|kino grozy
+ANIME|japońska kreskówka
+GHIBLI|studio Miyazakiego
+TOTORO|leśny duch Ghibli
+MIYAZAKI|twórca Totoro
+PIXAR|Toy Story
+PALMA|Złota _ w Cannes
+LEW|Złoty _ w Wenecji
+CANNES|Złota Palma
+BERLINALE|Złoty Niedźwiedź
+GDYNIA|Złote Lwy
+ORŁY|polskie Oscary
+SUNDANCE|festiwal niezależnych
+GANDALF|Szary, potem Biały
+FRODO|Powiernik Pierścienia
+GOLLUM|dawniej Smeagol
+SAURON|Oko z Mordoru
+MORDOR|kraina Saurona
+ARAGORN|król Gondoru
+LEGOLAS|elf łucznik
+GIMLI|krasnolud z toporem
+HOBBIT|niziołek Tolkiena
+RIVENDELL|dom Elronda
+GONDOR|Minas Tirith
+ROHAN|kraina koni
+SMAUG|smok z Samotnej Góry
+BALROG|demon z Morii
+NAZGUL|Upiór Pierścienia
+HAGRID|gajowy z Hogwartu
+SNAPE|Mistrz Eliksirów
+VOLDEMORT|Sam-Wiesz-Kto
+HERMIONA|przyjaciółka Harry'ego
+RON|_ Weasley
+QUIDDITCH|mecz na miotłach
+MUGOL|nie-czarodziej
+HORKRUKS|kawałek duszy
+DEMENTOR|wysysa szczęście
+AZKABAN|więzienie czarodziejów
+SLYTHERIN|dom Węża
+HEDWIGA|sowa Harry'ego
+ZGREDEK|wolny skrzat
+PATRONUS|expecto _
+SITH|ciemna strona Mocy
+MOC|niech będzie z tobą
+LUKE|_ Skywalker
+LEIA|księżniczka z Alderaanu
+HAN|_ Solo
+SOLO|Han _
+CHEWBACCA|Wookie z Sokoła
+TATOOINE|planeta z dwoma słońcami
+TWIN|_ Peaks
+SOPRANO|Tony _
+WALTER|_ White
+SEINFELD|serial o niczym
+HOMER|Simpson
+LUMIERE|bracia, kino 1895
+MELIES|Podróż na Księżyc
+CHAPLIN|włóczęga z laską
+KEATON|kamienna twarz
+BOGART|Casablanca
+MONROE|Marilyn
+HEPBURN|Śniadanie u Tiffany'ego
+BRANDO|Ojciec chrzestny
+PACINO|Michael Corleone
+NICHOLSON|aktor z Lśnienia
+STREEP|Meryl, 3 Oscary
+DICAPRIO|Zjawa i Oscar
+HANKS|Forrest Gump
+FREEMAN|Morgan, głos Boga
+BURTON|Edward Nożycoręki
+ALMODOVAR|hiszpański reżyser
+TARKOWSKI|Stalker, Solaris
+STALKER|Zona Tarkowskiego
+BERGMAN|Siódma pieczęć
+FELLINI|Słodkie życie
+KUROSAWA|Siedmiu samurajów
+STEADICAM|kamera bez wstrząsów
+RUNNER|Blade _
+REPLIKANT|android z Blade Runnera
+LEON|zawodowiec
+AMELIA|Paryż, Audrey Tautou
+Z|znak Zorro
+V|_ jak vendetta
+TOM|_ i Jerry
+BOLEK|_ i Lolek
+LOLEK|Bolek i _
+GARGAMEL|wróg Smerfów
+SMERFETKA|jedyna wśród Smerfów
+MYSZKA|Miki
+MAJA|pszczółka
+HARRY|_ Potter
+WIEDŹMIN|Geralt
+YENNEFER|czarodziejka Geralta
+JASKIER|bard z Wiedźmina
+PŁOTKA|klacz Geralta
+MECHA|wielkie roboty (anime)
+GUNDAM|robot z anime
+GUNDAM|mobile suit (anime)
+SZPINAK|siła Popeye'a
+AL|_ Pacino
+REKSIO|pies z bajki
+TV|szklany ekran
+TOMEK|_ i przyjaciele
+LOTUS|pływające auto Bonda
+PITT|Brad w filmie F1
+HAYES|Sonny, bohater filmu F1
+DIESEL|Vin, aktor
+TAXI|film z Peugeotem 406
+KITT|gadające auto z serialu
+ESPRIT|Lotus Bonda
+ZYGZAK|bohater Aut (Pixar)
+AUTA|film Pixara o wyścigach
+TAXI|Peugeot w filmie Bessona
+CHRISTINE|Plymouth Fury z horroru
+HERBIE|żywy Garbus z filmu
+ASTON|auto Bonda: _ Martin
+ANGLIA|Ford _ (Harry Potter)
+F|„_1” z Bradem Pittem
+PITT|Brad _ w filmie F1
+HAYES|Sonny _ (film F1)
+APXGP|zespół z filmu F1
+DRIVEN|film o CART (2001)
+DAYS|_ of Thunder (film)
+THUNDER|Days of _ (film)
+FORD|_ v Ferrari (film)
+FERRARI|film o Enzo (2023)
+GRAND|_ Prix (film 1966)
+WINNING|film z Newmanem (1969)
+MCQUEEN|Steve _ (film Le Mans)
+DRIVE|_ to Survive (Netflix)
+SURVIVE|Drive to _ (Netflix)
+TURBO|ślimak z filmu (wyścigi)
+MATRIX|film o symulacji (1999)
+NEO|wybraniec z „Matrixa”
+TRINITY|hakerka z „Matrixa”
+MORPHEUS|kapitan z „Matrixa”
+SMITH|agent _ (Matrix)
+WYROCZNIA|przepowiada w „Matrixie”
+ZION|miasto ludzi (Matrix)
+WACHOWSKI|reżyserki „Matrixa”
+T|_-800 (Terminator)
+CONNOR|Sarah _ (Terminator)
+CAMERON|reżyser „Terminatora”
+KUBRICK|reżyser „Odysei 2001”
+SAMANTHA|SI z filmu „Her”
+HER|film o miłości do SI
+EX|_ Machina (film)
+MACHINA|Ex _ (film)
+BAYMAX|dmuchany robot (Disney)
+ULTRON|SI z Avengers
+VISION|android z Avengers
+BISHOP|android z „Obcych”
+WESTWORLD|park androidów (serial)
+GERTY|robot z filmu „Moon”
+ROBBY|robot z filmu z 1956
+GORT|robot z filmu z 1951
+CHAPPIE|robot z filmu (2015)
+TEDDY|miś z filmu „A.I.”
+SPIELBERG|reżyser filmu „A.I.”
+TRON|film Disneya (1982)
+WARGAMES|film o SI i wojnie
+JOSHUA|SI z filmu „WarGames”
+COLOSSUS|SI z filmu (1970)
+AI|film Spielberga (2001)
+REPLIKANT|android z filmu Scotta
+VERHOEVEN|reżyser „RoboCopa”
+TARKOWSKI|reżyser „Solaris” (1972)
+WALL|_-E (robot Pixara)
+UPGRADE|film o implancie SI
+MOON|film z robotem Gerty
+CALL|Annalee _ (Obcy 4)
+ALITA|_: Battle Angel (film)
+FUNDACJA|serial Apple (Asimov)
+HER|film Spike'a Jonze
+MOTHER|MU-TH-UR 6000 (Obcy)
+NEO|Thomas Anderson (Matrix)
+SOLARIS|film Tarkowskiego
+ARNOLD|_ Schwarzenegger (T-800)
+CYPHER|zdrajca z Matrixa
+ARCHITEKT|twórca Matrixa (postać)
+GIGANT|Stalowy _ (film)
+CALL|androidka (Obcy 4)
+JONZE|reżyser „Her”
+FUTURAMA|serial z Benderem
+OSHII|Mamoru, GitS (film)
+BLACK|_ Mirror (serial)
+METALHEAD|odcinek z psami-robotami
+GIGOLO|_ Joe (film A.I.)
+CAMERON|James, Terminator
+CHAPPIE|film Blomkampa
+DAVID|robot z filmu „A.I.”
+DROID|robot (Star Wars)
+GARLAND|reżyser „Ex Machina”
+MATRIX|film Wachowskich
+ROBOCOP|film Verhoevena
+SKYNET|SI z „Terminatora”
+ULTRON|robot-wróg Avengersów
+WESTWORLD|film Crichtona (1973)
+TEDDY|robo-miś (A.I.)
+VISION|syntezoid z Marvela
+WACHOWSKI|siostry od Matrixa
+WARGAMES|Gry wojenne (film)
+ZION|ostatnie miasto (Matrix)
+CZŁOWIEK|_ przyszłości (film)
+ISAAC|Oscar _ (Ex Machina)
+HENRIKSEN|Lance, Bishop (Obcy)
+BLOMKAMP|reżyser „Chappie”
+PROYAS|reżyser „Ja, robot”
+NOLAN|reżyser „Interstellar”
+MOON|film Duncana Jonesa
+MASZYN|Bunt _ (Terminator 3)
+OCALENIE|Terminator: _ (2009)
+GENISYS|Terminator _ (2015)
+DZIEŃ|_ sądu (Terminator 2)
+REWOLUCJE|Matrix _ (2003)
+KULESZOWA|efekt _ (montaż)
+TOM|_ Hanks
+BOB|_ Budowniczy
+KOT|_ w butach
+VHS|kaseta wideo
+MIŚ|_ Uszatek
+KOD|_ da Vinci
+HAL|_ 9000
+KING|_ Kong
+VADER|Darth _
+HOGWART|szkoła magii
+POTTER|Harry _
+MJOLNIR|młot Thora
+ZŁOMEK|holownik z Aut
+PINOKIO|drewniany chłopiec
+KUBUŚ|_ Puchatek
+LIGIA|ukochana Winicjusza
+URSUS|siłacz z Quo vadis
+SARAH|_ Connor
+REESE|Kyle _
+REEVES|Keanu _
+HOLLYWOOD|fabryka snów
+CROFT|Lara _
+RACHAEL|replikantka Tyrella
+MAT|pat i _
+PIKACHU|elektryczny Pokemon

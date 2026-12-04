@@ -1,0 +1,2709 @@
+# Kino i seriale
+M|szefowa Bonda (Dench)
+M|film Langa (1931)
+M|_ jak miłość (serial)
+Q|kwatermistrz Bonda
+Q|wynalazca gadżetów 007
+K|agent _ (MIB)
+K|replikant _ (2049)
+K|_-2SO, droid z Łotra 1
+J|agent _ (Will Smith)
+J|_-23, czyli Kloss
+R|kino USA: „restricted”
+G|kino USA: dla wszystkich
+X|_-Men (Marvel)
+X|Z archiwum _
+X|_-wing, myśliwiec Rebelii
+Z|_ archiwum X
+Z|World War _ (Pitt)
+Z|film Costy-Gavrasa
+T|_-1000 (Terminator 2)
+C|_-3PO, złoty droid
+U|_-571, film o okręcie
+U|_ Pana Boga za piecem
+W|_ samo południe (1952)
+I|_ Bóg stworzył kobietę
+S|znak na piersi Supermana
+O|_ mnie się nie martw
+A|Drużyna _ (serial)
+L|detektyw z Death Note
+TV|_ series, czyli serial
+TV|Apple _+ (serwis)
+FX|efekty specjalne (skr.)
+HD|obraz wysokiej jakości
+SF|kino fantastycznonaukowe
+PG|film z rodzicem (USA)
+ET|kosmita z 1982
+ET|przyjaciel Elliotta
+OZ|kraina Dorotki
+OZ|Frank _, głos Yody
+OZ|więzienny serial HBO
+UP|Odlot w oryginale
+IT|To (2017) w oryginale
+JA|_, robot (2004)
+MY|To _ (Peele, 2019)
+MY|_ Fair Lady (1964)
+NA|_ Wspólnej (TVN)
+DO|_ szpiku kości (2010)
+DO|_ utraty tchu (Godard)
+OD|_ zmierzchu do świtu
+LA|_ strada (Fellini)
+LA|_ dolce vita
+LE|_ Mans (McQueen, 1971)
+LE|_ Chiffre (Casino Royale)
+NI|okrzyk rycerzy Pythona
+DR|_ House
+DR|_ Strangelove (Kubrick)
+PS|_ Kocham cię (2007)
+BO|pasterka z Toy Story
+BO|_ Derek
+AL|_ Bundy
+AL|_ Jolson (1927)
+BB|_-8, droid
+BB|inicjały Bardot
+JR|_ Ewing (Dallas)
+LI|Jet _
+LI|Gong _
+ED|_ Wood (Burton)
+IO|osioł Skolimowskiego
+IO|Skolimowski, 2022
+EO|IO po angielsku
+NO|Doktor _ (Bond, 1962)
+TO|_ (horror wg Kinga)
+TO|_ my (Peele)
+AI|_ Sztuczna inteligencja
+EX|_ Machina (Garland)
+ZA|_ wszelką cenę (Eastwood)
+PO|panda z Kung Fu
+PO|Smoczy Wojownik (panda)
+CW|The _, stacja Flasha
+SY|Omar _ (Nietykalni)
+SY|Omar _ (Lupin)
+IP|_ Man (Donnie Yen)
+BA|_ Baracus (Drużyna A)
+CO|_ gryzie Gilberta Grape'a
+QT|Tarantino (inicjały)
+JJ|_ Abrams
+HR|_ Giger (Obcy)
+DW|_ Griffith
+US|To my w oryginale
+VO|głos zza kadru (skr.)
+DP|operator obrazu (ang.)
+AD|asystent reżysera (ang.)
+PA|goniec na planie (ang.)
+NC|_-17 (kategoria USA)
+DC|_ Comics (Batman)
+DC|uniwersum Supermana
+CG|komputerowa grafika
+AŻ|_ poleje się krew
+IG|_-88, droid łowca
+AT|_-ST, maszyna Imperium
+NU|_, pogodi!
+ANG|_ Lee
+LEE|Ang _ (Życie Pi)
+LEE|Bruce _
+LEE|Spike _
+LEE|Christopher _ (Saruman)
+LEE|Stan _ (Marvel)
+WOO|John _ (Bez twarzy)
+IAN|_ McKellen
+IAN|_ Holm (Bilbo)
+EVA|_ Green
+EVA|_ Mendes
+MEG|_ Ryan
+MEG|ukochana Herkulesa
+TOM|_ Cruise
+TOM|_ Hardy
+BEN|_-Hur (1959)
+BEN|_ Affleck
+BEN|_ Stiller
+BEN|wujek Spider-Mana
+JIM|_ Carrey
+JIM|_ Jarmusch
+JIM|_ Halpert (The Office)
+ROY|_ Batty (replikant)
+ROY|Logan _ (Sukcesja)
+AVA|_ Gardner (aktorka)
+ZOE|_ Saldaña
+AMY|_ Adams
+AMY|_ Pond (Doktor Who)
+JOE|_ Pesci
+JOE|_ Black (Pitt)
+JOE|_ Hisaishi
+JOE|Immortan _ (Mad Max)
+LEX|_ Luthor
+MAX|Mad _
+MAD|_ Max
+MAD|_ Men (serial)
+MEN|Mad _ (serial)
+RAY|_ Liotta
+RAY|film o Charlesie (2004)
+ROB|_ Reiner
+ROB|_ Lowe
+ELI|_ Wallach
+DEV|_ Patel
+ALI|film z Willem Smithem
+JAN|_ Englert
+JAN|_ Komasa
+BOB|minionek z misiem
+GOT|Gra o tron (skr.)
+KOT|Tomasz _ (Bogowie)
+LIS|Fantastyczny pan _
+DOM|_ z papieru
+DOM|_ zły (Smarzowski)
+DOM|_ Toretto
+KAC|_ Vegas
+LOT|_ nad kukułczym gniazdem
+PAN|_ Tadeusz (Wajda)
+PAN|_ Kleks w kosmosie
+ROK|_ spokojnego słońca
+GAG|komiczny numer w filmie
+HIT|kinowy przebój
+OST|muzyka z filmu (skr.)
+CGI|efekty komputerowe
+VFX|efekty wizualne (skr.)
+SFX|efekty specjalne (ang.)
+POV|ujęcie z oczu postaci
+VOD|filmy na żądanie
+MGM|studio z lwem
+RKO|studio Obywatela Kane'a
+UFA|studio Metropolis
+BBC|nadawca Doktora Who
+ITV|nadawca Downton Abbey
+AMC|nadawca Breaking Bad
+ABC|nadawca Zagubionych
+NBC|nadawca Przyjaciół
+CBS|stacja z Sheldonem
+TVP|nadawca Klanu
+TVN|nadawca Na Wspólnej
+HBO|stacja Rodziny Soprano
+FOX|stacja Simpsonów
+OFF|głos z _
+OFF|_ Camera (Kraków)
+LEW|Król _ (Disney)
+LEW|ryczy w czołówce MGM
+PSY|_ 2. Ostatnia krew
+TED|miś MacFarlane'a
+TED|Bill i _
+ELF|film z Ferrellem (2003)
+ANT|_-Man
+ZOD|generał _
+POE|_ Dameron
+REN|Kylo _
+OBI|_-Wan (Star Wars)
+QUI|_-Gon Jinn
+WAN|James _ (Piła)
+TIE|myśliwiec _
+NOX|zaklęcie gaszące różdżkę
+REX|dinozaur z Toy Story
+REX|Komisarz _
+BOO|dziewczynka z Potworów
+DUG|gadający pies z Odlotu
+DOC|_ Brown
+DOC|_ Hudson (Auta)
+ABU|małpka Aladyna
+KAA|wąż z Księgi dżungli
+HAK|kapitan _
+EGO|Anton _ (Ratatuj)
+EGO|żywa planeta Marvela
+MEI|bohaterka To nie wypanda
+TAI|_ Lung (Kung Fu Panda)
+ASH|trener Pikachu
+PAT|_ i Mat (Sąsiedzi)
+MOE|barman z Simpsonów
+APU|sklepikarz z Simpsonów
+FRY|kurier z Futuramy
+DOH|okrzyk Homera
+DOO|Scooby-_
+TAZ|diabeł z Looney Tunes
+NED|_ Stark
+NED|_ Flanders
+MUR|strzegła go Nocna Straż
+RÓD|_ smoka
+GUS|_ Fring
+PAM|_ Beesly (The Office)
+RAJ|_ Koothrappali
+WHO|Doktor _
+CSI|_: Kryminalne zagadki
+JAG|serial o prawnikach Navy
+DON|_ Draper
+DON|_ Vito Corleone
+COX|Courteney _
+SAM|pianista z Casablanki
+SAM|Strażak _
+SAM|_ Raimi
+GAL|_ Gadot
+LAW|Jude _
+DAY|Doris _
+BAY|Michael _
+LIU|Lucy _
+VIN|_ Diesel
+KIT|_ Harington
+LEA|_ Seydoux
+LUC|_ Besson
+WIM|_ Wenders
+OZU|Yasujirō _
+RAN|Kurosawa, 1985
+LAI|Francis _ (Love Story)
+PPK|Walther _
+EON|_ Productions (Bond)
+IMF|drużyna Ethana Hunta
+TOP|_ Gun
+GUN|Top _ (Cruise)
+ELM|_ Street (Freddy)
+RED|Freeman w Skazanych
+GUY|_ Ritchie
+MEL|_ Gibson
+MAY|ciocia _ (Spider-Man)
+KAI|Cobra _
+YEN|Donnie _
+SLY|Stallone (przydomek)
+TYM|Stanisław _ (Miś)
+NÓŻ|_ w wodzie
+BEZ|_ końca (Kieślowski)
+BEZ|_ znieczulenia (Wajda)
+BEZ|_ przebaczenia
+HAS|Wojciech Jerzy _
+NIE|_ ma róży bez ognia
+ŻAK|Cezary _
+RIO|_ Bravo
+RIO|haker z Domu z papieru
+KID|Karate _
+KID|Sundance _
+LWY|Złote _ (Gdynia)
+MCU|uniwersum Marvela (skr.)
+BFI|brytyjski instytut filmu
+SFP|Stowarzyszenie Filmowców
+WFF|warszawski festiwal
+AFI|instytut filmu w USA
+MPA|lobby Hollywood (skr.)
+SAG|związek aktorów USA
+WGA|związek scenarzystów USA
+PTA|Paul Thomas Anderson
+ONA|Her po polsku
+ARI|_ Aster
+JOI|hologram z Blade Runnera
+RRR|indyjski hit z 2022
+THX|dźwięk Lucasfilmu
+SOK|_ z żuka
+ŻUK|Sok z _ (Burton)
+MAN|Rain _
+MAN|Iron _ (Marvel)
+BAD|_ Boys
+NOC|_ żywych trupów
+DAN|porucznik _ (Gump)
+DAS|_ Boot
+ALE|_ kino+
+TOR|Studio Filmowe _
+WES|_ Anderson
+WES|_ Craven
+TIM|_ Burton
+LIV|_ Tyler
+ROD|_ Serling
+VAL|_ Kilmer
+KAL|_-El, czyli Superman
+JOR|_-El, ojciec Supermana
+OKO|_ Saurona
+GRA|_ o tron
+GRA|_ (Fincher, 1997)
+ZŁY|Dobry, _ i brzydki
+AIR|film o Nike (2023)
+JOY|film o wynalazczyni mopa
+SAW|Piła w oryginale
+TOY|_ Story
+DIE|_ Hard
+OUT|Get _ (Peele)
+SIN|_ City
+BIG|Mr. _ (Carrie)
+KAY|_ Adams (Ojciec chrzestny)
+MAE|_ West
+TOD|lis z Lisa i Psa
+PUA|świnka z Vaiany
+UMA|Mia z Pulp Fiction
+KEN|rola Goslinga
+ALF|kosmita jedzący koty
+GRU|złoczyńca z Minionków
+REY|_ Skywalker (2019)
+SID|_ Phillips (Toy Story)
+MIA|_ Thermopolis
+NEO|rola Keanu Reevesa
+RON|Rupert Grint w HP
+HAN|rola Forda (Sokół)
+MOC|ciemna strona _
+IDA|film Pawlikowskiego
+KIM|_ Novak
+KIM|_ Basinger
+LIZ|_ Taylor
+JET|_ Li
+DVD|następca kaset VHS
+FPS|klatki na sekundę (skr.)
+KOS|Janek _ z Rudego 102
+RYŚ|kontynuacja Misia (2007)
+ABE|_ Simpson
+RIZ|_ Ahmed
+ZAC|_ Efron
+JON|_ Snow
+JON|_ Hamm
+BUD|_ Spencer (aktor)
+DEPP|Johnny _
+DEPP|Jack Sparrow (aktor)
+CAGE|Nicolas _
+BALE|Christian _
+BALE|Batman Nolana (aktor)
+HOLM|Ian _ (Bilbo)
+PENN|Sean _
+HUNT|Helen _
+HUNT|Ethan _ (Mission)
+HAWN|Goldie _
+RYAN|Meg _
+RYAN|Szeregowiec _
+DERN|Laura _
+GERE|Richard _
+LOWE|Rob _
+PINE|Chris _ (Star Trek)
+HART|Kevin _
+ROTH|Tim _
+DEAN|James _ (Buntownik)
+FOXX|Jamie _
+WEST|Mae _
+WEST|_ Side Story
+TATI|Jacques _
+LANG|Fritz _
+LEAN|David _
+COEN|bracia _ (Fargo)
+GUNN|James _ (Strażnicy)
+PARK|_ Chan-wook
+PARK|Jurassic _
+BONG|_ Joon-ho
+WONG|_ Kar-wai
+WONG|czarodziej z Kamar-Taj
+RENO|Jean _
+CRUZ|Penélope _
+CRUZ|_ Ramirez (Auta 3)
+DIAZ|Cameron _
+YEOH|Michelle _
+CHAN|Jackie _
+ROCK|Chris _ (komik)
+ROCK|The _ (Dwayne Johnson)
+KENT|Clark _
+LOIS|_ Lane
+LANE|Lois _
+BANE|wróg Batmana (Hardy)
+THOR|bóg piorunów Marvela
+LOKI|brat Thora
+LOKI|serial Disney+ (2021)
+DRAX|_ Niszczyciel
+KANG|_ Zdobywca (Marvel)
+FURY|Nick _
+HELA|bogini śmierci (Thor)
+IRON|_ Man (Downey Jr.)
+ODYN|ojciec Thora (Hopkins)
+KREE|rasa Ronana Oskarżyciela
+FINN|zbiegły szturmowiec
+KYLO|_ Ren
+MAUL|Darth _, rogaty Sith
+EWOK|miś z Endoru
+HUTT|Jabba the _
+BOBA|_ Fett
+FETT|Boba _
+HOTH|lodowa planeta (SW)
+ŁOTR|_ 1 (Gwiezdne wojny)
+MACE|_ Windu
+JINN|Qui-Gon _
+PORG|ptak z Ahch-To
+WOOD|Elijah _ (Frodo)
+URUK|_-hai (Władca)
+ARYA|_ Stark (Igła)
+BRAN|_ Stark, Trójoka Wrona
+ROBB|_ Stark, Król Północy
+KHAL|_ Drogo
+OGAR|Sandor Clegane
+ALEX|lew z Madagaskaru
+ALEX|_ DeLarge (Kubrick)
+MORT|lemur z Madagaskaru
+RICO|pingwin od wybuchów
+KUNG|_ Fu Panda
+PING|pan _, tata Po
+BERK|wyspa wikingów (Smok)
+MIKI|Myszka _
+CHIP|_ i Dale
+DALE|Chip i _
+DUFF|piwo z Simpsonów
+BART|syn Homera
+LISA|córka Homera
+OTTO|kierowca szkolnego busa
+KYLE|_ Broflovski
+KYLE|_ Reese (Terminator)
+STAN|_ Marsh (South Park)
+STAN|_ Lee (Marvel)
+RICK|_ i Morty
+RICK|_ Blaine (Casablanca)
+RICK|_ Deckard
+KLAN|serial TVP od 1997
+LUCY|_ z Rancza
+LUCY|film Bessona (2014)
+RUDY|_ 102, czołg pancernych
+SAMO|_ życie (Polsat)
+CZAS|_ honoru (serial)
+CZAS|_ apokalipsy
+NOCE|_ i dnie
+BONA|Królowa _ (serial)
+ZULA|bohaterka Zimnej wojny
+KLER|Smarzowski, 2018
+RÓŻA|Smarzowski, 2011
+DŁUG|film Krauzego (1999)
+JACK|_ Sparrow
+JACK|_ Torrance (Lśnienie)
+JACK|_ Dawson (Titanic)
+JACK|_ Strong (Pasikowski)
+JACK|_ Reacher
+VEGA|Patryk _
+VEGA|Vincent _ (Pulp Fiction)
+ROMA|film Cuaróna (2018)
+CODA|Oscar 2022
+ARGO|Oscar 2013 (Affleck)
+IMAX|wielki ekran
+TIFF|festiwal w Toronto
+EMMY|telewizyjny Oscar
+GOYA|hiszpański Oscar
+GALA|wieczór Oscarów
+LIDO|_ di Venezia (festiwal)
+MUZA|kino _ w Poznaniu
+MUBI|VOD dla kinomanów
+HULU|amerykański serwis VOD
+BROS|Warner _
+DUDE|The _ (Lebowski)
+RUST|_ Cohle
+HAMM|skarbonka z Toy Story
+HAMM|Jon _ (Mad Men)
+HANK|szwagier Waltera White'a
+SAUL|Better Call _
+OMAR|_ Little (The Wire)
+OMAR|_ Sy
+GREY|Meredith _
+MONK|detektyw z nerwicą
+NCIS|serial z Gibbsem
+MASH|szpital polowy w Korei
+GLEE|serial o chórze
+VICE|Miami _
+LOST|Zagubieni po angielsku
+DARK|serial z Winden
+TONY|_ Soprano
+TONY|_ Stark (Iron Man)
+TONY|_ Montana
+TONY|_ Manero
+BADA|_ Bing (klub Soprano)
+ROSS|_ Geller
+JOEY|_ Tribbiani
+PERK|Central _
+ELMO|czerwony z Sezamkowej
+BERT|_ i Ernie
+PAPA|_ Smerf
+DORA|_ poznaje świat
+YOGI|Miś _ z Jellystone
+BUBU|kompan Misia Yogi
+DINO|pupil Flintstone'ów
+BUGS|Królik _
+FRED|_ Flintstone
+REMY|szczur kucharz
+COCO|Pixar o Dniu Zmarłych
+LUCA|Pixar z Riwiery (2021)
+SOUL|Pixar o jazzmanie
+CARL|staruszek z Odlotu
+MIKE|_ Wazowski
+BUZZ|_ Astral
+ANDY|właściciel Chudego
+SVEN|renifer Kristoffa
+HANS|książę z Krainy lodu
+HANS|_ Zimmer
+HANS|_ Gruber
+HANS|_ Landa
+ANNA|siostra Elsy
+MAUI|półbóg z Vaiany
+ZAZU|dzioborożec z Króla Lwa
+KOVU|lew z Króla Lwa II
+DŻIN|duch z lampy Aladyna
+JAGO|papuga Dżafara
+LILO|_ i Stitch
+NANI|siostra Lilo
+BOLT|pies-gwiazdor Disneya
+JUDY|_ Hops (Zwierzogród)
+KALA|gorylica, mama Tarzana
+TERK|przyjaciółka Tarzana
+SMEE|pan _, pirat Haka
+ERYK|książę Ariel
+EDNA|_ Mode (Iniemamocni)
+DASH|szybki syn Parrów
+PARR|rodzina _ (Iniemamocni)
+ZURG|cesarz _ (Toy Story)
+NASH|John _ (Piękny umysł)
+BUNT|_ na Bounty
+RAIN|_ Man (Hoffman)
+BOOK|Green _ (Oscar 2019)
+CAST|_ Away (Hanks)
+PHIL|_ Connors (Dzień świstaka)
+MILA|Zielona _ (King)
+OWCE|Milczenie _ (1991)
+OMEN|horror o Damienie
+KRĄG|horror z kasetą VHS
+PIŁA|horror z Jigsawem
+NOPE|film Peele'a (2022)
+KILL|_ Bill
+BILL|Kill _
+PULP|_ Fiction
+BLOW|_-Up (Antonioni)
+LOVE|_ Story (1970)
+HAIR|musical Formana (1979)
+ZUKO|Danny _ (Grease)
+HALL|Annie _
+MARY|_ Poppins
+DYKE|Dick Van _
+BACK|I'll be _ (Terminator)
+BABY|Hasta la vista, _
+ZUUL|demon z Pogromców duchów
+INDY|Indiana Jones zdrobniale
+ARKA|_ Przymierza (Indiana Jones)
+HOOK|Spielberg o Piotrusiu
+DUŻY|film z Hanksem (1988)
+TESS|Polański, 1979
+RZEŹ|Polański, 2011
+WILK|_ z Wall Street
+HUGO|_ i jego wynalazek
+HUGO|_ Weaving
+COBB|Dom _ (Incepcja)
+TARS|robot z Interstellar
+ROSE|_ z Titanica
+ROSE|_ Tyler (Doktor Who)
+JAKE|_ Sully (Avatar)
+NAVI|lud z Pandory
+JOHN|_ Wick
+JOHN|_ McClane
+JOHN|_ Connor, przywódca ludzi
+WICK|John _
+NOMI|agentka 007 (2021)
+LYND|Vesper _
+ZIMA|Nadchodzi _ (Gra o tron)
+FLIP|_ i Flap
+FLAP|Flip i _
+MARX|bracia _ (Groucho)
+PECK|Gregory _
+TARA|plantacja O'Harów
+CARY|_ Grant (Hitchcock)
+BURT|_ Lancaster
+BURT|_ Reynolds
+RAMI|_ Malek
+GARY|_ Oldman
+JUDI|_ Dench
+EMMA|_ Stone
+EMMA|_ Watson (Hermiona)
+KATE|_ Winslet
+ANNE|_ Hathaway
+HUGH|_ Grant (Notting Hill)
+HUGH|_ Laurie
+HUGH|_ Jackman
+ZACK|_ Snyder
+GWEN|_ Stacy
+SICA|Vittorio De _
+LARS|_ von Trier
+FALA|nowa _ (Godard)
+NOWA|_ fala (francuska)
+MANK|film Finchera (2020)
+PLAN|_ filmowy
+HALA|_ zdjęciowa
+ZOOM|najazd obiektywem
+KRAN|ramię dla kamery
+WIDZ|siedzi na widowni
+KASA|wpływy z biletów
+FLOP|kinowa klapa
+GORE|krwawe kino
+KONG|King _
+TOTO|piesek Dorotki
+SPAM|skecz Monty Pythona
+IDLE|Eric _
+HILL|Benny _
+HILL|Notting _
+RENE|kawiarz z Allo Allo
+JAŚ|_ Fasola
+PIES|Czterej pancerni i _
+SAMI|_ swoi (1967)
+MAKS|_ i Albert (Seksmisja)
+DEJA|_ vu (Machulski)
+KUTZ|Kazimierz _
+MUNK|Andrzej _ (Eroica)
+SZYC|Borys _
+POLA|_ Negri
+POLA|_ Raksa
+ŁÓDŹ|miasto Filmówki
+OKNO|_ na podwórze
+SZAŁ|Hitchcock, 1972
+KANE|Obywatel _
+TUCO|brzydki u Leonego
+PUZO|Mario _
+ROTA|Nino _ (muzyka)
+ILSA|_ Lund (Casablanca)
+WALT|_ Disney
+HERO|Zhang Yimou, 2002
+GONG|_ Li (aktorka)
+CHOW|_ Yun-fat
+SHAW|Deckard _ (Statham)
+MOSS|Carrie-Anne _
+GLOB|Złoty _ (nagroda)
+SAGA|Zmierzch jako cykl
+WAMP|femme fatale kina
+MROK|Strefa _ (Serling)
+IGOR|sługa u Mela Brooksa
+ŚWIT|Od zmierzchu do _
+BODY|_/Ciało (Szumowska)
+SEKS|_ w wielkim mieście
+VADER|ojciec Luke'a
+DARTH|_ Vader
+DOOKU|hrabia _
+DOOKU|Christopher Lee w SW
+ANAKIN|_ Skywalker, ojciec Luke'a
+PADME|_ Amidala
+AMIDALA|Padmé _
+JABBA|_ the Hutt
+LANDO|_ Calrissian
+GROGU|Baby Yoda
+AHSOKA|uczennica Anakina
+ENDOR|księżyc Ewoków
+NABOO|planeta Padmé
+DAGOBAH|bagienna planeta Yody
+KASHYYYK|planeta Wookiech
+JAKKU|pustynna planeta Rey
+MUSTAFAR|lawowa planeta
+KAMINO|planeta klonów
+ALDERAAN|planeta Lei
+CORUSCANT|stolica Republiki
+YAVIN|_ 4, baza Rebelii
+BESPIN|gazowa planeta Lando
+SOKÓŁ|_ Millennium
+RANCOR|potwór Jabby
+SARLACC|paszcza w piasku
+SNOKE|Najwyższy Przywódca
+PALPATINE|Imperator
+SIDIOUS|Darth _, czyli Palpatine
+TARKIN|Wielki Moff
+ANDOR|Cassian _
+WINDU|Mace _
+GWIEZDNE|_ wojny
+WOJNY|Gwiezdne _
+IMPERIUM|_ kontratakuje
+NADZIEJA|Nowa _ (1977)
+MROCZNE|_ widmo
+WIDMO|Mroczne _
+KLONY|Atak _ (2002)
+ZEMSTA|_ Sithów
+SKYWALKER|_. Odrodzenie
+JEDI|Powrót _
+OJCIEC|Jestem twoim _ (Vader)
+LUCAS|George _
+GEORGE|_ Lucas
+HAMILL|Mark _
+FISHER|Carrie _
+DRIVER|Adam _ (Kylo Ren)
+BOYEGA|John _ (Finn)
+ISAAC|Oscar _ (Poe Dameron)
+RIDLEY|Daisy _ (Rey)
+EWAN|_ McGregor
+MCGREGOR|Ewan _ (Obi-Wan)
+PORTMAN|Natalie _
+NATALIE|_ Portman
+HAYDEN|_ Christensen
+MANDO|łowca nagród z Grogu
+MIECZ|świetlny _ Jedi
+ŚWIETLNY|miecz _
+GWIAZDA|_ Śmierci (Imperium)
+ŚMIERĆ|Gwiazda _ (Imperium)
+FRODO|_ Baggins (Wood)
+BILBO|_ Baggins (Hobbit)
+PIPPIN|hobbit Tuk
+MERRY|hobbit Brandybuck
+BOROMIR|syn Denethora
+FARAMIR|brat Boromira
+ARWENA|córka Elronda
+ELROND|władca Rivendell
+SARUMAN|biały czarodziej zdrajca
+ISENGARD|twierdza Sarumana
+MORIA|kopalnie krasnoludów
+HOBBITON|wioska w Shire
+SMEAGOL|Gollum dawniej
+JACKSON|Peter _ (Władca)
+MORTENSEN|Viggo _
+BLOOM|Orlando _ (Legolas)
+ASTIN|Sean _ (Sam)
+SERKIS|Andy _ (Gollum)
+MCKELLEN|Ian _ (Gandalf)
+DRUŻYNA|_ Pierścienia
+WIEŻE|Dwie _
+KRÓL|Powrót _ (2003)
+NIEZWYKŁA|Hobbit: _ podróż
+PUSTKOWIE|_ Smauga
+BITWA|_ Pięciu Armii
+WŁADCA|_ Pierścieni
+SKARB|mój _ (Gollum)
+HOWARD|_ Shore (Władca)
+SHORE|Howard _ (muzyka Władcy)
+ALBUS|_ Dumbledore
+SEVERUS|_ Snape
+DRACO|_ Malfoy
+MALFOY|Draco _
+LUPIN|Remus _
+SYRIUSZ|_ Black
+BLACK|Syriusz _
+GINNY|_ Weasley, siostra Rona
+WEASLEY|Ron _
+ZNICZ|łapie go szukający
+TIARA|_ Przydziału
+PERON|_ 9 i 3/4
+RADCLIFFE|Daniel _
+WATSON|Emma _ (Hermiona)
+GRINT|Rupert _
+RICKMAN|Alan _ (Snape)
+FIENNES|Ralph _ (Voldemort)
+HOGSMEADE|wioska czarodziejów
+LUMOS|zaklęcie światła
+ACCIO|zaklęcie przywołujące
+AVADA|_ Kedavra
+FENIKS|Zakon _ (2007)
+CZARA|_ Ognia
+INSYGNIA|_ Śmierci (Potter)
+KSIĄŻĘ|_ Półkrwi
+KAMIEŃ|_ Filozoficzny (2001)
+WIĘZIEŃ|_ Azkabanu
+KOMNATA|_ Tajemnic
+HARRY|_ Potter i Czara Ognia
+STARK|Tony _, Iron Man
+STARK|Ned _
+ROGERS|Steve _
+BANNER|Bruce _ (Hulk)
+PARKER|Peter _
+WANDA|_ Maximoff
+STRANGE|Doktor _ (Cumberbatch)
+BARTON|Clint _ (Hawkeye)
+COULSON|agent Phil _
+HYDRA|wróg Kapitana Ameryki
+ASGARD|kraina Thora
+THANOS|tytan z rękawicą
+GAMORA|córka Thanosa
+GROOT|Jestem _
+ROCKET|szop z Galaktyki
+YONDU|niebieski z gwizdkiem
+NEBULA|siostra Gamory
+RONAN|_ Oskarżyciel
+SKRULL|zmiennokształtny wróg
+DOWNEY|Robert _ Jr.
+EVANS|Chris _ (Avengers)
+HEMSWORTH|Chris _ (Thor)
+RUFFALO|Mark _ (Hulk)
+JOHANSSON|Scarlett _
+RENNER|Jeremy _ (Hawkeye)
+HOLLAND|Tom _ (Spider-Man)
+PRATT|Chris _ (Star-Lord)
+SALDANA|Zoe _ (Gamora)
+BROLIN|Josh _ (Thanos)
+LARSON|Brie _
+BOSEMAN|Chadwick _
+WAKANDA|kraina Czarnej Pantery
+VIBRANIUM|metal z Wakandy
+FEIGE|Kevin _ (Marvel Studios)
+AVENGERS|drużyna Marvela
+KONIEC|Avengers: _ gry
+WOJNA|Avengers: _ bez granic
+PANTERA|Czarna _ (Marvel)
+WDOWA|Czarna _ (Johansson)
+KAPITAN|_ Ameryka
+AMERYKA|Kapitan _ (Marvel)
+STRAŻNICY|_ Galaktyki
+GALAKTYKA|Strażnicy _
+DEADPOOL|najemnik z gadką
+WOLVERINE|X-Men z pazurami
+LOGAN|Wolverine z imienia
+JACKMAN|Hugh _ (Wolverine)
+XAVIER|profesor X
+MAGNETO|wróg X-Men
+MYSTIQUE|niebieska z X-Men
+STORM|mutantka od pogody
+SPIDER|_-Man (Maguire)
+VENOM|symbiont z Marvela
+OSBORN|Norman _ (Spider-Man)
+GOBLIN|Zielony _
+MAGUIRE|Tobey _ (Spider-Man)
+TOBEY|_ Maguire
+GARFIELD|Andrew _
+MILES|_ Morales
+RAIMI|Sam _ (Spider-Man)
+BATMAN|Mroczny Rycerz
+WAYNE|Bruce _ (Batman)
+BRUCE|_ Wayne
+GOTHAM|miasto Batmana
+ALFRED|kamerdyner Batmana
+ROBIN|pomocnik Batmana
+JOKER|wróg Batmana
+PINGWIN|wróg Batmana w fraku
+CATWOMAN|kobieta-kot
+SELINA|_ Kyle
+HARLEY|_ Quinn
+QUINN|Harley _
+ROBBIE|Margot _
+SUPERMAN|człowiek ze stali
+CLARK|_ Kent
+KRYPTON|planeta Supermana
+KRYPTONIT|słabość Supermana
+LUTHOR|Lex _
+REEVE|Christopher _ (Superman)
+CAVILL|Henry _
+AQUAMAN|król Atlantydy
+ATLANTYDA|królestwo Aquamana
+FLASH|najszybszy z DC
+SHAZAM|magiczne słowo z DC
+NICHOLSON|Joker z 1989
+LEDGER|Heath _ (Joker)
+PHOENIX|Joaquin _ (Joker)
+ARTHUR|_ Fleck
+FLECK|Arthur _
+PATTINSON|Robert _ (Batman)
+KEATON|Michael _ (Batman)
+SNYDER|Zack _
+CHUDY|kowboj z Toy Story
+JESSIE|kowbojka z Toy Story
+SLINKY|pies-sprężyna (Pixar)
+LOTSO|różowy miś z Toy Story 3
+FORKY|widelec z Toy Story 4
+ASTRAL|Buzz _
+MARLIN|tata Nema
+CRUSH|żółw z Gdzie jest Nemo
+BRUCE|rekin z Gdzie jest Nemo
+GDZIE|_ jest Nemo?
+POTWORY|_ i spółka
+SULLY|futrzak z Potworów
+RANDALL|kameleon z Potworów
+RATATUJ|Pixar o szczurze (2007)
+GUSTEAU|szef kuchni z Ratatuj
+COLETTE|kucharka z Ratatuj
+SALLY|porsche z Aut
+HUDSON|Doc _ (Auta)
+LUIGI|fiat od opon (Auta)
+GUIDO|wózek widłowy z Aut
+RAMONE|lakiernik z Aut
+FILLMORE|hipisowski bus z Aut
+CHICK|_ Hicks (Auta)
+RUSSELL|skaut z Odlotu
+MUNTZ|Charles _ (Odlot)
+ELLIE|żona Carla (Odlot)
+KEVIN|ptak z Odlotu
+DANTE|pies z Coco
+HECTOR|szkielet z Coco
+MIGUEL|chłopiec z Coco
+ALBERTO|kumpel Luki
+WYPANDA|To nie _ (Pixar)
+NAPRZÓD|Pixar o elfach braciach
+BARLEY|starszy brat z Naprzód
+RADOŚĆ|szefowa emocji Riley
+SMUTEK|niebieska emocja Riley
+GNIEW|czerwona emocja Riley
+STRACH|fioletowa emocja Riley
+ODRAZA|zielona emocja Riley
+RILEY|dziewczynka z emocjami
+VIOLET|córka Parrów
+SYNDROM|wróg Iniemamocnych
+WALLE|robot sprzątający Ziemię
+GŁOWA|W _ się nie mieści
+MERIDA|_ Waleczna
+LASSETER|John _ (Pixar)
+SIMBA|król lew
+MUFASA|ojciec Simby
+SKAZA|zły wuj Simby
+TIMON|surykatka z Króla Lwa
+PUMBA|guziec z Króla Lwa
+RAFIKI|mandryl z Króla Lwa
+KIARA|córka Simby
+MATATA|Hakuna _
+HAKUNA|_ matata
+ALADYN|złodziej z Agrabahu
+DŻAFAR|wezyr z Aladyna
+DŻASMINA|księżniczka z Agrabahu
+RADŻA|tygrys Dżasminy
+AGRABAH|miasto Aladyna
+DYWAN|latający kumpel Aladyna
+LAMPA|w niej siedzi Dżin
+ARIEL|mała syrenka
+URSULA|morska wiedźma
+SEBASTIAN|krab z Małej Syrenki
+TRYTON|ojciec Ariel
+FLOREK|rybka Ariel
+BELLA|piękna u Disneya
+BESTIA|Piękna i _
+GASTON|zalotnik Belli
+PŁOMYK|świecznik Bestii
+TRYBIK|zegar z zamku Bestii
+MULAN|wojowniczka Disneya
+MUSHU|smok Mulan
+VAIANA|_: Skarb oceanu
+ROSZPUNKA|dziewczyna z warkoczem
+FLYNN|_ Rider (Zaplątani)
+PASCAL|kameleon Roszpunki
+GOTHEL|matka _ (Zaplątani)
+ZAPLĄTANI|Disney o Roszpunce
+ELSA|królowa lodu
+KRISTOFF|przyjaciel Anny
+ARENDELLE|królestwo Elsy
+KRAINA|_ lodu
+BAMBI|jelonek Disneya
+TUPTUŚ|królik z Bambiego
+DUMBO|latający słoń
+MONSTRO|wieloryb z Pinokia
+FIGARO|kot z Pinokia (Disney)
+ŚNIEŻKA|Królewna _
+GBUREK|krasnoludek mruk
+APSIK|krasnoludek z katarem
+GAPCIO|krasnoludek bez słów
+ŚPIOSZEK|wiecznie śpiący krasnal
+WESOŁEK|uśmiechnięty krasnal
+MĘDREK|szef krasnoludków
+AURORA|Śpiąca Królewna
+DIABOLINA|wróżka z rogami
+CRUELLA|_ De Mon
+PONGO|dalmatyńczyk tata
+STITCH|eksperyment 626
+OHANA|znaczy rodzina
+HERKULES|syn Zeusa u Disneya
+HADES|wróg Herkulesa
+PEGAZ|koń Herkulesa (Disney)
+TARZAN|król dżungli Disneya
+QUASIMODO|dzwonnik z Notre Dame
+ESMERALDA|Cyganka z Dzwonnika
+FROLLO|sędzia z Dzwonnika
+KUZCO|cesarz-lama
+RALPH|_ Demolka
+VANELLOPE|kierowca z Ralpha
+ENCANTO|Nasze magiczne _
+BRUNO|Nie mówimy o _
+MIRABEL|bohaterka Encanto
+ISABELA|siostra Mirabel
+LUISA|silna siostra Mirabel
+MADRIGAL|rodzina z Encanto
+MOWGLI|chłopiec z dżungli
+BALOO|niedźwiedź Mowgliego
+BAGHEERA|pantera Mowgliego
+KSIĘGA|_ dżungli
+PIOTRUŚ|_ Pan
+WENDY|_ Darling
+MINNIE|Myszka _ (Disney)
+DONALD|Kaczor _
+GOOFY|przyjaciel Mikiego
+PLUTO|pies Mikiego
+SKNERUS|_ McKwacz
+HYZIO|_, Dyzio i Zyzio
+DYZIO|Hyzio, _ i Zyzio
+ZYZIO|Hyzio, Dyzio i _
+KACZE|_ opowieści
+DAISY|kaczka Donalda
+FANTAZJA|Disney z 1940
+BERNARD|_ i Bianka
+BIANKA|Bernard i _
+TRAMP|kundel z Disneya (1955)
+DISNEY|Walt _
+SHREK|zielony ogr
+SMOCZYCA|żona Osła
+FARQUAAD|lord z Duloc
+DULOC|zamek Farquaada
+MARTY|zebra z Madagaskaru
+GLORIA|hipcia z Madagaskaru
+MELMAN|żyrafa z Madagaskaru
+JULIAN|Król _ (lemur)
+MAURICE|lemur, doradca króla
+SKIPPER|szef pingwinów
+KOWALSKI|pingwin-naukowiec
+SZEREGOWY|najmłodszy pingwin
+PINGWINY|_ z Madagaskaru
+SHIFU|mistrz Po
+OOGWAY|żółw-mistrz
+TYGRYSICA|liderka Potężnej Piątki
+MODLISZKA|owad z Potężnej Piątki
+ŻMIJA|wąż z Potężnej Piątki
+CZKAWKA|wiking od smoków
+ASTRID|wojowniczka z Berk
+MEGAMOCNY|niebieski złoczyńca
+MINIONKI|żółci pomocnicy Gru
+STUART|jednooki minionek
+AGNES|córka Gru z jednorożcem
+MARGO|najstarsza córka Gru
+EDITH|córka Gru w czapce
+VECTOR|rywal Gru
+NEFARIO|doktor _ (Minionki)
+MANIEK|mamut z kreskówki
+DIEGO|tygrys szablozębny
+SCRAT|wiewiórka z żołędziem
+EPOKA|_ lodowcowa (2002)
+RANGO|kameleon szeryf
+KORALINA|_ i tajemnicze drzwi
+WALLACE|_ i Gromit
+GROMIT|pies Wallace'a
+SHAUN|Baranek _
+TOTORO|Mój sąsiad _
+CHIHIRO|bohaterka Spirited Away
+HAKU|smok-chłopiec (Ghibli)
+KIKI|Podniebna poczta _
+PONYO|rybka Miyazakiego
+MONONOKE|Księżniczka _
+HAYAO|_ Miyazaki
+AKIRA|anime z 1988
+GOKU|bohater Dragon Balla
+NARUTO|ninja z anime
+SAILOR|_ Moon
+DORAEMON|kot-robot z anime
+BOLEK|_ i Lolek (bajka)
+PAMPALINI|łowca zwierząt z bajki
+KRECIK|postać Zdeňka Milera
+RUMCAJS|czeski zbójnik z bajki
+SĄSIEDZI|Pat i Mat po polsku
+GUCIO|truteń z Pszczółki Mai
+FILIP|konik polny, kumpel Mai
+PSZCZÓŁKA|_ Maja
+SMERFY|niebieskie ludki z bajki
+KLAKIER|kot Gargamela
+GUMISIE|misie od gumijagód
+KERMIT|żaba z Muppetów
+PIGGY|panna _ (Muppety)
+ERNIE|_ i Bert
+SEZAMKOWA|Ulica _
+PEPPA|Świnka _
+BLUEY|psia bajka z Australii
+STRAŻAK|_ Sam (bajka)
+FRANKLIN|żółw z bajki
+KŁAPOUCHY|smutny osioł Kubusia
+TYGRYSEK|skoczny kumpel Kubusia
+KRZYŚ|chłopiec od Kubusia
+SCOOBY|_-Doo
+KUDŁATY|kumpel Scooby'ego
+VELMA|okularnica ze Scooby-Doo
+DAPHNE|ruda ze Scooby-Doo
+JERRY|Tom i _
+STRUŚ|_ Pędziwiatr
+KOJOT|wróg Strusia Pędziwiatra
+DAFFY|Kaczor _ (Looney Tunes)
+PORKY|świnka z Looney Tunes
+SYLWESTER|kot polujący na Tweety
+SPEEDY|_ Gonzales
+BARNEY|_ Rubble
+WILMA|żona Freda Flintstone'a
+HOMER|ojciec Barta
+MARGE|matka Barta
+MAGGIE|niemowlę Simpsonów
+KRUSTY|klaun z Simpsonów
+BURNS|szef Homera
+FLANDERS|sąsiad Homera
+MILHOUSE|kumpel Barta
+SMITHERS|asystent Burnsa
+WIGGUM|szef policji Springfield
+GROENING|twórca Simpsonów
+BENDER|robot z Futuramy
+LEELA|jednooka z Futuramy
+ZOIDBERG|doktor z Futuramy
+STEWIE|niemowlę z Family Guy
+CARTMAN|gruby z South Parku
+KENNY|ginie w South Parku
+MORTY|wnuk Ricka
+BOJACK|_ Horseman
+WAJDA|reżyser Kanału
+WAJDA|honorowy Oscar 2000
+ANDRZEJ|_ Wajda
+KANAŁ|Wajda, 1957
+POPIÓŁ|_ i diament
+DIAMENT|Popiół i _
+MACIEK|_ Chełmicki (Cybulski)
+CYBULSKI|Zbigniew _
+ZBIGNIEW|_ Cybulski
+WESELE|Wajda, 1972
+DANTON|Wajda z Depardieu
+KATYŃ|Wajda, 2007
+TATARAK|Wajda, 2009
+POWIDOKI|ostatni film Wajdy
+BRZEZINA|Wajda, 1970
+PANNY|_ z Wilka
+ZIEMIA|_ obiecana
+MARMUR|Człowiek z _ (1977)
+ŻELAZO|Człowiek z _ (1981)
+KRZYSZTOF|_ Kieślowski
+AMATOR|Kieślowski, 1979
+PRZYPADEK|Kieślowski, 1981
+NIEBIESKI|Trzy kolory: _ (Binoche)
+BIAŁY|Trzy kolory: _ (Delpy)
+CZERWONY|Trzy kolory: _ (Jacob)
+WERONIKA|Podwójne życie _
+JACOB|Irène _ (Weronika)
+DELPY|Julie _ (Biały)
+BINOCHE|Juliette _ (Niebieski)
+KRÓTKI|_ film o zabijaniu
+POLAŃSKI|reżyser Noża w wodzie
+ROMAN|_ Polański
+WSTRĘT|Polański z Deneuve
+ROSEMARY|Dziecko _
+LOKATOR|Polański, 1976
+PIRACI|Polański, 1986
+FRANTIC|Polański z Fordem
+OLIVER|_ Twist (Polański)
+AUTOR|_ widmo (Polański)
+OFICER|_ i szpieg (Polański)
+SZPIEG|Oficer i _
+MACBETH|Polański, 1971
+WENUS|_ w futrze
+SZPILMAN|Pianista z filmu
+BRODY|Adrien _ (Pianista)
+ADRIEN|_ Brody
+HOSENFELD|oficer z Pianisty
+KILAR|Wojciech _ (Pianista)
+WOJCIECH|_ Kilar
+KACZMAREK|Jan A.P. _ (Oscar 2005)
+BAREJA|reżyser Misia
+STANISŁAW|_ Bareja
+OCHÓDZKI|Ryszard _ (Miś)
+PŁASZCZ|Nie mam pańskiego _
+ANIOŁ|gospodarz z Alternatyw 4
+BRUNET|_ wieczorową porą
+ZMIENNICY|serial Barei (1986)
+ŻONA|_ dla Australijczyka
+MACHULSKI|reżyser Seksmisji
+JULIUSZ|_ Machulski
+KINGSAJZ|Machulski, 1987
+KWINTO|kasiarz z Vabanku
+KRAMER|bankier z Vabanku
+ALBERT|Maks i _ (Seksmisja)
+LAMIA|_ Reno (Seksmisja)
+SIARA|gangster z Kilera
+VINCI|Machulski, 2004
+MAMOŃ|inżynier z Rejsu
+PIWOWSKI|Marek _ (Rejs)
+PAWLAK|Kazimierz _ (Sami swoi)
+KARGUL|sąsiad Pawlaka
+KOCHAJ|_ albo rzuć (1977)
+CHĘCIŃSKI|Sylwester _
+KOTERSKI|Marek _ (Dzień świra)
+DZIEŃ|_ świra
+WOŁYŃ|Smarzowski, 2016
+DROGÓWKA|Smarzowski, 2013
+MOCNYM|Pod _ Aniołem
+FRANZ|_ Maurer (Psy)
+MAURER|Franz _ (Psy)
+KROLL|Pasikowski, 1991
+DEMONY|_ wojny według Goi
+REICH|Pasikowski, 2001
+POKŁOSIE|Pasikowski, 2012
+STRONG|Jack _ (2014)
+LINDA|Bogusław _
+BOGUSŁAW|_ Linda
+SZTOS|Lubaszenko, 1997
+CHŁOPAKI|_ nie płaczą
+HOFFMAN|Jerzy _ (Potop)
+JERZY|_ Hoffman
+POTOP|Hoffman, 1974
+KMICIC|Olbrychski w Potopie
+OLEŃKA|ukochana Kmicica
+ZAGŁOBA|szlachcic-gawędziarz
+OGNIEM|_ i mieczem
+BOHUN|kozak z Ogniem i mieczem
+KRZYŻACY|Ford, 1960
+FARAON|Kawalerowicz, 1966
+RAMZES|faraon u Kawalerowicza
+MATKA|_ Joanna od Aniołów
+POCIĄG|Kawalerowicz, 1959
+EROICA|Munk, 1958
+PASAŻERKA|Munk, 1963
+ZEZOWATE|_ szczęście (Munk)
+KLEPSYDRA|Sanatorium pod _ (Has)
+RĘKOPIS|_ znaleziony w Saragossie
+SARAGOSSA|miasto z tytułu Hasa
+QUO|_ vadis (Kawalerowicz)
+WINICJUSZ|trybun z Quo vadis
+TELIMENA|rola Szapołowskiej
+ZNACHOR|Hoffman, 1982
+WILCZUR|profesor-znachor
+TRĘDOWATA|Hoffman, 1976
+STEFCIA|_ Rudecka (Trędowata)
+AKADEMIA|_ pana Kleksa
+KLEKS|pan _ z akademii
+MATEUSZ|szpak pana Kleksa
+ALOJZY|_ Bąbel
+AMBROŻY|_ Kleks
+ADAŚ|_ Niezgódka
+NIEZGÓDKA|Adaś _
+TYLKO|_ mnie kochaj (2006)
+LEJDIS|komedia z 2008
+LISTY|_ do M.
+PLANETA|_ singli
+BOTOKS|Vega, 2017
+SŁUŻBY|_ specjalne (Vega)
+BOGOWIE|film o Relidze
+RELIGA|kardiochirurg z Bogów
+NAJLEPSZY|film o Jerzym Górskim
+JESTEŚ|_ Bogiem (2012)
+MAGIK|raper z Jesteś Bogiem
+HEJTER|Sala samobójców. _
+MIASTO|_ 44 (Komasa)
+KOMASA|Jan _ (Boże Ciało)
+OSTATNIA|_ rodzina (2016)
+BEKSIŃSKI|Zdzisław _ (Seweryn)
+CICHA|_ noc (Domalewski)
+TWARZ|Szumowska, 2018
+SZUMOWSKA|Małgorzata _
+KULIG|Joanna _
+WIKTOR|pianista z Zimnej wojny
+ZIMNA|_ wojna (Pawlikowski)
+PAWEŁ|_ Pawlikowski
+BIELENIA|Bartosz _ (Boże Ciało)
+BOŻE|_ Ciało (Komasa)
+CIAŁO|Boże _
+STREFA|_ interesów
+KOGEL|_-mogel (1988)
+CHŁOPI|malowana animacja (2023)
+LALKA|Has, 1968
+NOCE|_ i dnie (Antczak)
+ANTCZAK|Jerzy _ (Noce i dnie)
+SAMI|_ swoi, Kargul i Pawlak
+PANCERNI|Czterej _ i pies
+CZTEREJ|_ pancerni i pies
+SZARIK|pies pancernych
+GUSTLIK|Ślązak z Rudego
+GRIGORIJ|gruziński pancerny
+MARUSIA|ukochana Janka Kosa
+JANEK|_ Kos
+KLOSS|kapitan _ (J-23)
+BRUNNER|Hermann _ (Stawka)
+STAWKA|_ większa niż życie
+ŻYCIE|Stawka większa niż _
+JANOSIK|serial z Perepeczką
+KARWOWSKI|Stefan _, inżynier
+WOJNA|_ domowa (serial)
+KRÓLOWA|_ Bona (serial)
+JANDA|Krystyna _
+KRYSTYNA|_ Janda
+DANIEL|_ Olbrychski
+STUHR|Jerzy _ (Seksmisja)
+MACIEJ|_ Stuhr
+SEWERYN|Andrzej _, aktor
+KONDRAT|Marek _ (Psy)
+PSZONIAK|Wojciech _
+FRYCZ|Jan _ (aktor)
+GAJOS|Janusz _
+JANUSZ|_ Gajos
+KOLBERGER|Krzysztof _
+HOLOUBEK|Gustaw _
+GUSTAW|_ Holoubek
+ŁOMNICKI|Tadeusz _
+KOBIELA|Bogumił _
+JĘDRUSIK|Kalina _
+KALINA|_ Jędrusik
+GOŁAS|Wiesław _
+GRAŻYNA|_ Szapołowska
+DYMNA|Anna _ (Znachor)
+STENKA|Danuta _
+CHYRA|Andrzej _ (Dług)
+KRAUZE|Krzysztof _ (Dług)
+ŻMIJEWSKI|Artur _
+ARTUR|_ Żmijewski
+PAZURA|Cezary _ (Kiler)
+CEZARY|_ Pazura
+KULESZA|Agata _ (Ida)
+AGATA|_ Kulesza
+BUZEK|Agata _ (aktorka)
+CIELECKA|Magdalena _
+MARCIN|_ Dorociński
+KAMIŃSKI|Janusz _ (zdjęcia)
+EDELMAN|Paweł _ (Pianista)
+IDZIAK|Sławomir _
+WÓJCIK|Jerzy _ (operator)
+NEGRI|Pola _
+ŻUŁAWSKI|Andrzej _ (Opętanie)
+HOLLAND|Agnieszka _
+AGNIESZKA|_ Holland
+ZANUSSI|twórca Iluminacji
+HAS|reżyser Rękopisu
+MUNK|reżyser Eroiki
+FILMÓWKA|łódzka szkoła PWSFTviT
+GDYNIA|Festiwal Polskich Filmów
+ORŁY|Polskie Nagrody Filmowe
+TANGO|Rybczyński, Oscar 1983
+PIOTRUŚ|_ i wilk (Oscar 2008)
+ARYA|córka Neda Starka
+SANSA|starsza córka Neda
+TYRION|najmłodszy Lannister
+CERSEI|królowa z Lannisterów
+JAIME|_ Lannister
+LANNISTER|ród z lwem w herbie
+DAENERYS|Matka Smoków
+DROGO|Khal _
+DROGON|smok Daenerys
+HODOR|jedyne słowo olbrzyma
+JOFFREY|okrutny młody król
+TYWIN|ojciec Cersei
+VARYS|Pająk z Gry o tron
+BRONN|najemnik Tyriona
+BRIENNE|_ z Tarthu
+THEON|_ Greyjoy
+RAMSAY|_ Bolton
+BRAAVOS|miasto Żelaznego Banku
+CLARKE|Emilia _ (Daenerys)
+DINKLAGE|Peter _ (Tyrion)
+HARINGTON|Kit _ (Jon Snow)
+WHITE|Walter _
+JESSE|_ Pinkman
+PINKMAN|Jesse _
+GOODMAN|Saul _
+FRING|Gus _
+SKYLER|żona Waltera White'a
+CRANSTON|Bryan _
+GILLIGAN|Vince _ (Breaking Bad)
+RACHEL|_ Green (Przyjaciele)
+MONICA|_ Geller, siostra Rossa
+CHANDLER|_ Bing
+PHOEBE|_ Buffay
+GUNTHER|barman z Central Perk
+CENTRAL|_ Perk
+ANISTON|Jennifer _ (Rachel)
+PERRY|Matthew _ (Chandler)
+LEBLANC|Matt _ (Joey)
+SCHWIMMER|David _ (Ross)
+KUDROW|Lisa _ (Phoebe)
+DWIGHT|_ Schrute
+SCHRUTE|Dwight _
+HALPERT|Jim _
+CARELL|Steve _ (The Office)
+DUNDER|_ Mifflin
+MIFFLIN|Dunder _
+SCRANTON|miasto z The Office
+GERVAIS|Ricky _
+SHELDON|_ Cooper (Parsons)
+LEONARD|_ Hofstadter
+PENNY|sąsiadka Sheldona
+HOWARD|_ Wolowitz
+BAZINGA|okrzyk Sheldona
+PARSONS|Jim _ (Sheldon)
+ELAINE|_ Benes (Seinfeld)
+KRAMER|sąsiad Seinfelda
+NEWMAN|listonosz z Seinfelda
+COSTANZA|George _ (Seinfeld)
+LOCKE|John _ (Zagubieni)
+SAWYER|oszust z Zagubionych
+HURLEY|zwycięzca loterii (Lost)
+DHARMA|projekt z Zagubionych
+ZAGUBIENI|serial o locie 815
+ABRAMS|J.J. _
+TARDIS|budka policyjna Doktora
+DALEK|mutant w pancerzu (Who)
+GALLIFREY|planeta Doktora Who
+TENNANT|David _ (Doktor)
+SHERLOCK|BBC z Cumberbatchem
+MORIARTY|wróg Sherlocka
+FREEMAN|Martin _ (Watson)
+HAWKINS|miasteczko Jedenastki
+HOPPER|szeryf z Hawkins
+VECNA|potwór z Upside Down
+DUSTIN|kumpel Mike'a i Willa
+BYERS|Will _
+JOYCE|_ Byers
+RYDER|Winona _
+WINONA|_ Ryder
+DUFFER|bracia _ (Netflix)
+STRANGER|_ Things
+SQUID|_ Game
+WEDNESDAY|_ Addams
+ADDAMS|Rodzina _
+GOMEZ|_ Addams, ojciec
+MORTICIA|_ Addams, matka
+ORTEGA|Jenna _ (Wednesday)
+PEAKY|_ Blinders
+SHELBY|Tommy _
+TOMMY|_ Shelby
+SOPRANO|Rodzina _ (HBO)
+CARMELA|żona Tony'ego Soprano
+MELFI|psychiatra Tony'ego
+PAULIE|_ Walnuts
+SUKCESJA|serial o Royach
+KENDALL|syn Logana Roya
+PROFESOR|mózg z Domu z papieru
+TOKIO|złodziejka-narratorka
+BERLIN|brat Profesora
+NAIROBI|fałszerka z napadu
+WINDEN|miasteczko z Dark
+NARCOS|serial o Escobarze
+ESCOBAR|Pablo _
+PABLO|_ Escobar
+OZARK|serial z Martym Byrde
+BYRDE|Marty _ (Ozark)
+FARGO|Coenowie, 1996
+LEBOWSKI|The Big _ (Coenowie)
+SOBCHAK|Walter _ (Lebowski)
+CHIGURH|Anton _
+BARDEM|Javier _
+JAVIER|_ Bardem
+TRUE|_ Detective
+COHLE|Rust _
+DRAPER|Don _ (Mad Men)
+HOUSE|Dr _
+LAURIE|Hugh _ (House)
+WILSON|przyjaciel House'a
+CUDDY|szefowa House'a
+LUPUS|to nigdy nie jest _
+CHIRURDZY|serial z Seattle Grace
+OSTRY|_ dyżur
+CLOONEY|George _ (Ostry dyżur)
+DEXTER|morderca z Miami
+MORGAN|Dexter _
+COLUMBO|porucznik w prochowcu
+FALK|Peter _ (Columbo)
+KOJAK|łysy glina z lizakiem
+POIROT|detektyw z wąsikiem
+SUCHET|David _ (Poirot)
+GIBBS|agent z NCIS
+CAINE|Horatio _ (CSI)
+GRISSOM|Gil _ (CSI)
+MULDER|agent z Archiwum X
+SCULLY|agentka z Archiwum X
+DUCHOVNY|David _ (Mulder)
+LAURA|_ Palmer (Twin Peaks)
+PALMER|Laura _ (Lynch)
+COOPER|agent _ (Twin Peaks)
+PATROL|Słoneczny _
+KNIGHT|_ Rider
+MACGYVER|majsterkowicz z serialu
+DRUŻYNA|_ A
+HANNIBAL|_ Smith (Drużyna A)
+MIAMI|_ Vice
+CROCKETT|Sonny _ (Miami Vice)
+TUBBS|Ricardo _
+DALLAS|serial o Ewingach
+EWING|J.R. _
+DYNASTIA|serial o Carringtonach
+MODA|_ na sukces
+RIDGE|_ Forrester
+BROOKE|_ Logan (Moda na sukces)
+FORRESTER|Ridge _
+ISAURA|niewolnica z telenoweli
+MILAGROS|sierota z telenoweli
+RENE|_ Artois
+JAŚ|_ Fasola, czyli Mr. Bean
+FASOLA|Jaś _
+ATKINSON|Rowan _
+ROWAN|_ Atkinson
+ŻMIJA|Czarna _ (Atkinson)
+BALDRICK|sługa Czarnej Żmii
+MONTY|_ Python
+PYTHON|Monty _
+CLEESE|John _ (Python)
+PALIN|Michael _ (Python)
+BRIAN|Żywot _ (1979)
+GRAAL|Święty _ (Monty Python)
+ZACISZE|Hotel _ (Cleese)
+BASIL|_ Fawlty
+MANUEL|kelner z Barcelony
+BENNY|_ Hill (komik)
+CHEERS|bar z serialu
+FRASIER|psychiatra z radia
+CRANE|Frasier _
+KLAN|Lubiczowie z TVP
+RANCZO|serial z Wilkowyj
+WILKOWYJE|wieś z Rancza
+KIEPSKI|Ferdynand _
+FERDEK|_ Kiepski
+HALINA|żona Ferdka
+BOCZEK|Arnold _
+PAŹDZIOCH|Marian _
+WALDEK|syn Kiepskich
+PLEBANIA|serial TVP z księdzem
+KASIA|_ i Tomek
+TOMEK|Kasia i _
+OJCIEC|_ Mateusz
+MATEUSZ|Ojciec _
+KOMISARZ|_ Alex
+BARWY|_ szczęścia (TVP2)
+MOSTOWIAK|Hanka z M jak miłość
+HANKA|_ Mostowiak
+PIERWSZA|_ miłość (Polsat)
+BRZYDULA|serial TVN (2008)
+NIANIA|Frania z TVN
+RODZINKA|_.pl
+WIEDŹMIN|serial z Cavillem
+CAVILL|Henry _ (Wiedźmin)
+WIELKA|_ woda (Netflix)
+ROJST|serial Holoubka
+GLINA|serial Pasikowskiego
+PITBULL|serial Vegi
+DALEKO|_ od noszy
+MIODOWE|_ lata (sitcom)
+KAROL|_ Krawczyk (Miodowe lata)
+NORBERT|_ Kozela
+HOTEL|_ 52
+SZPITAL|_ na peryferiach
+POLSKIE|_ drogi (1976)
+ŚLEPNĄC|_ od świateł
+BELFER|serial Canal+
+WATAHA|serial HBO z Bieszczad
+ODWILŻ|serial Netflix (2022)
+KANE|Obywatel _ (Welles)
+ROSEBUD|ostatnie słowo Kane'a
+WELLES|Orson _
+ORSON|_ Welles
+ZAWRÓT|_ głowy (Hitchcock)
+OKNO|_ na podwórze (Hitchcock)
+BATES|Norman _
+NORMAN|_ Bates
+REBEKA|Hitchcock, 1940
+MARNIE|Hitchcock, 1964
+SZNUR|Hitchcock, 1948
+OSŁAWIONA|Hitchcock z Bergman
+MACGUFFIN|fabularny pretekst
+KELLY|Grace _
+GRACE|_ Kelly
+NOVAK|Kim _ (Zawrót głowy)
+STEWART|James _ (Zawrót głowy)
+HEDREN|Tippi _ (Ptaki)
+PERKINS|Anthony _ (Psychoza)
+LEIGH|Janet _ (prysznic)
+HERRMANN|Bernard _ (Psychoza)
+LEONE|Sergio _
+SERGIO|_ Leone
+EASTWOOD|Clint _
+CLINT|_ Eastwood
+WAYNE|John _ (westerny)
+DYLIŻANS|western Forda (1939)
+BRAVO|Rio _
+SHANE|western z 1953
+DJANGO|Corbucci i Tarantino
+MORRICONE|Ennio _
+ENNIO|_ Morricone
+SIEDMIU|_ wspaniałych
+BUTCH|_ Cassidy
+DOBRY|_, zły i brzydki
+BRZYDKI|Dobry, zły i _
+COOPER|Gary _ (W samo południe)
+MICHAEL|_ Corleone (Pacino)
+SONNY|_ Corleone (Caan)
+FREDO|_ Corleone (Cazale)
+HAGEN|Tom _ (Ojciec chrzestny)
+COPPOLA|Francis Ford _
+SOFIA|_ Coppola
+CHRZESTNY|Ojciec _ (Coppola)
+SCARFACE|Pacino z 1983
+MONTANA|Tony _ (Scarface)
+FERAJNA|Chłopcy z _ (1990)
+PESCI|Joe _
+LIOTTA|Ray _
+KASYNO|Scorsese, 1995
+BICKLE|Travis _
+TRAVIS|_ Bickle
+BELFORT|wilk z Wall Street
+AVIATOR|Scorsese o Hughesie
+HUGHES|Howard _ (Aviator)
+MILCZENIE|Scorsese, 2016
+WŚCIEKŁY|_ byk
+LAMOTTA|Jake _
+VINCENT|_ Vega
+JULES|_ Winnfield
+BEATRIX|_ Kiddo
+KIDDO|Beatrix _
+HATTORI|_ Hanzo (miecz)
+BĘKARTY|_ wojny (Tarantino)
+LANDA|Hans _
+WALTZ|Christoph _
+WŚCIEKŁE|_ psy
+JACKIE|_ Brown (Tarantino)
+GRIER|Pam _
+ÓSEMKA|Nienawistna _
+HOLLYWOOD|Pewnego razu... w _
+DALTON|Rick _
+BOOTH|Cliff _
+JURASSIC|_ Park
+JURAJSKI|Park _
+MALCOLM|Ian _ (Park Jurajski)
+HAMMOND|John _ (Park Jurajski)
+NEDRY|Dennis _
+RAPTOR|drapieżnik z Parku
+INDIANA|_ Jones (Ford)
+JONES|Indiana _
+LISTA|_ Schindlera
+NEESON|Liam _
+LIAM|_ Neeson
+MONACHIUM|Spielberg, 2005
+LINCOLN|Spielberg, 2012
+TERMINAL|Spielberg z Hanksem
+POJEDYNEK|_ na szosie
+BLISKIE|_ spotkania trzeciego stopnia
+RAPORT|_ mniejszości
+GREMLINY|nie karmić po północy
+GIZMO|mogwai z Gremlinów
+ELLIOTT|przyjaciel E.T.
+TORRANCE|Jack _ (Lśnienie)
+OVERLOOK|hotel z Lśnienia
+REDRUM|murder wspak
+JOHNNY|Here's _! (Lśnienie)
+SPARTAKUS|Kubrick, 1960
+BARRY|_ Lyndon
+LYNDON|Barry _
+FULL|_ Metal Jacket
+EYES|_ Wide Shut
+PRESTIŻ|Nolan, 2006
+DUNKIERKA|Nolan, 2017
+MURPH|córka Coopera
+MURPHY|Cillian _
+CILLIAN|_ Murphy
+ROSE|_ DeWitt Bukater
+DAWSON|Jack _ (Titanic)
+WINSLET|Kate _
+PANDORA|księżyc Na'vi
+NEYTIRI|Na'vi z Avatara
+OTCHŁAŃ|Cameron, 1989
+NOSTROMO|statek z Obcego
+WEAVER|Sigourney _
+XENOMORF|potwór z Obcego
+GIGER|H.R. _
+SCOTT|Ridley _
+RIDLEY|_ Scott
+GLADIATOR|Scott, 2000
+MAXIMUS|gladiator Crowe'a
+KOMMODUS|cesarz z Gladiatora
+CROWE|Russell _
+THELMA|_ i Louise
+LOUISE|Thelma i _
+MARSJANIN|Scott z Damonem
+WATNEY|Mark _ (Marsjanin)
+JENNY|ukochana Forresta
+BUBBA|krewetki z Forrestem
+ZEMECKIS|Robert _ (Forrest Gump)
+MCFLY|Marty _
+DELOREAN|wehikuł czasu Doca
+BIFF|_ Tannen
+POWRÓT|_ do przyszłości
+ROGER|Kto wrobił królika _
+JESSICA|_ Rabbit
+BALBOA|Rocky _
+ADRIAN|żona Rocky'ego
+CREED|Apollo _
+APOLLO|_ Creed
+DRAGO|Ivan _
+STALLONE|Sylvester _
+HASTA|_ la vista, baby
+VISTA|Hasta la _, baby
+PREDATOR|Schwarzenegger, 1987
+DUTCH|major z Predatora
+KOMANDO|Schwarzenegger, 1985
+CONAN|_ Barbarzyńca
+PAMIĘĆ|_ absolutna
+QUAID|Douglas _
+BLIŹNIACY|Arnold i DeVito
+JUNIOR|ciężarny Schwarzenegger
+KEANU|_ Reeves
+SPEED|Reeves w autobusie
+BULLOCK|Sandra _
+SANDRA|_ Bullock
+LANGDON|Robert _ (Kod da Vinci)
+SPARROW|Jack _ (Depp)
+BARBOSSA|kapitan Hektor _
+TURNER|Will _ (Piraci)
+SWANN|Elizabeth _
+PERŁA|Czarna _ (Piraci)
+KRAKEN|potwór Davy'ego Jonesa
+GIBSON|Mel _
+PASJA|Gibson, 2004
+RIGGS|Martin _
+MURTAUGH|Roger _
+ZABÓJCZA|_ broń
+WALLACE|William _ (Braveheart)
+RITCHIE|Guy _
+PRZEKRĘT|Snatch po polsku
+BOYLE|Danny _
+RENTON|Mark _ (Trainspotting)
+BEGBIE|psychol z Trainspotting
+PODZIEMNY|_ krąg
+NORTON|Edward _
+DURDEN|Tyler _
+TYLER|_ Durden
+SIEDEM|Fincher, 1995
+ZODIAK|Fincher, 2007
+ZAGINIONA|_ dziewczyna
+MCMURPHY|Randle _
+RATCHED|siostra _
+FORMAN|Miloš _
+SALIERI|rywal z Amadeusza
+HOFFMAN|Dustin _
+DUSTIN|_ Hoffman (Rain Man)
+ABSOLWENT|Hoffman, 1967
+ROBINSON|pani _ (Absolwent)
+TOOTSIE|Hoffman w sukience
+ŁOWCA|_ jeleni
+KURTZ|pułkownik _
+WILLARD|kapitan _ (Sheen)
+SHEEN|Martin _ (Willard)
+NAPALM|zapach _ o poranku
+PLUTON|Stone, 1986
+STONE|Oliver _
+ROMERO|George A. _
+TRUPY|Noc żywych _
+REGAN|opętana z Egzorcysty
+DAMIEN|chłopiec z Omenu
+OBECNOŚĆ|horror o Warrenach
+ANNABELLE|nawiedzona lalka
+WARREN|Ed i Lorraine _
+JIGSAW|morderca z Piły
+KRZYK|horror Cravena
+GHOSTFACE|maska z Krzyku
+CRAVEN|Wes _
+BLAIR|_ Witch Project
+UCIEKAJ|Peele, 2017
+PEELE|Jordan _
+MIDSOMMAR|horror Astera
+ASTER|Ari _
+EGGERS|Robert _ (Nosferatu)
+NOSFERATU|Murnau, 1922
+MURNAU|F.W. _
+ORLOK|hrabia _ (Nosferatu)
+FREDDY|_ Krueger
+KRUEGER|Freddy _
+WIĄZÓW|Koszmar z ulicy _
+JASON|_ Voorhees
+VOORHEES|Jason _
+MYERS|Michael _ (Halloween)
+HALLOWEEN|Carpenter, 1978
+CARPENTER|John _ (Halloween)
+CHUCKY|laleczka morderca
+PINHEAD|cenobita z Hellraisera
+PENNYWISE|klaun z To
+CARRIE|De Palma, 1976
+MISERY|Kathy Bates i pisarz
+SKAZANI|_ na Shawshank
+SHAWSHANK|Skazani na _
+DUFRESNE|Andy _
+ZIELONA|_ mila
+COFFEY|John _ (Zielona mila)
+OH|_ Dae-su (Oldboy)
+IN|_ Bruges (2008)
+IF|_.... (Palma 1969)
+SD|niższa jakość niż HD
+EP|odcinek (skr. ang.)
+RT|Rotten Tomatoes (skr.)
+CC|napisy dla niesłyszących
+JD|_ z Hożych doktorów
+AJ|_ Soprano, syn Tony'ego
+JK|_ Simmons (Whiplash)
+ZEW|_ krwi (Harrison Ford)
+WAR|_ Horse (Spielberg)
+GET|_ Out (Peele)
+ONE|Ready Player _
+NOW|Apocalypse _
+PIE|American _ (1999)
+ICE|_ Cube (aktor)
+CUBE|Ice _ (aktor)
+UHD|ultra HD (skr.)
+DTS|system dźwięku w kinie
+PBS|publiczna telewizja USA
+NHK|japońska telewizja
+USC|uczelnia Lucasa
+NYU|uczelnia Scorsesego
+UCLA|szkoła filmowa w LA
+MPAA|dawna nazwa MPA
+GIL|_ Grissom
+TIM|miś minionka Boba
+ULA|bohaterka BrzydUli
+FLO|barmanka z Aut
+CHO|John _ (Star Trek)
+RAE|Issa _
+FOY|Claire _ (The Crown)
+RAY|Satyajit _
+CROWN|The _ (Netflix)
+OLDBOY|Park Chan-wook, 2003
+MUCHA|Cronenberg, 1986
+BRUGES|In _ (2008)
+SIMMONS|J.K. _ (Whiplash)
+WHIPLASH|Chazelle, 2014
+FLETCHER|tyran z Whiplash
+CHAZELLE|Damien _
+DAMIEN|_ Chazelle
+GOSLING|Ryan _
+RYAN|_ Gosling
+STONE|Emma _ (La La Land)
+THERON|Charlize _
+KIDMAN|Nicole _
+NICOLE|_ Kidman
+WATTS|Naomi _
+NAOMI|_ Watts
+BLANCHETT|Cate _
+CATE|_ Blanchett
+ROBERTS|Julia _
+JULIA|_ Roberts (Pretty Woman)
+HATHAWAY|Anne _
+KNIGHTLEY|Keira _
+KEIRA|_ Knightley
+SWINTON|Tilda _
+TILDA|_ Swinton
+COLMAN|Olivia _
+OLIVIA|_ Colman
+DENCH|Judi _
+MIRREN|Helen _ (Królowa)
+HELEN|_ Mirren
+ZENDAYA|aktorka z Diuny
+CHALAMET|Timothée _
+AUSTIN|_ Butler
+BUTLER|Austin _ (Elvis)
+ELVIS|Luhrmann, 2022
+MALEK|Rami _
+BOHEMIAN|_ Rhapsody (2018)
+REDMAYNE|Eddie _
+EDDIE|_ Redmayne
+FIRTH|Colin _
+COLIN|_ Firth
+OLDMAN|Gary _
+HOPKINS|Anthony _
+ANTHONY|_ Hopkins
+LECTER|Hannibal _
+CLARICE|_ Starling
+STARLING|Clarice _
+FOSTER|Jodie _
+JODIE|_ Foster
+MILCZENIE|_ owiec
+FRASER|Brendan _ (Wieloryb)
+WIELORYB|film z Fraserem (2022)
+ISTOTY|Biedne _ (Lanthimos)
+LANTHIMOS|Yorgos _
+YORGOS|_ Lanthimos
+FAWORYTA|Lanthimos, 2018
+SNIPES|Wesley _
+BLADE|łowca wampirów (Snipes)
+DENZEL|_ Washington
+SAMUEL|_ L. Jackson
+FISHBURNE|Laurence _
+WEAVING|Hugo _ (agent Smith)
+MURRAY|Bill _
+MOORE|Demi _
+MOORE|Roger _ (Bond)
+CONNERY|Sean _ (Bond)
+CRAIG|Daniel _ (Bond)
+DALTON|Timothy _ (Bond)
+LAZENBY|George _ (Bond)
+BROSNAN|Pierce _
+DAMON|Matt _
+AFFLECK|Ben _
+CRUISE|Tom _
+WILLIS|Bruce _ (Die Hard)
+MCCLANE|John _ (Willis)
+NAKATOMI|_ Plaza (Szklana pułapka)
+GRUBER|Hans _ (Rickman)
+SZKLANA|_ pułapka
+KEVIN|_ sam w domu
+CULKIN|Macaulay _
+HARRY|włamywacz z Kevina
+MARV|wspólnik Harry'ego
+VENKMAN|Peter _ (Pogromcy)
+SLIMER|zielony duch (Pogromcy)
+GOZER|bóg z Pogromców duchów
+POGROMCY|_ duchów
+DUCHY|Pogromcy _
+HOUSTON|_, mamy problem
+PROBLEM|Houston, mamy _
+SZÓSTY|_ zmysł
+ZMYSŁ|Szósty _
+SHYAMALAN|M. Night _
+OSADA|Shyamalan, 2004
+ZNAKI|Shyamalan, 2002
+SPLIT|Shyamalan, 2016
+GLASS|Shyamalan, 2019
+LEGENDA|Jestem _ (Will Smith)
+FACECI|_ w czerni
+BOYS|Bad _
+HITCH|swat Willa Smitha
+NOTTING|_ Hill (Hugh Grant)
+BRIDGET|_ Jones (Zellweger)
+DARCY|Mark _ (Bridget Jones)
+PRETTY|_ Woman
+WOMAN|Pretty _
+DIRTY|_ Dancing
+SWAYZE|Patrick _
+AMERICAN|_ Beauty
+BEAUTY|American _
+PIĘKNY|_ umysł (Crowe)
+BOUNTY|Bunt na _
+GATSBY|DiCaprio, 2013
+ZJAWA|DiCaprio z niedźwiedziem
+WYSPA|_ tajemnic (Scorsese)
+SHUTTER|_ Island (Scorsese)
+KRĄG|Podziemny _
+CHŁOPCY|_ z ferajny
+DZIEŃ|_ świstaka
+ŚWISTAK|Dzień _ (Murray)
+STRAŻNIK|_ Teksasu
+NORRIS|Chuck _
+CHUCK|_ Norris (Walker)
+SEAGAL|Steven _
+DAMME|Jean-Claude Van _
+LUNDGREN|Dolph _
+DOLPH|_ Lundgren
+STATHAM|Jason _ (Transporter)
+WEJŚCIE|_ smoka (Bruce Lee)
+SMOK|Wejście _ (Bruce Lee)
+KARATE|_ Kid
+MIYAGI|pan _ (Karate Kid)
+COBRA|_ Kai
+SZYBCY|_ i wściekli
+WŚCIEKLI|Szybcy i _
+TORETTO|Dom _
+WALKER|Paul _
+HOBBS|Luke _ (Johnson)
+MAVERICK|Cruise z Top Gun
+GOOSE|partner Mavericka
+ICEMAN|rywal Mavericka
+ROOSTER|syn Goose'a
+REACHER|Jack _
+ETHAN|_ Hunt (Cruise)
+UJĘCIE|kadr od cięcia do cięcia
+SCENA|część aktu filmu
+DUBEL|powtórzone ujęcie
+OBSADA|aktorzy filmu
+CASTING|przesłuchanie do roli
+STATYSTA|aktor w tle
+DUBLER|zastępca aktora
+OBIEKTYW|oko kamery
+NAJAZD|ruch kamery do przodu
+ODJAZD|ruch kamery do tyłu
+PANORAMA|obrót kamery w poziomie
+WÓZEK|jazda kamery po szynach
+SZWENK|obrót kamery (żargon)
+PLENER|zdjęcia poza studiem
+STUDIO|hala zdjęciowa
+DEKORACJA|scenografia na planie
+REKWIZYT|przedmiot w scenie
+KOSTIUM|strój aktora
+DIALOG|rozmowa postaci
+KWESTIA|tekst aktora
+NAPISY|tłumaczenie na dole
+LEKTOR|czyta tłumaczenie w TV
+DUBBING|aktorzy głosowi
+ŚCIEŻKA|_ dźwiękowa
+CZOŁÓWKA|napisy początkowe
+TYŁÓWKA|napisy końcowe (żargon)
+EPIZOD|mała rola
+SEZON|seria odcinków
+PILOT|pierwszy odcinek serialu
+FINAŁ|_ sezonu
+REBOOT|nowy start serii
+TRYLOGIA|trzy filmy serii
+FRANCZYZA|seria filmów pod marką
+UNIWERSUM|świat filmów Marvela
+TRAILER|zwiastun (ang.)
+TEASER|krótki zwiastun
+PLAKAT|reklama filmu na ścianie
+AFISZ|dawny plakat kinowy
+PREMIERA|pierwszy pokaz
+POKAZ|projekcja dla widzów
+SEANS|pokaz w kinie
+BILET|wejściówka do kina
+POPCORN|przekąska w kinie
+KINOMAN|miłośnik filmów
+WIDOWNIA|sala z widzami
+PROJEKTOR|rzuca obraz na ekran
+TAŚMA|_ filmowa
+KLISZA|taśma światłoczuła
+CELULOID|dawna taśma filmowa
+SZPULA|na nią nawija się film
+KLATKA|jedna z 24 na sekundę
+DOLBY|system dźwięku kinowego
+NIEMY|film bez dźwięku
+OPERATOR|_ kamery
+PRODUCENT|finansuje film
+REŻYSERKA|Holland lub Szumowska
+KIEROWNIK|_ produkcji
+BUDŻET|pieniądze na film
+KASOWY|przebój _
+KLAPA|film, który nie zarobił
+BOLLYWOOD|kino z Mumbaju
+NOLLYWOOD|kino Nigerii
+MUMBAJ|stolica Bollywood
+BACHCHAN|Amitabh _
+DRAMAT|gatunek na poważnie
+KOMEDIA|gatunek do śmiechu
+THRILLER|kino napięcia
+MUSICAL|film śpiewany
+KRYMINAŁ|film o śledztwie
+FANTASY|smoki i magia
+SLASHER|horror z mordercą
+GIALLO|włoski horror-kryminał
+KAIJU|japoński wielki potwór
+GODZILLA|król potworów
+MOTHRA|ćma-potwór z Japonii
+WUXIA|chińskie kino miecza
+SPAGHETTI|_ western
+PEPLUM|film o starożytności
+BIOPIC|film biograficzny
+DOKUMENT|film faktu
+ANIMACJA|film rysunkowy
+KRESKÓWKA|bajka rysunkowa
+SITCOM|komedia sytuacyjna
+OPERA|_ mydlana
+MYDLANA|opera _
+TASIEMIEC|bardzo długi serial
+REALITY|_ show
+DOGMA|_ 95 (von Trier)
+TRIER|Lars von _
+GODARD|Jean-Luc _
+TRUFFAUT|François _
+ROHMER|Éric _
+CHABROL|Claude _
+VARDA|Agnès _
+VISCONTI|Luchino _
+ANTONIONI|Michelangelo _
+PASOLINI|Pier Paolo _
+TORNATORE|Giuseppe _
+PARADISO|Cinema _
+BENIGNI|Roberto _
+MARCELLO|_ Mastroianni
+EKBERG|Anita _ (fontanna)
+TREVI|fontanna u Felliniego
+MASINA|Giulietta _
+AMARCORD|Fellini, 1973
+OSIEM|_ i pół (Fellini)
+OSKAR|statuetka Akademii
+BAFTA|brytyjski Oscar
+CEZAR|francuski Oscar
+MALINA|Złota _ (antynagroda)
+RAZZIE|nagroda dla najgorszych
+WENECJA|festiwal ze Złotym Lwem
+LOCARNO|Złoty Lampart
+TORONTO|festiwal TIFF
+KARLOWE|_ Wary (festiwal)
+WARY|Karlowe _
+TRIBECA|festiwal De Niro
+CROISETTE|bulwar w Cannes
+AKADEMIA|przyznaje Oscary
+STATUETKA|nagroda z Oscarów
+NOMINACJA|szansa na Oscara
+WARNER|_ Bros.
+UNIVERSAL|studio z globusem
+PARAMOUNT|studio z górą
+COLUMBIA|dama z pochodnią (logo)
+LIONSGATE|studio Igrzysk śmierci
+MIRAMAX|studio braci Weinstein
+NETFLIX|serwis z czerwonym N
+HULU|serwis VOD z USA
+PRIME|_ Video
+CANAL|stacja z plusem
+POLSAT|stacja z Kiepskimi
+PLAYER|VOD od TVN
+PATHE|studio z kogutem
+GAUMONT|studio z Paryża (1895)
+LUCASFILM|studio Gwiezdnych wojen
+MARVEL|studio Avengersów
+AARDMAN|studio Baranka Shauna
+LAIKA|studio Koraliny
+ZEBRA|studio Machulskiego
+KADR|studio Kawalerowicza
+KINOTEKA|kino w Pałacu Kultury
+FILMOTEKA|_ Narodowa
+ILUZJON|kino Filmoteki
+PIONIER|stare kino w Szczecinie
+MULTIKINO|sieć kin
+CINEMA|_ City (sieć kin)
+HELIOS|sieć kin w Polsce
+DRIVE|kino samochodowe: _-in
+PLENEROWE|kino _ w parku
+AEROSKOP|kamera Prószyńskiego
+PLEOGRAF|aparat Prószyńskiego
+CINERAMA|trzy projektory naraz
+JOLSON|Al _ (Śpiewak jazzbandu)
+GREEN|_ screen
+MOTION|_ capture
+LUMIERE|bracia, pierwszy seans
+MELIES|Georges _
+GRIFFITH|D.W. _
+VALENTINO|Rudolph _
+GARBO|Greta _
+GRETA|_ Garbo
+MARILYN|_ Monroe
+BETTE|_ Davis
+DAVIS|Bette _
+GABLE|Clark _ (Rhett Butler)
+SCARLETT|_ O'Hara
+RHETT|_ Butler (Gable)
+WIATR|Przeminęło z _
+GRANT|Cary _
+FONDA|Henry _ (westerny)
+HESTON|Charlton _
+LANCASTER|Burt _
+NEWMAN|Paul _ (Żądło)
+REDFORD|Robert _
+TRAMWAJ|_ zwany pożądaniem
+BUNTOWNIK|_ bez powodu
+ELIZABETH|_ Taylor (Kleopatra)
+TAYLOR|Elizabeth _ (Kleopatra)
+KLEOPATRA|Taylor, 1963
+LOREN|Sophia _
+SOPHIA|_ Loren
+HUMPHREY|_ Bogart
+BACALL|Lauren _
+CAGNEY|James _ (gangsterzy)
+SINATRA|Frank _
+DESZCZOWA|_ piosenka
+ASTAIRE|Fred _
+GINGER|_ Rogers
+GARLAND|Judy _
+DOROTKA|bohaterka z Oz
+TEMPLE|Shirley _
+SHIRLEY|_ Temple
+LAUREL|_ i Hardy
+HARDY|Laurel i _
+GROUCHO|_ Marx z cygarem
+HARPO|niemy z braci Marx
+CHICO|_ Marx
+LLOYD|Harold _
+BRZDĄC|Chaplin, 1921
+PIĄTY|_ element
+LEELOO|Jovovich u Bessona
+KORBEN|_ Dallas
+BESSON|Luc _
+MATHILDA|dziewczynka z Leona
+NIKITA|Besson, 1990
+BŁĘKIT|Wielki _ (Besson)
+TAUTOU|Audrey _
+AUDREY|_ Tautou
+AUDREY|_ Hepburn
+JEUNET|Jean-Pierre _
+DRISS|opiekun z Nietykalnych
+FANTOMAS|wróg komisarza Juve
+JUVE|komisarz _ (Funès)
+ŻANDARM|_ z Saint-Tropez
+CRUCHOT|Ludovic _
+FUNES|Louis de _
+GABIN|Jean _ (Wielka iluzja)
+DELON|Alain _
+BELMONDO|Jean-Paul _
+BARDOT|Brigitte _
+DENEUVE|Catherine _
+MARCEAU|Sophie _
+PRYWATKA|Marceau, 1980
+DEPARDIEU|Gérard _
+COTILLARD|Marion _
+PIAF|rola Cotillard (Oscar)
+HUPPERT|Isabelle _
+SEYDOUX|Léa _
+OZON|François _ (8 kobiet)
+HERZOG|Werner _
+KINSKI|Klaus _
+AGUIRRE|_, gniew boży
+WENDERS|Wim _
+DIETRICH|Marlene _
+LOLA|Biegnij, _, biegnij
+TYKWER|Tom _ (Biegnij, Lola)
+BOOT|Das _
+PETERSEN|Wolfgang _
+UPADEK|Ganz jako Hitler
+GANZ|Bruno _
+LENIN|Good Bye, _!
+PERSONA|Bergman, 1966
+FANNY|_ i Aleksander
+MIKKELSEN|Mads _
+MADS|_ Mikkelsen (Hannibal)
+RAUSZ|Na _ (Vinterberg)
+BANDERAS|Antonio _
+ANTONIO|_ Banderas
+TORO|Guillermo del _
+DEL|Guillermo _ Toro
+LABIRYNT|_ fauna
+FAUN|Labirynt _ (del Toro)
+KSZTAŁT|_ wody
+CUARON|Alfonso _
+BIRDMAN|Iñárritu, Oscar 2015
+BABEL|Iñárritu, 2006
+AMORES|_ perros
+PERROS|Amores _
+RASHOMON|Kurosawa, 1950
+KAGEMUSHA|Kurosawa, 1980
+MIFUNE|Toshirō _
+KITANO|Takeshi _
+HANABI|Kitano, Złoty Lew 1997
+SAMARA|dziewczynka z Kręgu
+SADAKO|duch z Ringu
+ZHANG|_ Yimou
+LUSTRO|Tarkowski, 1975
+RUBLOW|Andriej _
+NOSTALGIA|Tarkowski, 1983
+POTIOMKIN|Pancernik _
+PANCERNIK|_ Potiomkin
+ODESSA|schody z Pancernika
+MOSKWA|_ nie wierzy łzom
+LEWIATAN|Zwiagincew, 2014
+SLUMDOG|_. Milioner z ulicy
+ANORA|Oscar 2025
+GORĄCZKA|Pacino kontra De Niro
+MASKA|Jim Carrey, 1994
+SALT|Jolie jako szpieg
+TROJA|Pitt jako Achilles
+ACHILLES|rola Pitta w Troi
+OKJA|Bong Joon-ho, 2017
+BABE|świnka z klasą
+SOLO|film o młodym Hanie
+PAUL|kosmita z komedii (2011)
+BUGSY|Beatty jako gangster
+GIGI|musical, Oscar 1959
+MARTY|Oscar 1956 (Borgnine)
+SKRZYDŁA|pierwszy Oscar (1929)
+LAURA|Preminger, 1944
+GILDA|Rita Hayworth, 1946
+RITA|_ Hayworth
+HAYWORTH|Rita _
+PATTON|generał, Oscar 1971
+REDS|Beatty, 1981
+NAPOLEON|Ridley Scott, 2023
+SHOAH|dokument Lanzmanna
+NANOOK|_ z Północy
+ARIA|_ dla atlety
+BAJON|Filip _
+BAZA|_ ludzi umarłych
+SÓL|_ ziemi czarnej
+ŚMIERĆ|_ jak kromka chleba
+PERŁA|_ w koronie (Kutz)
+ZAWRÓCONY|Kutz, 1994
+LOTNA|Wajda, 1959
+SAMSON|Wajda, 1961
+WSZYSTKO|_ na sprzedaż
+BIESY|Wajda, 1988
+KORCZAK|Wajda, 1990
+WAŁĘSA|_. Człowiek z nadziei
+SPIRALA|Zanussi, 1978
+CONSTANS|Zanussi, Cannes 1980
+KONTRAKT|Zanussi, 1980
+STRUKTURA|_ kryształu
+BLIZNA|Kieślowski, 1976
+SPOKÓJ|Kieślowski, film TV
+DZIEJE|_ grzechu (Borowczyk)
+BOROWCZYK|Walerian _
+WILCZYCA|polski horror (1983)
+KLĄTWA|_ doliny węży
+PIESTRAK|Marek _ (Wilczyca)
+NADZIEJA|Wałęsa. Człowiek z _
+ŻĄDŁO|Newman i Redford (1973)
+BEATTY|Warren _
+WARREN|_ Beatty
+BONNIE|_ i Clyde
+CLYDE|Bonnie i _
+NICHOLS|Mike _ (Absolwent)
+LUMET|Sidney _
+DWUNASTU|_ gniewnych ludzi
+SIDNEY|_ Lumet
+WILDER|Billy _
+BILLY|_ Wilder
+SUNSET|_ Boulevard
+DESMOND|Norma _
+HAWKS|Howard _
+CAPRA|Frank _ (Ich noce)
+KAZAN|Elia _
+HUSTON|John _ (Sokół maltański)
+LEAN|David _ (Most na Kwai)
+LAWRENCE|_ z Arabii
+ŻYWAGO|Doktor _ (Lean)
+OMAR|_ Sharif
+SHARIF|Omar _
+KWAI|Most na rzece _
+MOST|_ na rzece Kwai
+BEN|_-Hur z Hestonem
+HESTON|Charlton _ (Ben-Hur)
+SPARTAKUS|Kirk Douglas, 1960
+KIRK|_ Douglas (Spartakus)
+DOUGLAS|Kirk _
+DOUGLAS|Michael _ (Wall Street)
+MICHAEL|_ Douglas
+GEKKO|Gordon _ (Wall Street)
+GORDON|_ Gekko
+CHINATOWN|Polański z Nicholsonem
+JACK|_ Nicholson
+JAKE|_ Gittes (Chinatown)
+SET|plan zdjęciowy (ang.)
+CUT|komenda reżysera (ang.)
+AKCJA|kamera, _!
+TAKE|ujęcie (ang.)
+SHOT|kadr, zdjęcie (ang.)
+WRAP|koniec zdjęć (ang.)
+BOOM|mikrofon na tyczce
+EGG|easter _ w filmie
+EASTER|_ egg (ukryty żart)
+FANDOM|fani serialu razem
+BINGE|_-watching
+MARATON|odcinek za odcinkiem
+RAMÓWKA|program stacji TV
+TELEWIDZ|ogląda programy w domu
+STREAMING|oglądanie online
+SPIN|_-off
+CIĘCIE|zmiana ujęcia w montażu
+FLASHBACK|retrospekcja (ang.)
+NARRATOR|głos opowiadający
+PROLOG|scena przed czołówką
+EPILOG|scena po finale
+SCENOGRAF|projektuje plan
+GAFFER|szef oświetlenia (ang.)
+GRIP|technik na planie (ang.)
+SCENOPIS|plan ujęć filmu
+PITCH|prezentacja pomysłu
+BOX|_ office
+OFFICE|box _
+DALEJ|i jeszcze _! (Buzz)
+DOSKONAŁY|Nikt nie jest _ (1959)
+ŁYŻKA|Nie ma _ (Matrix)
+CARAMBA|ay _ (Bart)
+COWABUNGA|okrzyk Żółwi Ninja
+SPARTA|To jest _! (300)
+LEONIDAS|król z filmu 300
+WAKANDA|_ forever
+MARTINI|drink Bonda
+SPECTRE|organizacja Blofelda
+BLOFELD|szef organizacji SPECTRE
+ODDJOB|zabójca z melonikiem
+SKYFALL|Bond, 2012
+MOONRAKER|Bond w kosmosie (1979)
+OCTOPUSSY|Bond, 1983
+GOLDENEYE|Bond, 1995
+CASINO|_ Royale
+ROYALE|Casino _
+CHIFFRE|Le _ (Mikkelsen)
+VESPER|_ Lynd
+FELIX|_ Leiter (CIA)
+LEITER|Felix _
+WALTHER|_ PPK
+BROCCOLI|Albert R. _ (Bond)
+ZORIN|Max _ (Walken)
+HONEY|_ Ryder (Doktor No)
+ANDRESS|Ursula _
+SILVA|Raoul _ (Skyfall)
+SAFIN|Lyutsifer _
+MADELEINE|_ Swann
+MARTIN|Aston _ (Bond)
+OWEN|Clive _
+REED|Oliver _ (Gladiator)
+KILMER|Val _
+NOLTE|Nick _ (48 godzin)
+CAAN|James _ (Sonny Corleone)
+DUVALL|Robert _ (Tom Hagen)
+ROURKE|Mickey _
+WALKEN|Christopher _
+PACINO|Al _ (Scarface)
+NIRO|Robert De _
+PEGG|Simon _
+FROST|Nick _ (Hot Fuzz)
+WRIGHT|Edgar _
+WYSYP|_ żywych trupów (Pegg)
+BACON|Kevin _ (Footloose)
+GOLDBLUM|Jeff _
+NEILL|Sam _ (Park Jurajski)
+SPADER|James _ (Czarna lista)
+TURTURRO|John _ (Jesus Quintana)
+BUSCEMI|Steve _ (Fargo)
+MACY|William H. _ (Fargo)
+MCDORMAND|Frances _
+GUNDERSON|Marge _ (Fargo)
+BRIDGES|Jeff _ (Lebowski)
+GOODMAN|John _ (Lebowski)
+LANGE|Jessica _
+BASINGER|Kim _
+INSTYNKT|Nagi _
+PFEIFFER|Michelle _ (Catwoman)
+SARANDON|Susan _
+SPACEK|Sissy _ (Carrie)
+HAWKE|Ethan _
+LINKLATER|Richard _ (Boyhood)
+BOYHOOD|Linklater, 2014
+DAVIS|Geena _ (Thelma)
+TURNER|Kathleen _
+MOORE|Julianne _
+HOFFMAN|Philip Seymour _
+PIKACHU|Detektyw _ (2019)
+SONIC|szybki jeż z kina
+MARIO|Super _ Bros. Film
+LUIGI|brat Mario (film 2023)
+LARA|_ Croft (Jolie)
+TOMB|_ Raider
+DOOM|film wg gry (2005)
+HALO|serial wg gry (2022)
+FALLOUT|serial wg gry (2024)
+LAST|The _ of Us (HBO)
+JOEL|bohater The Last of Us
+ELLIE|podopieczna Joela
+ARCANE|serial o Piltover
+JINX|siostra Vi (Arcane)
+VI|siostra Jinx (Arcane)
+UNCHARTED|film z Hollandem (2022)
+DRAKE|Nathan _ (Uncharted)
+MORTAL|_ Kombat (film)
+KOMBAT|Mortal _
+RESIDENT|_ Evil (film)
+ALICE|bohaterka Resident Evil
+SILENT|_ Hill (horror)
+TETRIS|film o grze (2023)
+BARBIE|Gerwig, 2023
+GERWIG|Greta _ (Barbie)
+GRETA|_ Gerwig
+OPPIE|Oppenheimer zdrobniale
+TRINITY|test bomby (Oppenheimer)
+GROVES|generał z Oppenheimera
+STRAUSS|Lewis _ (Downey Jr.)
+NOLAN|reżyser Oppenheimera
+OFFICE|The _ (Gervais)
+SHOGUN|serial z Toranagą
+BEAR|The _ (serial kucharski)
+CARMY|kucharz z The Bear
+LUMON|firma z Rozdzielenia
+LASSO|Ted _
+FLEABAG|serial Waller-Bridge
+RAGNAR|_ Lothbrok
+LAGERTHA|wojowniczka z Wikingów
+ROLLO|brat Ragnara
+FLOKI|szkutnik z Wikingów
+OUTLANDER|serial o Claire i Jamiem
+JAMIE|_ Fraser (Outlander)
+LUTHER|detektyw Idrisa Elby
+ELBA|Idris _
+IDRIS|_ Elba
+DOWNTON|_ Abbey
+CRAWLEY|rodzina z Downton
+CZARNOBYL|miniserial HBO (2019)
+LEGASOW|Walerij _
+KOMPANIA|_ braci (HBO)
+PACYFIK|serial HBO (2010)
+RZYM|serial HBO (2005)
+DEADWOOD|western HBO
+EUPHORIA|serial z Zendayą
+RUE|_ Bennett (Euphoria)
+WHITE|The _ Lotus
+LOTUS|The White _
+BARRY|serial HBO z Haderem
+VEEP|serial z Louis-Dreyfus
+GIRLS|serial Leny Dunham
+ENTOURAGE|serial HBO o Hollywood
+WIRE|The _ (Prawo ulicy)
+SZEŚĆ|_ stóp pod ziemią
+FISHER|rodzina z Sześciu stóp
+HOŻY|_ doktorzy
+TURK|kumpel J.D.
+COX|doktor _ (Hoży doktorzy)
+SUITS|serial z Meghan Markle
+HARVEY|_ Specter (Suits)
+ARROW|serial o łuczniku DC
+DAREDEVIL|niewidomy heros Marvela
+PUNISHER|mściciel Marvela
+BOYS|The _ (Amazon)
+BUTCHER|Billy _ (The Boys)
+HOMELAND|serial o agentce CIA
+BRODY|Nicholas _ (Homeland)
+CARRIE|_ Mathison
+JACK|_ Bauer (24 godziny)
+BAUER|Jack _ (24 godziny)
+SKAZANY|_ na śmierć (serial)
+SCOFIELD|Michael _ (Prison Break)
+LUPIN|serial z Omarem Sy
+ASSANE|_ Diop (Lupin)
+SKAM|norweski serial (2015)
+BORGEN|duński serial polityczny
+MOST|_ nad Sundem (serial)
+WALLANDER|szwedzki komisarz
+SALANDER|Lisbeth _
+LISBETH|_ Salander
+BLOMKVIST|Mikael _
+RAPACE|Noomi _
+NOOMI|_ Rapace
+MARA|Rooney _
+KRÓL|serial o Szapirze (2020)
+SZAPIRO|Jakub _ (Król)
+SZPILKI|_ na Giewoncie
+PRAWO|_ Agaty
+AGATA|Prawo _ (TVN)
+RODZINA|_ zastępcza (Polsat)
+ŚWIAT|_ według Kiepskich
+PRZYGODY|_ pana Michała
+MICHAŁ|Przygody pana _
+WAKACJE|_ z duchami (serial)
+PODRÓŻ|_ za jeden uśmiech
+UŚMIECH|Podróż za jeden _
+TAJEMNICA|_ Enigmy (serial)
+ENIGMA|Tajemnica _ (serial)
+PAN|_ Samochodzik i templariusze
+CZARNE|_ chmury (serial)
+CHMURY|Czarne _
+BYŁ|_ sobie człowiek
+BYŁO|_ sobie życie
+MAESTRO|mędrzec z Było sobie
+BARBAPAPA|różowy zmiennokształtny
+MUPPET|_ Show (Kermit)
+PINGU|bohater z plasteliny
+GARFIELD|kot z lasagne (film)
+ODIE|pies Garfielda
+SNOOPY|pies z Fistaszków
+CHARLIE|_ Brown (Fistaszki)
+TINTIN|Spielberg, 2011
+OBELIX|rola Depardieu
+ASTERIX|_ i Obelix (film)
+LUCKY|_ Luke (film)
+HILL|Terence _
+TERENCE|_ Hill (Trinity)
+SPENCER|Bud _
+TOMEK|_ Sawyer (film)
+DRAKULA|Coppola, 1992
+DRAKULA|rola Beli Lugosiego
+LUGOSI|Bela _
+KARLOFF|Boris _
+MUMIA|Karloff, 1932
+WILKOŁAK|Lon Chaney Jr. (1941)
+LEE|Christopher _ (Drakula)
+CUSHING|Peter _ (Hammer)
+HAMMER|studio horrorów z UK
+VINCENT|_ Price
+PRICE|Vincent _
+ROBOCOP|Murphy w zbroi
+MATRIX|Reeves, 1999
+DIUNA|film Villeneuve'a (2021)
+DENIS|_ Villeneuve (Diuna)
+ATREIDES|Paul _ (Chalamet)
+HARKONNEN|baron z Diuny
+CHANI|rola Zendayi w Diunie
+STILGAR|rola Bardema w Diunie
+DECKARD|Rick _ (Ford)
+BATTY|Roy _ (Hauer)
+VANGELIS|muzyka do Blade Runnera
+TYRELL|twórca replikantów
+BLADE|_ Runner 2049
+CAMP|estetyka kiczu w kinie
+JUNO|nastoletnia ciąża (2007)
+BLASK|film o pianiście (1996)
+MILK|Penn jako polityk (2008)
+AMY|dokument o Winehouse
+ROCKETMAN|film o Eltonie Johnie
+POKÓJ|Brie Larson, Oscar 2016
+FURIA|Pitt w czołgu (2014)
+CATS|musical z kotami (2019)
+OLIVER|musical, Oscar 1969
+ELYSIUM|Blomkamp, 2013
+DYSTRYKT|_ 9 (Blomkamp)
+LOOPER|_ – Pętla czasu
+POCZĄTEK|Nowy _ (Villeneuve)
+SICARIO|Villeneuve, 2015
+LABIRYNT|Villeneuve z Jackmanem
+WICKED|musical z Glindą (2024)
+GLINDA|dobra czarownica (Oz)
+KONKLAWE|wybór papieża (2024)
+EMILIA|_ Pérez (2024)
+FURIOSA|Mad Max: _ (2024)
+ROZ|robot na wyspie (2024)
+FLOW|kot w powodzi (2024)
+TONY|_ Scott (Top Gun)
+GUS|_ Van Sant
+SANT|Gus Van _
+DANTE|Joe _ (Gremliny)
+LANDIS|John _ (Blues Brothers)
+ZUCKER|bracia _ (Naga broń)
+NIELSEN|Leslie _
+DREBIN|Frank _ (Naga broń)
+NAGA|_ broń (Nielsen)
+PILOT|Czy leci z nami _?
+BROOKS|Mel _ (Płonące siodła)
+WILDER|Gene _
+PRYOR|Richard _ (komik)
+GLINIARZ|_ z Beverly Hills
+FOLEY|Axel _
+AXEL|_ Foley
+CARREY|Jim _ (Maska)
+ACE|_ Ventura
+VENTURA|Ace _
+TRUMAN|_ Show (Carrey)
+SHOW|Truman _
+GRINCH|Carrey w zielonym futrze
+FERRELL|Will _ (Elf)
+STILLER|Ben _ (Zoolander)
+ZOOLANDER|model Stillera
+SANDLER|Adam _
+VAUGHN|Vince _
+OWEN|_ Wilson
+ROGEN|Seth _
+SETH|_ Rogen
+BRADLEY|_ Cooper (Kac Vegas)
+HELMS|Ed _ (Kac Vegas)
+CHOW|pan _ (Kac Vegas)
+ALAN|brodacz z Kac Vegas
+STIFLER|kumpel z American Pie
+BORAT|kazachski reporter
+SACHA|_ Baron Cohen
+ALI|_ G (Baron Cohen)
+BRUNO|modniś z Austrii (Cohen)
+MONTY|_ Python i Święty Graal
+SZCZĘKI|rekin Spielberga (1975)
+BRODY|szeryf ze Szczęk
+QUINT|łowca rekinów ze Szczęk
+AMITY|wyspa ze Szczęk
+BRUCE|rekin-robot ze Szczęk
+ROCKY|Stallone na schodach
+ADRIAN|krzyk Rocky'ego po walce
+OKO|_ tygrysa (Rocky III)
+MOBY|_ Dick (Peck)
+AHAB|Peck jako kapitan
+GORĄCZKA|_ sobotniej nocy
+TRAVOLTA|John _ (Grease)
+GREASE|musical z Travoltą
+SANDY|ukochana Danny'ego
+SKYWALKER|Luke _
+OBCY|_ – ósmy pasażer Nostromo
+TITANIC|Cameron, 1997
+CAMERON|James _ (Titanic)
+WINSLET|Kate _ (Rose)
+RIVER|Doktor Who: _ Song
+JO|_ March (Małe kobietki)
+CJ|_ Cregg (Prezydencki poker)
+DJ|_ Tanner (Pełna chata)
+CU|zbliżenie (ang. skr.)
+LS|plan ogólny (ang. skr.)
+MS|plan średni (ang. skr.)
+WS|szeroki plan (ang. skr.)
+HP|Harry Potter (skr.)
+SW|Star Wars (skr.)
+ST|Star Trek (skr.)
+MI|Mission: Impossible
+MIB|Faceci w czerni (skr.)
+SNL|kabaret NBC (skr.)
+LOTR|Władca Pierścieni (skr.)
+DCEU|filmowe uniwersum DC
+IMDB|filmowa baza danych
+JUREK|_ Kiler
+RYBA|komisarz z Kilera
+FERDYNAND|_ Kiepski (Andrzej Grabowski)
+MARIAN|_ Paździoch
+ARNOLD|_ Boczek
+MARIOLKA|córka Kiepskich
+RYSZARD|_ Ochódzki
+LONGINUS|_ Podbipięta
+HELENA|_ Kurcewiczówna
+DOMOGAROW|Aleksandr _ (Bohun)
+ŻEBROWSKI|Michał _ (Skrzetuski)
+PRZEBITKA|krótkie wtrącone ujęcie
+ZBLIŻENIE|kadr na twarz
+DETAL|plan na przedmiot
+AMERYKAN|plan do kolan (kino)
+OGÓLNY|plan _ (cała scena)
+ŚREDNI|plan _ (od pasa)
+PEŁNY|plan _ (cała postać)
+WOJENNY|film _ (np. Pluton)
+FAMILIJNY|film _
+KIRK|kapitan Enterprise
+SPOCK|Wolkanin z Enterprise
+SCOTTY|inżynier z Enterprise
+SULU|sternik z Enterprise
+UHURA|łącznościowiec Kirka
+KLINGON|wojownik ze Star Treka
+BORG|zbiorowy umysł z kosmosu
+PICARD|kapitan Jean-Luc _
+NIMOY|Leonard _ (Spock)
+SHATNER|William _ (Kirk)
+TREK|Star _
+WOLKANIN|rasa Spocka (po ojcu)
+ŁOWCA|_ androidów (Blade Runner)
+LEIA|księżniczka z kokami
+TUSKEN|rabusie z Tatooine
+MOS|_ Eisley, port na Tatooine
+EISLEY|Mos _
+KESSEL|szlak przemytników (Han)
+BESKAR|stal Mandalorian
+GROGU|zielony malec z mocą
+DIN|_ Djarin (Mandalorianin)
+DJARIN|Din _
+BOBA|_ Fett, łowca nagród
+SOLO|Han _ (Ford)

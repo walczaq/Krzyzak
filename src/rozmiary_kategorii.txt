@@ -1,5 +1,6 @@
 # Największa plansza Razem, którą kategoria układa z samych swoich haseł.
 # Plik robi: node tools/theme_caps.js --write (po dopisaniu haseł do kategorii).
+kino L
 motorsport L
 psyche L
 motoryzacja X4
