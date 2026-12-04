@@ -16,7 +16,7 @@ automatyczny przydział wrzucał np. krokusy do motoryzacji). Para w kategorii m
 
 | Segment | Kategoria (plik) | Teraz | Uwagi |
 |---|---|---|---|
-| A1 | Motorsport (`03_motorsport.txt`) | 699 | F1, rajdy, Dakar, Le Mans, Indy, NASCAR, MotoGP, żużel; brakuje 2-literowych |
+| A1 ✓ | Motorsport (`03_motorsport.txt`) | 3006 | zrobione 2026-12-04: S, M, L 4/4; 2× Duża i większe jeszcze nie (za mało 1–2-literowych), poziomy 8–10 Razem wyłączone |
 | A2 ✓ | Motoryzacja (`13_motoryzacja.txt`) | 3282 | zrobione 2026-12-04: S, M, L 4/4; X2–X4 2–3/4 (7–11 s na planszę, patrz D2) |
 | A3 | AI (`14_ai.txt`) | 32 | SI i uczenie maszynowe, informatyka, roboty, ludzie nauki, SF (Lem, Asimov, Dick, Gibson, Čapek), filmy |
 | A4 | Kino i seriale (`01_kino.txt`) | 250 | |
@@ -69,6 +69,7 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 | D1 | iPhone: manifest strony, żeby po dodaniu do ekranu początkowego działały powiadomienia (iOS 16.4+) |
 | D2 | Duże plansze Razem: generator w Web Workerze (telefon nie przycina się przy 4× Dużej) |
 | D3 | Pomysł A z końcówki gry przeciwko sobie: premia za hasło dzielona według liter (czeka na decyzję Filipa) |
+| D4 | Motorsport do 2× Duża i wyżej: więcej 1–2-literowych odpowiedzi z tematu, potem `node tools/theme_caps.js --write` |
 
 ## Zrobione
 
@@ -77,3 +78,6 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   „Rozwiązywanie solo”, działa na starszych iPhone'ach.
 - 2026-12-04: A2 Motoryzacja 3282 pary (tablice rejestracyjne powiatów i państw, indeksy opon, skróty systemów,
   modele i marki), kategoria do wyboru; test zmyłek odporny na planszę skończoną przed zmyłkami.
+- 2026-12-04: A1 Motorsport 3006 par (kierowcy F1, MotoGP, WSBK, żużel, rajdy, Dakar, Le Mans, IndyCar, NASCAR,
+  tory i zakręty, skróty, zespoły, sponsorzy), kategoria do wyboru. Kategorie mają limit poziomu Razem
+  (`src/rozmiary_kategorii.txt`, `tools/theme_caps.js`); zbyt duże plansze są w lobby wyłączone z opisem.

@@ -49,6 +49,14 @@ function compile() {
     let prev = 0;
     themes.push({ id, name, n: ix.length, ix: ix.map(i => { const d = i - prev; prev = i; return d.toString(36); }).join('.') });
   }
+  // largest "Razem" board a category fills alone (tools/theme_caps.js --write); bigger ladder levels are switched off
+  const capFile = path.join(SRC, 'rozmiary_kategorii.txt');
+  if (fs.existsSync(capFile)) for (const raw of fs.readFileSync(capFile, 'utf8').split('\n')) {
+    const m = raw.trim().match(/^([a-z0-9_]+)\s+([A-Z0-9]+|-)$/);
+    if (!m) continue;
+    const t = themes.find(x => x.id === m[1]);
+    if (!t) warn.push('rozmiary_kategorii.txt: nie ma kategorii ' + m[1]); else t.cap = m[2];
+  }
   for (const i of only) if (!lv[i]) lv[i] = 5;
   const lvStr = Array.from(lv, (x, i) => (bank[i].r ? 0 : x || 3)).join('');
   return { meta: { n: bank.length, lv: lvStr, th: themes }, warn, bank };

@@ -53,6 +53,7 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome`. Błędy �
 - Do zapełnienia plansz kategoria potrzebuje dużo krótkich odpowiedzi (1–4 litery) z hasłami z tematu: skróty, symbole, uzupełnianki, kody.
 - Nowe hasła kategorii dopisuj w nowym pliku banku (np. `src/bank/27_kuchnia.txt` z nagłówkiem `# Kuchnia`) i dodaj `=! Kuchnia` do pliku kategorii.
 - Sprawdzenie zapełniania: `node tools/theme_fill.js ID` (ile plansz S/M/L i drabinki da się ułożyć z samej kategorii).
+- Po dopisaniu haseł do kategorii (od 3000 par): `node tools/theme_caps.js --write` zapisuje `src/rozmiary_kategorii.txt`, czyli największy poziom Razem, jaki kategoria układa sama. Wyższe poziomy są w lobby wyłączone z opisem. Potem `python3 build.py`.
 
 ## Kod gry (skrót)
 

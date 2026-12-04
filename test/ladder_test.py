@@ -48,6 +48,15 @@ async def main():
         info = await C.evaluate("() => { const w = document.getElementById('boardWrap'); return [window.__krz.G.puz.rows, window.__krz.G.puz.cols, w.classList.contains('tall'), w.scrollHeight > w.clientHeight + 50, Math.round(parseFloat(getComputedStyle(document.getElementById('board')).getPropertyValue('--cs')))]; }")
         print('level 10: rows, cols, tall, scrolls, cell px', info, 'made in %.1fs' % (time.time() - t0)); ok &= info[0] == 40 and info[2] and info[3] and info[4] >= 30
         await C.screenshot(path='/tmp/syn/tall.png')
+        # a category that cannot fill the biggest boards switches those levels off and says why
+        await C.goto(BASE); await C.wait_for_timeout(300)
+        caps = {}
+        for th in ('motorsport', 'motoryzacja'):
+            await C.click(f'#themeSeg [data-th="{th}"]'); await C.wait_for_timeout(150)
+            caps[th] = await C.evaluate("() => [[...document.querySelectorAll('#ladSeg button')].map(b => b.disabled ? 0 : 1).join(''), document.getElementById('ladNote').hidden ? '' : document.getElementById('ladNote').textContent, +localStorage.getItem('krzk3:cl'), [...document.querySelectorAll('#ladSeg button')].findIndex(b => b.getAttribute('aria-pressed') === 'true') + 1]")
+        print('ladder with categories:', caps)
+        ok &= caps['motorsport'][0] == '1111111000' and 'do poziomu 7' in caps['motorsport'][1] and caps['motorsport'][3] == 7
+        ok &= caps['motoryzacja'][0] == '1111111111' and caps['motoryzacja'][1] == ''
         await b.close()
     print('ERRORS', json.dumps(errors, ensure_ascii=False)); print('OK' if ok and not errors else 'FAIL'); sys.exit(0 if ok and not errors else 1)
 asyncio.run(main())

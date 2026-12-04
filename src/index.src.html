@@ -237,7 +237,7 @@ h4{margin:14px 0 6px;font-size:17px}
       </div>
       <div id="ladBox" hidden><div class="lbl">Poziom drużyny</div>
       <p class="tag">Połączcie umysły i wejdźcie na wyższe poziomy. Ułożona cała plansza otwiera następny.</p>
-      <div class="seg s5 lad" id="ladSeg"></div></div>
+      <div class="seg s5 lad" id="ladSeg"></div><p class="tag" id="ladNote" hidden></p></div>
       <div id="sizeBox"><div class="lbl">Plansza</div>
       <div class="seg" id="sizeSeg">
         <button type="button" data-v="S">Mała<small>7 × 8</small></button>
@@ -323,7 +323,7 @@ if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < 
 const THEMES = (META && Array.isArray(META.th) ? META.th : []).map(t => {
   const mask = new Uint8Array(BANK.length); let i = 0;
   for (const d of String(t.ix || '').split('.')) { if (!d) continue; i += parseInt(d, 36); if (i < mask.length) mask[i] = 1; }
-  return { id: String(t.id), name: String(t.name), mask, n: +t.n || 0 };
+  return { id: String(t.id), name: String(t.name), mask, n: +t.n || 0, cap: String(t.cap || '') };
 });
 // a category is playable once it has enough clues of its own to fill whole boards with them alone
 const THEME_MIN = 3000;
@@ -338,7 +338,13 @@ const LADDER = [null,
 const LTOP = LADDER.length - 1;
 const coTop = () => Math.max(1, Math.min(LTOP, +LS.get('krzk3:coTop') || 1));
 const ladderOf = lay => { const k = K.sizeOf(lay), i = LADDER.findIndex(x => x && x.s === k); return i > 0 ? i : 0; };
-const ladderButtons = (cl, top) => LADDER.slice(1).map((x, j) => { const v = j + 1, open = v <= top; return `<button type="button" data-v="${v}" aria-pressed="${cl === v}"${open ? '' : ' disabled'}>${open ? v : '🔒'}<small>${x.name}</small></button>`; }).join('');
+// highest ladder level a category can fill with its own clues (src/rozmiary_kategorii.txt); the general category has no limit
+const capOf = th => { const t = th ? themeOf(th) : null; const i = t && t.cap ? LADDER.findIndex(x => x && x.s === t.cap) : -1; return i > 0 ? i : t && t.cap === '-' ? 0 : LTOP; };
+const ladderButtons = (cl, top, cap = LTOP) => LADDER.slice(1).map((x, j) => {
+  const v = j + 1, open = v <= top, fits = v <= cap;
+  return `<button type="button" data-v="${v}" aria-pressed="${cl === v}"${open && fits ? '' : ' disabled'}${fits ? '' : ' title="Za mało haseł w tej kategorii na tak dużą planszę"'}>${!open ? '🔒' : fits ? v : '–'}<small>${x.name}</small></button>`;
+}).join('');
+const capNote = th => { const cap = capOf(th), t = th ? themeOf(th) : null; return t && cap < LTOP ? `W kategorii ${t.name} plansze Razem do poziomu ${cap} (${LADDER[cap].name}). Większe ułożymy, gdy dopiszemy hasła.` : ''; };
 const TCS = [0, 29, 13, 7, 5];
 const choiceLabel = c => {
   const th = c && c.th && themeOf(c.th) ? themeOf(c.th).name : '';
@@ -516,8 +522,10 @@ function renderLobby() {
   $('lvlBox').hidden = !!me.th || !!me.co;
   $('sizeBox').hidden = !!me.co; $('ladBox').hidden = !me.co; $('zmBox').hidden = !!me.co;
   for (const b of $('zmSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.zm));
-  me.cl = Math.max(1, Math.min(coTop(), me.cl));
-  $('ladSeg').innerHTML = ladderButtons(me.cl, coTop());
+  const cap = capOf(me.th);
+  me.cl = Math.max(1, Math.min(coTop(), cap || 1, me.cl));
+  $('ladSeg').innerHTML = ladderButtons(me.cl, coTop(), cap);
+  $('ladNote').textContent = capNote(me.th); $('ladNote').hidden = !capNote(me.th);
   for (const b of $('lvlSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.lv));
   for (const b of $('tcSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.tc));
   for (const b of $('coSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.co));
@@ -571,6 +579,7 @@ $('soloBtn').onclick = () => createSolo();
 //      co: 1 = together (one team score, live games only) }
 async function makeDef(np, first, names, size, c) {
   const lad = c && c.co && LADDER[c.cl] ? LADDER[c.cl] : null;
+  if (lad && c.th && c.cl > capOf(c.th)) { toast('W tej kategorii jest za mało haseł na tak dużą planszę. Wybierz niższy poziom.', 5000); return null; }
   if (lad) size = lad.s;
   toast(K.SIZES[size] && K.SIZES[size].R > 12 ? 'Układam dużą krzyżówkę, to potrwa kilka sekund…' : 'Układam krzyżówkę z nowych haseł…', 15000);
   await new Promise(r => setTimeout(r, 30));
@@ -1474,9 +1483,10 @@ function showResults() {
   if (isCoop()) {
     const sum = st.scores[0] + st.scores[1], all = G.puz.entries.length;
     const done = G.puz.entries.filter(e => e.cells.every(k => st.owner.has(k))).length;
-    const lvNow = ((store.room(G.rid) || {}).c || {}).cl || ladderOf(G.def.lay);
+    const rc0 = (store.room(G.rid) || {}).c || {};
+    const lvNow = rc0.cl || ladderOf(G.def.lay), lvCap = capOf(rc0.th);
     if (st.end === 'full' && lvNow && lvNow >= coTop() && lvNow < LTOP) { LS.set('krzk3:coTop', String(lvNow + 1)); me.cl = lvNow + 1; LS.set('krzk3:cl', String(me.cl)); }
-    const nextBtn = st.end === 'full' && lvNow && lvNow < LTOP && isSeat(G.seat) ? `<button class="btn pri" data-act="next" data-v="${lvNow + 1}" type="button">Poziom ${lvNow + 1}: ${LADDER[lvNow + 1].name}</button>` : '';
+    const nextBtn = st.end === 'full' && lvNow && lvNow < LTOP && lvNow < lvCap && isSeat(G.seat) ? `<button class="btn pri" data-act="next" data-v="${lvNow + 1}" type="button">Poziom ${lvNow + 1}: ${LADDER[lvNow + 1].name}</button>` : '';
     openSheet('Wyniki', `${st.end === 'full' && lvNow ? `<p class="big">Poziom ${lvNow} ukończony!</p>` : ''}<p class="big">${st.end === 'full' && !lvNow ? 'Ułożone! ' : ''}Razem ${sum} pkt</p>
       <p>${st.end === 'time' ? `${st.sim ? 'Skończył się wspólny czas' : `Czas minął: ${esc(nameOfP(st.flag))}`}. Ułożyliście ${done} z ${all} haseł.` : st.end === 'full' ? `Cała plansza ułożona: ${all} haseł.` : st.end === 'quit' ? `Zakończyliście grę. Ułożone hasła: ${done} z ${all}.` : `Przez 6 tur nikt nie położył kafelka. Ułożyliście ${done} z ${all} haseł.`}</p>
       <ol class="res">${[0, 1].map(p => `<li style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${p === G.seat ? ' (Ty)' : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
@@ -1500,8 +1510,9 @@ function newRoomSheet() {
   const c = { th: themeOf(rc.th) ? rc.th : '', lv: rc.lv || me.lv, tc: TCS.includes(rc.tc) ? rc.tc : 0, co: (G.def ? G.def.co === 1 : rc.co === 1) ? 1 : 0,
     cl: Math.max(1, Math.min(coTop(), rc.cl || (G.def ? ladderOf(G.def.lay) : 0) || me.cl)), zm: G.def && G.def.zm ? 1 : rc.zm ? 1 : 0 };
   const draw = () => {
+    c.cl = Math.max(1, Math.min(c.cl, capOf(c.th) || 1));
     $('sheetBody').innerHTML = `<div class="lbl">Kategoria</div><div class="chips" data-k="th">${choiceButtons(c)}</div>
-      ${c.co ? `<div class="lbl">Poziom drużyny</div><div class="seg s5 lad" data-k="cl">${ladderButtons(c.cl, coTop())}</div>` : ''}
+      ${c.co ? `<div class="lbl">Poziom drużyny</div><div class="seg s5 lad" data-k="cl">${ladderButtons(c.cl, coTop(), capOf(c.th))}</div>${capNote(c.th) ? `<p class="tag">${esc(capNote(c.th))}</p>` : ''}` : ''}
       ${c.th || c.co ? '' : `<div class="lbl">Poziom</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${c.lv === v}">${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
       <div class="lbl">Gra</div><div class="seg s2" data-k="co"><button type="button" data-v="0" aria-pressed="${!c.co}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.co}">Razem<small>wspólne kafelki</small></button></div>
       <div class="lbl">${c.co ? 'Czas (wspólny)' : 'Czas (każdy gracz)'}</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
