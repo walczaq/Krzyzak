@@ -3,7 +3,7 @@
 Każdy segment da się zrobić w osobnej sesji Claude Code. Zasady banku, jakości i budowania: `CLAUDE.md`.
 Po skończeniu segmentu: testy, commit, push na `main`, odhacz segment tutaj (z datą i liczbami).
 
-Stan na 2026-12-03. Liczby par w kategoriach: `node tools/meta.js` (linie `theme`).
+Stan na 2026-12-04. Liczby par w kategoriach: `node tools/meta.js` (linie `theme`).
 
 ## A. Kategorie do 3000 par (każda osobno)
 
@@ -17,7 +17,7 @@ automatyczny przydział wrzucał np. krokusy do motoryzacji). Para w kategorii m
 | Segment | Kategoria (plik) | Teraz | Uwagi |
 |---|---|---|---|
 | A1 | Motorsport (`03_motorsport.txt`) | 699 | F1, rajdy, Dakar, Le Mans, Indy, NASCAR, MotoGP, żużel; brakuje 2-literowych |
-| A2 | Motoryzacja (`13_motoryzacja.txt`) | 978 | marki, modele, części, przepisy, drogi, PRL; S już się układa |
+| A2 ✓ | Motoryzacja (`13_motoryzacja.txt`) | 3282 | zrobione 2026-12-04: S, M, L 4/4; X2–X4 2–3/4 (7–11 s na planszę, patrz D2) |
 | A3 | AI (`14_ai.txt`) | 32 | SI i uczenie maszynowe, informatyka, roboty, ludzie nauki, SF (Lem, Asimov, Dick, Gibson, Čapek), filmy |
 | A4 | Kino i seriale (`01_kino.txt`) | 250 | |
 | A5 | Gry i internet (`02_gry.txt`) | 247 | |
@@ -75,3 +75,5 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 - 2026-12-03: kategorie tylko z hasłami tematu (próg 3000), Motorsport + Motoryzacja + AI jako osobne kategorie,
   1504 pary wyścigów i motoryzacji, Razem jednocześnie z drabinką 3×3 → 4× Duża, zmyłki, powiadomienia o ruchu,
   „Rozwiązywanie solo”, działa na starszych iPhone'ach.
+- 2026-12-04: A2 Motoryzacja 3282 pary (tablice rejestracyjne powiatów i państw, indeksy opon, skróty systemów,
+  modele i marki), kategoria do wyboru; test zmyłek odporny na planszę skończoną przed zmyłkami.

@@ -1,0 +1,2303 @@
+# Motoryzacja
+WB|warszawska tablica
+WD|warszawska tablica
+WE|warszawska tablica
+WF|warszawska tablica
+WH|warszawska tablica
+WI|warszawska tablica
+WJ|warszawska tablica
+WK|warszawska tablica
+WN|warszawska tablica
+WT|warszawska tablica
+WU|warszawska tablica
+WW|warszawska tablica
+WX|warszawska tablica
+WY|warszawska tablica
+ES|Skierniewice na tablicy
+EP|Piotrków na tablicy
+LB|Biała Podlaska (tablica)
+RT|Tarnobrzeg na tablicy
+SJ|Jaworzno na tablicy
+SM|Mysłowice na tablicy
+SD|Dąbrowa G. na tablicy
+SH|Chorzów na tablicy
+SL|Ruda Śląska na tablicy
+SI|Siemianowice (tablica)
+SW|Świętochłowice (tablica)
+ID|elektryczna rodzina VW
+CR|Honda _-V
+HR|Honda _-V
+RX|Mazda _-8 z Wanklem
+MX|Mazda _-5
+CX|Mazda _-30
+Q|Audi _5 lub _7
+X|BMW _5 (SUV)
+Z|BMW _4 (roadster)
+A|klasa małego Mercedesa
+S|klasa limuzyny Mercedesa
+G|klasa Mercedesa 4x4
+E|Mercedes klasy _
+TDI|diesel Volkswagena
+TSI|benzyna VW z turbo
+HDI|diesel Peugeota
+CDI|diesel Mercedesa
+DCI|diesel Renault
+JTD|diesel Fiata
+CRDI|diesel Hyundaia
+VTEC|zmienne fazy Hondy
+BAS|asystent hamowania
+TPMS|czujniki ciśnienia opon
+AEB|automatyczne hamowanie
+HUD|wyświetlacz na szybie
+DOT|norma płynu hamulcowego
+SAE|norma lepkości oleju
+API|klasa jakości oleju
+HID|ksenonowe światła
+UTV|pojazd side-by-side
+UFG|sprawdzi twoje OC
+CEPIK|rejestr pojazdów
+GDDKIA|zarządca dróg krajowych
+NA|_ pych (bez silnika)
+DO|auto _ kasacji
+PO|auto _ liftingu
+Z|auto _ salonu
+Z|kupić _ drugiej ręki
+W|auto _ leasingu
+BEZ|auto _ wypadku
+OD|auto dostępne _ ręki
+SLK|roadster Mercedesa
+CLK|coupé Mercedesa
+CLS|sedan-coupé Mercedesa
+SLS|Mercedes mewa (2010)
+GLA|mały SUV Mercedesa
+GLE|duży SUV Mercedesa
+RAV|Toyota _4
+MR|Toyota _2 (roadster)
+CRX|sportowa Honda z lat 80.
+GTR|Godzilla Nissana
+OKO|kocie _ na jezdni
+PAS|_ awaryjny
+SOS|telefon na autostradzie
+WÓZ|auto (pot.)
+FURA|auto (pot.)
+BRYKA|auto (pot.)
+GABLOTA|auto (pot.)
+BLASZAK|dostawczak (pot.)
+RZĘCH|stare auto
+GRAT|stare auto
+GRUCHOT|rozklekotane auto
+ZŁOM|auto do kasacji
+SZROT|złomowisko aut
+KOMIS|sprzedaje używane auta
+SALON|tu kupisz nowe auto
+DILER|sprzedawca aut
+LEASING|auto na firmę
+WSTECZNY|bieg _
+JEDYNKA|pierwszy bieg (pot.)
+DWÓJKA|drugi bieg (pot.)
+TRÓJKA|trzeci bieg (pot.)
+CZWÓRKA|czwarty bieg (pot.)
+PIĄTKA|piąty bieg (pot.)
+SZÓSTKA|bieg po piątce
+JAZDA|_ próbna
+TRASA|droga przejazdu autem
+KOREK|zator na drodze
+ZATOR|korek
+OBJAZD|droga zastępcza
+ZJAZD|z autostrady
+WJAZD|na autostradę
+SKRĘT|w lewo lub w prawo
+PARKING|plac dla aut
+POSTÓJ|zatrzymanie auta
+MYJNIA|tu myjesz auto
+STACJA|_ benzynowa
+PISTOLET|_ dystrybutora
+WĄŻ|_ dystrybutora
+KANISTER|bańka na paliwo
+BAŃKA|kanister
+JEZDNIA|część drogi dla aut
+POBOCZE|skraj drogi
+CHODNIK|obok jezdni
+KRAWĘŻNIK|brzeg chodnika
+ASFALT|nawierzchnia drogi
+BRUK|kamienie na drodze
+ŁBY|kocie _ (bruk)
+DZIURA|w jezdni
+KOLEINA|wgłębienie w asfalcie
+RONDO|skrzyżowanie z wyspą
+ZEBRA|przejście dla pieszych
+PASY|przejście (pot.)
+ESTAKADA|droga na filarach
+WIADUKT|most nad drogą
+TUNEL|droga pod górą
+MOST|droga nad rzeką
+BRAMKA|_ na autostradzie
+MYTO|opłata za drogę
+WINIETA|opłata za autostradę
+ZAKRĘT|_ w prawo (znak)
+STOP|znak ośmiokątny
+ZAKAZ|_ wjazdu
+NAKAZ|_ jazdy w prawo
+OŚMIOKĄT|kształt znaku STOP
+ŚWIATŁA|_ na skrzyżowaniu
+ZIELONE|światło do jazdy
+CZERWONE|światło stój
+ŻÓŁTE|światło przed zmianą
+STRZAŁKA|zielona _
+MANDAT|kara od policjanta
+PUNKTY|_ karne
+DOWÓD|_ rejestracyjny
+POLISA|ubezpieczenie auta
+TABLICE|rejestracyjne
+PROMIL|limit alkoholu
+ALKOMAT|dmuchasz w niego
+KARA|za szybką jazdę
+LIMIT|_ prędkości
+PRĘDKOŚĆ|_ dozwolona
+PIESZY|ma pierwszeństwo
+KIEROWCA|siedzi za kółkiem
+PASAŻER|siedzi obok kierowcy
+PIRAT|_ drogowy
+SZOFER|kierowca (dawn.)
+TIROWIEC|kierowca ciężarówki
+KURIER|dostawczakiem z paczkami
+WARSZTAT|naprawa aut
+BLACHARZ|prostuje karoserię
+LAKIERNIK|maluje auta
+DIAGNOSTA|robi przegląd auta
+EGZAMIN|na prawo jazdy
+KURS|_ prawa jazdy
+TEORIA|egzamin z przepisów
+STŁUCZKA|niegroźna kolizja
+KOLIZJA|zderzenie aut
+WYPADEK|kolizja z rannymi
+KARAMBOL|zderzenie wielu aut
+POMOC|_ drogowa
+LAWETA|wozi rozbite auta
+ORLEN|sponsor Kubicy
+ORLEN|stacja z orłem
+LOTOS|gdańska rafineria
+SHELL|stacja z muszlą
+MOYA|polska sieć stacji
+AMIC|sieć stacji paliw
+STATOIL|dawne stacje Circle K
+MICHELIN|opony z ludzikiem
+BIBENDUM|ludzik Michelina
+GOODYEAR|opony ze skrzydłem
+DUNLOP|brytyjskie opony
+HANKOOK|koreańskie opony
+NOKIAN|fińskie opony zimowe
+DĘBICA|polskie opony
+STOMIL|opony z Olsztyna
+BARUM|czeskie opony
+FULDA|niemieckie opony
+KLEBER|francuskie opony
+YOKOHAMA|japońskie opony
+FIRESTONE|amerykańskie opony
+SAVA|słoweńskie opony
+MATADOR|słowackie opony
+KUMHO|koreańskie opony
+TOYO|japońskie opony
+FALKEN|japońska marka opon
+WOSK|do polerowania lakieru
+PASTA|_ polerska
+SZAMPON|do mycia auta
+ODKURZACZ|do wnętrza auta
+CHOINKA|zapach w aucie
+BOREWICZ|porucznik w Polonezie
+TALON|przydział na auto w PRL
+PEWEX|auta za dewizy w PRL
+POLMOZBYT|sprzedaż aut w PRL
+SYRENKA|auto z PRL (pot.)
+IKARUS|węgierski autobus
+KOMBI|auto z dużym bagażnikiem
+SEDAN|nadwozie z bagażnikiem
+HATCHBACK|nadwozie z klapą
+COUPE|dwudrzwiowe auto
+ROADSTER|dwuosobowy kabriolet
+LIMUZYNA|długie auto z szoferem
+PIKAP|auto z paką
+PAKA|skrzynia pikapa
+TERENÓWKA|auto 4x4
+CROSSOVER|SUV na bazie kompaktu
+MINIVAN|rodzinne auto
+KAMPER|dom na kołach
+PRZYCZEPA|ciągnięta za autem
+NACZEPA|część tira
+CIĄGNIK|_ siodłowy
+CYSTERNA|wozi paliwo
+WYWROTKA|wysypuje ładunek
+AUTOBUS|wozi pasażerów
+AUTOKAR|bus na wycieczki
+MIKROBUS|mały autobus
+TROLEJBUS|autobus z pałąkami
+KARETKA|wóz pogotowia
+RADIOWÓZ|auto policji
+STRAŻACKI|wóz _
+MOTORYNKA|Romet Pony (pot.)
+MOTOROWER|do 50 cm³
+SKUTER|miejski jednoślad
+MOTOCYKL|jednoślad z silnikiem
+CHOPPER|motocykl Easy Ridera
+ENDURO|motocykl w teren
+ŚCIGACZ|sportowy motocykl (pot.)
+NAKED|motocykl bez owiewek
+OWIEWKA|osłona motocykla
+MANETKA|gaz w motocyklu
+SAKWA|torba motocyklowa
+STOPKA|podpórka motocykla
+KUFER|bagażnik motocykla
+HARLEY|amerykański motocykl
+DUCATI|motocykl z Bolonii
+YAMAHA|motocykl z kamertonami
+SUZUKI|Swift lub Vitara
+KAWASAKI|zielone motocykle
+APRILIA|włoski motocykl
+TRIUMPH|brytyjski motocykl
+INDIAN|Scout lub Chief
+BENELLI|motocykl z Pesaro
+VESPA|włoski skuter
+LAMBRETTA|rywalka Vespy
+PIAGGIO|producent Vespy
+HUSQVARNA|motocykle i piły
+SIMSON|motorower z NRD
+DNIEPR|motocykl z koszem
+JUNAK|motocykl ze Szczecina
+SOKÓŁ|przedwojenny motocykl
+KOMAR|motorower Rometu
+KILOWAT|jednostka mocy auta
+KONIE|moc silnika (pot.)
+LITR|pojemność 1000 cm³
+BITURBO|dwie turbosprężarki
+WIRNIK|_ turbiny
+CENTRALNY|_ zamek
+ZAMEK|_ centralny
+PILOT|_ do zamka auta
+TAPICERKA|obicie foteli
+UCHWYT|_ na kubek
+OSŁONA|_ przeciwsłoneczna
+GŁOŚNIK|w drzwiach auta
+SUBWOOFER|basy w bagażniku
+LINKA|_ holownicza
+WTYK|_ do ładowania
+ŚLAD|_ hamowania
+FORD|Henry, taśma produkcyjna
+MAYBACH|Wilhelm, konstruktor
+WANKEL|Felix, wynalazca silnika
+CHRYSLER|Walter, założyciel
+CITROEN|André, założyciel
+RENAULT|Louis, założyciel
+PEUGEOT|rodzina z Sochaux
+ROLLS|Charles, współzałożyciel
+ROYCE|Henry, współzałożyciel
+BENTLEY|W.O., założyciel marki
+DODGE|bracia, założyciele
+BUGATTI|Ettore, założyciel
+MASERATI|bracia z Bolonii
+HONDA|Soichiro, założyciel
+TOYODA|rodzina twórców Toyoty
+CUGNOT|parowy wóz z 1769
+DUNLOP|John, wynalazca opony
+MICHELIN|bracia, opony
+GOODYEAR|Charles, wulkanizacja
+BOSCH|Robert, świece i wtrysk
+IACOCCA|Lee, ojciec Mustanga
+MAREK|Tadeusz, silniki Astona
+CWS|_ T-1, polskie auto z 1920
+TAŃSKI|Tadeusz, konstruktor CWS
+POLSKI|_ Fiat 125p
+MOTOR|polski tygodnik o autach
+TANKOWAĆ|lać paliwo do baku
+PARKOWAĆ|stawiać auto
+COFAĆ|jechać do tyłu
+HAMOWAĆ|wciskać pedał
+SKRĘCAĆ|kręcić kierownicą
+ZAWRACAĆ|nawracać autem
+TRĄBIĆ|używać klaksonu
+RUSZAĆ|startować spod świateł
+PĘDZIĆ|jechać za szybko
+WLEC|_ się w korku
+MAPA|samochodowa _
+ATLAS|_ samochodowy
+SPALINY|z rury wydechowej
+NORMA|_ Euro (spaliny)
+EURO|norma _ 6
+CO|czad ze spalin (wzór)
+NOX|tlenki azotu ze spalin
+SADZA|w filtrze DPF
+CZAD|groźny w spalinach
+GOŁOLEDŹ|lód na jezdni
+MGŁA|włącz przeciwmgielne
+POSTOJOWE|światła _
+DROGOWE|światła _
+AWARYJNE|światła _
+DZIENNEJ|światła do jazdy _
+ODMRAŻACZ|na zamarzniętą szybę
+SZCZOTKA|do śniegu z dachu
+LETNIE|opony na lato
+INDEKS|_ nośności opony
+PROFIL|wysokość boku opony
+BARK|bok bieżnika opony
+STOPKA|_ opony na feldze
+RYSA|na lakierze
+DZWON|wypadek (pot.)
+OBCIERKA|drobna stłuczka
+SZKODA|_ całkowita
+ZNIŻKA|za bezszkodową jazdę
+SKŁADKA|_ OC
+RATY|auto na _
+KREDYT|_ na auto
+OTOMOTO|portal z autami
+GIEŁDA|_ samochodowa
+PISK|_ opon
+ZGRZYT|_ biegów
+WYCIEK|_ oleju
+ZAPCHANY|_ filtr
+ŁADOWANIE|tankowanie elektryka
+KWH|pojemność baterii
+LT|dostawczy VW z lat 80.
+LAND|Toyota _ Cruiser
+VIANO|van Mercedesa
+COUGAR|coupé Forda
+PROBE|coupé Forda z lat 90.
+ORION|sedan z Escorta
+GRANADA|duży Ford z lat 70.
+REKORD|Opel z lat 60.
+SENATOR|duży Opel
+MONZA|coupé Opla
+COMBO|dostawczy Opel
+GT|Opel _ z 1968
+RITMO|Fiat z lat 70.
+REGATA|sedan Fiata
+TEMPRA|Fiat z lat 90.
+MAREA|sedan Fiata z lat 90.
+IDEA|minivan Fiata
+SEDICI|crossover Fiata
+FIORINO|dostawczy Fiat
+STRADA|pikap Fiata
+BARCHETTA|roadster Fiata
+FUEGO|coupé Renault
+SAFRANE|duże Renault
+THALIA|sedan z Clio
+MODUS|minivan Renault
+FLUENCE|sedan Renault
+ARKANA|SUV Renault
+AUSTRAL|SUV Renault
+VISA|Citroën z lat 80.
+DYANE|Citroën z 2CV
+MEHARI|plastikowy Citroën
+XANTIA|Citroën z lat 90.
+EVASION|van Citroëna
+NEMO|dostawczy Citroën
+AMI|mikroauto Citroëna
+CITIGO|najmniejsza Skoda
+SCALA|kompakt Skody
+KAMIQ|mały SUV Skody
+ESTELLE|Skoda 105 i 120
+AROSA|mały Seat
+EXEO|sedan Seata
+TARRACO|duży SUV Seata
+FORMENTOR|crossover Cupry
+BORN|elektryczna Cupra
+SOLENZA|Dacia przed Loganem
+NOVA|Dacia z lat 90.
+LODGY|van Dacii
+DOKKER|dostawcza Dacia
+BIGSTER|duży SUV Dacii
+ATOS|mały Hyundai
+MATRIX|van Hyundaia
+LANTRA|Hyundai z lat 90.
+TERRACAN|SUV Hyundaia
+VELOSTER|asymetryczne coupé
+BAYON|mały SUV Hyundaia
+STARIA|van Hyundaia
+SEPHIA|Kia z lat 90.
+CARENS|van Kii
+SOUL|kanciasta Kia
+OPTIMA|sedan Kii
+CARNIVAL|duży van Kii
+XCEED|uniesiony Ceed
+PRAIRIE|van Nissana z lat 80.
+PIXO|mały Nissan
+NOTE|minivan Nissana
+CUBE|kanciasty Nissan
+ARIYA|elektryczny SUV Nissana
+PULSAR|kompakt Nissana
+LOGO|mała Honda z lat 90.
+STREAM|van Hondy
+ODYSSEY|van Hondy
+PILOT|SUV Hondy
+LEGEND|duża Honda
+INSIGHT|hybryda Hondy
+TRIBUTE|SUV Mazdy
+PREMACY|van Mazdy
+XEDOS|Mazda z lat 90.
+DEMIO|mała Mazda
+COSMO|pierwsza Mazda z Wanklem
+LEVORG|kombi Subaru
+SOLTERRA|elektryczne Subaru
+CARISMA|średni Mitsubishi
+SPACE|_ Star, van Mitsubishi
+ECLIPSE|coupé Mitsubishi
+SIGMA|duży Mitsubishi
+GRANDIS|van Mitsubishi
+SHOGUN|Pajero na Wyspach
+SPLASH|mały Suzuki
+LIANA|sedan Suzuki
+WAGON|_ R, mały Suzuki
+KIZASHI|sedan Suzuki
+SX|Suzuki _4
+CELERIO|mały Suzuki
+SWACE|kombi Suzuki
+PASEO|coupé Toyoty
+TERCEL|mała Toyota
+CRESSIDA|duża Toyota z lat 80.
+PREVIA|van Toyoty
+PICNIC|van Toyoty z lat 90.
+VERSO|van Toyoty
+URBAN|_ Cruiser
+PROACE|van Toyoty
+TUNDRA|duży pikap Toyoty
+TACOMA|pikap Toyoty w USA
+SEQUOIA|duży SUV Toyoty
+SIENNA|van Toyoty w USA
+VENZA|crossover Toyoty
+CENTURY|limuzyna Toyoty
+SONETT|sportowy Saab
+XJ|limuzyna Jaguara
+XK|coupé Jaguara
+XF|sedan Jaguara
+XE|mały sedan Jaguara
+VELAR|Range Rover _
+VANTAGE|sportowy Aston Martin
+DB|Aston Martin _5 Bonda
+VANQUISH|Aston Martin
+DBS|_ Superleggera, Aston
+BENTAYGA|SUV Bentleya
+MULSANNE|limuzyna Bentleya
+GHOST|Rolls-Royce _
+PHANTOM|Rolls-Royce _
+CULLINAN|SUV Rolls-Royce'a
+WRAITH|Rolls-Royce _
+SPECTRE|elektryczny Rolls
+MONDIAL|Ferrari z lat 80.
+PORTOFINO|Ferrari kabriolet
+FF|Ferrari z napędem 4x4
+ESPADA|Lamborghini z lat 60.
+JALPA|Lamborghini z lat 80.
+SIAN|hybrydowe Lamborghini
+LM|Lamborghini _002 (4x4)
+DIVO|Bugatti z 2018
+EB|Bugatti _110
+SPEEDTAIL|McLaren z 2019
+ELVA|roadster McLarena
+ARTURA|hybrydowy McLaren
+F|McLaren _1 z 1992
+SPYDER|Porsche 550 _
+TARGA|Porsche 911 _
+AGERA|Koenigsegg _
+JESKO|Koenigsegg _
+REGERA|Koenigsegg _
+GEMERA|Koenigsegg _
+ELISE|lekki Lotus
+EXIGE|Lotus coupé
+EVORA|Lotus 2+2
+ESPRIT|Lotus Bonda
+EMIRA|Lotus z 2021
+ELETRE|elektryczny SUV Lotusa
+SEVEN|Lotus _ (roadster)
+A|Alpine _110 lub _610
+MODEL|Tesla _ S
+SEMI|ciężarówka Tesli
+GIGA|_ Berlin, fabryka Tesli
+ZEEKR|chińska marka Geely
+XPENG|chińska marka EV
+OMODA|chińska marka Chery
+JAECOO|chińska marka Chery
+LEAPMOTOR|chińska marka EV
+HONGQI|chińska limuzyna
+GWM|Great Wall (skrót)
+HAVAL|SUV-y Great Wall
+DONGFENG|chiński koncern aut
+SAIC|właściciel MG
+JAC|chiński producent aut
+VAG|grupa Volkswagena
+PSA|koncern Peugeota
+FCA|Fiat Chrysler (skrót)
+GM|General Motors (skrót)
+MANOMETR|ciśnienie w oponie
+TESTER|_ akumulatora
+KOMPUTER|_ diagnostyczny
+HOLOWNIK|auto pomocy drogowej
+TAPICER|obija fotele aut
+ELEKTRYK|_ samochodowy
+DOSTAWCZE|auto _
+OSOBOWE|auto _
+CIĘŻAROWE|auto _
+TERENOWE|auto _
+SPORTOWE|auto _
+ZABYTKOWE|auto _
+SŁUŻBOWE|auto _
+RODZINNE|auto _
+UŻYWANE|auto _
+OLDTIMER|zabytkowe auto
+KLASYK|zabytkowe auto
+HOT|_ rod (przeróbka)
+ROD|hot _
+AUTOGAZ|LPG po polsku
+METAN|główny składnik CNG
+BIOPALIWO|z rzepaku
+RZEPAK|na biodiesel
+GARAŻ|dom dla auta
+WIATA|zadaszenie dla auta
+PODJAZD|przed garażem
+BRAMA|_ garażowa
+PARKOMAT|tu płacisz za postój
+STREFA|płatna _ parkowania
+BLOKADA|_ na koło
+PRAWEJ|zasada _ ręki
+LEWY|_ pas do wyprzedzania
+MANEWR|zmiana pasa
+KOPERTA|miejsce dla inwalidy
+SLALOM|zadanie z pachołkami
+PACHOŁEK|na placu manewrowym
+GÓRKA|ruszanie pod _
+USTĄP|_ pierwszeństwa
+TABLICZKA|pod znakiem drogowym
+KARTA|_ pojazdu
+NALEPKA|_ kontrolna na szybie
+UMOWA|_ kupna-sprzedaży
+AKCYZA|podatek przy imporcie
+TARCIE|w hamulcach
+SIŁA|_ odśrodkowa w zakręcie
+LIDAR|laserowy radar auta
+WAYMO|robotaksówki Google
+PIERŚCIEŃ|_ tłokowy
+SWORZEŃ|_ tłokowy
+KORBA|dawniej do odpalania
+ŁAŃCUCH|_ rozrządu
+NAPINACZ|_ paska
+ROLKA|_ napinacza
+TULEJA|_ cylindra
+BLOK|_ silnika
+POKRYWA|_ zaworów
+POPYCHACZ|_ zaworu
+SPRĘŻYNA|_ zaworowa
+SPRĘŻARKA|_ klimatyzacji
+RURA|_ wydechowa
+KOŃCÓWKA|_ wydechu
+SŁUPEK|_ A przy szybie
+NADKOLE|osłona nad kołem
+LISTWA|ozdobna na drzwiach
+UCHWYT|_ drzwi
+KLAMKA|otwiera drzwi auta
+ZAWIAS|_ drzwi
+USZCZELKA|_ drzwi
+PODNOŚNIK|_ szyby
+KORBKA|do opuszczania szyby
+KONSOLA|_ środkowa
+TUNEL|_ środkowy w aucie
+POKROWIEC|na fotel
+ŚRUBA|_ koła
+SZPILKA|śruba w piaście
+NAKRĘTKA|_ koła
+SZPRYCHA|w kole motocykla
+ŁATKA|na przebitą dętkę
+GUMĘ|złapać _ w trasie
+KOGUT|niebieska lampa (pot.)
+MISIEK|policjant w slangu CB
+KANAŁ|_ 19 w CB radiu
+ODBIÓR|koniec zdania w CB
+GIERKÓWKA|trasa do Katowic (pot.)
+BERLINKA|niedokończona autostrada
+AUTOBAHN|niemiecka autostrada
+ROUTE|_ 66
+STELVIO|przełęcz z agrafkami
+PRAWO|_ jazdy
+RUCH|lewostronny _
+MERCEDES|_-Benz
+BENZ|Mercedes-_
+TRÓJZĄB|logo Maserati
+BYK|logo Lamborghini
+KOŃ|logo Ferrari i Porsche
+LEW|logo Peugeota
+GWIAZDA|logo Mercedesa
+ŚMIGŁO|rzekome logo BMW
+SZEWRONY|logo Citroëna
+ROMB|logo Renault
+KÓŁKA|cztery w logo Audi
+PLEJADY|gwiazdy w logo Subaru
+WĄŻ|logo Alfy Romeo
+KRZYŻ|czerwony w logo Alfy
+SKRZYDŁA|logo Bentleya
+ORZEŁ|logo Orlenu
+MUSZLA|logo Shella
+TYGRYS|maskotka Esso
+DIAMENTY|trzy w logo Mitsubishi
+AM|kategoria na motorower
+OFF|_-road, jazda terenowa
+ROAD|off-_
+RWD|napęd na tył (skrót)
+FWD|napęd na przód (skrót)
+AWD|napęd na wszystkie koła
+DOHC|dwa wałki w głowicy
+ADAC|niemiecki automobilklub
+CHIRON|Bugatti po Veyronie
+VEYRON|Bugatti z 16 cylindrami
+ZYGZAK|bohater Aut (Pixar)
+ZŁOMEK|przyjaciel Zygzaka
+AUTA|film Pixara o wyścigach
+TORETTO|Dominic z serii o autach
+TAXI|Peugeot w filmie Bessona
+BULLITT|Steve McQueen, Mustang
+CHRISTINE|Plymouth Fury z horroru
+HERBIE|żywy Garbus z filmu
+DELOREAN|DMC-12 ze stali
+FORZA|seria gier o autach
+TURISMO|Gran _ na PlayStation
+CLARKSON|Jeremy z The Grand Tour
+HAMMOND|Richard z The Grand Tour
+MAY|James, Kapitan Powolny
+STIG|kierowca w białym kasku
+H|litera żarówek H4 i H7
+V|silnik _8
+M|_ Power w BMW
+MZ|motocykl z Zschopau
+CZ|motocykl ze Strakonic
+DS|luksusowa marka Citroëna
+MG|roadster z Abingdon
+VW|marka Garbusa (skrót)
+TT|roadster Audi
+UP|Volkswagen _!
+KA|najmniejszy Ford
+IQ|mikroauto Toyoty
+EV|skrót: auto na prąd
+AX|Citroën _ z 1986
+BX|Citroën na hydraulice
+ZX|Citroën z 1991
+XM|Citroën z 1989
+RS|_ 6, sportowe Audi
+RR|Range Rover (skrót)
+BP|stacja z zielonym logo
+AS|świetny kierowca
+ZA|siedzieć _ kierownicą
+ABS|nie blokuje kół
+ASR|zapobiega buksowaniu
+ACC|tempomat z radarem
+DPF|filtr do diesla
+EGR|zawór spalin
+LPG|propan-butan
+CNG|gaz ziemny do aut
+NNW|następstwa wypadków
+SUV|modne wysokie auto
+MPV|rodzinny van (skrót)
+TIR|kolos na autostradzie
+VAN|furgon
+BMW|seria 3 lub 5
+KTM|pomarańczowe motocykle
+WSK|Gil, Kos albo Lelek
+WFM|warszawski motocykl
+FSO|producent Warszawy
+FSM|fabryka w Tychach
+ZIŁ|limuzyna Kremla
+UAZ|rosyjski łazik
+DAF|marka z Eindhoven
+MAN|ciężarówka z Monachium
+BYD|chiński gigant EV
+NIO|elektryczne auta z Chin
+DKW|marka z dwusuwami
+AMG|tuner Mercedesa
+GTI|Golf z pazurem
+PZM|organizator rajdów w PL
+ITD|inspekcja na drogach
+GPS|mapy z satelity
+OBD|gniazdo do diagnozy
+LED|nowoczesne oświetlenie
+ROW|_ przydrożny
+BAK|zbiornik w aucie
+LUZ|N w skrzyni
+ŻUK|furgonetka z Lublina
+UNO|Fiat z 1983
+EOS|VW ze składanym dachem
+FOX|brazylijski VW
+MII|bliźniak VW up!
+ZOE|Renault na prąd
+RIO|mała Kia, też miasto
+ATU|sedan Poloneza
+NSU|marka z Neckarsulm
+TVR|brytyjskie auta sportowe
+OSA|polski skuter z PRL
+SAN|autobusy z Podkarpacia
+MAZ|ciężarówka z Mińska
+IFA|ciężarówka W50
+ZAZ|ukraiński producent aut
+VAZ|zakłady w Togliatti
+ATV|czterokołowiec terenowy
+MPK|autobusy miejskie
+PKS|dworzec autobusów
+CPN|dawne stacje paliw
+MOL|stacja z Węgier
+OMV|stacja z Austrii
+AUDI|A4 lub A6
+FIAT|126p lub Panda
+OPEL|Astra lub Corsa
+SEAT|Ibiza lub Leon
+JEEP|auto z Willysa
+ŁADA|auto z Togliatti
+SAAB|marka z samolotów
+MINI|_ Cooper
+ARAL|stacja z niebieskim logo
+ESSO|stacja Exxon
+AVIA|sieć stacji paliw
+AZLK|moskiewska fabryka aut
+KRAZ|radziecka ciężarówka
+WORD|ośrodek ruchu drogowego
+ELKA|samochód z literą L
+KASK|obowiązkowy na motocyklu
+DACH|_ panoramiczny
+OGAR|Romet _ 200
+URAL|motocykl z wózkiem
+KOSZ|wózek przy motocyklu
+POLO|Volkswagen od 1975
+GOLF|VW od 1974
+AYGO|bliźniak Citroëna C1
+CEED|Kia ze Słowacji
+LEON|kompakt z Hiszpanii
+CLIO|Renault, Auto Roku 1991
+SAXO|Citroën z lat 90.
+CARO|Polonez _ Plus
+NYSA|furgonetka z PRL
+STAR|ciężarówka _ 266
+TICO|mikroauto Daewoo
+JAZZ|miejska Honda
+LEAF|Nissan na prąd
+JUKE|crossover z Sunderland
+NIVA|Łada 4x4
+ZETA|van Lancii z lat 90.
+ETYLINA|benzyna z PRL
+KORBOWÓD|drąg w silniku
+PANEWKA|wybita w silniku
+ROZRZĄD|układ z wałkiem
+WAŁEK|_ krzywkowy
+CEWKA|daje prąd świecy
+KLUCZYK|otwiera auto
+ALARM|_ samochodowy
+PRĄDNICA|dynamo w starym aucie
+KLEMA|na akumulatorze
+KABLE|do odpalania
+TURBINA|kręci się od spalin
+TŁUMIK|_ końcowy
+SONDA|czujnik tlenu
+LAMBDA|grecka litera w sondzie
+SMAR|_ grafitowy
+TOWOT|gęsty smar
+MISKA|zbiornik oleju
+KARTER|miska olejowa
+BAGNET|sprawdza poziom oleju
+TERMOSTAT|zawór płynu chłodniczego
+GLIKOL|niezamarzający płyn
+BORYGO|płyn z Boryszewa
+ZBIORNIK|_ paliwa
+DMUCHAWA|wiatrak w kabinie
+NAWIEW|_ na nogi
+MOMENT|liczony w Nm
+OBROTY|_ biegu jałowego
+POJEMNOŚĆ|_ bagażnika
+LITRAŻ|ile ma silnik (pot.)
+SKOK|_ zawieszenia
+SPRĘŻANIE|stopień _
+OTTO|Nikolaus, czterosuw
+BOKSER|silnik płaski
+RZĘDOWY|_ sześciocylindrowy
+WIDLASTY|_ ośmiocylindrowy
+HYBRYDA|np. Prius
+BATERIA|serce elektryka
+OGNIWO|_ litowo-jonowe
+LIT|_-jon w baterii
+KOBALT|pierwiastek z baterii
+NIKIEL|w katodzie baterii
+ZASIĘG|ile przejedzie na baku
+ŁADOWARKA|szybka przy autostradzie
+WALLBOX|ładowarka w garażu
+PRĄD|zasila elektryka
+WODÓR|paliwo ogniw
+ETANOL|E10 w benzynie
+ADBLUE|płyn z mocznikiem
+SPRZĘGŁO|_ wielotarczowe
+DOCISK|tarcza i _
+SKRZYNIA|_ automatyczna
+DŹWIGNIA|lewarek biegów
+GAŁKA|na lewarku biegów
+LEWAREK|drążek zmiany biegów
+PÓŁOŚ|wał do koła
+PRZEGUB|łączy półosie
+KARDAN|wał w tylnonapędowym
+AUTOMAT|skrzynia z trybem D
+DSG|skrzynia VW (skrót)
+CVT|przekładnia bezstopniowa
+DYFER|w moście napędowym
+WAHACZ|łączy koło z nadwoziem
+RESOR|sprężyna piórowa
+KOLUMNA|_ zawieszenia
+DRĄŻEK|_ stabilizatora
+ŁOŻYSKO|szumi przy zużyciu
+PIASTA|_ koła
+FELGA|stalowa lub aluminiowa
+OBRĘCZ|_ koła
+KOŁPAK|plastik na feldze
+OPONA|ma bieżnik
+DĘTKA|w środku opony
+BIEŻNIK|min. 1,6 mm
+WENTYL|zawór w kole
+CIŚNIENIE|2,2 bara w oponie
+KOLCE|zakazane w oponach w PL
+ŁAŃCUCHY|śniegowe na koła
+ZIMÓWKI|opony z lamelkami
+ZAPAS|dojazdówka (pot.)
+RĘCZNY|hamulec na lince
+KLOCEK|trze o tarczę
+BĘBEN|hamulec z okładzinami
+ZACISK|ściska tarczę
+SZCZĘKA|w hamulcu bębnowym
+SERWO|_ hamulca
+KAROSERIA|blachy auta
+NADWOZIE|typ _ (sedan)
+PODWOZIE|konserwacja _
+RAMA|szkielet terenówki
+MASKA|_ silnika
+KLAPA|tylne drzwi kombi
+BAGAŻNIK|tył sedana
+DRZWI|_ przesuwne w vanie
+SZYBA|_ boczna
+ZDERZAK|chroni przy stłuczce
+BŁOTNIK|chroni przed chlapaniem
+KLAKSON|sygnał dźwiękowy
+ANTENA|_ rekin na dachu
+SPOILER|_ na klapie
+ATRAPA|osłona chłodnicy
+REFLEKTOR|lampa przednia
+MIGACZ|włącza się dźwignią
+DŁUGIE|światła na pustą drogę
+KSENON|lampa wyładowcza
+HALOGEN|żarówka H7
+ŻARÓWKA|H4 lub H7
+COFANIA|biała lampa _
+KABRIOLET|auto z miękkim dachem
+PIÓRO|guma wycieraczki
+TABLICA|biała z numerem auta
+METALIK|lakier z drobinkami
+RDZA|korozja karoserii
+OKLEINA|zamiast lakieru
+RELINGI|pod bagażnik dachowy
+ZAGŁÓWEK|nad oparciem
+PODUSZKA|airbag po polsku
+KURTYNA|airbag z boku
+ISOFIX|zaczepy fotelika
+FOTELIK|dla dziecka do 150 cm
+DESKA|kokpit auta
+ZEGARY|licznik i obrotomierz
+LICZNIK|pokazuje prędkość
+KONTROLKA|_ oleju
+SCHOWEK|w desce
+DYWANIK|gumowy pod nogi
+PEDAŁ|_ hamulca
+RADIO|w samochodzie
+NAWIGACJA|prowadzi do celu
+TEMPOMAT|stała prędkość na trasie
+KAMERA|_ samochodowa
+CZUJNIK|piszczy przy parkowaniu
+ASYSTENT|_ martwego pola
+AUTOPILOT|samodzielna jazda
+WIĄZKA|kable w aucie
+MASA|minus z akumulatora
+CAN|szyna danych auta
+ECU|komputer silnika
+CHIP|podnosi moc
+TUNING|ulepszanie auta
+GAŚNICA|w bagażniku obowiązkowo
+TRÓJKĄT|wystawiasz przy awarii
+APTECZKA|w aucie na wypadek
+KLUCZ|_ płaski
+NASADKA|do klucza
+TACHOGRAF|w ciężarówce
+ZBIEŻNOŚĆ|geometria kół
+GEOMETRIA|_ kół
+WYWAŻANIE|ciężarki na feldze
+SPALANIE|_ w mieście
+PRZEBIEG|kręcony przez handlarzy
+SETKA|0–100 km/h
+OPÓR|_ toczenia
+POŚLIZG|na lodzie
+KONTRA|wyprowadza z poślizgu
+BĄCZEK|zabawa na pustym placu
+DRIFT|sport poślizgów
+HAMOWANIE|awaryjne _
+ALFA|_ Romeo Giulia
+ROMEO|Alfa _ Stelvio
+FERRARI|Testarossa lub F40
+LAMBO|Urus lub Huracan (pot.)
+PAGANI|marka z San Cesario
+DAIMLER|współtwórca Mercedesa
+SMART|_ Fortwo
+WOŁGA|taksówka w PRL
+MOSKWICZ|auto z AZLK
+ZAPOROŻEC|auto z silnikiem z tyłu
+TRABANT|auto z Zwickau
+WARTBURG|dwusuw z NRD
+SCANIA|ciężarówka z gryfem
+IVECO|ciężarówka z Turynu
+JAGUAR|marka z Coventry
+ROVER|_ 75
+ASTON|auto Bonda: _ Martin
+MARTIN|Aston _ DB5
+MORGAN|auto z drewnianą ramą
+LEXUS|RX lub IS
+ACURA|NSX w USA
+NISSAN|marka z Jokohamy
+DATSUN|_ 240Z
+DAIHATSU|Cuore lub Terios
+ISUZU|_ D-Max
+GENESIS|marka premium z Korei
+DAEWOO|Matiz lub Lanos
+SSANGYONG|Musso lub Rexton
+CHEVROLET|marka z muszką
+CADILLAC|_ Escalade
+PONTIAC|GTO lub Firebird
+PLYMOUTH|Barracuda lub Fury
+LINCOLN|_ Continental
+HUMMER|_ H2
+RAM|pikap z głową barana
+GMC|Sierra lub Yukon
+CORVETTE|_ Stingray
+CAMARO|muscle car Chevroleta
+VIPER|wąż od Dodge'a
+CHARGER|Dodge Toretta
+FIREBIRD|Pontiac Trans Am
+GEELY|chiński koncern
+CHERY|chińskie SUV-y Tiggo
+POLESTAR|marka ze Szwecji i Chin
+CUPRA|marka z Martorell
+ALPINE|marka Renault, A110
+VAUXHALL|marka z Luton
+HOLDEN|Commodore z Australii
+PROTON|auto z Malezji
+TATA|marka Nano z Indii
+SPYKER|marka z Holandii
+RIMAC|Nevera z Chorwacji
+BERTONE|projektant z Turynu
+ZAGATO|nadwozia z Mediolanu
+GIUGIARO|Giorgetto, designer
+ISSIGONIS|Alec, ojciec Mini
+FERRUCCIO|twórca Lamborghini
+HORCH|August, założyciel Audi
+WANDERER|marka z Chemnitz
+BORGWARD|marka Isabelli
+SIMCA|marka z Poissy
+SYRENA|auto z FSM Bielsko
+WARSZAWA|auto z FSO
+KASZLAK|pyrkający Maluch
+HONKER|terenówka z Lublina
+LUBLIN|dostawczak z lat 90.
+JELCZ|wojskowa ciężarówka
+AUTOSAN|autobus H9
+SOLARIS|autobus Urbino
+URSUS|traktor z Warszawy
+BESKID|prototyp auta z Bielska
+ARRINERA|twórca Hussaryi
+IZERA|polski projekt EV
+ROMET|motorowery z Bydgoszczy
+JETTA|VW z bagażnikiem
+BORA|VW z 1998
+VENTO|VW z 1992
+SCIROCCO|coupé Volkswagena
+CORRADO|VW z VR6
+TOUAREG|VW 4x4
+TIGUAN|SUV z Wolfsburga
+TOURAN|siedmioosobowy VW
+SHARAN|bliźniak Alhambry
+ARTEON|następca Passata CC
+AMAROK|VW z paką
+CADDY|VW dla rzemieślnika
+BEETLE|nowy Garbus
+CARAVELLE|VW na 9 osób
+MULTIVAN|van VW z kanapą
+PHAETON|VW z Drezna
+ISETTA|auto z drzwiami z przodu
+BEEMKA|auto z Bawarii (pot.)
+BECZKA|Mercedes W123
+OKULARNIK|Mercedes W210
+SPRINTER|dostawczak z gwiazdą
+VITO|dostawczy Mercedes
+UNIMOG|wielozadaniowy Mercedes
+CAYENNE|pierwszy SUV Porsche
+MACAN|Porsche z Lipska
+PANAMERA|Porsche na cztery osoby
+TAYCAN|Porsche na prąd
+BOXSTER|Porsche bez dachu
+CAYMAN|Porsche coupé z 2005
+CARRERA|Porsche _ GT
+ENZO|Ferrari z 2002
+DINO|_ 246 GT
+ROMA|Ferrari _ (GT)
+MIURA|Lamborghini z V12
+COUNTACH|Lamborghini z lat 70.
+DIABLO|Lamborghini z 1990
+GALLARDO|Lamborghini z 2003
+HURACAN|Lamborghini z 2014
+AVENTADOR|Lamborghini z 2011
+ZONDA|wiatr i Pagani
+HUAYRA|Pagani z 2011
+PANDA|Fiat z Tychów
+PUNTO|Fiat z 1993
+TIPO|Fiat z 1988
+BRAVO|Fiat z 1995
+MULTIPLA|Fiat z 6 fotelami
+SEICENTO|Fiat z Tychów
+CROMA|Fiat z 1985
+DUCATO|duży dostawczy Fiat
+DOBLO|Fiat dla rzemieślnika
+ABARTH|skorpion Fiata
+MEGANE|Renault z 1995
+LAGUNA|Renault z 1994
+ESPACE|Renault van z 1984
+SCENIC|Renault van kompaktowy
+KANGOO|Renault dla rzemieślnika
+TWINGO|mały Renault z 1992
+CAPTUR|mały SUV Renault
+KADJAR|SUV Renault z 2015
+TRAFIC|średni van Renault
+MASTER|duży van Renault
+LOGAN|Dacia z 2004
+SANDERO|Dacia z 2008
+DUSTER|Dacia 4x4
+SPRING|Dacia na prąd
+JOGGER|Dacia na 7 osób
+PARTNER|Peugeot dla rzemieślnika
+BOXER|duży van Peugeota
+XSARA|Citroën z 1997
+PICASSO|Xsara _
+BERLINGO|Citroën dla rzemieślnika
+JUMPER|duży van Citroëna
+ASTRA|Opel z Gliwic
+CORSA|mały Opel z 1982
+VECTRA|Opel z 1988
+KADETT|Opel z lat 80.
+MANTA|Opel coupé
+ASCONA|sedan Opla
+CALIBRA|Opel coupé z 1989
+OMEGA|Opel z 1986
+ZAFIRA|Opel na 7 osób
+MERIVA|Opel minivan
+INSIGNIA|Opel z 2008
+MOKKA|mały SUV Opla
+AGILA|Opel na bazie Suzuki
+TIGRA|Opel coupé z 1994
+FRONTERA|Opel 4x4
+MOVANO|duży van Opla
+VIVARO|średni van Opla
+ADAM|mały Opel z 2012
+FIESTA|Ford z 1976
+FOCUS|Ford z 1998
+MONDEO|Ford z 1993
+ESCORT|Ford z 1968
+SIERRA|Ford z 1982
+SCORPIO|Ford z 1985
+PUMA|Ford coupé z 1997
+KUGA|Ford z Walencji
+CAPRI|Ford z 1969
+TAUNUS|Ford z Kolonii
+GALAXY|siedmioosobowy Ford
+RANGER|Ford z paką
+BRONCO|Ford 4x4
+COROLLA|Toyota od 1966
+YARIS|Toyota z Valenciennes
+AURIS|Toyota z 2006
+PRIUS|hybryda od 1997
+CELICA|Toyota coupé
+SUPRA|Toyota z 1978
+HILUX|Toyota z paką
+AVENSIS|Toyota z Derby
+CARINA|Toyota sedan z lat 80.
+STARLET|Toyota z lat 80.
+CIVIC|Honda z 1972
+ACCORD|Honda z 1976
+PRELUDE|Honda coupé
+NSX|Honda z Senną
+INTEGRA|Honda Type R
+MICRA|mały Nissan z 1982
+PRIMERA|Nissan z 1990
+ALMERA|Nissan z 1995
+QASHQAI|Nissan z Sunderland
+PATROL|Nissan 4x4
+NAVARA|Nissan z paką
+SKYLINE|Nissan GT-R
+SILVIA|Nissan coupé
+SUNNY|Nissan z 1966
+TERRANO|Nissan 4x4 z lat 90.
+MIATA|roadster Mazdy
+IMPREZA|Subaru z WRC
+FORESTER|Subaru SUV
+OUTBACK|uniesione kombi Subaru
+LEGACY|Subaru sedan
+JUSTY|Subaru miejskie
+LANCER|Mitsubishi z WRC
+PAJERO|Mitsubishi z Dakaru
+GALANT|Mitsubishi sedan
+COLT|rewolwer i Mitsubishi
+OUTLANDER|Mitsubishi plug-in
+SWIFT|Suzuki z Esztergom
+VITARA|Suzuki 4x4
+JIMNY|Suzuki terenowe
+IGNIS|mały Suzuki 4x4
+SAMURAI|Suzuki z lat 80.
+ALTO|Suzuki z 1979
+BALENO|Suzuki sedan
+TUCSON|Hyundai z Czech
+GETZ|Hyundai z 2002
+ACCENT|Hyundai sedan
+KONA|Hyundai na prąd
+IONIQ|Hyundai _ 5
+SPORTAGE|Kia z Żyliny
+PICANTO|Kia z 2004
+SORENTO|Kia 4x4
+STINGER|Kia GT
+NIRO|Kia na prąd
+OCTAVIA|Skoda z 1996
+FABIA|Skoda z 1999
+SUPERB|Skoda limuzyna
+KODIAQ|Skoda na 7 osób
+KAROQ|Skoda SUV
+FELICIA|Skoda z 1994
+FAVORIT|Skoda z 1987
+YETI|Skoda 4x4
+ENYAQ|Skoda na prąd
+ROOMSTER|Skoda z 2006
+IBIZA|Seat z 1984
+TOLEDO|Seat sedan
+ATECA|Seat SUV
+ARONA|Seat crossover
+ALHAMBRA|Seat van
+MARBELLA|hiszpańska Panda
+CORDOBA|Seat sedan
+AMAZON|Volvo z 1956
+SAMARA|Łada z 1984
+KALINA|Łada sedan
+VESTA|nowoczesna Łada
+GRANTA|Łada z 2011
+TRUCK|Polonez z paką
+DELTA|Lancia z WRC
+STRATOS|Lancia klinowa
+FULVIA|Lancia z rajdów
+YPSILON|Lancia miejska
+THEMA|Lancia sedan
+GIULIA|Alfa z 1962 i 2016
+GIULIETTA|Alfa z 2010
+SPIDER|Alfa kabriolet
+MITO|Alfa z 2008
+STELVIO|Alfa SUV
+BRERA|Alfa z 2005
+GHIBLI|Maserati sedan
+LEVANTE|Maserati SUV
+WRANGLER|Jeep z odkrytym dachem
+CHEROKEE|Jeep z 1974
+WILLYS|Jeep z II wojny
+RENEGADE|Jeep z Melfi
+COMPASS|Jeep z 2006
+DEFENDER|Land Rover 4x4
+DISCOVERY|Land Rover rodzinny
+EVOQUE|Range Rover z 2011
+RANGE|_ Rover Sport
+IMPALA|Chevrolet z 1958
+AVEO|Chevrolet z 2002
+SPARK|Chevrolet miejski
+CRUZE|Chevrolet z 2008
+LACETTI|Chevrolet z 2004
+MATIZ|Daewoo z FSO
+LANOS|Daewoo z 1997
+NUBIRA|Daewoo z 1997
+ESPERO|Daewoo z 1990
+LEGANZA|Daewoo z 1997
+NEXIA|Daewoo z 1994
+LINIA|_ ciągła na jezdni
+DROGA|_ ekspresowa
+DROGA|_ krajowa
+ULICA|_ jednokierunkowa
+AUT|wypożyczalnia _
+AUT|myjnia _
+DYM|_ z rury wydechowej
+SYK|_ powietrza z opony
+BOK|uderzenie w _ auta
+BAS|dudni z subwoofera
+LÓD|_ na jezdni
+ŚNIEG|łańcuchy na _
+WODA|_ w chłodnicy
+BUDA|zabudowa auta (pot.)
+PLANDEKA|na naczepie
+ŁADUNEK|na pace
+TONA|_ ładowności
+KÓŁKO|kierownica (pot.)
+DECHY|gaz do _
+BRUM|warkot silnika (wykrz.)
+STUK|_ w silniku
+WYCIE|wysoki dźwięk silnika
+WARKOT|głośny pomruk silnika
+DMC|masa całkowita (skrót)
+SKP|stacja kontroli pojazdów
+OSK|szkoła jazdy (skrót)
+ADR|przewóz towarów niebezp.
+DEKRA|przeglądy aut (firma)
+RCZ|coupé Peugeota
+BIPPER|mały van Peugeota
+RIFTER|następca Partnera Tepee
+EXPERT|średni van Peugeota
+TRAVELLER|osobowy van Peugeota
+BT|Mazda _-50 (pikap)
+NV|Nissan _200 (van)
+IX|Hyundai _35
+IS|Lexus _ 200
+RX|Lexus _ (duży SUV)
+LS|Lexus _ (limuzyna)
+NX|Lexus _ (średni SUV)
+UX|Lexus _ (mały SUV)
+ES|Lexus _ 300h
+LC|Lexus _ 500
+LX|Lexus _ (4x4)
+XC|Volvo _90 (SUV)
+EX|Volvo _30 (elektryczne)
+V|Volvo _70 (kombi)
+S|Volvo _60 (sedan)
+A|Audi _6
+R|Audi _8
+I|BMW _3 (elektryczne)
+IX|elektryczny SUV BMW
+CLA|Mercedes _ (coupé)
+GLC|średni SUV Mercedesa
+GLB|kompaktowy SUV Mercedesa
+EQS|elektryczna S-klasa
+EQC|SUV Mercedesa na prąd
+SL|Mercedes _ (roadster)
+ML|poprzednik GLE Mercedesa
+DBX|SUV Astona Martina
+ST|Focus _
+GTD|sportowy diesel VW
+R|Golf _ (najmocniejszy)
+FR|sportowa wersja Seata
+RS|Octavia _
+VRS|sportowa Skoda
+N|Hyundai i30 _
+GR|sportowa Toyota (skrót)
+R|Honda Type _
+NISMO|sportowy Nissan
+STI|sportowe Subaru
+WRX|Subaru _ STI
+JCW|sportowe Mini
+GTA|Alfa 147 _
+HF|Lancia Delta _ Integrale
+GTI|Peugeot 205 _
+VTS|Saxo _
+WRAK|rozbite auto
+TAŚMA|pas do holowania
+KABEL|_ rozruchowy
+LUZY|_ w kierownicy
+PRZÓD|_ auta
+KURS|_ na lotnisko (taxi)
+JAZDA|_ na suwak
+TRASA|_ szybkiego ruchu
+RUCH|_ uliczny
+KORKU|stać w _
+GAZU|dodać _
+LUZIE|toczyć się na _
+PASIE|jazda po prawym _
+COMMON|_ rail w dieslu
+RAIL|common _
+POMPA|_ wtryskowa
+OBNIŻENIE|_ prześwitu (tuning)
+GWINCIE|zawieszenie na _
+ALUFELGI|lekkie obręcze
+ALUSY|alufelgi (pot.)
+NISKI|_ profil opony
+RUNFLAT|opona odporna na kapcia
+KAPEĆ|przebita opona (pot.)
+GUMA|opona (pot.)
+FLAK|kapeć w oponie (pot.)
+LIFTBACK|nadwozie jak Octavia
+FASTBACK|opadający tył dachu
+SHOOTING|_ brake (kombi coupé)
+BRAKE|shooting _
+FURGON|auto dostawcze zamknięte
+KOMBIVAN|auto jak Berlingo
+AUTOSTOP|łapanie okazji
+OBLANY|_ egzamin na prawko
+GL|Mercedes _ 500 (SUV)
+J|indeks opony: 100 km/h
+K|indeks opony: 110 km/h
+L|indeks opony: 120 km/h
+M|indeks opony: 130 km/h
+N|indeks opony: 140 km/h
+P|indeks opony: 150 km/h
+Q|indeks opony: 160 km/h
+R|indeks opony: 170 km/h
+S|indeks opony: 180 km/h
+T|indeks opony: 190 km/h
+U|indeks opony: 200 km/h
+H|indeks opony: 210 km/h
+V|indeks opony: 240 km/h
+W|indeks opony: 270 km/h
+Y|indeks opony: 300 km/h
+Y|Tesla Model _ (kompakt)
+S|Tesla Model _ (sedan)
+X|Tesla Model _ (SUV)
+E|Honda _ (elektryczna)
+E|Jaguar _-Type
+F|Jaguar _-Pace (SUV)
+I|Jaguar _-Pace (elektryk)
+B|Ford _-Max (mały van)
+C|Ford _-Max (kompaktowy)
+S|Ford _-Max (duży van)
+L|Mitsubishi _200
+Z|Nissan 350_
+Q|Infiniti _50 (sedan)
+K|Kia _5 (sedan)
+C|Citroën _3
+T|Volkswagen _-Roc
+B|Mercedes klasy _ (MPV)
+R|Mercedes klasy _ (2006)
+V|Mercedes klasy _ (van)
+X|Mercedes klasy _ (pikap)
+M|Mercedes klasy _ (SUV)
+I|Hyundai _30
+MT|skrzynia ręczna (skrót)
+CV|koń mechaniczny (fr.)
+DC|prąd stały w ładowarce
+EQ|Mercedes _S (elektryk)
+BE|kategoria B z przyczepą
+CE|kategoria C z przyczepą
+DE|kategoria D z przyczepą
+ZR|Honda _-V (SUV)
+BZ|Toyota _4X (elektryk)
+XV|Subaru _ (crossover)
+SS|Chevrolet Camaro _
+SW|kombi Peugeota (skrót)
+VR|silnik _6 Volkswagena
+QV|sportowa Alfa (skrót)
+SF|Ferrari _90 Stradale
+CC|Volkswagen _ (coupé)
+TF|roadster MG (2002)
+HS|SUV marki MG
+FX|Infiniti _ (SUV)
+QX|Infiniti _50 (SUV)
+XT|Cadillac _5 (SUV)
+XR|Ford Escort _3i
+PD|pompowtryskiwacz (skrót)
+GS|Lexus _ (sedan)
+CT|Lexus _ 200h
+RC|Lexus _ F (coupé)
+LM|Lexus _ (van)
+GX|Lexus _ (terenowy)
+RZ|Lexus _ (elektryczny)
+LBX|najmniejszy Lexus
+ID|Volkswagen _.4 (SUV)
+EV|Kia _6
+CX|Mazda _-60
+MX|elektryczna Mazda _-30
+GT|Ford _40
+RS|Ford Focus _
+SL|Mercedes 300 _ Gullwing
+CR|Honda _-Z (hybryda)
+GR|Toyota _ Yaris
+AA|brytyjski ADAC
+RAC|brytyjski automobilklub
+AAA|ADAC w USA
+FAP|filtr cząstek (Peugeot)
+SCR|układ z AdBlue (skrót)
+VVT|zmienne fazy rozrządu
+TFSI|benzyna Audi z turbo
+FSI|wtrysk bezpośredni VW
+GDI|benzynowy wtrysk bezp.
+MPI|wtrysk wielopunktowy
+SPI|wtrysk jednopunktowy
+TDCI|diesel Forda
+SDI|wolnossący diesel VW
+ESC|inna nazwa ESP
+TCS|ASR po angielsku
+DSC|ESP w BMW
+VSC|ESP w Toyocie
+VDC|ESP w Nissanie
+LKA|asystent pasa ruchu
+LDW|alarm zjazdu z pasa
+BSM|kontrola martwego pola
+BLIS|martwe pole w Volvo
+TSR|rozpoznawanie znaków
+ISA|asystent prędkości (UE)
+HSA|ruszanie pod górkę
+HDC|asystent zjazdu
+EPB|elektryczny ręczny
+SRS|system poduszek (skrót)
+ADAS|asystenci kierowcy
+DAB|radio cyfrowe w aucie
+LNG|paliwo ciężarówek (gaz)
+HVO|odnawialny olej napęd.
+BEV|auto w pełni elektryczne
+PHEV|hybryda plug-in (skrót)
+HEV|pełna hybryda (skrót)
+MHEV|miękka hybryda (skrót)
+FCEV|auto na wodór (skrót)
+CCS|wtyk do ładowarek DC
+SOC|stan naładowania (skrót)
+BMS|nadzór baterii auta
+OPC|sportowy Opel (skrót)
+GSI|Opel Insignia _
+VXR|sportowy Vauxhall
+SVR|Range Rover Sport _
+SVJ|Lamborghini Aventador _
+GTB|Ferrari 488 _
+GTS|Porsche 911 Carrera _
+GTE|hybrydowy Golf
+GTC|trzydrzwiowa Astra
+GTV|Alfa Romeo _
+GTO|Pontiac _
+SRT|sportowy Dodge (skrót)
+ATS|kompaktowy Cadillac
+CTS|średni sedan Cadillaca
+SRX|Cadillac _ (SUV)
+ASX|crossover Mitsubishi
+BRZ|Subaru _ (coupé)
+SVX|coupé Subaru z 1991
+FSC|producent Żuka (skrót)
+FSR|producent Tarpana
+ARO|rumuński terenowiec
+ŁUAZ|ukraiński łazik (marka)
+ROBUR|enerdowska ciężarówka
+ABT|tuner aut grupy VW
+RUF|tuner Porsche
+KÓŁ|wymiana _ na zimowe
+OPON|wymiana _
+PYCH|odpalić na _
+ROPA|olej napędowy (pot.)
+VMAX|prędkość maksymalna
+ZERA|od _ do setki
+SETKI|od zera do _
+SETKA|100 km/h (pot.)
+PDK|skrzynia Porsche
+DCT|dwa sprzęgła (skrót)
+EDC|automat Renault (skrót)
+AMT|zautomatyzowany manual
+SMG|automat BMW M (skrót)
+OHV|rozrząd z popychaczami
+OHC|wałek w głowicy (skrót)
+SOHC|jeden wałek w głowicy
+RPM|obroty na minutę (ang.)
+MPG|mile na galon (skrót)
+MPH|mile na godzinę (skrót)
+BAR|jednostka ciśnienia opon
+PSI|ciśnienie opon (USA)
+RON|liczba oktanowa (ang.)
+GITD|inspekcja transportu
+CANARD|system fotoradarów
+CEPIK|ewidencja pojazdów
+MOP|parking przy trasie
+BRD|bezpieczeństwo ruchu
+NCAP|Euro _ (crash testy)
+ASO|autoryzowany serwis
+BLACHY|tablice (pot.)
+POSTÓJ|unieruchomienie > 1 min
+BALONIK|dmuchać w _
+PROMILE|we krwi kierowcy
+MIJANIA|światła _ (krótkie)
+COFANIA|światło _
+STOPU|czerwone światło _
+ODCINKOWY|_ pomiar prędkości
+POMIAR|_ odcinkowy
+STŁUCZKA|drobna kolizja
+KAPOTA|maska (dawniej)
+QUBO|Fiat _ (mały van)
+DUNA|sedan Fiata z lat 80.
+ARNA|Alfa na bazie Nissana
+RZ|Alfa Romeo _ (roadster)
+MUSA|Lancia _ (2004)
+BETA|Lancia _ (lata 70.)
+KARL|mały Opel (2015)
+CITY|Honda _ (sedan)
+VOLT|hybryda Chevroleta
+BOLT|elektryczny Chevrolet
+TRAX|mały SUV Chevroleta
+NEON|Chrysler _ (1994)
+DART|Dodge _ (sedan)
+EDGE|duży SUV Forda
+GHIA|włoskie studio Forda
+LYNK|_ & Co (marka)
+ORA|elektryki GWM (marka)
+WEY|marka premium GWM
+FAW|chiński koncern (Hongqi)
+BAIC|koncern z Pekinu
+GAC|koncern z Kantonu
+HINO|ciężarówki Toyoty
+UD|_ Trucks (Japonia)
+FUSO|ciężarówki Mitsubishi
+SOR|czeskie autobusy
+VDL|holenderskie autobusy
+KAROSA|autobusy z Czech
+SETRA|autokary z Ulm
+NEOPLAN|autokar Skyliner
+OLTCIT|rumuński Citroën
+ZIS|stalinowska limuzyna
+POBIEDA|radziecki sedan z 1946
+CZAJKA|limuzyna GAZ
+IŻ|motocykl z Udmurcji
+MIŃSK|motocykl z Białorusi
+PANNONIA|węgierski motocykl
+PONY|Romet _ (motorower)
+ETZ|motocykl MZ _ 250
+PZINŻ|producent Sokoła (skrót)
+SJ|Suzuki _413 (terenowy)
+MC|Maserati _20
+CCX|Koenigsegg _ (2006)
+FIT|Honda Jazz w Japonii
+TRON|Audi e-_ (elektryk)
+DYFUZOR|element aerodynamiki
+REGULATOR|_ napięcia
+PLATYNKI|styki przerywacza
+KOPUŁKA|_ rozdzielacza
+ŚWIECE|_ żarowe w dieslu
+ŻAROWE|świece _
+DYSZA|_ wtryskiwacza
+KRZYWKA|_ wałka rozrządu
+PASEK|_ wielorowkowy
+ZAMACHOWE|koło _ (dwumasowe)
+DWUMASA|koło zamachowe (pot.)
+SYNCHRON|_ w skrzyni biegów
+ŁĄCZNIK|cięgno stabilizatora
+PRZEWÓD|_ hamulcowy (rurka)
+SKRAPLACZ|chłodnica klimatyzacji
+CZYNNIK|_ chłodniczy (klima)
+KABINOWY|filtr _ (wentylacja)
+PYŁKOWY|filtr _ dla alergików
+POWIETRZA|filtr _ (silnik)
+PALIWA|filtr _ w dieslu
+OLEJU|filtr _
+WYMIANA|_ oleju co 15 tys. km
+LEPKOŚĆ|klasa oleju (SAE)
+ROZRUCH|zimny _ silnika
+ODPALIĆ|uruchomić auto (pot.)
+SZUTER|droga z tłucznia
+KOSTKA|_ brukowa
+KOCIE|_ łby na drodze
+WYRWA|dziura w jezdni
+PROGI|_ zwalniające
+ESKA|zakręt w kształcie S
+AGRAFKA|ciasny zakręt (pot.)
+WIRAŻ|zakręt (dawniej)
+PROSTA|odcinek bez zakrętów
+WĘZEŁ|_ autostradowy
+KONICZYNA|węzeł drogowy (kształt)
+TRĄBKA|węzeł typu _
+ZATOCZKA|_ autobusowa
+AWARYJNY|pas _
+BUSPAS|pas dla autobusów
+SYGNAŁ|_ dźwiękowy (klakson)
+MRUGAĆ|_ światłami
+DZIENNE|światła _ (LED)
+LAMPA|_ przeciwmgielna
+KAMIZELKA|_ odblaskowa
+ZASTĘPCZE|auto _ z OC sprawcy
+WYCENA|_ szkody
+KOSZTORYS|_ naprawy
+CAŁKOWITA|szkoda _
+ZWYŻKA|podwyżka OC po szkodzie
+WYKUP|_ auta z leasingu
+NAJEM|_ długoterminowy
+HANDLARZ|_ używanymi autami
+MIREK|_ handlarz (mem)
+NIEMIEC|_ płakał jak sprzedawał
+KRĘCONY|_ licznik (przebieg)
+KOREKTA|_ licznika
+ZADBANY|_, garażowany
+IGŁA|auto jak _ (pot.)
+PRZEDNIA|szyba _
+MARTWE|_ pole w lusterku
+ROBOTAXI|taksówka bez kierowcy
+UBER|przejazdy z aplikacji
+TAKSIARZ|taksówkarz (pot.)
+KURSANT|uczeń szkoły jazdy
+SUSZARKA|ręczny miernik prędkości
+FOTORADAR|stały pomiar prędkości
+KEYLESS|dostęp bez kluczyka
+WALIZKA|kradzież na _ (keyless)
+YANOSIK|aplikacja dla kierowców
+WAZE|aplikacja nawigacyjna
+REMONT|_ drogi
+ROBOTY|_ drogowe
+BARIERKA|_ energochłonna
+EKRAN|_ akustyczny przy trasie
+SZLABAN|bramka na wjeździe
+PRZEJAZD|_ kolejowy (szlabany)
+ROGATKA|szlaban (dawniej)
+ZWALNIAĆ|zmniejszać prędkość
+REDUKOWAĆ|zrzucać bieg
+WRZUCIĆ|_ luz
+WCISNĄĆ|_ sprzęgło
+ZACIĄGNĄĆ|_ hamulec postojowy
+ZAPIĄĆ|_ pasy
+ZGASIĆ|_ silnik
+WYWAŻYĆ|_ koła (ciężarki)
+GRANDLAND|SUV Opla
+CROSSLAND|Opel _ X
+AMPERA|elektryczny Opel (2011)
+SPEEDSTER|roadster Opla (2000)
+DIPLOMAT|luksusowy Opel (1964)
+ADMIRAL|duży Opel (lata 60.)
+OLYMPIA|Opel _ (lata 30.)
+BLITZ|ciężarówka Opla
+TAIGO|crossover coupé VW
+CRAFTER|duży dostawczak VW
+ILTIS|wojskowy VW (1978)
+TERAMONT|SUV VW (USA: Atlas)
+TAYRON|SUV VW (2024)
+TARO|pikap VW (Toyota)
+SANTANA|sedan VW (1981)
+DERBY|sedan VW z Polo (1977)
+ELROQ|elektryczny SUV Skody
+FORMAN|kombi Favorita
+SCOUT|Octavia _ (terenowa)
+SPACEBACK|Rapid _ (hatchback)
+LAURIN|_ & Klement
+KLEMENT|Laurin & _
+ALTEA|minivan Seata
+MALAGA|sedan Seata (1985)
+RONDA|Seat _ (1982)
+INCA|dostawczy Seat (1995)
+TERRA|Seat _ (van, 1987)
+FURA|Seat _ (1981)
+TAVASCAN|elektryczny SUV Cupry
+TERRAMAR|SUV Cupry (2024)
+KOLEOS|duży SUV Renault
+TALISMAN|sedan Renault (2015)
+AVANTIME|coupé-van Renault
+TWIZY|mikroauto Renault
+SYMBOL|sedan Renault (Clio)
+RAFALE|SUV coupé Renault
+ESTAFETTE|furgon Renault (1959)
+DAUPHINE|Renault _ (1956)
+FLORIDE|kabriolet Renault (1958)
+FREGATE|Renault _ (1951)
+JUMPY|Citroën _ (van)
+CACTUS|Citroën C4 _
+ACADIANE|furgon Citroëna (1978)
+TRACTION|Citroën _ Avant
+KACZKA|Citroën 2CV (pot.)
+BRAVA|Fiat _ (1995)
+SCUDO|Fiat _ (van)
+ULYSSE|Fiat _ (minivan)
+PALIO|Fiat _ (Brazylia)
+SIENA|sedan Fiata z Palio
+ALBEA|sedan Fiata (2002)
+LINEA|sedan Fiata (2007)
+TALENTO|dostawczy Fiat (2016)
+FULLBACK|Fiat _ (pikap)
+FREEMONT|SUV Fiata (Dodge)
+TOPOLINO|Fiat _ (mikroauto)
+ARGENTA|Fiat _ (1981)
+TONALE|SUV Alfy Romeo
+JUNIOR|Alfa Romeo _ (2024)
+ALFASUD|Alfa spod Neapolu (1971)
+ALFETTA|Alfa _ (1972)
+MONTREAL|Alfa _ (coupé V8)
+THESIS|Lancia _ (2002)
+LYBRA|sedan Lancii (1999)
+KAPPA|Lancia _ (1994)
+DEDRA|sedan Lancii (1989)
+PRISMA|Lancia _ (1982)
+PHEDRA|duży van Lancii
+FLAVIA|Lancia _ (1960)
+GAMMA|Lancia _ (1976)
+AURELIA|Lancia _ (1950)
+CROWN|Toyota _ (limuzyna)
+CORONA|Toyota _ (sedan)
+HIACE|dostawcza Toyota
+DYNA|ciężarówka Toyoty
+COASTER|autobus Toyoty
+SOARER|Toyota _ (coupé)
+ALTEZZA|Toyota _ (Lexus IS)
+SHUTTLE|Honda _ (kombi)
+ELEMENT|Honda _ (SUV)
+CONCERTO|Honda _ (1988)
+QUINTET|Honda _ (1980)
+BEAT|Honda _ (roadster kei)
+BLUEBIRD|Nissan _ (od 1959)
+MAXIMA|Nissan _ (V6)
+MURANO|SUV Nissana
+TIIDA|Nissan _ (kompakt)
+PRIMASTAR|średni van Nissana
+INTERSTAR|duży van Nissana
+CHERRY|Nissan _ (lata 80.)
+KUBISTAR|mały van Nissana
+TOWNSTAR|van Nissana (2022)
+LAUREL|Nissan _ (1968)
+CEDRIC|Nissan _ (limuzyna)
+STANZA|Nissan _ (1977)
+SERENA|Nissan _ (minivan)
+VANETTE|Nissan _ (van)
+CABSTAR|lekka ciężarówka Nissana
+ROGUE|Nissan _ (SUV, USA)
+SAPPORO|Mitsubishi _ (coupé)
+STARION|Mitsubishi _ (turbo)
+CANTER|ciężarówka Fuso
+DELICA|Mitsubishi _ (van)
+TRIBECA|Subaru _ (SUV)
+BAJA|Subaru _ (pikap)
+LEONE|Subaru _ (lata 70.)
+ACROSS|Suzuki _ (hybryda)
+CARRY|dostawcze Suzuki
+ELANTRA|sedan Hyundaia
+SONATA|Hyundai _ (sedan)
+TRAJET|minivan Hyundaia
+GALLOPER|terenowy Hyundai
+INSTER|mały elektryk Hyundaia
+GRANDEUR|limuzyna Hyundaia
+PALISADE|duży SUV Hyundaia
+STONIC|mały SUV Kii
+SHUMA|Kia _ (lata 90.)
+MAGENTIS|Kia _ (sedan)
+VENGA|minivan Kii
+PRIDE|Kia _ (mała)
+CLARUS|sedan Kii (1996)
+SEDONA|Kia _ (van)
+MOHAVE|Kia _ (SUV)
+SELTOS|Kia _ (crossover)
+TELLURIDE|duży SUV Kii (USA)
+OPIRUS|limuzyna Kii
+RETONA|terenowa Kia
+TACUMA|minivan Daewoo
+KALOS|poprzednik Aveo
+RACER|Daewoo na bazie Kadetta
+CIELO|następca Racera (Daewoo)
+LEMANS|Daewoo _ (Kadett E)
+MUSSO|pikap SsangYonga
+KORANDO|SsangYong _ (SUV)
+REXTON|duży SUV SsangYonga
+KYRON|SsangYong _ (2005)
+RODIUS|van SsangYonga
+TIVOLI|mały SUV SsangYonga
+ACTYON|SsangYong _ (coupé SUV)
+TORRES|SUV KGM (SsangYong)
+CAPTIVA|SUV Chevroleta
+ORLANDO|minivan Chevroleta
+EPICA|sedan Chevroleta
+EVANDA|Chevrolet _ (Daewoo)
+MALIBU|Chevrolet _ (USA)
+TAHOE|duży SUV Chevroleta
+SUBURBAN|długi SUV Chevroleta
+SILVERADO|pikap Chevroleta
+BLAZER|Chevrolet _ (1969)
+CHEVELLE|Chevrolet _ SS
+CORVAIR|Chevrolet _ (lata 60.)
+COLORADO|pikap Chevroleta (USA)
+EQUINOX|Chevrolet _ (crossover)
+EXPLORER|Ford _ (SUV, 1990)
+FUSION|Ford _ (mały van)
+COURIER|Ford _ (dostawczy)
+CORTINA|Ford _ (lata 60.)
+ANGLIA|Ford _ (Harry Potter)
+CONSUL|Ford _ (1951)
+FALCON|Ford _ (Australia)
+MAVERICK|pikap Forda (2021)
+TAURUS|Ford _ (sedan, USA)
+TOURNEO|osobowy van Forda
+LIGHTNING|Ford F-150 _ (elektr.)
+RAPTOR|Ford Ranger _
+PATRIOT|Jeep _ (2007)
+AVENGER|mały Jeep (2023)
+COMMANDER|Jeep _ (2006)
+GLADIATOR|pikap Jeepa
+WAGONEER|duży SUV Jeepa
+LIBERTY|Jeep _ (USA)
+DURANGO|SUV Dodge'a
+CALIBER|Dodge _ (kompakt)
+NITRO|Dodge _ (SUV)
+JOURNEY|Dodge _ (crossover)
+STEALTH|Dodge _ (coupé)
+HORNET|Dodge _ (2023)
+DEMON|Challenger SRT _
+VOYAGER|Chrysler _ (van)
+PACIFICA|van Chryslera
+SEBRING|Chrysler _ (kabrio)
+CROSSFIRE|Chrysler _ (coupé)
+STRATUS|Chrysler _ (sedan)
+CONCORDE|Chrysler _ (1993)
+VISION|Chrysler _ (Europa)
+ESCALADE|duży SUV Cadillaca
+SEVILLE|Cadillac _ (sedan)
+ELDORADO|Cadillac _ (1953)
+LYRIQ|elektryczny Cadillac
+DEVILLE|Cadillac Coupe _
+FLEETWOOD|Cadillac _ (limuzyna)
+BROUGHAM|Cadillac Fleetwood _
+ALLANTE|Cadillac _ (roadster)
+CATERA|Cadillac _ (Omega)
+CELESTIQ|ręcznie robiony Cadillac
+NAVIGATOR|SUV Lincolna
+AVIATOR|Lincoln _ (SUV)
+REGAL|Buick _ (sedan)
+ENCORE|Buick _ (mały SUV)
+RIVIERA|Buick _ (coupé)
+ENVISION|Buick _ (średni SUV)
+SKYLARK|Buick _ (1953)
+FIERO|Pontiac _ (1984)
+AZTEK|Pontiac _ (SUV)
+SOLSTICE|Pontiac _ (roadster)
+VIBE|Pontiac _ (kombi)
+RIVIAN|amerykańskie elektryki
+LUCID|_ Air (elektryk)
+FISKER|_ Ocean (elektryk)
+NIKOLA|elektryczne ciężarówki
+REVUELTO|Lamborghini _ (V12)
+TEMERARIO|Lamborghini _ (2024)
+URRACO|Lamborghini _ (V8)
+ISLERO|Lamborghini _ (1968)
+JARAMA|Lamborghini _ (1970)
+VENENO|Lamborghini _ (2013)
+REVENTON|Lamborghini _ (2007)
+LAFERRARI|hiperauto Ferrari (2013)
+MODENA|Ferrari 360 _
+PISTA|Ferrari 488 _ (torowe)
+DAYTONA|Ferrari 365 GTB/4 _
+CITAN|mały van Mercedesa
+ACTROS|ciągnik Mercedesa
+ATEGO|ciężarówka Mercedesa
+AROCS|Mercedes _ (budowlany)
+AXOR|Mercedes _ (ciężarówka)
+ECONIC|śmieciarka Mercedesa
+TOURISMO|autokar Mercedesa
+CITARO|autobus Mercedesa
+TRAVEGO|Mercedes _ (autokar)
+PONTON|Mercedes _ (lata 50.)
+VANOS|zmienne fazy w BMW
+ALPINA|tuner BMW
+MONACHIUM|siedziba BMW
+IDRIVE|multimedia BMW
+ALLROAD|Audi A6 _
+SPORTBACK|Audi A5 _
+STUTTGART|miasto Porsche
+COOPER|Mini _ S
+CLUBMAN|Mini _ (kombi)
+PACEMAN|Mini _ (coupé SUV)
+ACEMAN|elektryczny Mini (2024)
+SOVEREIGN|Jaguar XJ _
+DAWN|Rolls-Royce _ (2015)
+CORNICHE|Rolls-Royce _ (kabrio)
+ARNAGE|Bentley _
+AZURE|Bentley _ (kabrio)
+CREWE|siedziba Bentleya
+RAPIDE|czterodrzwiowy Aston
+VALKYRIE|hiperauto Astona (2021)
+LAGONDA|luksusowa marka Astona
+VIRAGE|Aston Martin _ (1988)
+VALHALLA|hybrydowy Aston (V8)
+GAYDON|siedziba Astona Martina
+SENNA|McLaren _ (2018)
+WOKING|siedziba McLarena
+EUROPA|Lotus _ (1966)
+ELAN|Lotus _ (1962)
+EVIJA|elektryczny Lotus
+ECLAT|Lotus _ (1975)
+ELITE|Lotus _ (1957)
+HETHEL|siedziba Lotusa
+BOLIDE|torowe Bugatti
+MOLSHEIM|siedziba Bugatti
+UTOPIA|Pagani _ (2022)
+GRECALE|Maserati _ (SUV)
+SHAMAL|Maserati _ (1990)
+KHAMSIN|Maserati _ (1974)
+MERAK|Maserati _ (1972)
+BORA|Maserati _ (1971)
+INDY|Maserati _ (1969)
+MISTRAL|Maserati _ (1963)
+PRIORA|Łada _ (2007)
+LARGUS|kombi Łady
+XRAY|Łada _ (crossover)
+TROOPER|terenowe Isuzu
+GEMINI|Isuzu _
+DBL|Bolesławiec na tablicy
+DDZ|Dzierżoniów na tablicy
+DGL|Głogów na tablicy
+DJA|Jawor na tablicy
+DKA|Kamienna Góra na tablicy
+DKL|Kłodzko na tablicy
+DLB|Lubań na tablicy
+DLU|Lubin na tablicy
+DLW|Lwówek Śl. na tablicy
+DMI|Milicz na tablicy
+DOA|Oława na tablicy
+DOL|Oleśnica na tablicy
+DPL|Polkowice na tablicy
+DSR|Środa Śl. na tablicy
+DST|Strzelin na tablicy
+DSW|Świdnica na tablicy
+DTR|Trzebnica na tablicy
+DWL|Wołów na tablicy
+DZA|Ząbkowice na tablicy
+DZG|Zgorzelec na tablicy
+DZL|Złotoryja na tablicy
+CAL|Aleksandrów na tablicy
+CBR|Brodnica na tablicy
+CCH|Chełmno na tablicy
+CGD|Golub-Dobrzyń na tablicy
+CIN|Inowrocław na tablicy
+CLI|Lipno na tablicy
+CMG|Mogilno na tablicy
+CNA|Nakło na tablicy
+CRA|Radziejów na tablicy
+CRY|Rypin na tablicy
+CSE|Sępólno na tablicy
+CSW|Świecie na tablicy
+CTU|Tuchola na tablicy
+CWA|Wąbrzeźno na tablicy
+CZN|Żnin na tablicy
+EBE|Bełchatów na tablicy
+EBR|Brzeziny na tablicy
+EKU|Kutno na tablicy
+ELA|Łask na tablicy
+ELC|Łowicz na tablicy
+ELE|Łęczyca na tablicy
+EOP|Opoczno na tablicy
+EPA|Pabianice na tablicy
+EPD|Poddębice na tablicy
+EPJ|Pajęczno na tablicy
+ERA|Radomsko na tablicy
+ERW|Rawa Maz. na tablicy
+ESI|Sieradz na tablicy
+ETM|Tomaszów Maz. na tablicy
+EWE|Wieruszów na tablicy
+EWI|Wieluń na tablicy
+EZD|Zduńska Wola na tablicy
+EZG|Zgierz na tablicy
+LBL|Biłgoraj na tablicy
+LHR|Hrubieszów na tablicy
+LJA|Janów Lub. na tablicy
+LKR|Kraśnik na tablicy
+LKS|Krasnystaw na tablicy
+LLB|Lubartów na tablicy
+LLE|Łęczna na tablicy
+LLU|Łuków na tablicy
+LOP|Opole Lub. na tablicy
+LPA|Parczew na tablicy
+LPU|Puławy na tablicy
+LRA|Radzyń Podl. na tablicy
+LRY|Ryki na tablicy
+LSW|Świdnik na tablicy
+LTM|Tomaszów Lub. na tablicy
+LWL|Włodawa na tablicy
+FKR|Krosno Odrz. na tablicy
+FMI|Międzyrzecz na tablicy
+FNW|Nowa Sól na tablicy
+FSL|Słubice na tablicy
+FSU|Sulęcin na tablicy
+FSW|Świebodzin na tablicy
+FWS|Wschowa na tablicy
+FZA|Żary na tablicy
+FZG|Żagań na tablicy
+KBC|Bochnia na tablicy
+KBR|Brzesko na tablicy
+KCH|Chrzanów na tablicy
+KDA|Dąbrowa Tarn. na tablicy
+KGR|Gorlice na tablicy
+KLI|Limanowa na tablicy
+KMI|Miechów na tablicy
+KMY|Myślenice na tablicy
+KNT|Nowy Targ na tablicy
+KOL|Olkusz na tablicy
+KOS|Oświęcim na tablicy
+KPR|Proszowice na tablicy
+KSU|Sucha Besk. na tablicy
+KTT|Zakopane na tablicy
+KWA|Wadowice na tablicy
+KWI|Wieliczka na tablicy
+WBR|Białobrzegi na tablicy
+WCI|Ciechanów na tablicy
+WG|Garwolin na tablicy
+WGM|Grodzisk Maz. na tablicy
+WGR|Grójec na tablicy
+WGS|Gostynin na tablicy
+WKZ|Kozienice na tablicy
+WL|Legionowo na tablicy
+WLI|Lipsko na tablicy
+WLS|Łosice na tablicy
+WM|Mińsk Maz. na tablicy
+WMA|Maków Maz. na tablicy
+WML|Mława na tablicy
+WND|Nowy Dwór M. na tablicy
+WOR|Ostrów Maz. na tablicy
+WOT|Otwock na tablicy
+WPI|Piaseczno na tablicy
+WPN|Płońsk na tablicy
+WPR|Pruszków na tablicy
+WPU|Pułtusk na tablicy
+WPY|Przysucha na tablicy
+WPZ|Przasnysz na tablicy
+WSC|Sochaczew na tablicy
+WSE|Sierpc na tablicy
+WSK|Sokołów Podl. na tablicy
+WSZ|Szydłowiec na tablicy
+WWE|Węgrów na tablicy
+WWL|Wołomin na tablicy
+WWY|Wyszków na tablicy
+WZU|Żuromin na tablicy
+WZW|Zwoleń na tablicy
+WZY|Żyrardów na tablicy
+OB|Brzeg na tablicy
+OGL|Głubczyce na tablicy
+OK|Kędzierzyn na tablicy
+OKL|Kluczbork na tablicy
+OKR|Krapkowice na tablicy
+ONA|Namysłów na tablicy
+ONY|Nysa na tablicy
+OOL|Olesno na tablicy
+OPR|Prudnik na tablicy
+OST|Strzelce Op. na tablicy
+RBI|Bieszczady na tablicy
+RBR|Brzozów na tablicy
+RDE|Dębica na tablicy
+RJA|Jarosław na tablicy
+RJS|Jasło na tablicy
+RKL|Kolbuszowa na tablicy
+RLA|Łańcut na tablicy
+RLE|Leżajsk na tablicy
+RLS|Lesko na tablicy
+RLU|Lubaczów na tablicy
+RMI|Mielec na tablicy
+RNI|Nisko na tablicy
+RPZ|Przeworsk na tablicy
+RRS|Ropczyce na tablicy
+RSA|Sanok na tablicy
+RSR|Strzyżów na tablicy
+RST|Stalowa Wola na tablicy
+BAU|Augustów na tablicy
+BBI|Bielsk Podl. na tablicy
+BGR|Grajewo na tablicy
+BHA|Hajnówka na tablicy
+BKL|Kolno na tablicy
+BMN|Mońki na tablicy
+BSE|Sejny na tablicy
+BSI|Siemiatycze na tablicy
+BSK|Sokółka na tablicy
+BWM|Wysokie Maz. na tablicy
+BZA|Zambrów na tablicy
+GBY|Bytów na tablicy
+GCH|Chojnice na tablicy
+GCZ|Człuchów na tablicy
+GKA|Kartuzy na tablicy
+GKS|Kościerzyna na tablicy
+GKW|Kwidzyn na tablicy
+GLE|Lębork na tablicy
+GMB|Malbork na tablicy
+GND|Nowy Dwór Gd. na tablicy
+GPU|Puck na tablicy
+GSP|Sopot na tablicy
+GST|Starogard Gd. na tablicy
+GSZ|Sztum na tablicy
+GTC|Tczew na tablicy
+GWE|Wejherowo na tablicy
+SBE|Będzin na tablicy
+SBL|Bieruń na tablicy
+SCI|Cieszyn na tablicy
+SJZ|Jastrzębie na tablicy
+SKL|Kłobuck na tablicy
+SLU|Lubliniec na tablicy
+SMI|Mikołów na tablicy
+SMY|Myszków na tablicy
+SPI|Piekary Śl. na tablicy
+SPS|Pszczyna na tablicy
+SRC|Racibórz na tablicy
+STA|Tarnowskie G. na tablicy
+SWD|Wodzisław na tablicy
+SZA|Zawiercie na tablicy
+SZO|Żory na tablicy
+SZY|Żywiec na tablicy
+TBU|Busko-Zdrój na tablicy
+TJE|Jędrzejów na tablicy
+TKA|Kazimierza W. na tablicy
+TKN|Końskie na tablicy
+TLW|Włoszczowa na tablicy
+TOP|Opatów na tablicy
+TOS|Ostrowiec Św. na tablicy
+TPI|Pińczów na tablicy
+TSA|Sandomierz na tablicy
+TSK|Skarżysko na tablicy
+TST|Starachowice na tablicy
+TSZ|Staszów na tablicy
+NBA|Bartoszyce na tablicy
+NBR|Braniewo na tablicy
+NDZ|Działdowo na tablicy
+NEL|Ełk na tablicy
+NGI|Giżycko na tablicy
+NGO|Gołdap na tablicy
+NIL|Iława na tablicy
+NKE|Kętrzyn na tablicy
+NLI|Lidzbark na tablicy
+NMR|Mrągowo na tablicy
+NNI|Nidzica na tablicy
+NOE|Olecko na tablicy
+NOS|Ostróda na tablicy
+NPI|Pisz na tablicy
+NSZ|Szczytno na tablicy
+NWE|Węgorzewo na tablicy
+PCH|Chodzież na tablicy
+PCT|Czarnków na tablicy
+PGN|Gniezno na tablicy
+PGO|Grodzisk W. na tablicy
+PGS|Gostyń na tablicy
+PJA|Jarocin na tablicy
+PKE|Kępno na tablicy
+PKL|Koło na tablicy
+PKR|Krotoszyn na tablicy
+PKS|Kościan na tablicy
+PMI|Międzychód na tablicy
+PNT|Nowy Tomyśl na tablicy
+POB|Oborniki na tablicy
+POS|Ostrów Wlkp. na tablicy
+POT|Ostrzeszów na tablicy
+PPL|Pleszew na tablicy
+PRA|Rawicz na tablicy
+PSE|Śrem na tablicy
+PSL|Słupca na tablicy
+PSR|Środa Wlkp. na tablicy
+PSZ|Szamotuły na tablicy
+PTU|Turek na tablicy
+PWA|Wągrowiec na tablicy
+PWL|Wolsztyn na tablicy
+PWR|Września na tablicy
+PZL|Złotów na tablicy
+ZBI|Białogard na tablicy
+ZCH|Choszczno na tablicy
+ZDR|Drawsko Pom. na tablicy
+ZGL|Goleniów na tablicy
+ZGR|Gryfino na tablicy
+ZGY|Gryfice na tablicy
+ZKA|Kamień Pom. na tablicy
+ZKL|Kołobrzeg na tablicy
+ZLO|Łobez na tablicy
+ZMY|Myślibórz na tablicy
+ZPL|Police na tablicy
+ZPY|Pyrzyce na tablicy
+ZSD|Świdwin na tablicy
+ZSL|Sławno na tablicy
+ZST|Stargard na tablicy
+ZSW|Świnoujście na tablicy
+ZSZ|Szczecinek na tablicy
+ZWA|Wałcz na tablicy
+PZ|podpoznańska rejestracja
+DWR|tablica spod Wrocławia
+PY|nowsza tablica Poznania
+DX|nowsza tablica Wrocławia
+KK|nowsza tablica Krakowa
+ED|nowsza tablica Łodzi
+WV|Wołomin na nowej tablicy
+HP|tablice radiowozów
+HW|auta Straży Granicznej
+U|początek tablic wojska
+A|nowy wyróżnik Mazowsza
+I|nowy wyróżnik Śląska
+J|nowy wyróżnik Małopolski
+Y|nowe tablice Podkarpacia
+X|nowe tablice Pomorza
+A|Austria (znak auta)
+AM|Armenia (znak auta)
+B|Belgia (znak auta)
+BD|Bangladesz (znak auta)
+BDS|Barbados (znak auta)
+BG|Bułgaria (znak auta)
+BIH|Bośnia (znak auta)
+BRN|Bahrajn (znak auta)
+BS|Bahamy (znak auta)
+BY|Białoruś (znak auta)
+CDN|Kanada (znak auta)
+CH|Szwajcaria (znak auta)
+CO|Kolumbia (znak auta)
+CR|Kostaryka (znak auta)
+CU|Kuba (znak auta)
+D|Niemcy (znak auta)
+DK|Dania (znak auta)
+DZ|Algieria (znak auta)
+E|Hiszpania (znak auta)
+EAK|Kenia (znak auta)
+EAT|Tanzania (znak auta)
+EAU|Uganda (znak auta)
+EC|Ekwador (znak auta)
+ETH|Etiopia (znak auta)
+F|Francja (znak auta)
+FO|Wyspy Owcze (znak auta)
+GBZ|Gibraltar (znak auta)
+GBJ|Jersey (znak auta)
+GBM|Wyspa Man (znak auta)
+GCA|Gwatemala (znak auta)
+GE|Gruzja (znak auta)
+H|Węgry (znak auta)
+HK|Hongkong (znak auta)
+HKJ|Jordania (znak auta)
+HR|Chorwacja (znak auta)
+I|Włochy (znak auta)
+IL|Izrael (znak auta)
+IRQ|Irak (znak auta)
+J|Japonia (znak auta)
+KG|Kirgistan (znak auta)
+KH|Kambodża (znak auta)
+KSA|Arabia Saud. (znak auta)
+KWT|Kuwejt (znak auta)
+KZ|Kazachstan (znak auta)
+L|Luksemburg (znak auta)
+LAR|Libia (znak auta)
+LT|Litwa (znak auta)
+LV|Łotwa (znak auta)
+M|Malta (znak auta)
+MC|Monako (znak auta)
+MD|Mołdawia (znak auta)
+MEX|Meksyk (znak auta)
+MNE|Czarnogóra (znak auta)
+MGL|Mongolia (znak auta)
+MOC|Mozambik (znak auta)
+N|Norwegia (znak auta)
+NL|Holandia (znak auta)
+NMK|Macedonia (znak auta)
+NZ|N. Zelandia (znak auta)
+P|Portugalia (znak auta)
+PK|Pakistan (znak auta)
+PL|Polska (znak auta)
+PY|Paragwaj (znak auta)
+Q|Katar (znak auta)
+RA|Argentyna (znak auta)
+RC|Tajwan (znak auta)
+RCH|Chile (znak auta)
+RI|Indonezja (znak auta)
+RKS|Kosowo (znak auta)
+RL|Liban (znak auta)
+RM|Madagaskar (znak auta)
+RO|Rumunia (znak auta)
+ROK|Korea Płd. (znak auta)
+ROU|Urugwaj (znak auta)
+RP|Filipiny (znak auta)
+RSM|San Marino (znak auta)
+RUS|Rosja (znak auta)
+S|Szwecja (znak auta)
+SGP|Singapur (znak auta)
+SK|Słowacja (znak auta)
+SN|Senegal (znak auta)
+SRB|Serbia (znak auta)
+T|Tajlandia (znak auta)
+TJ|Tadżykistan (znak auta)
+TM|Turkmenistan (znak auta)
+TN|Tunezja (znak auta)
+TR|Turcja (znak auta)
+TT|Trynidad (znak auta)
+UA|Ukraina (znak auta)
+UAE|Emiraty (znak auta)
+UK|Brytania (znak auta)
+USA|Stany (znak auta)
+V|Watykan (znak auta)
+VN|Wietnam (znak auta)
+WAN|Nigeria (znak auta)
+YAR|Jemen (znak auta)
+YV|Wenezuela (znak auta)
+Z|Zambia (znak auta)
+ZA|RPA (znak auta)
+ZW|Zimbabwe (znak auta)
+FL|Liechtenstein: znak auta

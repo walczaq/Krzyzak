@@ -37,7 +37,6 @@ ZNAK|_ drogowy
 P|parking (znak)
 ZIMA|zaskakuje drogowców
 SÓL|na drogach
-OŚ|koła
 TYŁ|_em do kierunku jazdy
 RYK|_ silnika
 MOC|_ silnika
@@ -87,3 +86,6 @@ DŻIP|terenówka (pot.)
 ŁADA|radziecka marka aut
 QUAD|czterokołowiec
 ERKA|karetka (pot.)
+DJ|Jelenia Góra na tablicy
+SB|Bielsko-Biała na tablicy
+MARANELLO|siedziba Ferrari

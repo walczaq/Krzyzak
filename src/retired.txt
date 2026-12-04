@@ -702,3 +702,4 @@ C|litera ce
 P|litera pe
 M|litera em
 Ó|u z kreską
+OŚ|koła
