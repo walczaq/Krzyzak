@@ -18,7 +18,7 @@ automatyczny przydział wrzucał np. krokusy do motoryzacji). Para w kategorii m
 |---|---|---|---|
 | A1 ✓ | Motorsport (`03_motorsport.txt`) | 3006 | zrobione 2026-12-04: S, M, L 4/4; 2× Duża i większe jeszcze nie (za mało 1–2-literowych), poziomy 8–10 Razem wyłączone |
 | A2 ✓ | Motoryzacja (`13_motoryzacja.txt`) | 3282 | zrobione 2026-12-04: S, M, L 4/4; X2–X4 2–3/4 (7–11 s na planszę, patrz D2) |
-| A3 | AI (`14_ai.txt`) | 1484 (w toku) | SI i uczenie maszynowe, informatyka, roboty, ludzie nauki, SF (Lem, Asimov, Dick, Gibson, Čapek), filmy |
+| A3 ✓ | AI (`14_ai.txt`) | 3110 | zrobione 2026-12-04: S, M, L tak; 2× Duża i większe jeszcze nie (za mało 2–3-literowych), poziomy 8–10 Razem wyłączone |
 | A4 | Kino i seriale (`01_kino.txt`) | 250 | |
 | A5 | Gry i internet (`02_gry.txt`) | 247 | |
 | A6 | Psychologia i filozofia (`04_psyche.txt`) | 232 | |
@@ -69,7 +69,7 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 | D1 | iPhone: manifest strony, żeby po dodaniu do ekranu początkowego działały powiadomienia (iOS 16.4+) |
 | D2 | Duże plansze Razem: generator w Web Workerze (telefon nie przycina się przy 4× Dużej) |
 | D3 | Pomysł A z końcówki gry przeciwko sobie: premia za hasło dzielona według liter (czeka na decyzję Filipa) |
-| D4 | Motorsport do 2× Duża i wyżej: więcej 1–2-literowych odpowiedzi z tematu, potem `node tools/theme_caps.js --write` |
+| D4 | Motorsport i AI do 2× Duża i wyżej: więcej 1–3-literowych odpowiedzi z tematu (AI ma 105 różnych 2-literowych, Motoryzacja 218), potem `node tools/theme_caps.js --write` |
 
 ## Zrobione
 
@@ -81,3 +81,7 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 - 2026-12-04: A1 Motorsport 3006 par (kierowcy F1, MotoGP, WSBK, żużel, rajdy, Dakar, Le Mans, IndyCar, NASCAR,
   tory i zakręty, skróty, zespoły, sponsorzy), kategoria do wyboru. Kategorie mają limit poziomu Razem
   (`src/rozmiary_kategorii.txt`, `tools/theme_caps.js`); zbyt duże plansze są w lobby wyłączone z opisem.
+- 2026-12-04: A3 AI 3110 par (uczenie maszynowe i statystyka, programowanie i Unix, historia komputerów,
+  polskie superkomputery, ludzie SI, firmy i modele, roboty, SF: książki, filmy, aktorzy, gry). Niepełne kategorie
+  (poniżej 3000 par) są w lobby ukryte. Pamięć haseł przesyłana drugiemu graczowi jako krótka lista (pole `hs`),
+  bo bitmapa przestała się mieścić w wiadomości przekaźnika przy banku powyżej ok. 19 200 haseł.

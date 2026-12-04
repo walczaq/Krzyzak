@@ -54,8 +54,18 @@ async def main():
         learned = [i for i in solo if str(i) in hb['s']]
         print('B memory: games', hb['g'], 'clues', len(hb['s']), 'of A training clues known:', len(learned), '/', len(solo))
         ok &= hb['g'] == 1 and len(learned) == len(solo)
-        size = await A.evaluate("() => JSON.stringify({ v: 1, t: 'hi', s: 0, nm: 'Filip', cid: 'abcdefgh', h: 'x' }).length")
-        print('hello message bytes with memory ~', size + (len((await A.evaluate("() => btoa(String.fromCharCode(...new Uint8Array((window.__krz.BANK.length + 7) >> 3)))"))) - 1))
+        size = await A.evaluate("() => JSON.stringify(window.__krz.hiMsg(0, 'Filip')).length")
+        print('hello message bytes now:', size)
+        ok &= size <= 4000
+        # a phone that has seen thousands of clues still fits its memory into one relay message (newest clues first)
+        n = await A.evaluate("() => window.__krz.BANK.length")
+        big = {'v': 1, 'g': 400, 's': {str((i * 7919) % n): 1 + i % 400 for i in range(8000)}, 'seeds': []}
+        await A.evaluate("(h) => localStorage.setItem('krzk3:hist', JSON.stringify(h))", big)
+        await A.reload(); await A.wait_for_timeout(500)
+        msg = await A.evaluate("() => window.__krz.hiMsg(0, 'Filip')")
+        size = len(json.dumps(msg, ensure_ascii=False))
+        print('hello message bytes with', len(big['s']), 'seen clues:', size, '| list chars', len(msg.get('hs') or ''))
+        ok &= size <= 4000 and bool(msg.get('hs'))
         await browser.close()
     print('ERRORS:', json.dumps(errors, indent=1, ensure_ascii=False))
     print('OK' if ok and not errors else 'FAIL')

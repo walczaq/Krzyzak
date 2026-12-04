@@ -413,7 +413,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka (zawsze na inne litery niż oddane) i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
-<li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria włącza się, gdy ma co najmniej 3000 haseł (wcześniej widać, ile już jest). Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50).</li>
+<li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria pojawia się na liście, gdy ma co najmniej 3000 haseł. Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50).</li>
 <li><b>Razem</b> (gra na żywo): jeden wspólny stojak z 6 kafelkami i bez tur, kładziecie kiedy chcecie. Każdy kafelek sprawdza się od razu: dobry zostaje, zły wraca (−1). Punkty i czas są wspólne. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo. <b>Przeciwko sobie</b>: ruch na zmianę, wygrywa ten, kto ma więcej punktów.</li>
 <li><b>Czas</b> w grze na żywo działa jak zegar szachowy: każdy ma swoje minuty na całą grę, a odlicza się tylko w jego turze (pierwszy ruch każdego gracza jest za darmo). Komu skończy się czas, ten przegrywa, niezależnie od punktów.</li>
 <li>Telefon pamięta hasła z Waszych gier (wymieniacie się tą pamięcią w pokoju), więc nowa plansza bierze słowa, których jeszcze nie było. Wracają tylko krótkie łączniki typu „i”, „na”, „AR”, za każdym razem z inną podpowiedzią.</li></ul>
@@ -472,6 +472,38 @@ function seenBits() {
   const b64 = btoa(s);
   return b64.length <= 3200 ? b64 : undefined; // ntfy keeps a message as text only up to 4 KB
 }
+// the same as a short list (field hs): sorted bank indices as gaps in 7-bit varints, base64; the newest clues first if it has to be cut
+// (the bitset above stops fitting once the bank has more than ~19 200 clues; older phones read only h and ignore hs)
+const SEEN_LIST_MAX = 3000;
+function seenList() {
+  const all = [];
+  for (const k in hist.s) { const i = +k; if (Number.isInteger(i) && i >= 0 && i < BANK.length) all.push([i, hist.s[k]]); }
+  all.sort((a, b) => b[1] - a[1] || a[0] - b[0]);
+  let keep = all.length;
+  for (let tries = 0; tries < 8; tries++) {
+    const ix = all.slice(0, keep).map(x => x[0]).sort((a, b) => a - b);
+    let s = '', prev = -1;
+    for (const i of ix) { let v = i - prev; prev = i; while (v >= 128) { s += String.fromCharCode((v & 127) | 128); v = Math.floor(v / 128); } s += String.fromCharCode(v); }
+    const b64 = btoa(s);
+    if (b64.length <= SEEN_LIST_MAX) return b64;
+    keep = Math.floor(keep * SEEN_LIST_MAX / b64.length * 0.9);
+  }
+  return undefined;
+}
+function mergeSeenList(b64) {
+  if (typeof b64 !== 'string' || b64.length > 6000 || !/^[A-Za-z0-9+/]*={0,2}$/.test(b64)) return;
+  let s; try { s = atob(b64); } catch (e) { return; }
+  let added = 0, prev = -1, v = 0, mul = 1;
+  for (let k = 0; k < s.length; k++) {
+    const b = s.charCodeAt(k);
+    v += (b & 127) * mul;
+    if (b & 128) { mul *= 128; if (mul > 1 << 28) return; continue; }
+    const i = prev + v; prev = i; v = 0; mul = 1;
+    if (i >= BANK.length) break;
+    if (!(i in hist.s)) { hist.s[i] = hist.g; added++; }
+  }
+  if (added) LS.set(HIST, JSON.stringify(hist));
+}
 function mergeSeenBits(b64) {
   if (typeof b64 !== 'string' || b64.length > 6000 || !/^[A-Za-z0-9+/]*={0,2}$/.test(b64)) return;
   let s; try { s = atob(b64); } catch (e) { return; }
@@ -480,7 +512,7 @@ function mergeSeenBits(b64) {
   for (let i = 0; i < n; i++) if (((s.charCodeAt(i >> 3) >> (i & 7)) & 1) && !(i in hist.s)) { hist.s[i] = hist.g; added++; }
   if (added) LS.set(HIST, JSON.stringify(hist));
 }
-const hiMsg = (s, nm) => ({ v: 1, t: 'hi', s, nm, cid: CID, h: seenBits() });
+const hiMsg = (s, nm) => ({ v: 1, t: 'hi', s, nm, cid: CID, h: seenBits(), hs: seenList() });
 
 /* ---------- lobby ---------- */
 function buildMini() {
@@ -512,9 +544,9 @@ function roomSummary(r) {
   return { st, size: K.sizeOf(g.def.lay), tc: g.def.tc || 0, co: g.def.co === 1, mine: isSeat(seat) && !st.over && (st.sim ? true : K.toMove(st) === seat) };
 }
 function choiceButtons(c) {
-  return `<button type="button" data-th="" aria-pressed="${!c.th}">Ogólna</button>` + THEMES.map(t => t.n >= THEME_MIN
-    ? `<button type="button" data-th="${esc(t.id)}" aria-pressed="${c.th === t.id}">${esc(t.name)}</button>`
-    : `<button type="button" data-th="${esc(t.id)}" disabled title="Dopisujemy hasła">${esc(t.name)} <small>${t.n}/${THEME_MIN}</small></button>`).join('');
+  // a category shows up only once it has enough clues to fill a board by itself
+  return `<button type="button" data-th="" aria-pressed="${!c.th}">Ogólna</button>` + THEMES.filter(t => t.n >= THEME_MIN)
+    .map(t => `<button type="button" data-th="${esc(t.id)}" aria-pressed="${c.th === t.id}">${esc(t.name)}</button>`).join('');
 }
 function renderLobby() {
   for (const b of $('sizeSeg').children) b.setAttribute('aria-pressed', String(b.dataset.v === me.size));
@@ -766,7 +798,7 @@ function roomMessage(rid, d, fromPoll) {
       const merged = K.mergeCoop(mine.moves, pk.moves);
       if (merged.length > mine.moves.length) { r.code = K.encodeGame(BANK, mine.def, merged); r.n = merged.length; dirty = true; simIn = pk.moves; }
     }
-  } else if (d.t === 'hi' && d.cid !== CID) { setName(d.s, d.nm); if (d.h) mergeSeenBits(d.h); }
+  } else if (d.t === 'hi' && d.cid !== CID) { setName(d.s, d.nm); if (d.hs) mergeSeenList(d.hs); else if (d.h) mergeSeenBits(d.h); }
   if (dirty) store.saveRoom(rid, r);
   if (!(G && G.kind === 'room' && G.rid === rid)) return;
   if (namesChanged) { G.names = r.names.slice(); if (d.t === 'hi' && !fromPoll) { toast(`${cleanName(d.nm)} jest w grze!`, 3000); moveAlert(`${cleanName(d.nm)} jest w grze!`, true); } }
@@ -1624,7 +1656,7 @@ function route() {
 addEventListener('hashchange', route);
 buildMini(); renderLobby(); route();
 setInterval(() => { if (!G) renderLobby(); }, 60000);
-window.__krz = { get G() { return G; }, get NET() { return NET; }, BANK, K, LEVELS, THEMES, me };
+window.__krz = { get G() { return G; }, get NET() { return NET; }, BANK, K, LEVELS, THEMES, me, hiMsg };
 window.__krzOK = true;
 }
 </script>

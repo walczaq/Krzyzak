@@ -1,5 +1,5 @@
 """Relay loses its cache mid-game (like ntfy.sh after 12 h): phones resync and keep playing."""
-import asyncio, subprocess, time, os
+import asyncio, subprocess, time, os, json
 from playwright.async_api import async_playwright
 BASE = 'http://127.0.0.1:8765/index.html?serwer=http://127.0.0.1:8766'
 HERE = os.path.dirname(__file__)
@@ -47,6 +47,7 @@ async def main():
         restart_relay()
         await A.reload(); await A.wait_for_timeout(1500)
         out = subprocess.run(['curl', '-s', 'http://127.0.0.1:8766/_dump'], capture_output=True, text=True).stdout
-        print('relay has state after A reopened:', '"st"' in out)
+        dump = json.loads(out or '{}')
+        print('relay has state after A reopened:', any(json.loads(m).get('t') == 'st' for msgs in dump.values() for m in msgs))
         await b.close()
 asyncio.run(main())

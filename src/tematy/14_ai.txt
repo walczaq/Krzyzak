@@ -105,3 +105,111 @@ HIPOKAMP|pamięć w mózgu
 BRADBURY|451° Fahrenheita
 KITT|gadające auto z serialu
 BAZA|_ danych
+XP|Windows _
+X|dawny Twitter
+XD|śmiech w czacie
+DM|prywatna wiadomość
+BAN|blokada konta
+HD|wysoka rozdzielczość
+OK|przycisk zatwierdzenia
+PC|pecet
+USB|złącze
+WWW|sieć
+EKRAN|monitor
+LAPTOP|notebook
+MAŁPA|@
+PIKSEL|punkt
+SERWER|maszyna w sieci
+DRUKARKA|tusz i papier
+INTERNET|sieć
+KOMPUTER|pecet
+SMARTFON|komórka
+LAPTOP|💻
+ROBOT|🤖
+MÓZG|🧠
+KOMPUTER|wyłącz i włącz
+DRUKARKA|zawsze się zacina
+HASŁO|123456
+WIFI|bez tego ani rusz
+SPAM|nigeryjski książę
+INTERNET|wszystko wie
+GOOGLE|sprawdź w _
+SMARTFON|przyklejony do ręki
+GIF|ruchomy obrazek
+MAIL|mógł być rozmową
+KOMPUTER|osobisty
+LAPTOP|przenośny
+TABLET|dotykowy
+EKRAN|wyświetlacz
+DRUKARKA|atramentowa
+PAMIĘĆ|RAM
+FOLDER|katalog
+HASŁO|logowanie
+DRON|latający
+USB|pendrive
+WWW|strona
+BETA|wersja testowa
+DRUKARKA|brak papieru
+EXCEL|tabelki
+HASŁO|na routerze
+ROUTER|restart
+NET|sieć (pot.)
+SYNAPSA|styk neuronów
+EEG|zapis fal mózgu
+GAUSS|krzywa dzwonowa
+MACIERZ|tablica liczb
+ULAM|twórca Monte Carlo
+TURING|maszyna i Enigma
+ENIGMA|złamana w Polsce 1932
+REJEWSKI|złamał Enigmę
+PACMAN|żółty zjadacz kropek
+COMMODORE|C64
+CYBERPUNK|Night City
+MATRIX|czerwona pigułka
+NEO|Wybraniec z Matriksa
+TRINITY|partnerka Neo
+ODYSEJA|_ kosmiczna
+SOLARIS|myślący ocean
+IJON|_ Tichy
+TICHY|Ijon _
+SHELLEY|Frankenstein
+GIBSON|Neuromancer
+BIT|zero albo jedynka
+GIT|system kontroli wersji
+GPU|układ graficzny (skrót)
+URL|adres strony WWW
+URL|link (ang.)
+EVE|ukochana WALL-E
+ZIP|spakowane archiwum
+LAN|sieć lokalna
+LTE|sieć komórkowa 4G
+NFC|zbliżeniówka w telefonie
+PNG|format obrazka
+JPG|format zdjęcia
+LCD|ciekłe kryształy (skrót)
+VPN|tunel w sieci (skrót)
+IBM|Big Blue z Armonk
+GEEK|zapaleniec techniki
+TRON|film Disneya z 1982
+RAM|kości pamięci
+LOG|dziennik zdarzeń
+IQ|test na inteligencję
+DANE|_ osobowe
+KITT|Pontiac Nieustraszonego
+AUTOPILOT|asystent jazdy Tesli
+AUTOPILOT|samodzielna jazda
+LIDAR|laserowy radar auta
+F|klawisz _1, pomoc
+DEL|klawisz kasowania
+HUB|rozgałęźnik USB
+TAG|znacznik w sieci
+ALT|klawisz
+SIEĆ|internet lub rybacka
+LOL|śmiech w sieci
+LAG|opóźnienie w grze online
+SF|fantastyka naukowa
+PORTAL|gra z GLaDOS
+BLOG|internetowy pamiętnik
+CTRL|klawisz kontrolny
+KLIK|dźwięk przycisku myszy
+WIKI|encyklopedia online

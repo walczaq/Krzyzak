@@ -1381,3 +1381,1522 @@ SENIOR|doświadczony programista
 HACKATHON|maraton programowania
 NERD|maniak komputerów
 GEEK|technomaniak
+POCHODNA|nachylenie funkcji
+POCHODNA|f′(x)
+CAŁKA|∫ f(x) dx
+LOGARYTM|ln x (funkcja)
+ENTROPIA|miara niepewności
+ENTROPIA|_ krzyżowa (strata)
+ILOCZYN|_ skalarny wektorów
+SKALARNY|iloczyn _
+MACIERZ|_ pomyłek (klasyfikacja)
+MACIERZ|_ wag sieci
+WEKTOR|_ cech
+SKALAR|tensor rzędu zero
+NORMA|długość wektora
+NORMA|_ L2 wektora
+RANGA|_ macierzy
+RANGA|niska _ w LoRA
+MINIMUM|_ lokalne funkcji
+MAKSIMUM|szczyt funkcji
+LOKALNE|minimum _ (pułapka)
+GLOBALNE|minimum _
+WYPUKŁA|_ funkcja straty
+KROK|_ uczenia
+TEMPO|_ uczenia (learning rate)
+PĘD|momentum po polsku
+MOMENTUM|pęd (ang.)
+EPOKA|pełny przebieg danych
+PARTIA|porcja danych (batch)
+WARSTWA|_ ukryta sieci
+WAGA|parametr połączenia
+PRÓG|_ aktywacji neuronu
+WALIDACJA|_ krzyżowa
+TESTOWY|zbiór _
+PRÓBKA|jeden przykład w danych
+CENTROID|środek klastra
+SĄSIAD|najbliższy _ (KNN)
+ODLEGŁOŚĆ|_ euklidesowa
+KOSINUS|cos kąta wektorów
+MANHATTAN|metryka taksówkowa
+METRYKA|miara odległości
+ACCURACY|dokładność (ang.)
+PRECYZJA|metryka obok czułości
+CZUŁOŚĆ|recall (metryka)
+RECALL|czułość (ang.)
+PRECISION|precyzja (ang.)
+STRATA|loss po polsku
+BŁĄD|_ średniokwadratowy
+MSE|błąd średniokwadratowy
+MAE|średni błąd bezwzględny
+RMSE|pierwiastek z MSE
+AUC|pole pod krzywą ROC
+ROC|krzywa _ (AUC)
+BLEU|metryka tłumaczeń
+ROUGE|metryka streszczeń
+IOU|miara nakładania ramek
+LOGIT|wynik przed softmaxem
+SWISH|aktywacja x·σ(x)
+SOFTPLUS|gładka wersja ReLU
+ARGMAX|indeks maksimum
+ŚREDNIA|_ ruchoma (EMA)
+DOMINANTA|najczęstsza wartość
+BERNOULLI|rozkład rzutu monetą
+POISSON|rozkład rzadkich zdarzeń
+CARLO|Monte _ (metoda)
+ZIARNO|seed w losowaniu
+SEED|ziarno losowania (ang.)
+HIPOTEZA|H0 w statystyce
+ESTYMATOR|szacuje parametr
+LINIOWA|regresja _
+KORZEŃ|początek drzewa (graf)
+LIŚĆ|węzeł bez dzieci
+GŁĘBOKOŚĆ|_ drzewa decyzyjnego
+GINI|indeks _ w drzewach
+ZYSK|_ informacyjny (drzewa)
+BAGGING|zespół z bootstrapu
+ADABOOST|wzmacnianie adaptacyjne
+LIGHTGBM|boosting Microsoftu
+CATBOOST|boosting Yandexa
+ZESPÓŁ|ensemble modeli (pol.)
+REGUŁA|_ łańcuchowa (pochodne)
+JAKOBIAN|macierz pochodnych
+HESJAN|druga pochodna (macierz)
+BATCHNORM|normalizacja wsadowa
+LAYERNORM|normalizacja warstwy
+RESNET|sieć rezydualna (2015)
+ALEXNET|zwycięzca ImageNet 2012
+LENET|sieć LeCuna do cyfr
+VGG|sieć z Oksfordu (2014)
+YOLO|detektor obiektów
+INCEPTION|sieć Google z 2014
+GŁOWICA|czyta taśmę (Turing)
+SYSTEMOWY|prompt _
+NARZĘDZIE|tool dla agenta SI
+COT|łańcuch myśli (skrót)
+PRUNING|przycinanie sieci (ang.)
+ADAPTER|moduł do dostrajania
+PUNKT|_ kontrolny modelu
+EWALUACJA|ocena modelu
+ARENA|Chatbot _ (LMSYS)
+MILIARD|B w „7B” (parametry)
+ANN|sztuczna sieć neuronowa
+DNN|głęboka sieć (skrót)
+SNN|sieć impulsowa (skrót)
+GNN|grafowa sieć (skrót)
+FFN|warstwa feed-forward
+LDA|alokacja Dirichleta
+ICA|niezależne składowe
+HMM|ukryty model Markowa
+RBM|maszyna Boltzmanna
+MDP|decyzje Markowa (skrót)
+TD|_-learning (różnice czasowe)
+MCTS|drzewo Monte Carlo
+UCB|górna granica ufności
+BPE|kodowanie par bajtów
+SAE|rzadki autoenkoder
+EMA|średnia wykładnicza
+LR|learning rate (skrót)
+VLM|model wizja-język
+VLA|model wizja-język-akcja
+SLM|mały model językowy
+NER|wykrywanie nazw (NLP)
+POS|części mowy (tagowanie)
+IDF|TF-_ (wagi słów)
+BOW|worek słów (skrót)
+MFCC|cechy mowy (skrót)
+FFT|szybki Fourier (skrót)
+KV|_ cache (transformer)
+FP|_16 (połowiczna precyzja)
+BF|_16 (format Google Brain)
+CV|wizja komputerowa
+P|klasa _ vs NP
+NP|P vs _ (problem)
+K|algorytm _-średnich
+T|_-SNE (wizualizacja)
+Q|tabela _ (RL)
+N|_-gram (model języka)
+L|_2 (regularyzacja)
+U|_-Net (segmentacja)
+R|DeepSeek-_1
+V|DeepSeek-_3
+O|model _1 OpenAI
+O|_3 (OpenAI)
+A|test _/B
+B|test A/_
+I|_/O (wejście/wyjście)
+O|I/_ (wejście/wyjście)
+D|_3.js (wykresy)
+M|Apple _1 (chip)
+Y|_ Combinator (akcelerator)
+V|silnik _8 (Chrome)
+ZMIENNA|x = 5 (w kodzie)
+STAŁA|const w kodzie
+FUNKCJA|def w Pythonie
+PROCEDURA|podprogram (Pascal)
+METODA|funkcja klasy
+KLASA|szablon obiektów
+INSTANCJA|egzemplarz klasy
+INTERFEJS|GUI to graficzny _
+ZALEŻNOŚĆ|dependency (pol.)
+PĘTLA|_ nieskończona
+WARUNEK|if (pol.)
+THROW|rzuć wyjątek (ang.)
+FINALLY|blok po try i catch
+YIELD|słowo generatora (Py)
+ASYNC|_ / await
+AWAIT|async / _
+DEF|początek funkcji (Py)
+VAR|zmienna w JavaScripcie
+LET|zmienna blokowa (JS)
+CONST|stała w JS
+NONE|null w Pythonie
+NIL|null w Lua i Lispie
+NAN|nie liczba (skrót)
+FLOAT|typ z przecinkiem
+DOUBLE|podwójna precyzja (typ)
+LONG|długi int (typ)
+SHORT|krótki int (typ)
+BYTE|bajt (ang.)
+ENUM|typ wyliczeniowy
+STRUCT|struktura w C
+MAPA|słownik (Java, C++)
+WARTOŚĆ|klucz i _ (słownik)
+ADRES|_ w pamięci (wskaźnik)
+OVERFLOW|przepełnienie (ang.)
+STACK|_ Overflow (forum)
+REKURSJA|funkcja woła siebie
+ITERACJA|jeden obrót pętli
+QUICKSORT|sortowanie Hoare'a
+MERGESORT|sortuje przez scalanie
+BĄBELKOWE|sortowanie _
+HEAPSORT|sortowanie kopcem
+KOPIEC|heap (struktura)
+BINARNE|wyszukiwanie _
+BISEKCJA|metoda połowienia
+PRIM|MST (algorytm, 1957)
+KRUSKAL|MST (algorytm, 1956)
+BFS|przeszukiwanie wszerz
+DFS|przeszukiwanie w głąb
+WSZERZ|przeszukiwanie _ (BFS)
+GŁĄB|przeszukiwanie w _ (DFS)
+ŚCIEŻKA|najkrótsza _ (graf)
+CYKL|zamknięta ścieżka (graf)
+DAG|graf bez cykli (skrót)
+ZŁOŻONOŚĆ|_ czasowa algorytmu
+NOTACJA|_ dużego O
+PLECAK|knapsack (problem)
+HANOI|wieże _ (rekursja)
+FIBONACCI|ciąg 1, 1, 2, 3, 5, 8
+EUKLIDES|algorytm NWD (autor)
+NWD|liczy go Euklides
+SITO|_ Eratostenesa
+MODULO|reszta z dzielenia
+XOR|albo-albo (bramka)
+AND|koniunkcja (bramka)
+OR|alternatywa (bramka)
+NOT|negacja (bramka)
+NAND|bramka NIE-I
+NOR|bramka NIE-LUB
+BRAMKA|_ logiczna
+BOOLE|George, algebra logiki
+PRAWDA|true (pol.)
+FAŁSZ|false (pol.)
+BINARNY|system _ (0 i 1)
+DWÓJKOWY|system zer i jedynek
+HEX|zapis szesnastkowy
+ÓSEMKOWY|system o podstawie 8
+EMOJI|piktogram w Unicode
+GCC|kompilator GNU
+CLANG|kompilator LLVM
+LLVM|projekt Clanga
+BAJTKOD|kod dla JVM
+JVM|maszyna wirtualna Javy
+JIT|kompilacja w locie
+GC|zbieracz śmieci (skrót)
+WYCIEK|memory leak (pol.)
+DEADLOCK|zakleszczenie (ang.)
+WYŚCIG|race condition (pol.)
+ZSH|powłoka macOS
+SUDO|polecenie admina (Unix)
+ROOT|administrator w Uniksie
+LS|lista plików (Unix)
+CD|zmiana katalogu (Unix)
+RM|usuń plik (Unix)
+MV|przenieś plik (Unix)
+CP|kopiuj plik (Unix)
+PWD|bieżący katalog (Unix)
+CAT|wypisz plik (Unix)
+GREP|szukaj tekstu (Unix)
+SED|edytor strumieni (Unix)
+AWK|język do tekstu (Unix)
+CHMOD|uprawnienia pliku (Unix)
+KILL|zakończ proces (Unix)
+PS|lista procesów (Unix)
+TOP|monitor procesów (Unix)
+MAN|podręcznik (Unix)
+VIM|edytor z :wq
+VI|edytor Billa Joya
+EMACS|edytor Stallmana
+NANO|edytor terminala
+CRON|harmonogram w Uniksie
+POTOK|pipe (pol.)
+MAKE|narzędzie kompilacji
+NPM|menedżer pakietów Node
+PIP|_ install (Python)
+CONDA|środowiska Pythona
+NODE|_.js (JavaScript)
+DENO|środowisko JS od Dahla
+REACT|biblioteka UI od Mety
+ANGULAR|framework Google (UI)
+VUE|framework JS (Evan You)
+DJANGO|framework Pythona
+FLASK|mikroframework Pythona
+RAILS|Ruby on _
+SPRING|framework Javy
+LARAVEL|framework PHP
+JQUERY|biblioteka JS z $
+HTML|znaczniki stron WWW
+CSS|style stron WWW
+DOM|drzewo strony WWW
+AJAX|asynchroniczny JS
+YAML|format konfiguracji
+TOML|plik Cargo (format)
+MARKDOWN|# nagłówek, *kursywa*
+LATEX|skład wzorów (Lamport)
+TEX|system składu Knutha
+REGEX|wyrażenie regularne
+MERGE|scalanie gałęzi (git)
+PUSH|wypchnij zmiany (git)
+PULL|_ request
+FORK|kopia repozytorium
+CLONE|git _ (polecenie)
+REBASE|przenosi commity (git)
+BRANCH|gałąź (git, ang.)
+DIFF|różnica plików
+BLAME|git _ (kto pisał)
+STASH|git _ (schowek)
+MERCURIAL|system wersji (hg)
+SVN|Subversion (skrót)
+JIRA|tablica Atlassiana
+KANBAN|tablica zadań (metoda)
+UNIT|_ test (jednostkowy)
+MOCK|atrapa w testach
+PYTEST|testy w Pythonie
+JUNIT|testy w Javie
+CI|ciągła integracja
+CD|ciągłe wdrażanie (skrót)
+DEVOPS|programiści + operacje
+POD|jednostka w Kubernetesie
+HELM|menedżer pakietów K8s
+TERRAFORM|infrastruktura jako kod
+ANSIBLE|łączność u Le Guin
+HEROKU|hosting aplikacji (PaaS)
+VERCEL|hosting Next.js
+NGINX|serwer WWW (Sysojew)
+APACHE|serwer WWW z piórem
+LOCALHOST|127.0.0.1
+PING|sprawdź łącze
+FIREWALL|zapora sieciowa
+ZAPORA|firewall (pol.)
+PROXY|pośrednik w sieci
+CDN|sieć dostarczania treści
+DHCP|nadaje adresy IP
+NAT|tłumaczenie adresów
+MAC|adres karty sieciowej
+HTTPS|kłódka w przeglądarce
+TLS|szyfrowanie w HTTPS
+SSL|poprzednik TLS
+SMTP|wysyłka poczty
+IMAP|odbiór poczty
+POP|_3 (poczta)
+ETHERNET|sieć kablowa (standard)
+KILOBAJT|KB
+MEGABAJT|MB
+GIGABAJT|GB
+TERABAJT|TB
+PETABAJT|1024 TB
+GIGAHERC|GHz
+RÓŻNICOWA|maszyna _ Babbage'a
+JACQUARD|krosno na karty
+HOLLERITH|karty dziurkowane (spis)
+TAŚMA|_ maszyny Turinga
+EDVAC|następca ENIAC-a
+EDSAC|komputer z Cambridge
+BABY|komputer z Manchesteru
+MARK|Harvard _ I
+ATANASOFF|komputer ABC (1942)
+ECKERT|współtwórca ENIAC-a
+MAUCHLY|John, ENIAC
+ALGOL|język z 1958 roku
+SIMULA|pierwszy język obiektowy
+SMALLTALK|język z Xerox PARC
+PARC|ośrodek Xeroxa
+XEROX|PARC i pierwsze GUI
+ALTO|komputer Xeroxa (1973)
+LOGO|język z żółwiem
+PAPERT|twórca języka z żółwiem
+TURBO|_ Pascal (Borland)
+BORLAND|firma Turbo Pascala
+DELPHI|następca Turbo Pascala
+ERLANG|język z Ericssona
+ELIXIR|język na BEAM (Erlang)
+CLOJURE|Lisp na JVM
+OCAML|język z INRIA
+SCHEME|dialekt Lispu (MIT)
+MOJO|język od Modular
+ZIG|język Andrew Kelleya
+CARBON|następca C++ od Google
+SOLIDITY|język Ethereum
+WASM|WebAssembly (skrót)
+ASM|asembler (skrót)
+ASEMBLER|język niskiego poziomu
+BELL|_ Labs (Unix i C)
+MULTICS|poprzednik Uniksa
+PDP|_-11 (DEC)
+DEC|producent PDP-11
+VAX|komputer DEC
+MINIX|system Tanenbauma
+TANENBAUM|autor MINIX-a
+FSF|fundacja Stallmana
+GPL|licencja GNU
+MIT|_ License (licencja)
+MIT|uczelnia Minsky'ego
+STANFORD|uczelnia Fei-Fei Li
+BERKELEY|kolebka RISC-V
+BSD|Unix z Kalifornii
+CARNEGIE|_ Mellon (uczelnia)
+MELLON|Carnegie _
+WROCŁAW|miasto Elwro
+JUNIOR|Elwro 800 _ (szkoły)
+APPLE|Jobs i Wozniak (firma)
+MACINTOSH|komputer Apple z 1984
+LISA|komputer Apple (1983)
+NEXT|firma Jobsa po Apple
+IPHONE|smartfon Apple (2007)
+IPAD|tablet Apple
+SYMBIAN|system Nokii
+PDA|palmtop (skrót)
+VISTA|Windows z 2007
+MACOS|system z Finderem
+FINDER|menedżer plików Maca
+MINT|Linux _
+GENTOO|dystrybucja z Portage
+SUSE|dystrybucja z Niemiec
+TUX|pingwin Linuksa
+GNOME|pulpit Linuksa
+KDE|pulpit Linuksa (skrót)
+WIDROW|Bernard, Adaline
+ADALINE|neuron Widrowa
+MCCULLOCH|neuron z Pittsem (1943)
+PITTS|neuron z McCullochem
+SELFRIDGE|Pandemonium (1959)
+SAMUEL|Arthur, warcaby (1959)
+LIGHTHILL|raport z 1973 (zima SI)
+ZIMA|AI winter (pol.)
+RUMELHART|backprop w Nature (1986)
+WERBOS|Paul, backprop (1974)
+KOHONEN|mapy samoorganizujące
+SOM|mapa Kohonena (skrót)
+FUKUSHIMA|neokognitron (1980)
+VAPNIK|współtwórca SVM
+BREIMAN|lasy losowe (2001)
+WATKINS|Q-learning (1989)
+TESAURO|TD-Gammon (1992)
+TRYKTRAK|gra TD-Gammona
+SILVER|David, AlphaGo
+VINYALS|Oriol, AlphaStar
+KINGMA|współtwórca Adama i VAE
+WELLING|Max, współtwórca VAE
+VASWANI|Ashish, transformer
+SHAZEER|Noam, transformer
+KAISER|Łukasz, transformer
+ŁUKASZ|_ Kaiser (transformer)
+GOMEZ|Aidan, szef Cohere
+USZKOREIT|Jakob, transformer
+PARMAR|Niki, transformer
+JONES|Llion, transformer
+SAKANA|startup Jonesa z Tokio
+RADFORD|Alec, GPT-1
+BROCKMAN|Greg, OpenAI
+SCHULMAN|John, PPO
+LEIKE|Jan, superalignment
+OLAH|Chris, interpretowalność
+KAPLAN|Jared, prawa skalowania
+ALEX|_ Krizhevsky (2012)
+DENG|Jia, ImageNet
+MENSCH|Arthur, szef Mistrala
+LAMPLE|Guillaume, Mistral
+LIANG|Wenfeng, DeepSeek
+WENFENG|Liang _ (DeepSeek)
+WOLF|Thomas, Hugging Face
+DELANGUE|szef Hugging Face
+MOSTAQUE|Emad, Stability AI
+RAMESH|Aditya, DALL-E
+HO|Jonathan, dyfuzja (DDPM)
+ROMBACH|Robin, Stable Diffusion
+OMMER|Björn, Stable Diffusion
+MIKOLOV|Tomáš, word2vec
+WORD|edytor Microsoftu
+GLOVE|osadzenia ze Stanfordu
+DEVLIN|Jacob, BERT
+GOPHER|model DeepMind (2021)
+GOPHER|protokół z Minnesoty
+SPARROW|czatbot DeepMind (2022)
+FLAMINGO|multimodalny DeepMind
+GATO|agent ogólny DeepMind
+ALPHACODE|programista z DeepMind
+ALPHADEV|szybsze sortowanie (DM)
+GENIE|model światów DeepMind
+GNOME|kryształy z DeepMind
+BAKER|David, Nobel 2024
+NOBEL|nagroda Hintona (2024)
+ACM|przyznaje Turing Award
+SZTUKA|_ programowania (Knuth)
+GOTO|szkodliwe wg Dijkstry
+NAUR|Peter, notacja BNF
+BNF|notacja Backusa–Naura
+KAY|Alan, Smalltalk
+ENGELBART|wynalazca myszy
+LICKLIDER|wizja sieci (ARPA)
+DARPA|Grand Challenge (2004)
+CERN|tu powstało WWW
+MOSAIC|przeglądarka z 1993
+NETSCAPE|_ Navigator
+EXPLORER|Internet _ (IE)
+ALTAVISTA|wyszukiwarka z lat 90.
+ONET|polski portal (Kraków)
+WP|Wirtualna Polska (skrót)
+FACEBOOK|serwis Zuckerberga
+META|właściciel Facebooka
+META|Llama to jej model
+TWITTER|dawna nazwa X
+YOUTUBE|serwis wideo (2005)
+REDDIT|forum z karmą
+DISCORD|czat graczy
+SLACK|komunikator firmowy
+SKYPE|rozmowy wideo (Estonia)
+WHATSAPP|komunikator Mety
+AMAZON|firma od AWS
+BEZOS|założyciel Amazona
+PAGE|Larry, Google
+BRIN|Siergiej, Google
+ALLEN|Paul, Microsoft
+BALLMER|Steve, Microsoft
+COOK|Tim, Apple
+DELL|Michael, komputery
+HP|Hewlett-Packard (skrót)
+HEWLETT|_-Packard
+PACKARD|Hewlett-_
+GARAŻ|kolebka HP i Apple
+MOORE|Gordon, Intel
+GROVE|Andy, Intel
+FAIRCHILD|_ Semiconductor
+BRATTAIN|tranzystor (1947)
+CHIP|układ scalony
+KOSTKA|_ RAM
+PŁYTA|_ główna
+SLOT|gniazdo na kartę
+ZŁĄCZE|gniazdo USB
+KABEL|_ sieciowy
+PENDRIVE|pamięć USB
+DYSKIETKA|ikona zapisu
+KLAWISZ|Enter lub Esc
+ENTER|zatwierdź (klawisz)
+ESC|klawisz ucieczki
+SPACJA|najdłuższy klawisz
+SHIFT|klawisz wielkich liter
+CAPS|_ Lock (wielkie litery)
+TAB|klawisz nad Caps Lockiem
+HOME|klawisz początku linii
+END|klawisz końca linii
+INSERT|klawisz nadpisywania
+DELETE|usuń (SQL)
+UPDATE|zmiana rekordów (SQL)
+WHERE|warunek w SQL
+FROM|SELECT * _
+QWERTY|układ klawiatury
+AZERTY|francuska klawiatura
+QWERTZ|niemiecka klawiatura
+DVORAK|ergonomiczna klawiatura
+KURSOR|migająca kreska
+IKONA|obrazek na pulpicie
+PULPIT|ekran z ikonami
+KOSZ|usunięte pliki
+SCHOWEK|Ctrl+C trafia tu
+SKRÓT|_ klawiszowy
+ZAKŁADKA|karta przeglądarki
+PASEK|_ zadań
+PRZYCISK|button (pol.)
+SUWAK|slider (pol.)
+MENU|lista opcji programu
+KONTO|profil w serwisie
+EMOTKA|:-) w czacie
+MEM|śmieszny obrazek w sieci
+HASZTAG|# w sieci
+LAJK|kciuk w górę (sieć)
+BOTNET|armia zombie-komputerów
+DDOS|atak zalewający serwer
+XSS|atak skryptem na stronę
+EXPLOIT|kod wykorzystujący lukę
+LUKA|_ w zabezpieczeniach
+STUXNET|robak na wirówki Iranu
+WANNACRY|ransomware z 2017
+MORRIS|robak z 1988
+MELISSA|wirus makro (1999)
+RSA|klucz publiczny (szyfr)
+AES|standard szyfrowania
+SHA|funkcja skrótu (skrót)
+PGP|szyfrowanie poczty
+TOR|cebulowa sieć
+DARKNET|ukryta część sieci
+BITCOIN|waluta Nakamoto
+NAKAMOTO|Satoshi, bitcoin
+ETHEREUM|platforma Buterina
+BUTERIN|Witalik, Ethereum
+SZACHISTA|Turek Kempelena
+VAUCANSON|mechaniczna kaczka
+KACZKA|trawiąca _ Vaucansona
+JAQUET|_-Droz (automaty)
+PISARZ|automat Jaqueta-Droza
+SPARKO|pies Elektro
+DEVOL|George, Unimate
+HONDA|twórca robota ASIMO
+SONY|twórca psa Aibo
+QRIO|humanoid Sony
+SOFTBANK|robot Pepper (firma)
+ALDEBARAN|twórca robota NAO
+HANSON|twórca Sophii
+TESLA|twórca Optimusa
+AGILITY|twórca Digita
+APPTRONIK|twórca Apollo
+APOLLO|humanoid z Austin
+NEO|humanoid firmy 1X
+IROBOT|twórca Roomby
+VINCI|robot chirurgiczny da _
+YASKAWA|roboty Motoman
+MOTOMAN|roboty Yaskawy
+COBOT|robot współpracujący
+KAMERA|oko robota
+CZUJNIK|sensor (pol.)
+SILNIK|_ krokowy
+EFEKTOR|_ końcowy (robot)
+ODWROTNA|kinematyka _
+ODOMETRIA|liczenie przebytej drogi
+NAWIGACJA|planowanie trasy robota
+MAPA|SLAM ją buduje
+DJI|chiński producent dronów
+VIKRAM|lądownik Chandrayaan-3
+KIROBO|gadał z Wakatą na ISS
+CIMON|asystent SI na ISS
+FEDOR|rosyjski humanoid na ISS
+PRAWO|zerowe _ Asimova
+GISKARD|towarzysz Daneela
+BALEY|Elijah, detektyw Asimova
+ELIJAH|_ Baley (Asimov)
+HERBIE|telepata z „Ja, robot”
+MARTIN|Andrew _ (Asimov)
+SELDON|Hari, psychohistoria
+TRANTOR|planeta-miasto Asimova
+SOLARIA|planeta robotów Asimova
+AURORA|planeta Daneela
+OWCA|elektryczna _ (Dick)
+PRIS|replikantka (BR)
+ZHORA|replikantka z wężem
+LEON|replikant z testu V-K
+KOWALSKI|Leon, replikant
+SEBASTIAN|J.F. z Blade Runnera
+GAFF|policjant od origami
+VOIGT|test _-Kampffa
+NEXUS|_-6 (replikanci)
+WALLACE|Niander, BR 2049
+LUV|replikantka Wallace’a
+GOSLING|Ryan, agent K (2049)
+HAUER|Rutger, Roy Batty
+FORD|Harrison, Deckard
+PHILIP|_ K. Dick
+SARAH|_ Connor
+KYLE|_ Reese
+REESE|Kyle _
+ARNOLD|_ Schwarzenegger (T-800)
+CYPHER|zdrajca z Matrixa
+ARCHITEKT|twórca Matrixa (postać)
+KEANU|_ Reeves (Neo)
+REEVES|Keanu _
+AUTO|ster Axiomu (WALL-E)
+AXIOM|statek z „WALL-E”
+HIRO|przyjaciel Baymaksa
+GIGANT|Stalowy _ (film)
+ED|_-209 (RoboCop)
+SONNY|robot NS-5 (Ja, robot)
+VIKI|SI z „Ja, robot”
+SPOONER|detektyw z „Ja, robot”
+CALL|androidka (Obcy 4)
+POOLE|Frank, ofiara HAL-a
+DISCOVERY|statek z HAL-em
+DAISY|piosenka gasnącego HAL-a
+THEODORE|zakochany w SI (Her)
+JONZE|reżyser „Her”
+NATHAN|twórca Avy (Ex Machina)
+CALEB|tester Avy (Ex Machina)
+KYOKO|androidka Nathana
+BERNARD|_ Lowe (Westworld)
+FORD|twórca parku Westworld
+DELOS|firma z Westworld
+CRICHTON|Westworld (1973, reż.)
+BRYNNER|Yul, rewolwerowiec-robot
+LORE|zły brat Data
+SOONG|twórca Data (Star Trek)
+KOLEKTYW|Borg (Star Trek)
+EMH|lekarz-hologram (ST)
+CAPRICA|prequel o Cylonach
+DAVROS|twórca Daleków
+DEEP|_ Thought (42)
+FUTURAMA|serial z Benderem
+B|_-9 (robot, Lost in Space)
+KLAATU|przybysz z Gortem
+ROTWANG|wynalazca z „Metropolis”
+KAREL|_ Čapek
+JOSEF|brat Karla (słowo robot)
+ROBOTA|pańszczyzna (czes.)
+HELENA|bohaterka R.U.R.
+ANANKE|Pirx na Marsie
+TERMINUS|robot z Pirxa (Lem)
+BAJKI|_ robotów (Lem)
+SNERG|Robot (powieść, 1973)
+MOLLY|_ Millions (Gibson)
+ARMITAGE|zleceniodawca Case’a
+HIRO|_ Protagonist (Zamieć)
+METAVERSE|pojęcie ze „Zamieci”
+MORGAN|Altered Carbon (autor)
+KOVACS|Takeshi (Altered Carbon)
+STOS|_ korowy (Morgan)
+FORSTER|nowela o Maszynie (1909)
+BUTLER|Samuel, Erewhon
+EREWHON|utopia bez maszyn
+MENTAT|ludzki komputer (Diuna)
+AM|SI-tyran (Ellison)
+ELLISON|Harlan, SI zwana AM
+FORBIN|Colossus: projekt _
+PROTEUS|SI z „Demon Seed”
+WOPR|komputer z WarGames
+FALKEN|twórca Joshui (WarGames)
+CLU|program Flynna (Tron)
+ENCOM|korporacja z „Tron”
+SPIĘCIE|Krótkie _ (robot)
+KARR|zły bliźniak KITT-a
+MICHAEL|_ Knight (KITT)
+KNIGHT|Michael _ (KITT)
+STARK|Tony, twórca Ultrona
+BRAINIAC|android-wróg Supermana
+TEZUKA|twórca Astro Boya
+MOTOKO|_ Kusanagi
+TACHIKOMA|czołg z SI (GitS)
+PUPPET|_ Master (Ghost in the Shell)
+SHIROW|Masamune, GitS (manga)
+OSHII|Mamoru, GitS (film)
+PLUTO|manga Urasawy o robotach
+URASAWA|Pluto (mangaka)
+MEGAMAN|niebieski robot Capcomu
+WILY|doktor-wróg Mega Mana
+APERTURE|_ Science (GLaDOS)
+HALO|gra z Cortaną
+LEGION|geth z Mass Effect 2
+HK|_-47 (KotOR)
+MARKUS|lider buntu (Detroit)
+KARA|androidka z Detroit
+CYBERLIFE|firma z Detroit (gra)
+DELAMAIN|SI-taksówki (Cyberpunk)
+SAMARITAN|rywal Maszyny (PoI)
+FINCH|twórca Maszyny (PoI)
+ANITA|syntetyczka z „Humans”
+BLACK|_ Mirror (serial)
+MIRROR|Black _
+METALHEAD|odcinek z psami-robotami
+JUNIPERO|San _ (Black Mirror)
+GIGOLO|_ Joe (film A.I.)
+MONICA|matka Davida (A.I.)
+NANO|Gemini _ (w telefonie)
+FLASH|Gemini _ (szybki model)
+ULTRA|Gemini _ (2023)
+MAVERICK|Llama 4 _ (Meta)
+SCOUT|Llama 4 _ (mniejsza)
+BEHEMOTH|Llama 4 _ (zapowiedź)
+PANGU|modele Huaweia
+HUNYUAN|model Tencentu
+DOUBAO|czatbot ByteDance
+BYTEDANCE|twórca TikToka
+MINIMAX|chiński startup SI
+ZHIPU|chiński twórca GLM
+GLM|modele Zhipu (skrót)
+MOONSHOT|twórca Kimi
+SENSETIME|chińska firma od wizji
+ALEPH|_ Alpha (Heidelberg)
+TRURL|polski LLM Voicelab
+QRA|polski model z PG i OPI
+LE|_ Chat (Mistral)
+CODESTRAL|model kodu Mistrala
+MAGISTRAL|rozumowanie Mistrala
+PIXTRAL|multimodalny Mistral
+OLMO|otwarty model AI2
+ORCA|model Microsoftu (2023)
+WINDSURF|edytor z SI (Codeium)
+CODEIUM|twórca Windsurfa
+REPLIT|IDE w przeglądarce
+LOVABLE|aplikacje z promptu
+CODE|Claude _ (terminal)
+TRITON|kernele GPU (OpenAI)
+ROCM|odpowiedź AMD na CUDA
+ONNX|format wymiany modeli
+TENSORRT|inferencja Nvidii
+OLLAMA|modele lokalnie
+VLLM|PagedAttention (silnik)
+LANGCHAIN|framework agentów LLM
+GRADIO|dema modeli ML
+STREAMLIT|dashboardy w Pythonie
+COLAB|notatniki Google
+SCIKIT|_-learn
+SKLEARN|biblioteka ML (import)
+THEANO|biblioteka z Montrealu
+CAFFE|biblioteka z Berkeley
+TORCH|biblioteka ML w Lua
+SEABORN|wykresy w Pythonie
+SCIPY|nauka w Pythonie (bibl.)
+POLARS|ramki danych w Rust
+SPARK|Apache _ (big data)
+HADOOP|MapReduce (Apache)
+MAPREDUCE|model Google (2004)
+KAFKA|Apache _ (strumienie)
+SNOWFLAKE|chmurowa hurtownia
+MONGODB|baza NoSQL
+NOSQL|bazy bez tabel
+REDIS|baza w pamięci
+POSTGRES|baza ze słoniem
+MYSQL|baza z delfinem
+SQLITE|baza w jednym pliku
+PINECONE|wektorowa baza danych
+WEKTOROWA|baza _ (RAG)
+DANIELA|_ Amodei
+GEBRU|Timnit, etyka SI
+YUDKOWSKY|Eliezer, ryzyko SI
+TEGMARK|Życie 3.0 (autor)
+HARARI|Homo Deus (autor)
+MORAVEC|paradoks robotyki (Hans)
+PARADOKS|_ Moraveca
+KLEENE|gwiazdka w wyrażeniach
+HILBERT|problem rozstrzygalności
+STOPU|problem _ (Turing)
+NIETOPERZ|zwierzę z eseju Nagela
+JACKSON|argument z wiedzy (Mary)
+PUTNAM|mózg w naczyniu
+NACZYNIU|mózg w _
+ESCHER|Gödel, _, Bach
+BACH|Gödel, Escher, _
+PENROSE|Nowy umysł cesarza
+CESARZA|Nowy umysł _
+MIND|pismo z testem Turinga
+IMITACJĘ|gra w _ (Turing)
+LOEBNER|nagroda za test Turinga
+EUGENE|_ Goostman (bot)
+GOOSTMAN|Eugene _ (bot, 2014)
+HANS|Mądry _ (koń)
+DOCTOR|skrypt ELIZY
+SHRDLU|świat klocków (Winograd)
+WINOGRAD|twórca SHRDLU
+DENDRAL|ekspert od chemii (1965)
+MYCIN|ekspert od infekcji
+CYC|projekt Lenata
+LENAT|Douglas, Cyc
+LOGIKA|_ rozmyta
+ROZMYTA|logika _
+ZADEH|logika rozmyta (twórca)
+HOLLAND|algorytmy genetyczne
+MUTACJA|operator ewolucyjny
+CROSSOVER|krzyżowanie (alg. gen.)
+SELEKCJA|wybór najlepszych (GA)
+POPULACJA|zbiór osobników (GA)
+OSOBNIK|rozwiązanie w GA
+FEROMON|ślad mrówek (ACO)
+BOIDS|stado Reynoldsa (1986)
+GLIDER|szybowiec w Life (ang.)
+SZYBOWIEC|wzór w Grze w życie
+KOMÓRKOWY|automat _ (Conway)
+REGUŁA|_ 110 (Wolfram)
+P|klasa łatwych problemów
+CV|computer vision (skrót)
+IA|AI po francusku
+KI|AI po niemiecku
+ID|_ procesu (PID)
+OTP|kod jednorazowy
+MFA|logowanie wieloetapowe
+SSO|jedno logowanie (skrót)
+IO|wejście/wyjście (skrót)
+IO|domena wysp Czagos
+AI|domena Anguilli
+PL|domena Polski
+DO|_ while (pętla)
+IN|operator _ (Python)
+AS|import numpy _ np
+NP|import numpy as _
+PD|import pandas as _
+PLT|alias pyplot
+TF|alias TensorFlow
+NN|torch._ (moduł)
+QA|testowanie (skrót)
+PR|pull request (skrót)
+MR|merge request (skrót)
+MR|rzeczywistość mieszana
+XR|AR, VR i MR razem
+RC|release candidate
+LTS|długie wsparcie (wersja)
+SAAS|program jako usługa
+MVP|minimalny produkt
+POC|dowód koncepcji (skrót)
+CTO|dyrektor techniczny
+DEV|programista (slang)
+BRB|zaraz wracam (ang.)
+IMO|moim zdaniem (czat)
+IMHO|moim skromnym zdaniem
+BTW|przy okazji (czat)
+OMG|o mój Boże (czat)
+TLDR|za długie, nie czytałem
+FYI|do twojej wiadomości
+NP|nie ma problemu (czat)
+THX|dzięki (czat)
+PLS|proszę (czat)
+NOOB|nowicjusz w grze
+OP|autor wątku (forum)
+PW|priv na forum (skrót)
+MOD|strażnik forum (skrót)
+ADMIN|zarządca serwera
+NICK|pseudonim w sieci
+ACCURACY|odsetek trafień (ang.)
+ADABOOST|Freund i Schapire (1995)
+ADMIN|ma uprawnienia roota
+AGILE|manifest z 2001 roku
+ALDEBARAN|francuska firma robotów
+ALGOL|przodek Pascala
+ALIBABA|Jack Ma (firma)
+ALLEN|instytut AI2 (fundator)
+ALTO|myszka i okienka (1973)
+AMAZON|Alexa i Kindle (firma)
+ANSIBLE|automatyzacja serwerów
+ANTHROPIC|firma Amodeiów
+APACHE|_ Software Foundation
+APKA|program na smartfon
+APPLE|firma z jabłkiem
+ARCH|_ Linux (pacman)
+ASSERT|sprawdzenie w teście
+ASSISTANT|asystent (ang.)
+ASTRO|robot domowy Amazona
+ATOM|Intel do netbooków
+AURORA|superkomputer z Argonne
+BABY|Manchester _ (1948)
+BACKEND|zaplecze aplikacji
+BAJTKOD|kod pośredni (Java)
+BARTO|Turing 2024 z Suttonem
+SUTTON|Turing 2024 z Barto
+BASH|powłoka GNU
+BATTY|łzy w deszczu (BR)
+BAYES|wielebny od twierdzenia
+BAYMAX|Wielka szóstka (robot)
+BAZA|_ wektorowa
+BENCHMARK|zestaw testów modeli
+BEZOS|Blue Origin (założyciel)
+BIGDOG|robot-tragarz dla wojska
+BIXBY|asystent Galaxy
+BLACKWELL|następca Hoppera
+BLOOM|model BigScience
+BLUETOOTH|słuchawki bez kabla
+BOMBA|maszyna Rejewskiego
+BOMBE|Bletchley Park (maszyna)
+BOOL|prawda albo fałsz (typ)
+BORUŃ|Zagubiona przyszłość
+BOSTROM|Superinteligencja (2014)
+BOWMAN|astronauta z „2001”
+BRAIN|mózg (ang.)
+BREGG|Hal _ (Lem)
+CALVIN|robopsycholog Asimova
+CAMERON|James, Terminator
+CANADARM|ramię wahadłowców
+CANVA|grafika z Australii
+CECHA|feature (pol.)
+CEREBRAS|gigantyczny chip SI
+CERF|Vinton, ojciec internetu
+KAHN|Robert, ojciec internetu
+CERN|Berners-Lee tu pracował
+CHALMERS|filozof zombie
+CHAPPIE|film Blomkampa
+CHARACTER|znak (ang.)
+CHEETAH|robot-gepard
+CHESS|szachy (ang.)
+CHINOOK|mistrz warcabów (1994)
+CHOLLET|twórca Kerasa
+CHURCH|rachunek lambda (twórca)
+CHWARIZMI|matematyk z Bagdadu
+CHWYTAK|gripper (pol.)
+CIASTKO|cookie po polsku
+CICERO|gracz Diplomacy (2022)
+CIFAR|_-10 (zbiór)
+CLIP|kontrastowy model (2021)
+CODEX|agent kodu OpenAI
+COHERE|Command R (twórca)
+COMMIT|git _ -m
+COOKIE|plik śledzący w sieci
+CURIOSITY|łazik w kraterze Gale
+CYBERDYNE|_ Systems
+CYBERMAN|cyborg z Mondasu
+CYFRONET|ACK w Krakowie
+CYLON|wróg kolonii (BSG)
+CZAT|rozmowa z botem
+CZATBOT|Replika lub ELIZA
+DALEK|„Eksterminować!”
+DANEEL|robot-detektyw Asimova
+DARIO|brat Danieli Amodei
+DARTMOUTH|kolebka nazwy AI
+DAVE|Bowman (imię)
+DAVID|robot z filmu „A.I.”
+DEBIAN|dystrybucja z apt
+DEBUG|odpluskwianie (ang.)
+DEKODER|GPT to sam _
+DEMIS|szef DeepMind (imię)
+DENDRYT|odbiera sygnał neuronu
+DETROIT|gra o androidach
+DEVIN|agent firmy Cognition
+DIFFUSION|dyfuzja (ang.)
+DIJKSTRA|semafory (twórca)
+DOCKER|kontener z wielorybem
+DOLINA|_ niesamowitości
+DOLORES|_ Abernathy
+DOPAMINA|neuroprzekaźnik nagrody
+DORAEMON|kot z przyszłości
+DOTA|_ 2 (OpenAI Five)
+DROID|robot (Star Wars)
+DROPOUT|regularyzacja Hintona
+DŻIHAD|święta wojna z SI
+EDDIE|komputer Serca ze Złota
+EDEN|planeta z Lema
+EKSPERCKI|system _ (MYCIN)
+ELEKTRO|robot Westinghouse
+ELMO|osadzenia z AI2 (2018)
+ELSE|w innym razie (ang.)
+ERNIE|_ Bot (Baidu)
+ETYKIETA|label (pol.)
+FACE|_ ID (Apple)
+FAGGIN|ojciec mikroprocesora
+FANUC|żółte roboty
+FIASKO|powieść Lema (1986)
+FLYNN|programista z „Tron”
+FRAKTAL|zbiór Mandelbrota
+FRAMEWORK|szkielet (ang.)
+FRIDAY|następczyni JARVIS-a
+FRITZ|program ChessBase
+FRONTEND|interfejs strony
+GALACTICA|model nauki Mety (2022)
+GARLAND|reżyser „Ex Machina”
+GAUDI|chipy Intela (Habana)
+GHOST|duch (ang.)
+GITHUB|hosting repozytoriów
+GLUE|benchmark NLP (2018)
+GODEL|niezupełność (logik)
+GOOGLE|Alphabet (spółka)
+GORT|Klaatu barada nikto
+GRAMMARLY|korektor angielszczyzny
+GUIDO|twórca Pythona (imię)
+GUNDAM|mobile suit (anime)
+GYNOID|kobieta-robot
+GŁĘBOKIE|_ sieci neuronowe
+HAMMING|kody korekcyjne (1950)
+HANDLE|uchwyt (programowanie)
+HAREY|żona Kelvina (Solaris)
+HASSABIS|szef DeepMind
+HEBB|psycholog od uczenia
+HEFAJSTOS|bóg kowali
+HEINLEIN|Luna to surowa pani
+HELIOS|superkomputer AGH (2024)
+HIPOKAMP|konik morski w mózgu
+HISTOGRAM|słupki częstości
+HOLLY|SI Czerwonego Karła
+HOLZ|założyciel Midjourney
+HOPFIELD|sieć z pamięcią (1982)
+HTTP|kod 404 (protokół)
+ICUB|humanoid z Genui
+IMPLANT|_ Neuralinka
+INDEKS|przyspiesza zapytania
+INGENUITY|marsjański śmigłowiec
+INTEL|_ Inside
+ISAAC|_ Asimov
+ISHIGURO|Hiroshi, androidy
+JARVIS|lokaj-SI Starka
+JAVA|język Goslinga
+JEOPARDY|Watson wygrał (2011)
+JOHNNY|_ Mnemonic
+JOSHUA|komputer WOPR (imię)
+JULIA|język naukowy (MIT)
+JUMPER|współtwórca AlphaFold
+JUNIOR|_ developer
+JUPYTER|_ Notebook
+KAGGLE|konkursy ML
+KARPATHY|Andrej, Tesla
+KARPIŃSKI|Jacek, AKAT-1
+KASPAROW|Garri, szachy
+KATAGO|otwarty silnik go
+KEMPELEN|maszyna mówiąca (1791)
+KERAS|biblioteka Cholleta
+KILBY|Nobel 2000 (chip)
+KIMI|model Moonshot AI
+KITT|samochód z SI
+KIVA|roboty magazynowe
+KLASTER|grupa podobnych danych
+KLING|wideo od Kuaishou
+KNUTH|twórca TeX-a
+KOLEJKA|_ priorytetowa
+KONEKTOM|mapa neuronów
+KONSOLA|terminal (pol.)
+KONTENER|Docker go uruchamia
+KORA|_ wzrokowa
+KRAWĘDŹ|łączy dwa węzły
+KROTKA|tuple (pol.)
+KRYTEN|android-sprzątacz
+KRZEM|pierwiastek chipów
+KUBIT|qubit (pol.)
+KUKA|pomarańczowe roboty
+KURZWEIL|Nadchodzi osobliwość
+KWANTOWY|bit _
+LAMPORT|twórca LaTeX-a
+LECUN|Turing 2018 z Hintonem
+BENGIO|Turing 2018 z LeCunem
+HINTON|Turing 2018 z Bengio
+LEIBNIZ|system dwójkowy
+LOSS|strata (ang.)
+LOVELACE|Ada, programistka
+MACIERZ|matrix (pol.)
+MAINFRAME|wielki komputer
+MARKOW|Andriej, łańcuchy
+MARVIN|_ Minsky
+MATLAB|obliczenia macierzowe
+MATRIX|film Wachowskich
+MCCARTHY|twórca Lispu
+MERA|_-400 (komputer)
+MICROSOFT|Windows i Azure
+MIKE|komputer z Luny
+MINIMAX|strategia z cięciami α-β
+MINSKY|Społeczność umysłu
+MISTRAL|francuski startup SI
+MNIST|ręcznie pisane cyfry
+MODEM|piszczał przy łączeniu
+MONOLIT|czarny blok z „2001”
+MOTHER|komputer Nostromo
+MUSK|xAI (założyciel)
+MUZERO|następca AlphaZero
+NEURALINK|implanty Muska
+NEURON|komórka sieci
+NVIDIA|GeForce (firma)
+ODRA|_ 1305 (komputer)
+OKNO|window (pol.)
+OPENAI|Altman (firma)
+ORACLE|baza danych Ellisona
+PALANTIR|firma Thiela
+PEPPER|humanoid z tabletem
+PERL|język Larry'ego Walla
+PIRX|Opowieści o pilocie _
+PLIK|file (pol.)
+POKER|gra Pluribusa
+POOLING|max _ (CNN)
+PRAGYAN|łazik Chandrayaan-3
+PROGRAM|ciąg instrukcji
+PROLOG|język logiki
+PROTEZA|_ bioniczna
+PYTHON|język van Rossuma
+PYTORCH|biblioteka Mety
+QUBIT|kubit (ang.)
+RACHAEL|replikantka Tyrella
+RAMIĘ|_ robotyczne
+REJEWSKI|Marian, Enigma
+ROBOCOP|film Verhoevena
+ROBOT|słowo z R.U.R.
+ROOMBA|robot-odkurzacz
+ROUTER|_ Wi-Fi
+RUSSELL|Human Compatible (autor)
+RUST|język z krabem
+SCRATCH|programowanie klockami
+SEARLE|chiński pokój (filozof)
+SHANNON|teoria informacji (1948)
+SHAKEY|robot z SRI (1966)
+SIRI|asystentka Apple
+SKYNET|SI z „Terminatora”
+SMARTFON|komputer w kieszeni
+SOLARIS|Lem (1961)
+SOPHIA|robot z obywatelstwem
+SPOT|żółty robot-pies
+STALLMAN|wolne oprogramowanie
+SUTSKEVER|Ilja, OpenAI
+TABLET|iPad to _
+TESLA|FSD (firma)
+TICHY|bohater Dzienników
+TORVALDS|twórca Gita
+TURING|Alan, Bletchley Park
+TYRELL|Eldon _ (Blade Runner)
+UBUNTU|Linux Canonicala
+ULTRON|robot-wróg Avengersów
+UNIVAC|_ I (1951)
+WALL|_-E i EVE
+WATSON|IBM w Jeopardy!
+WESTWORLD|film Crichtona (1973)
+WHISPER|transkrypcja (OpenAI)
+WIENER|Cybernetyka (autor)
+WOZNIAK|Steve, Apple I
+XGBOOST|boosting Tianqi Chena
+ZAJDEL|Paradyzja (autor)
+ZUSE|Konrad, Z3
+TANH|_(x), aktywacja
+TARSKI|definicja prawdy
+TARANTOGA|profesor u Lema
+TEDDY|robo-miś (A.I.)
+TERMINAL|wiersz poleceń
+TESTER|QA (osoba)
+THOMPSON|Ken, Unix
+TOKENIZER|tnie słowa na kawałki
+TRENING|uczenie modelu
+TROSKA|Andrzej, SF
+TSMC|chipy Apple i Nvidii
+TURK|Mechaniczny _ (Amazon)
+TWIKI|„bidi-bidi-bidi” (robot)
+UEFI|firmware płyty głównej
+ULAM|automaty z von Neumannem
+UMYSŁ|mind (pol.)
+UNICODE|standard znaków
+UNIMATE|ramię General Motors
+UNITREE|chińskie humanoidy
+UPGRADE|ulepszenie (ang.)
+UWAGA|attention (pol.)
+VALIANT|Leslie, Turing 2010
+VERA|_ Rubin (astronomka)
+VINGE|Vernor, osobliwość
+VISION|syntezoid z Marvela
+WACHOWSKI|siostry od Matrixa
+WARGAMES|Gry wojenne (film)
+WARIANCJA|kwadrat odchylenia
+WAYMO|robotaksówki z Phoenix
+WERSJA|_ beta
+WIDZENIE|machine vision (pol.)
+WIERSZ|_ poleceń
+WIFI|_ 6 (standard)
+WIRTH|twórca Moduli-2
+WIZJA|computer vision (pol.)
+WOLFRAM|Stephen, Mathematica
+WSKAŹNIK|pointer (pol.)
+WYJĄTEK|exception (pol.)
+WYKRES|plot (pol.)
+WYROCZNIA|oracle (pol.)
+WĄTEK|thread (pol.)
+WĘZEŁ|node (pol.)
+YAHOO|portal Yanga i Filo
+YUTU|łazik Chang’e 3
+ZAPYTANIE|query (pol.)
+ZASILACZ|PSU (pol.)
+ZBIÓR|_ testowy
+ZEGAR|taktuje procesor
+ZION|ostatnie miasto (Matrix)
+ZOMBIE|filozoficzne _
+ZRZUT|screenshot (pol.)
+ŁATKA|patch (pol.)
+ŁAZIK|rover (pol.)
+ŁAŃCUCH|string (pol.)
+ŹRÓDŁOWY|plik _ (.c, .py)
+ŻUŁAWSKI|Trylogia księżycowa
+ŻYROSKOP|stabilizuje drona
+ALU|arytmetyka w CPU (skrót)
+FPU|koprocesor (skrót)
+TDP|moc cieplna procesora
+SIMD|instrukcje wektorowe
+MIPS|RISC ze Stanfordu
+SMIC|chińska odlewnia chipów
+FAB|tu powstają chipy (ang.)
+RTX|karty GeForce (seria)
+DGX|serwer SI Nvidii
+DDR|pamięć _5
+SRAM|pamięć statyczna
+DRAM|pamięć dynamiczna
+ISO|obraz płyty (plik)
+DLL|biblioteka Windows
+APK|instalator Androida
+DMG|obraz dysku macOS
+BAT|plik wsadowy Windows
+SH|plik skryptu powłoki
+MD|plik Markdown
+DOC|plik Worda
+XLS|plik Excela
+PPT|plik PowerPointa
+ODT|plik LibreOffice
+SVG|wektorowy format WWW
+BMP|bitmapa (format)
+WEBP|format obrazów Google
+WAV|nieskompresowany dźwięk
+FLAC|bezstratny dźwięk
+MIDI|nuty dla komputera
+AVI|format wideo Microsoftu
+MKV|kontener Matroska
+MOV|wideo z QuickTime
+RAR|archiwum (rywal ZIP)
+TAR|archiwum w Uniksie
+INI|konfiguracja Windows
+TMP|plik tymczasowy
+BAK|rozszerzenie kopii
+PSD|plik Photoshopa
+AI|plik Illustratora
+STL|plik do druku 3D
+CAD|projekty w komputerze
+CNC|sterowanie numeryczne
+PLC|sterownik przemysłowy
+AGV|wózek bez kierowcy
+AMR|robot mobilny (skrót)
+UAV|dron (skrót ang.)
+ROV|podwodny robot (skrót)
+DOF|stopnie swobody (robot)
+RGB|kolory pikseli
+DPI|punkty na cal
+PPI|piksele na cal
+OLED|ekran organiczny
+LED|dioda świecąca
+CRT|monitor kineskopowy
+VGA|złącze monitora
+PCI|_ Express (magistrala)
+SATA|złącze dysku
+NVME|szybki SSD (protokół)
+PSU|zasilacz (skrót)
+UPS|zasilacz awaryjny
+RAID|macierz dysków
+NAS|dysk sieciowy (skrót)
+LM|model językowy (skrót)
+KG|graf wiedzy (skrót)
+RS|rozszerzenie Rusta
+CS|computer science
+PI|Raspberry _
+K|rozdzielczość 4_
+HZ|jednostka odświeżania
+MS|Microsoft (skrót)
+RED|_ teaming (testy SI)
+INJECTION|prompt _ (atak)
+WATERMARK|znak wodny tekstu SI
+HELLASWAG|test zdrowego rozsądku
+HUMANEVAL|test kodu OpenAI
+GPQA|pytania na poziomie PhD
+AIME|konkurs mat. (benchmark)
+SWE|_-bench (kod)
+RUCH|_ 37 (AlphaGo)
+FAN|_ Hui (go, 2015)
+KE|_ Jie (go, 2017)
+DOŃDA|profesor A. _ (Lem)
+NCBR|IDEAS _ (instytut)
+PLGRID|polska siatka HPC
+ARES|superkomputer AGH (2021)
+ALTAIR|superkomputer z Poznania
+PCSS|centrum HPC z Poznania
+ICM|centrum obliczeń UW
+WCSS|centrum HPC z Wrocławia
+TOP|lista _500
+FRONTIER|pierwszy eksaskalowy
+FUGAKU|superkomputer z Kobe
+SUMMIT|superkomputer ORNL
+JUPITER|superkomputer z Jülich
+LUMI|superkomputer z Kajaani
+LEONARDO|superkomputer z Bolonii
+CRAY|Seymour, superkomputery
+SEYMOUR|_ Cray
+PETAFLOPS|10^15 operacji/s
+POST|test przy starcie (BIOS)
+BOOT|rozruch (ang.)
+RESTART|ponowne uruchomienie
+RESET|_ do ustawień fabrycznych
+FORMAT|_ dysku C:
+PARTYCJA|część dysku
+SEKTOR|_ dysku
+STEROWNIK|driver (pol.)
+DRIVER|sterownik (ang.)
+BACKUP|kopia zapasowa
+ARCHIWUM|ZIP to _
+KOMPRESJA|zmniejszanie pliku
+JPEG|zdjęcia ze stratą
+MPEG|grupa od MP3
+KODEK|H.264 to _ wideo
+WOKSEL|piksel 3D
+SHADER|program na GPU (grafika)
+RENDER|obraz z modelu 3D
+POLIGON|trójkąt siatki 3D
+TEKSTURA|obrazek na modelu 3D
+UNITY|silnik gier (C#)
+UNREAL|_ Engine (Epic)
+GODOT|otwarty silnik gier
+BLENDER|darmowe 3D
+OPENGL|API grafiki 3D
+VULKAN|następca OpenGL
+DIRECTX|grafika w Windows
+METAL|API grafiki Apple
+DATASET|zbiór danych (ang.)
+ETL|proces hurtowni danych
+SCHEMAT|struktura bazy danych
+RELACJA|tabela w modelu Codda
+CODD|relacyjne bazy (twórca)
+ACID|zasady transakcji
+ROLLBACK|wycofanie transakcji
+WIDOK|view w SQL
+TRIGGER|wyzwalacz w bazie
+WYZWALACZ|trigger w SQL
+IDEOGRAM|obrazy z napisami (SI)
+POE|czaty od Quory
+TURBO|GPT-4 _ (2023)
+OMNI|„o” w GPT-4o
+MINI|GPT-4o _
+STARGATE|centra danych OpenAI
+COLOSSUS|klaster xAI w Memphis
+MEMPHIS|klaster xAI (miasto)
+SPLĄTANIE|entanglement (pol.)
+SHOR|algorytm faktoryzacji
+GROVER|kwantowe wyszukiwanie
+SYCAMORE|supremacja Google (2019)
+WILLOW|kwantowy chip (2024)
+MAJORANA|_ 1 (chip Microsoftu)
+QISKIT|biblioteka kwantowa IBM
+SÓL|dodatek do hasła (hasz)
+OSADZENIE|embedding (pol.)
+PRAWO|_ Moore'a
+AMDAHL|prawo zrównoleglenia
+BROOKS|Mityczny osobomiesiąc
+BROOKS|Rodney, roboty iRobot
+MORI|dolina niesamowitości
+KAMERKA|webcam (pol.)
+MIKROFON|wejście mowy (ASR)
+LEM|superkomputer WCSS
+PROXIMA|superkomputer PCSS
+KRAKEN|_-Fregata (Gdańsk)
+TASK|centrum HPC z Gdańska
+LAMARR|Hedy, wynalazczyni
+HAMILTON|Margaret, Apollo 11
+NAPIER|pałeczki do mnożenia
+SCHICKARD|zegar liczący (1623)
+ABAKUS|starożytny kalkulator
+LICZYDŁO|koraliki do liczenia
+SUWAK|_ logarytmiczny
+CURTA|kalkulator-młynek (1948)
+PIES|Spot to robot-_
+GMAIL|poczta Google
+OUTLOOK|poczta Microsoftu
+PLAY|Google _ (sklep)
+STORE|App _
+MAPS|Google _
+DRIVE|Google _ (dysk)
+DOCS|Google _ (dokumenty)
+OFFICE|pakiet Microsoftu
+TEAMS|wideorozmowy Microsoftu
+ZOOM|wideokonferencje (2020)
+NOTION|notatki i bazy (apka)
+FIGMA|projekty UI online
+TRELLO|tablica z kartami
+DROPBOX|dysk w chmurze
+ICLOUD|chmura Apple
+ONEDRIVE|dysk Microsoftu
+LINKEDIN|sieć zawodowa
+INSTAGRAM|zdjęcia Mety
+TIKTOK|wideo ByteDance
+SNAPCHAT|znikające zdjęcia
+SYNERISE|polska firma SI (Kraków)
+VOICELAB|twórca LLM Trurl
+HOPPER|architektura H100
+VOLTA|architektura V100
+PASCAL|architektura P100
+TURING|architektura RTX 20
+ADA|architektura RTX 40
+GRACE|CPU Nvidii (Arm)
+FEYNMAN|następca Rubina (Nvidia)
+INSTINCT|akceleratory AMD
+RADEON|karty AMD
+RYZEN|procesory AMD
+EPYC|serwerowe CPU AMD
+XEON|serwerowe CPU Intela
+CORE|Intel _ i7
+PENTIUM|procesor Intela (1993)
+TENSOR|chip Pixela (Google)
+AXION|CPU Google (Arm)
+TRILLIUM|TPU szóstej generacji
+IRONWOOD|TPU do inferencji (2025)
+LPU|chip Groqa (skrót)
+GRAPHCORE|chipy IPU (Bristol)
+IPU|procesor Graphcore
+ANYMAL|robot-pies z ETH
+CYBERDOG|robot-pies Xiaomi
+PARO|robot-foka terapeutyczna
+FURBY|gadająca zabawka (1998)
+LEGO|_ Mindstorms
+ARDUINO|płytka z Ivrei
+RASPBERRY|_ Pi (komputerek)
+ROBOTY|_ i Imperium (Asimov)
+DETEKTYW|Pozytronowy _ (Asimov)
+NAGIE|_ słońce (Asimov)
+CZŁOWIEK|_ przyszłości (film)
+WILLIAMS|Robin, android Andrew
+LAW|Jude _ (A.I.)
+VIKANDER|Alicia, Ava (Ex Machina)
+ISAAC|Oscar _ (Ex Machina)
+GLEESON|Domhnall, Ex Machina
+JOHANSSON|głos Samanthy (Her)
+HOLM|Ian, android Ash
+HENRIKSEN|Lance, Bishop (Obcy)
+SPINER|Brent, Data
+DANIELS|Anthony, C-3PO
+BAKER|Kenny, R2-D2
+WELLER|Peter, RoboCop
+PATRICK|Robert, T-1000
+FURLONG|Edward, John Connor (T2)
+HAMILTON|Linda, Sarah Connor
+MOSS|Carrie-Anne, Trinity
+FISHBURNE|Laurence, Morfeusz
+WEAVING|Hugo, agent Smith
+WOOD|Evan Rachel, Dolores
+NEWTON|Thandiwe, Maeve
+HOPKINS|Anthony, Westworld
+WRIGHT|Jeffrey, Bernard
+RAIN|Douglas, głos HAL-a
+DULLEA|Keir, Dave Bowman
+DEPP|Johnny, Transcendencja
+BLOMKAMP|reżyser „Chappie”
+PROYAS|reżyser „Ja, robot”
+SMITH|Will, detektyw Spooner
+LUCAS|George, droidy
+NOLAN|reżyser „Interstellar”
+CASE|kolega TARS-a
+KIPP|kolega TARS-a i CASE’a
+MOON|film Duncana Jonesa
+ROCKWELL|Sam, Moon (2009)
+TRANSFER|_ learning
+SHOT|few-_ learning
+GENERATOR|część GAN-u
+KRYTYK|aktor i _ (RL)
+AKTOR|_ i krytyk (RL)
+POLITYKA|policy w RL (pol.)
+NAGRODA|reward w RL (pol.)
+STAN|state w RL (pol.)
+AKCJA|action w RL (pol.)
+EPIZOD|jedna rozgrywka w RL
+GYM|OpenAI _ (środowiska RL)
+MUJOCO|symulator fizyki (RL)
+BELLMAN|równanie w RL (Richard)
+SARSA|algorytm RL (on-policy)
+REINFORCE|algorytm RL (1992)
+BUNT|_ robotów (Čapek)
+MASZYN|Bunt _ (Terminator 3)
+OCALENIE|Terminator: _ (2009)
+GENISYS|Terminator _ (2015)
+MROCZNE|_ przeznaczenie (T6)
+DZIEŃ|_ sądu (Terminator 2)
+SĄDU|Dzień _ (T2)
+REWOLUCJE|Matrix _ (2003)
+BLADE|_ Runner
+IS|_ None (Python)
+BY|ORDER _ (SQL)
+ON|warunek złączenia (SQL)
+FN|klawisz funkcyjny
+CMD|klawisz Maca (skrót)
+WIN|klawisz z okienkiem
+NUM|_ Lock (cyfry)
+SCROLL|_ Lock (przewijanie)

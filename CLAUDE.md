@@ -49,7 +49,7 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome`. Błędy �
 
 - Pliki `src/tematy/NN_id.txt`: `@ Nazwa`, potem `ODPOWIEDŹ|hasło` (para z banku), `= Nagłówek` (cała sekcja banku) albo `=! Nagłówek` (sekcja tylko dla tej kategorii: jej hasła nie trafiają do gry ogólnej, poziom 5).
 - W grze z kategorią **cała plansza składa się wyłącznie z haseł tej kategorii** (`generate` w `src/core.js`). Hasło w kategorii musi dotyczyć tematu, ogólne łączniki się nie liczą.
-- Kategoria jest do wyboru, gdy ma co najmniej 3000 par (`THEME_MIN` w `src/index.src.html`); wcześniej widać licznik X/3000.
+- Kategoria pojawia się w lobby dopiero, gdy ma co najmniej 3000 par (`THEME_MIN` w `src/index.src.html`); niepełnej nie widać wcale.
 - Do zapełnienia plansz kategoria potrzebuje dużo krótkich odpowiedzi (1–4 litery) z hasłami z tematu: skróty, symbole, uzupełnianki, kody.
 - Nowe hasła kategorii dopisuj w nowym pliku banku (np. `src/bank/27_kuchnia.txt` z nagłówkiem `# Kuchnia`) i dodaj `=! Kuchnia` do pliku kategorii.
 - Sprawdzenie zapełniania: `node tools/theme_fill.js ID` (ile plansz S/M/L i drabinki da się ułożyć z samej kategorii).

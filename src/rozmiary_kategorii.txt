@@ -2,3 +2,4 @@
 # Plik robi: node tools/theme_caps.js --write (po dopisaniu haseł do kategorii).
 motorsport L
 motoryzacja X4
+ai L

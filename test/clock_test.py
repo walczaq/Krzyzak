@@ -21,10 +21,12 @@ async def main():
         lv = await A.evaluate("() => window.__krz.G.def.lay.ents.map(e => window.__krz.LEVELS[e.bi])")
         print('easy grid levels', sorted(set(lv))); ok &= max(lv) == 1
         sub = await A.inner_text('#gSub'); print('header:', sub); ok &= 'łatwy' in sub
-        # categories with fewer than 3000 clues of their own are shown with their count and cannot be picked yet
+        # only categories with at least 3000 clues of their own are listed; smaller ones are hidden
         await A.goto(BASE); await A.wait_for_timeout(300)
-        dis = await A.evaluate("() => { const b = document.querySelector('#themeSeg [data-th=\"kino\"]'); return [b.disabled, b.textContent]; }")
-        print('small category chip', dis); ok &= dis[0] and '/3000' in dis[1]
+        chips = await A.evaluate("() => [...document.querySelectorAll('#themeSeg button')].map(b => b.dataset.th)")
+        full = await A.evaluate("() => window.__krz.THEMES.filter(t => t.n >= 3000).map(t => t.id)")
+        small = await A.evaluate("() => window.__krz.THEMES.filter(t => t.n < 3000).map(t => t.id)")
+        print('listed categories', chips, '| hidden', small); ok &= chips == [''] + full and not set(small) & set(chips)
         await A.click('#tcSeg [data-v="5"]')
         await A.click('#duoBtn')
         await A.wait_for_selector('#lnk', timeout=20000); await A.wait_for_timeout(500)
