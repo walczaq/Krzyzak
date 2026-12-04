@@ -1,5 +1,6 @@
 @ AI
 # Sztuczna inteligencja w nauce i literaturze: uczenie maszynowe, komputery, roboty, ludzie nauki, książki i filmy o maszynach. W tej kategorii plansza ma tylko hasła z tematu.
+=! AI
 AI|sztuczna inteligencja
 SI|AI (pol.)
 BOT|program do czatu
@@ -25,10 +26,82 @@ C|język programowania
 API|interfejs programisty
 CPU|procesor (skrót)
 PROCESOR|mózg komputera
-KOMPUTER|procesor
 AMD|twórca procesorów Ryzen
 BUG|błąd w programie
 BIT|ósma część bajtu
 BAJT|osiem bitów
 KRZEM|Si
 ERA|_ komputerów
+ML|uczenie maszynowe
+KASPAROW|przegrał z Deep Blue
+WAYMO|robotaksówki Google
+CYBORG|człowiek-maszyna
+ROBOT|słowo z dramatu Čapka
+IP|adres _ komputera
+VR|wirtualna rzeczywistość
+RAM|pamięć operacyjna
+ROM|pamięć tylko do odczytu
+HDD|dysk talerzowy
+CZAT|rozmowa w sieci
+PHP|język stron WWW
+SQL|język baz danych
+UNIX|system z Bell Labs
+IOS|system iPhone'a
+SPAM|niechciana poczta
+PDF|format dokumentu
+GIF|animowany obrazek
+STRONA|_ internetowa
+WIKIPEDIA|wolna encyklopedia
+OS|system operacyjny
+KB|kilobajt
+MB|megabajt
+GB|gigabajt
+TB|terabajt
+NET|internet
+MYSZ|do komputera
+SIEĆ|internet
+TABLET|ekran dotykowy
+APLIKACJA|program
+WIRUS|w komputerze
+SCREEN|zrzut ekranu
+MYSZKA|komputerowa
+PROGRAM|aplikacja
+STRONA|internetowa
+PC|komputer
+HAKER|włamywacz komputerowy
+TROJAN|złośliwy program-podstęp
+AMIGA|komputer Commodore
+ZRZUT|_ ekranu
+GRA|_ komputerowa
+E|_-mail
+IT|informatyka (ang. skrót)
+QR|kod _
+AFK|z dala od klawiatury
+EXE|plik programu w Windows
+SSD|szybki dysk
+TXT|zwykły plik tekstowy
+MAC|komputer Apple
+BIOS|program płyty głównej
+NERD|kujon od komputerów
+SKAN|cyfrowa kopia
+MEJL|e-mail (pot.)
+CU|do zobaczenia (czat)
+ZW|zaraz wracam (czat)
+GG|dobra gra (czat)
+RE|odpowiedź w mailu
+CC|kopia maila (pole)
+AT|małpa w mailu (ang.)
+MAŁPA|znak w e-mailu
+LCD|ekran
+JAVA|język z filiżanką
+LINUX|pingwin Tux
+CHATBOT|rozmawia jak człowiek
+ADA|_ Lovelace
+NEURON|komórka nerwowa
+KORA|_ mózgowa
+IQ|iloraz inteligencji
+EQ|inteligencja emocjonalna
+HIPOKAMP|pamięć w mózgu
+BRADBURY|451° Fahrenheita
+KITT|gadające auto z serialu
+BAZA|_ danych

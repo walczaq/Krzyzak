@@ -18,7 +18,7 @@ automatyczny przydział wrzucał np. krokusy do motoryzacji). Para w kategorii m
 |---|---|---|---|
 | A1 ✓ | Motorsport (`03_motorsport.txt`) | 3006 | zrobione 2026-12-04: S, M, L 4/4; 2× Duża i większe jeszcze nie (za mało 1–2-literowych), poziomy 8–10 Razem wyłączone |
 | A2 ✓ | Motoryzacja (`13_motoryzacja.txt`) | 3282 | zrobione 2026-12-04: S, M, L 4/4; X2–X4 2–3/4 (7–11 s na planszę, patrz D2) |
-| A3 | AI (`14_ai.txt`) | 32 | SI i uczenie maszynowe, informatyka, roboty, ludzie nauki, SF (Lem, Asimov, Dick, Gibson, Čapek), filmy |
+| A3 | AI (`14_ai.txt`) | 1484 (w toku) | SI i uczenie maszynowe, informatyka, roboty, ludzie nauki, SF (Lem, Asimov, Dick, Gibson, Čapek), filmy |
 | A4 | Kino i seriale (`01_kino.txt`) | 250 | |
 | A5 | Gry i internet (`02_gry.txt`) | 247 | |
 | A6 | Psychologia i filozofia (`04_psyche.txt`) | 232 | |
