@@ -21,7 +21,7 @@ automatyczny przydział wrzucał np. krokusy do motoryzacji). Para w kategorii m
 | A3 ✓ | AI (`14_ai.txt`) | 3110 | zrobione 2026-12-04: S, M, L tak; 2× Duża i większe jeszcze nie (za mało 2–3-literowych), poziomy 8–10 Razem wyłączone |
 | A4 | Kino i seriale (`01_kino.txt`) | 250 | |
 | A5 | Gry i internet (`02_gry.txt`) | 247 | |
-| A6 | Psychologia i filozofia (`04_psyche.txt`) | 232 | |
+| A6 ✓ | Psychologia i filozofia (`04_psyche.txt`) | 3304 | zrobione 2026-12-04: S 6/6, M 5/6, L 3/6; 2× Duża i większe jeszcze nie, poziomy 8–10 Razem wyłączone |
 | A7 | Nauka i kosmos (`05_nauka.txt`) | 388 | symbole pierwiastków i jednostek to dobre krótkie odpowiedzi |
 | A8 | Historia i mity (`06_historia.txt`) | 344 | |
 | A9 | Książki, sztuka, muzyka (`07_kultura.txt`) | 529 | |
@@ -69,7 +69,7 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 | D1 | iPhone: manifest strony, żeby po dodaniu do ekranu początkowego działały powiadomienia (iOS 16.4+) |
 | D2 | Duże plansze Razem: generator w Web Workerze (telefon nie przycina się przy 4× Dużej) |
 | D3 | Pomysł A z końcówki gry przeciwko sobie: premia za hasło dzielona według liter (czeka na decyzję Filipa) |
-| D4 | Motorsport i AI do 2× Duża i wyżej: więcej 1–3-literowych odpowiedzi z tematu (AI ma 105 różnych 2-literowych, Motoryzacja 218), potem `node tools/theme_caps.js --write` |
+| D4 | Motorsport, AI i Psychologia do 2× Duża i wyżej: więcej 1–3-literowych odpowiedzi z tematu (AI ma 105 różnych 2-literowych, Motoryzacja 218), potem `node tools/theme_caps.js --write` |
 
 ## Zrobione
 
@@ -85,3 +85,6 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   polskie superkomputery, ludzie SI, firmy i modele, roboty, SF: książki, filmy, aktorzy, gry). Niepełne kategorie
   (poniżej 3000 par) są w lobby ukryte. Pamięć haseł przesyłana drugiemu graczowi jako krótka lista (pole `hs`),
   bo bitmapa przestała się mieścić w wiadomości przekaźnika przy banku powyżej ok. 19 200 haseł.
+- 2026-12-04: A6 Psychologia i filozofia 3304 pary (emocje, mechanizmy obronne, błędy poznawcze i efekty, terapie,
+  testy i skróty, psycholodzy i filozofowie, dzieła i cytaty, łacina i greka, filozofia Wschodu, logika, statystyka);
+  z kategorii usunięte hasła spoza tematu (np. Tesla, Hawking, Harry Potter).

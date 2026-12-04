@@ -1,19 +1,178 @@
 @ Psychologia i filozofia
 # Hasła z tego tematu: ODPOWIEDŹ|hasło (jak w banku) albo cała sekcja banku: = nagłówek sekcji
-= Psychologia
-= Filozofia
+=! Psychologia i filozofia
+JUNG|nieświadomość zbiorowa
+JUNG|archetypy i cień
+FREUD|ojciec psychoanalizy
+FREUD|id, ego, superego
+ADLER|kompleks niższości
+PAWŁOW|odruch warunkowy
+PAWŁOW|pies i dzwonek
+SKINNER|warunkowanie sprawcze
+MASLOW|piramida potrzeb
+PIAGET|rozwój poznawczy dzieci
+ERIKSON|kryzysy rozwojowe
+FROMM|Ucieczka od wolności
+MILGRAM|badanie posłuszeństwa
+ZIMBARDO|więzienie stanfordzkie
+KAHNEMAN|Pułapki myślenia
+FRANKL|w poszukiwaniu sensu
+ID|nieświadome popędy
+SUPEREGO|wewnętrzny cenzor
+ARCHETYP|wzorzec według Junga
+CIEŃ|archetyp Junga
+ANIMA|kobieca strona u Junga
+ANIMUS|męska strona u Junga
+PERSONA|maska społeczna
+JAŹŃ|archetyp całości
+MANDALA|symbol pełni u Junga
+LIBIDO|energia popędu
+TANATOS|popęd śmierci
+EROS|popęd życia u Freuda
+WYPARCIE|mechanizm obronny
+PROJEKCJA|swoje cechy u innych
+REGRESJA|cofnięcie się w rozwoju
+TRAUMA|uraz psychiczny
+KATHARSIS|oczyszczenie
+EMPATIA|wczuwanie się
+INTUICJA|szósty zmysł
+HIPNOZA|trans na zawołanie
+PLACEBO|cukrowa pigułka
+NOCEBO|szkodzi przez wiarę
+DYSONANS|_ poznawczy
+FLOW|stan przepływu
+AMNEZJA|utrata pamięci
+KOMPLEKS|_ Edypa
+ELEKTRA|kompleks córki
+NARCYZM|zapatrzenie w siebie
+PSYCHE|dusza po grecku
+TERAPIA|leczenie rozmową
+KOZETKA|mebel psychoanalityka
+RORSCHACH|test plam atramentu
+IQ|iloraz inteligencji
+EQ|inteligencja emocjonalna
+SNY|Freud je objaśniał
+REM|faza snu z marzeniami
+MEM|pojęcie Dawkinsa
+BARNUM|efekt horoskopu
+PIGMALION|efekt oczekiwań
+HALO|efekt aureoli
+ZEIGARNIK|niedokończone pamiętamy
+DUNNING|_-Kruger
+MANDELA|efekt fałszywej pamięci
+OCKHAM|autor brzytwy
+BRZYTWA|_ Ockhama
+HIPOKAMP|pamięć w mózgu
+KORA|_ mózgowa
+ODRUCH|_ Pawłowa
+BODZIEC|wywołuje reakcję
+MOTYWACJA|wewnętrzny napęd
+SAMOOCENA|zdanie o sobie
+PERCEPCJA|postrzeganie
+UWAŻNOŚĆ|mindfulness
+WGLĄD|nagłe zrozumienie
+CHARYZMA|dar porywania tłumów
+ALTRUIZM|bezinteresowność
+HEDONIZM|kult przyjemności
+ASCEZA|wyrzeczenie
+ATARAKSJA|spokój ducha (Epikur)
+NOSTALGIA|tęsknota za przeszłością
+ETOS|wzorzec postaw
+PATOS|wzniosłość
+LOGOS|słowo i rozum
+AGAPE|miłość bezinteresowna
+HYBRIS|pycha bohatera
+NEMEZIS|kara za pychę
+FATUM|przeznaczenie
+KANT|imperatyw kategoryczny
+KANT|Krytyka czystego rozumu
+HEGEL|duch dziejów
+NIETZSCHE|Bóg umarł
+NIETZSCHE|Tako rzecze Zaratustra
+COGITO|_ ergo sum
+ERGO|cogito _ sum
+SARTRE|Mdłości
+CAMUS|Dżuma
+SYZYF|bohater eseju Camusa
+SYZYF|toczy głaz pod górę
+PLATON|mit jaskini
+DIOGENES|mieszkał w beczce
+EPIKUR|ogród i przyjemność
+SENEKA|Listy moralne
+AURELIUSZ|Marek, Rozmyślania
+STOIK|niewzruszony mędrzec
+STOICYZM|filozofia spokoju
+HUME|szkocki empirysta
+LOCKE|tabula rasa
+HOBBES|Lewiatan
+LEWIATAN|dzieło Hobbesa
+MARKS|Kapitał
+KAPITAŁ|dzieło Marksa
+SPINOZA|Bóg albo natura
+LEIBNIZ|monady
+MONADA|byt Leibniza
+TALES|z Miletu
+HERAKLIT|wszystko płynie
+PANTA|_ rhei
+ZENON|Achilles i żółw
+PARADOKS|pozorna sprzeczność
+ETYKA|nauka o moralności
+LOGIKA|nauka o wnioskowaniu
+ESTETYKA|filozofia piękna
+ONTOLOGIA|nauka o bycie
+SYLOGIZM|rozumowanie z przesłanek
+APORIA|problem bez wyjścia
+MAJEUTYKA|metoda Sokratesa
+UTOPIA|dzieło Morusa
+DYSTOPIA|Rok 1984
+NIHILIZM|wiara w nic
+ABSURD|Camus i Beckett
+EMPIRYZM|wiedza z doświadczenia
+IDEALIZM|idee ponad materię
+DUALIZM|ciało i dusza
+TAO|droga Laozi
+LAOZI|Tao te ching
+ZEN|buddyjska medytacja
+KARMA|skutki czynów
+NIRWANA|wygaszenie w buddyzmie
+MANTRA|powtarzana formuła
+JIN|_ i jang
+JANG|jin i _
+KSIĄŻĘ|dzieło Machiavellego
+ROUSSEAU|umowa społeczna
+WOLTER|Kandyd
+KANDYD|bohater Woltera
+HEIDEGGER|Bycie i czas
+HUSSERL|fenomenologia
+ARENDT|banalność zła
+BEAUVOIR|Druga płeć
+FOUCAULT|Nadzorować i karać
+DERRIDA|dekonstrukcja
+INGARDEN|fenomenolog z Krakowa
+TISCHNER|filozofia po góralsku
+BAUMAN|płynna nowoczesność
+SOFIZMAT|pozornie poprawny błąd
+ERYSTYKA|sztuka wygrywania sporów
+RETORYKA|sztuka przemawiania
+DEMAGOG|podburza tłum
+SOFISTA|płatny mędrzec z Aten
+HIPOTEZA|przypuszczenie naukowe
+EMPIRIA|doświadczenie
+INDUKCJA|od szczegółu do ogółu
+DEDUKCJA|metoda Sherlocka
+SYNTEZA|łączenie w całość
+ANALIZA|rozkład na części
+KICZ|tandeta udająca sztukę
+EKLEKTYZM|mieszanka stylów
+VANITAS|marność nad marnościami
 JA|ego
 ZŁO|nie dobro
 SEN|marzenie nocne
 BYT|egzystencja
 JAWA|nie sen
-ATENA|bogini mądrości
-MELON|kantalupa
 PLATON|filozof
 ŻYCIE|byt
 MARZENIE|sen na jawie
-PRACA|zło konieczne
-PODATEK|zło konieczne
 SEN|marzenie
 STRACH|lęk
 ULGA|po stresie
@@ -21,35 +180,64 @@ MIŁOŚĆ|uczucie
 UCZUCIE|emocja
 EMOCJA|uczucie
 KOCHAĆ|darzyć uczuciem
-CHRAPAĆ|przez sen
-PRZYSŁOWIE|mądrość ludowa
-PROCESOR|mózg komputera
-WYWIADÓWKA|stres
 SYNAPSA|styk neuronów
 KORTYZOL|hormon stresu
 EEG|zapis fal mózgu
-INCEPCJA|sen we śnie
-HERMIONA|przyjaciółka Harry'ego
-HORKRUKS|kawałek duszy
-HEDWIGA|sowa Harry'ego
-HEPBURN|Śniadanie u Tiffany'ego
-GIBSON|Neuromancer
 MIŁOSZ|Zniewolony umysł
-KING|Mam marzenie
 DOGMAT|niepodważalna prawda
-ECHO|nimfa od Narcyza
-CHARON|przewoźnik dusz
-KAMIEŃ|_ filozoficzny
 ID|freudowskie ono
 TYP|_ osobowości
-CZY|_ to prawda?
-JFK|inicjały Kennedy'ego
-ROM|pamięć tylko do odczytu
-ETF|fundusz indeksowy
-NOS|wyczucie, intuicja
-NAGA|_ prawda
-OCZY|zwierciadło duszy
 PŁAT|_ czołowy mózgu
-SOUL|muzyka duszy
 ESEJ|_ filozoficzny
-SAMO|_ zło
+SZAŁ|furia
+SOKRATES|wiem, że nic nie wiem
+RASA|tabula _
+TABULA|_ rasa
+MEMENTO|_ mori
+CARPE|_ diem
+DIEM|carpe _
+HOMO|_ homini lupus
+LUPUS|homo homini _
+AKSJOMAT|pewnik
+CEL|_ uświęca środki
+QUALIA|subiektywne doznania
+DUCH|_ w maszynie (Ryle)
+AHA|rozumiem!
+ŻAL|smutek
+TOK|_ rozumowania
+LĘK|strach
+LĘK|strach, obawa
+HUMOR|nastrój
+GNIEW|złość
+TCHÓRZ|strachajło
+MEDYTACJA|zen
+KAC|moralny _
+OBCIACH|wstyd
+RADOŚĆ|szczęście
+ZŁOŚĆ|gniew
+ZAWIŚĆ|zazdrość
+LENISTWO|grzech
+CHCIWOŚĆ|grzech
+PYCHA|grzech
+ŁAKOMSTWO|grzech
+ŚMIECH|radość
+MARZYĆ|śnić na jawie
+MĄDRY|inteligentny
+NIEŚMIAŁY|wstydliwy
+POKUSA|grzech
+ENDORFINY|hormony szczęścia
+AFORYZM|myśl w pigułce
+SENTENCJA|złota myśl
+IQ|test na inteligencję
+RYS|cecha charakteru
+BYT|istnienie
+KOAN|zagadka mistrzów zen
+MĘKA|cierpienie
+ZEMSTA|odwet
+SMUTNY|przygnębiony
+PŁACZ|łzy
+BÓL|cierpienie
+LIDER|przywódca
+ARS|_ longa, vita brevis
+EGO|alter _
+YIN|_ i yang

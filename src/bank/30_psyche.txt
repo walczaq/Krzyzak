@@ -1,0 +1,3065 @@
+# Psychologia i filozofia
+RADOŚĆ|emocja z uśmiechem
+SMUTEK|emocja przy stracie
+GNIEW|emocja przy krzywdzie
+ZŁOŚĆ|irytacja (silna)
+LĘK|niepokój bez przyczyny
+STRACH|reakcja na zagrożenie
+WSTRĘT|emocja odrazy
+ODRAZA|wstręt
+POGARDA|wzgarda
+ZAZDROŚĆ|o partnera lub sukces
+ZAWIŚĆ|zazdrość z niechęcią
+TĘSKNOTA|brak kogoś bliskiego
+SAMOTNOŚĆ|brak bliskich więzi
+NUDA|brak bodźców i celu
+CIEKAWOŚĆ|chęć poznania
+WSTYD|emocja kompromitacji
+WINY|poczucie _
+DUMA|emocja po sukcesie
+PYCHA|wyniosłość
+NIEPOKÓJ|lekki lęk
+TREMA|lęk przed wystąpieniem
+PRESJA|nacisk otoczenia
+IRYTACJA|rozdrażnienie
+NADZIEJA|oczekiwanie dobra
+ENTUZJAZM|zapał
+EUFORIA|stan uniesienia
+EKSTAZA|zachwyt ponad miarę
+APATIA|obojętność na wszystko
+ANHEDONIA|niezdolność do radości
+CHANDRA|przygnębienie (pot.)
+SPLIN|melancholia (poet.)
+ENNUI|znudzenie (fr.)
+NASTRÓJ|stan emocjonalny
+AFEKT|gwałtowna emocja
+FURIA|wściekłość
+ŻAŁOBA|przeżywanie straty
+SKRUCHA|żal za winy
+ULGA|gdy stres mija
+ZDUMIENIE|wielkie zdziwienie
+ZACHWYT|podziw
+PODZIW|uznanie dla kogoś
+SYMPATIA|życzliwa skłonność
+ANTYPATIA|niechęć do kogoś
+IZOLACJA|emocje odcięte od myśli
+FANTAZJA|ucieczka w marzenia
+KONWERSJA|lęk zamieniony w objaw
+HUMOR|żart jako obrona
+OBRONNY|mechanizm _
+KOTWICA|anchoring (pol.)
+STRUSIA|_ polityka
+WIDZA|efekt _ (bierność tłumu)
+OWCZY|_ pęd
+STADNY|instynkt _
+ŚWIEŻOŚCI|efekt _ (pamięć)
+HAWTHORNE|efekt _ (obserwacja)
+FORERA|efekt _ (horoskopy)
+GOLEMA|efekt _ vs Pigmalion
+IKEA|efekt _ (zrób to sam)
+FRANKLINA|efekt Bena _
+STROOPA|efekt _ (kolory)
+MCGURKA|efekt _ (mowa)
+WABIKA|efekt _ (trzecia opcja)
+KONTRASTU|efekt _ (porównanie)
+AUREOLI|efekt _ (halo)
+ROGÓW|efekt _ (anty-halo)
+KAMELEONA|efekt _ (naśladowanie)
+PIES|ślinił się na dzwonek
+CBT|terapia poznawcza
+DBT|terapia dialektyczna
+ACT|terapia akceptacji
+EMDR|terapia ruchem oczu
+REBT|terapia Ellisa (skrót)
+NLP|neurolingwistyka
+DSM|podręcznik psychiatrów
+ICD|klasyfikacja chorób WHO
+ADHD|nadpobudliwość (skrót)
+OCD|natręctwa (skrót)
+PTSD|stres pourazowy (skrót)
+FOMO|lęk, że coś nas omija
+MBTI|test 16 typów
+ENNEAGRAM|9 typów osobowości
+BIG|_ Five (osobowość)
+FIVE|Big _ (osobowość)
+OCEAN|model Wielkiej Piątki
+TAT|test apercepcji (skrót)
+MMPI|test osobowości (skrót)
+WAIS|IQ dorosłych (Wechsler)
+WISC|skala Wechslera (dzieci)
+NARCYZ|zakochany w odbiciu
+EMPATA|czuje cudze emocje
+EGOISTA|myśli tylko o sobie
+ALTRUISTA|pomaga bezinteresownie
+HISTERIA|Freud i Breuer (1895)
+NERWICA|neuroza (pol.)
+NEUROZA|nerwica
+PSYCHOZA|urojenia i omamy
+DEPRESJA|zaburzenie nastroju
+MANIA|wzmożony nastrój
+FOBIA|silny, irracjonalny lęk
+PANIKA|atak lęku
+STRES|reakcja na obciążenie
+WYPALENIE|_ zawodowe
+BURNOUT|wypalenie (ang.)
+AKROFOBIA|lęk wysokości
+FOTOFOBIA|nadwrażliwość na światło
+DYSLEKSJA|trudność w czytaniu
+DYSGRAFIA|trudność w pisaniu
+AFAZJA|utrata mowy
+AGNOZJA|nierozpoznawanie bodźców
+APRAKSJA|niemoc ruchów celowych
+INSOMNIA|bezsenność
+LUNATYK|chodzi we śnie
+KOSZMAR|zły sen
+ŚWIADOMY|_ sen (lucid dream)
+CHOLERYK|temperament wybuchowy
+SANGWINIK|temperament pogodny
+FLEGMATYK|temperament spokojny
+NEUROTYZM|cecha Wielkiej Piątki
+OTWARTOŚĆ|_ na doświadczenia
+UGODOWOŚĆ|łagodność (Big Five)
+CHARAKTER|zespół cech osoby
+EGO|ja według Freuda
+GHOSTING|zniknięcie bez słowa
+WUNDT|laboratorium w Lipsku
+JAMES|strumień świadomości
+WATSON|eksperyment z Albertem
+THORNDIKE|prawo efektu
+TOLMAN|mapy poznawcze (szczury)
+BANDURA|lalka Bobo
+ROGERS|Carl, humanista
+BECK|Aaron, depresja i CBT
+ELLIS|Albert, terapia REBT
+PERLS|terapia Gestalt
+BERNE|W co grają ludzie
+HARLOW|małpki i matki z drutu
+BOWLBY|teoria przywiązania
+AINSWORTH|obca sytuacja (badanie)
+ASCH|konformizm i odcinki
+FESTINGER|dysonans poznawczy
+SELIGMAN|wyuczona bezradność
+GARDNER|inteligencje wielorakie
+GOLEMAN|Daniel, EQ
+BINET|test inteligencji (1905)
+STERN|twórca pojęcia IQ
+SPEARMAN|czynnik g
+CATTELL|16 czynników osobowości
+EYSENCK|ekstrawersja i neurotyzm
+ALLPORT|Gordon, cechy osobowości
+LEWIN|Kurt, teoria pola
+KOFFKA|psychologia Gestalt
+LOFTUS|fałszywe wspomnienia
+TVERSKY|Amos, z Kahnemanem
+THALER|Impuls (Nudge)
+ARIELY|Dan, irracjonalność
+CIALDINI|reguły wpływu
+DWECK|nastawienie na rozwój
+PINKER|Steven, Tabula rasa
+SACKS|Oliver, neurolog
+DAMASIO|Błąd Kartezjusza
+LURIA|ojciec neuropsychologii
+WYGOTSKI|strefa rozwoju (Lew)
+KOHLBERG|etapy rozwoju moralnego
+KLEIN|Melanie, psychoanaliza
+WINNICOTT|dość dobra matka
+LACAN|faza lustra
+HORNEY|Karen, neoanaliza
+ANNA|_ Freud
+YALOM|Kiedy Nietzsche płakał
+DĄBROWSKI|dezintegracja pozytywna
+KĘPIŃSKI|metabolizm informacyjny
+LORENZ|gęsi i wdrukowanie
+TINBERGEN|cztery pytania etologii
+BREUER|Anna O. (z Freudem)
+CHARCOT|histeria w Salpêtrière
+MESMER|magnetyzm zwierzęcy
+JANET|Pierre, dysocjacja
+REICH|pancerz charakteru
+ERICKSON|Milton, hipnoterapia
+SATIR|terapia rodzin
+MILLER|magiczna liczba 7±2
+EKMAN|mikroekspresje twarzy
+SCHACHTER|emocje i pobudzenie
+SKINNER|skrzynka ze szczurem
+PAWŁOW|Nobel 1904 (trawienie)
+PIAGET|stadia rozwoju dziecka
+ERIKSON|osiem kryzysów życia
+MASLOW|potrzeba samorealizacji
+FROMM|O sztuce miłości
+ADLER|psychologia indywidualna
+JUNG|psychologia analityczna
+FREUD|analiza snów (Zygmunt)
+FRANKL|logoterapia
+MILGRAM|eksperyment z 1961
+ZIMBARDO|Efekt Lucyfera
+KAHNEMAN|system 1 i system 2
+DESCARTES|cogito ergo sum
+PASCAL|zakład o Boga
+MONTAIGNE|Próby (eseista)
+BACON|idole umysłu
+BERKELEY|być to być postrzeganym
+FICHTE|Ja i nie-Ja
+SCHELLING|filozofia natury
+FEUERBACH|tezy Marksa o nim
+ENGELS|współautor Manifestu
+MILL|John Stuart, utylitaryzm
+BENTHAM|panoptykon
+RUSSELL|paradoks zbiorów
+FREGE|sens i znaczenie
+POPPER|falsyfikacjonizm
+KUHN|zmiana paradygmatu
+LAKATOS|programy badawcze
+QUINE|dwa dogmaty empiryzmu
+RAWLS|zasłona niewiedzy
+NOZICK|maszyna doświadczeń
+SINGER|Wyzwolenie zwierząt
+NUSSBAUM|Martha, zdolności
+HABERMAS|działanie komunikacyjne
+ADORNO|szkoła frankfurcka
+MARCUSE|Człowiek jednowymiarowy
+BENJAMIN|aura dzieła sztuki
+GRAMSCI|hegemonia kulturowa
+ALTHUSSER|aparaty ideologiczne
+LEVINAS|twarz Innego
+BERGSON|pęd życiowy
+DELEUZE|kłącze (z Guattarim)
+LYOTARD|kondycja ponowoczesna
+RORTY|neopragmatyzm
+DEWEY|pragmatyzm i edukacja
+PEIRCE|pragmatyzm i semiotyka
+SANTAYANA|kto nie pamięta historii
+EMERSON|transcendentalizm (USA)
+THOREAU|Walden
+CYCERON|O obowiązkach
+EPIKTET|stoik i niewolnik
+PLOTYN|neoplatonizm
+AUGUSTYN|Wyznania (święty)
+TOMASZ|_ z Akwinu
+AKWINU|Tomasz z _
+ANZELM|dowód ontologiczny
+ABELARD|Heloiza i uniwersalia
+BOECJUSZ|O pocieszeniu filozofii
+AWICENNA|perski filozof i lekarz
+AWERROES|komentator Arystotelesa
+ERAZM|Pochwała głupoty
+MORUS|Tomasz, Utopia
+DIDEROT|Encyklopedia (redaktor)
+MENCJUSZ|kontynuator Konfucjusza
+ZHUANGZI|sen o motylu
+BUDDA|cztery szlachetne prawdy
+DEMOKRYT|atomy i próżnia
+LEUKIPPOS|nauczyciel Demokryta
+GORGIASZ|sofista z Leontinoi
+PIRRON|sceptyk z Elidy
+HIPACJA|filozofka z Aleksandrii
+KSANTYPA|żona Sokratesa
+CYKUTA|trucizna Sokratesa
+TARSKI|logik, Alfred
+ELZENBERG|Kłopot z istnieniem
+BOCHEŃSKI|Sto zabobonów
+WOJTYŁA|Osoba i czyn
+WITKACY|Czysta Forma
+WŁODKOWIC|Paweł, prawo narodów
+G|czynnik _ (inteligencja)
+A|typ _ (rywalizacja)
+B|typ _ (spokój)
+D|typ _ (stres, wycofanie)
+X|teoria _ (kontrola)
+Y|teoria _ (zaufanie)
+S|_-R (bodziec-reakcja)
+R|S-_ (bodziec-reakcja)
+P|wartość _ (istotność)
+N|liczebność próby
+E|_ w OCEAN (ekstrawersja)
+O|_ w OCEAN (otwartość)
+C|_ w OCEAN (sumienność)
+A|_ w OCEAN (ugodowość)
+N|_ w OCEAN (neurotyzm)
+OM|święta sylaba
+QI|energia życiowa (Chiny)
+WEI|wu _ (niedziałanie)
+TY|Ja i _ (Buber)
+JA|_ i Ty (Buber)
+ONO|id po polsku (Freud)
+TIK|mimowolny ruch
+AHA|przeżycie _ (olśnienie)
+PTP|towarzystwo psychologów
+FMRI|rezonans czynnościowy
+PET|tomografia pozytonowa
+TMS|stymulacja magnetyczna
+AD|argument _ hominem
+HOMINEM|argument ad _
+ABSURDUM|reductio ad _
+REDUCTIO|_ ad absurdum
+PRIORI|wiedza a _
+SUM|cogito ergo _
+ESSE|_ est percipi
+PERCIPI|esse est _
+AMOR|_ fati (Nietzsche)
+FATI|amor _
+SAPERE|_ aude (Kant)
+AUDE|sapere _
+HOMINI|homo _ lupus
+BELLUM|_ omnium contra omnes
+SOFIA|mądrość (gr.)
+NOUS|rozum (Anaksagoras)
+DOKSA|mniemanie (gr.)
+EPISTEME|wiedza pewna (gr.)
+TECHNE|umiejętność (gr.)
+PRAXIS|działanie (gr.)
+TELOS|cel (gr.)
+FILIA|przyjaźń (gr.)
+STORGE|miłość rodzinna (gr.)
+ARETE|cnota (gr.)
+FRONEZIS|roztropność (gr.)
+HYLE|materia (Arystoteles)
+MORFE|forma (Arystoteles)
+MIMESIS|naśladowanie (gr.)
+PNEUMA|tchnienie (stoicy)
+ANAMNEZA|wiedza to przypomnienie
+DEMIURG|stwórca w Timajosie
+APEJRON|bezkres Anaksymandra
+ARCHE|praprzyczyna (jończycy)
+UCZTA|dialog o Erosie
+PAŃSTWO|dialog Platona
+OBRONA|_ Sokratesa (Platon)
+FEDON|dialog o duszy
+TIMAJOS|dialog o kosmosie
+KRITON|dialog w więzieniu
+MENON|dialog o cnocie
+FAJDROS|dialog o pięknie
+TEAJTET|dialog o wiedzy
+LACHES|dialog o męstwie
+EUTYFRON|dialog o pobożności
+KRATYLOS|dialog o nazwach
+ORGANON|logika Arystotelesa
+POETYKA|Arystoteles o tragedii
+POLITYKA|dzieło Arystotelesa
+FIZYKA|Arystoteles o ruchu
+RETORYKA|Arystoteles o mowie
+LIKEJON|szkoła Arystotelesa
+AKADEMIA|szkoła Platona
+STOA|portyk stoików
+OGRÓD|szkoła Epikura
+MODUS|_ ponens
+PONENS|modus _ (potwierdzenie)
+TOLLENS|modus _ (zaprzeczenie)
+NEGACJA|nie p (logika)
+WNIOSEK|konkluzja
+DOWÓD|_ nie wprost
+DEFINICJA|określenie znaczenia
+KŁAMCY|paradoks _
+FRYZJERA|paradoks _ (Russell)
+STOSU|paradoks _ (ziarna)
+TEZEUSZA|statek _
+BURIDANA|osioł _
+OSIOŁ|_ Buridana
+WAGONIKA|dylemat _ (zwrotnica)
+WIĘŹNIA|dylemat _ (teoria gier)
+GILOTYNA|_ Hume'a (jest/powinno)
+WIDELEC|_ Hume'a (dwie wiedze)
+ZAKŁAD|_ Pascala
+MÓZG|_ w naczyniu (Putnam)
+POZNAJ|_ samego siebie
+TRZCINA|człowiek, myśląca _
+MYŚLĘ|_, więc jestem
+JESTEM|myślę, więc _
+WOLA|_ mocy (Nietzsche)
+WIECZNY|_ powrót (Nietzsche)
+POWRÓT|wieczny _
+BÓG|_ umarł (Nietzsche)
+PIEKŁO|_ to inni (Sartre)
+MDŁOŚCI|powieść Sartre'a
+OBCY|powieść Camusa
+DŻUMA|kronika z Oranu (Camus)
+BYCIE|_ i czas (Heidegger)
+NICOŚĆ|Byt i _ (Sartre)
+BYT|_ i nicość (Sartre)
+BOJAŹŃ|_ i drżenie
+DRŻENIE|Bojaźń i _
+TAKO|_ rzecze Zaratustra
+NARODZINY|_ tragedii
+TRAGEDII|Narodziny _
+ZMIERZCH|_ bożyszcz
+BOŻYSZCZ|Zmierzch _
+PONAD|_ dobrem i złem
+WIEDZA|_ radosna (Nietzsche)
+TRAKTAT|_ logiczno-filozoficzny
+MEDYTACJE|_ o pierwszej filozofii
+ROZPRAWA|_ o metodzie
+METODZIE|Rozprawa o _
+ETYKA|Spinoza (1677)
+UMOWA|_ społeczna
+KRYTYKA|_ czystego rozumu
+ROZUMU|Krytyka czystego _
+DUCHA|Fenomenologia _
+MANIFEST|_ komunistyczny
+ALIENACJA|wyobcowanie (Marks)
+BAZA|_ i nadbudowa
+NADBUDOWA|baza i _
+MIASTO|_ Słońca (Campanella)
+SŁOŃCA|Miasto _
+ATLANTYDA|Nowa _ (Bacon)
+NOWA|_ Atlantyda
+PRÓBY|dzieło Montaigne'a
+MYŚLI|dzieło Pascala
+WYZNANIA|dzieło Augustyna
+LISTY|_ moralne (Seneka)
+ESENCJA|istota rzeczy
+AKCYDENS|cecha przypadkowa
+FORMA|_ i materia
+MATERIA|forma i _
+IDEA|wzór u Platona
+NOUMEN|rzecz sama w sobie
+FENOMEN|zjawisko (Kant)
+ANTYNOMIA|sprzeczność u Kanta
+TEZA|twierdzenie do obrony
+ANTYTEZA|zaprzeczenie (Hegel)
+KATEGORIA|pojęcie najogólniejsze
+IMPERATYW|_ kategoryczny
+AUTONOMIA|samostanowienie (Kant)
+CNOTA|arete po polsku
+AKT|_ i możność
+MOŻNOŚĆ|akt i _
+TOMIZM|filozofia Akwinaty
+REALIZM|uniwersalia istnieją
+MONIZM|jedna zasada bytu
+PLURALIZM|wiele zasad bytu
+SOLIPSYZM|istnieję tylko ja
+TEODYCEA|Bóg a zło
+DEIZM|Bóg zegarmistrz
+TEIZM|wiara w Boga osobowego
+PANTEIZM|Bóg jest wszystkim
+ATEIZM|niewiara w Boga
+AGNOSTYK|nie wie, czy Bóg jest
+MISTYKA|zjednoczenie z Bogiem
+DHARMA|ład i powinność
+SAMSARA|krąg wcieleń
+ATMAN|jaźń w hinduizmie
+BRAHMAN|absolut w hinduizmie
+MAJA|iluzja świata (hinduizm)
+AHIMSA|niekrzywdzenie
+WEDANTA|szkoła upaniszad
+SATORI|oświecenie w zen
+EGOIZM|ja przede wszystkim
+CYNIZM|szkoła Diogenesa
+ABSOLUT|byt bezwzględny
+FATALIZM|wszystko przesądzone
+WOLNA|_ wola
+WOLA|wolna _
+LOS|fatum
+PRZYPADEK|traf
+PRZYCZYNA|_ sprawcza (Arystoteles)
+SKUTEK|następstwo przyczyny
+SENS|logoterapia go szuka
+DOBRO|_ najwyższe
+SUMIENIE|wewnętrzny głos moralny
+OBOWIĄZEK|etyka Kanta
+WOLNOŚĆ|skazany na nią (Sartre)
+GODNOŚĆ|_ człowieka
+RÓWNOŚĆ|wolność, _, braterstwo
+ANARCHIA|bez władzy
+CIAŁO|_ migdałowate (strach)
+WZGÓRZE|thalamus (pol.)
+MÓŻDŻEK|koordynacja ruchów
+PIEŃ|_ mózgu
+DOPAMINA|chemia motywacji
+ENDORFINA|euforia biegacza
+GABA|główny hamulec mózgu
+BROCA|ośrodek mowy (Paul)
+WERNICKE|ośrodek rozumienia mowy
+SKRONIOWY|płat _ (słuch, pamięć)
+CZOŁOWY|płat _ (planowanie)
+GAGE|Phineas _ (pręt, 1848)
+ROBOCZA|pamięć _
+IKONICZNA|pamięć _ (wzrokowa)
+ECHOICZNA|pamięć _ (słuchowa)
+SIEDEM|magiczna liczba Millera
+UWAGA|_ selektywna
+SKUPIENIE|koncentracja
+ZŁUDZENIE|_ optyczne
+ILUZJA|złudzenie
+PONZO|złudzenie z torami
+NECKERA|sześcian _
+RUBINA|waza _ (dwie twarze)
+KANIZSA|trójkąt _ (złudzenie)
+AMESA|pokój _ (złudzenie)
+GESTALT|postać (niem.)
+FIGURA|_ i tło
+TŁO|figura i _
+SCHEMAT|struktura poznawcza
+STADIUM|etap rozwoju (Piaget)
+WIĘŹ|przywiązanie
+ETOLOGIA|nauka Lorenza
+INSTYNKT|wrodzony popęd
+POPĘD|Trieb po polsku
+MOTYW|powód działania
+POTRZEB|piramida _ (Maslow)
+NAGRODA|wzmocnienie pozytywne
+KARA|osłabia zachowanie
+AUTORYTET|budzi posłuszeństwo
+GRUPA|_ kontrolna
+ROLA|odgrywana w grupie
+NORMA|_ grupowa
+STEREOTYP|uproszczony obraz grupy
+POSTAWA|stosunek do czegoś
+PERSWAZJA|przekonywanie
+WPŁYW|_ społeczny
+LUBIENIA|reguła _ (Cialdini)
+DOWÓD|społeczny _ słuszności
+STOPA|_ w drzwiach (technika)
+TWARZ|drzwiami w _ (technika)
+NISKA|_ piłka (technika wpływu)
+TOŻSAMOŚĆ|poczucie, kim się jest
+INTYMNOŚĆ|bliskość w związku
+ZAUFANIE|podstawowe _ (Erikson)
+ODPORNOŚĆ|_ psychiczna
+PRÓBA|grupa badanych
+BADANY|uczestnik eksperymentu
+ANKIETA|kwestionariusz
+WYWIAD|rozmowa badawcza
+TEST|narzędzie diagnozy
+NORMY|_ testu (dla populacji)
+TRAFNOŚĆ|_ testu (mierzy to, co ma)
+KORELACJA|współzmienność
+ŚREDNIA|_ arytmetyczna
+MEDIANA|50. centyl
+HIPOTEZA|_ zerowa
+ZEROWA|hipoteza _
+ISTOTNOŚĆ|_ statystyczna
+PLACEBO|grupa _
+ŚLEPA|_ próba
+PODWÓJNIE|_ ślepa próba
+KAZUS|przypadek (do analizy)
+KLINICZNY|psycholog _
+COACH|trener rozwoju
+TERAPEUTA|prowadzi sesje
+PACJENT|leczony (w klinice)
+KLIENT|termin Rogersa
+SESJA|godzina terapii
+SETTING|ramy terapii
+OPÓR|obrona w terapii
+ASOCJACJA|skojarzenie
+WOLNE|_ skojarzenia (Freud)
+SEN|królewska droga (Freud)
+LAPSUS|freudowska pomyłka
+KOMPLEKS|_ niższości
+EDYPA|kompleks _ (syn)
+ELEKTRY|kompleks _ (córka)
+KASTRACJI|lęk przed _ (Freud)
+ORALNA|faza _ (niemowlę)
+ANALNA|faza _ (nocnik)
+FALLICZNA|faza _ (Edyp)
+LATENCJI|okres _ (Freud)
+GENITALNA|faza _ (dojrzałość)
+FIKSACJA|utknięcie w fazie
+CIEŃ|ciemna strona (Jung)
+ANIMA|kobiecość w mężczyźnie
+ARCHETYP|Matka, Cień, Mędrzec
+TRICKSTER|archetyp psotnika
+MĘDRZEC|archetyp starca
+PERSONA|maska (Jung)
+INTUICJA|przeczucie
+MYŚLENIE|proces poznawczy
+DOZNANIE|wrażenie zmysłowe
+LIBIDO|energia psychiczna
+ŻYCIA|popęd _ (eros)
+ŚMIERCI|popęd _ (tanatos)
+KANT|filozof z Królewca
+KANT|prawo moralne we mnie
+HEGEL|teza, antyteza, synteza
+HEGEL|Fenomenologia ducha
+NIETZSCHE|wola mocy
+NIETZSCHE|nadczłowiek
+SARTRE|egzystencjalista
+SARTRE|Byt i nicość
+CAMUS|Mit Syzyfa
+CAMUS|Obcy (autor)
+PLATON|świat idei
+PLATON|uczeń Sokratesa
+DIOGENES|szukał człowieka
+DIOGENES|cynik z Synopy
+EPIKUR|filozof z Samos
+SENEKA|stoik, nauczyciel Nerona
+HUME|David, empirysta
+HUME|problem indukcji
+LOCKE|umysł jako czysta karta
+HOBBES|wojna wszystkich
+MARKS|Manifest komunistyczny
+SPINOZA|Etyka (1677)
+SPINOZA|filozof z Amsterdamu
+LEIBNIZ|najlepszy ze światów
+TALES|wszystko z wody
+TALES|pierwszy filozof
+HERAKLIT|ogień jako zasada
+HERAKLIT|filozof z Efezu
+ZENON|_ z Kition (stoik)
+ZENON|_ z Elei (paradoksy)
+ROUSSEAU|szlachetny dzikus
+ROUSSEAU|Emil, czyli o wychowaniu
+WOLTER|filozof oświecenia
+HEIDEGGER|bycie-ku-śmierci
+HUSSERL|z powrotem do rzeczy
+ARENDT|Eichmann w Jerozolimie
+ARENDT|Hannah, totalitaryzm
+BEAUVOIR|Simone de _
+FOUCAULT|Historia szaleństwa
+DERRIDA|O gramatologii
+INGARDEN|O dziele literackim
+TISCHNER|Etyka solidarności
+BAUMAN|Zygmunt, socjolog
+JUNG|Carl Gustav, Szwajcar
+FREUD|Zygmunt, Wiedeń
+ADLER|wola mocy (psychologia)
+PAWŁOW|fizjolog z Rosji
+SKINNER|behawiorysta z Harvardu
+MASLOW|Abraham, humanista
+PIAGET|szwajcarski psycholog
+ERIKSON|Erik, tożsamość
+FROMM|Erich, Mieć czy być
+MILGRAM|Stanley, Yale
+ZIMBARDO|Philip, Stanford
+KAHNEMAN|Nobel 2002 (ekonomia)
+FRANKL|psychiatra po Auschwitz
+OCKHAM|Wilhelm z _
+STOICYZM|szkoła z portyku
+STOIK|Marek Aureliusz
+NIHILIZM|negacja wartości
+UTOPIA|wyspa Morusa
+DYSTOPIA|antyutopia
+EMPIRYZM|Locke i Hume
+IDEALIZM|Berkeley i Hegel
+DUALIZM|ciało i umysł osobno
+ZEN|buddyzm z Japonii
+KARMA|prawo przyczyny i skutku
+NIRWANA|wyzwolenie z cierpienia
+MANTRA|om mani padme hum
+ESTETYKA|filozofia sztuki
+ONTOLOGIA|teoria bytu
+ETYKA|filozofia moralności
+LOGIKA|nauka o rozumowaniu
+SYLOGIZM|Barbara, Celarent...
+APORIA|ślepy zaułek myśli
+MAJEUTYKA|sztuka położnicza myśli
+PARADOKS|kłamca mówi, że kłamie
+MONADA|prosta substancja
+SOFISTA|Protagoras lub Gorgiasz
+RETORYKA|sztuka wymowy
+ERYSTYKA|Schopenhauer o sporach
+SOFIZMAT|zwodniczy argument
+DEDUKCJA|z ogółu do szczegółu
+INDUKCJA|uogólnianie z przykładów
+ANALIZA|rozbiór na części
+SYNTEZA|trzeci krok dialektyki
+EMPIRIA|doświadczenie zmysłowe
+HIPOTEZA|do sprawdzenia
+COGITO|myślę (łac.)
+ERGO|zatem (łac.)
+PSYCHE|dusza (gr.)
+EROS|miłość zmysłowa (gr.)
+AGAPE|miłość bliźniego (gr.)
+LOGOS|rozum świata (Heraklit)
+ETOS|wartości grupy
+PATOS|patetyczność
+HYBRIS|pycha (gr.)
+NEMEZIS|bogini zemsty
+FATUM|los nieuchronny
+KATHARSIS|oczyszczenie w tragedii
+JAŹŃ|self (pol.)
+EMPATIA|współodczuwanie
+INTUICJA|wiedza bez rozumowania
+HIPNOZA|trans
+PLACEBO|działa przez wiarę
+NOCEBO|odwrotność placebo
+FLOW|pełne zaangażowanie
+AMNEZJA|niepamięć
+NARCYZM|miłość do siebie
+TERAPIA|leczenie psychiki
+KOZETKA|leżanka u Freuda
+TRAUMA|rana psychiki
+LIBIDO|popęd seksualny (Freud)
+TANATOS|popęd śmierci (Freud)
+WYPARCIE|spychanie w nieświadome
+PROJEKCJA|przypisywanie innym
+REGRESJA|cofnięcie do dzieciństwa
+ARCHETYP|praobraz (Jung)
+MANDALA|krąg (Jung)
+PERSONA|rola na pokaz
+ANIMUS|męskość w kobiecie
+SUPEREGO|sumienie (Freud)
+ID|ono (Freud)
+BARNUM|efekt _ (horoskop)
+ZEIGARNIK|efekt _ (niedokończone)
+PIGMALION|efekt _ (oczekiwania)
+HALO|efekt aureoli (ang.)
+DUNNING|efekt _-Krugera
+KRUGER|efekt Dunninga-_
+MANDELA|efekt _ (zła pamięć)
+MOTYWACJA|chęć działania
+SAMOOCENA|ocena siebie
+PERCEPCJA|odbiór bodźców
+UWAŻNOŚĆ|medytacja z buddyzmu
+WGLĄD|olśnienie
+CHARYZMA|urok osobisty
+ALTRUIZM|egoizm na odwrót
+HEDONIZM|przyjemność jako cel
+ASCEZA|umartwianie się
+ATARAKSJA|niewzruszoność
+NOSTALGIA|tęsknota za domem
+ODRUCH|reakcja bezwarunkowa
+BODZIEC|sygnał dla zmysłów
+HIPOKAMP|magazyn wspomnień
+IQ|wynik testu inteligencji
+EQ|iloraz emocjonalny
+REM|szybkie ruchy oczu
+SNY|marzenia senne
+TRAUMA|uraz (psychologia)
+CHOCHOŁ|straw man (pol.)
+TU|_ quoque (ty też)
+QUOQUE|tu _ (ty też)
+POPULUM|argumentum ad _
+BACULUM|argumentum ad _ (siła)
+POST|_ hoc, ergo propter hoc
+PROPTER|post hoc, ergo _ hoc
+SEQUITUR|non _
+NON|_ sequitur
+PETITIO|_ principii
+PRINCIPII|petitio _
+CIRCULUS|_ vitiosus
+VITIOSUS|circulus _
+TERTIUM|_ non datur
+DATUR|tertium non _
+QUOD|_ erat demonstrandum
+ERAT|quod _ demonstrandum
+QED|co było do udowodnienia
+CETERIS|_ paribus
+PARIBUS|ceteris _
+SINE|conditio _ qua non
+CONDITIO|_ sine qua non
+NIHIL|_ novi sub sole
+NOSCE|_ te ipsum
+IPSUM|nosce te _
+DUBITO|_, ergo cogito
+SCIO|_ me nihil scire
+VERITAS|prawda (łac.)
+BONUM|dobro (łac.)
+MALUM|zło (łac.)
+SPIRITUS|duch (łac.)
+RATIO|rozum (łac.)
+ENS|byt (łac.)
+SUMMUM|_ bonum
+PRIMUM|_ movens
+MOVENS|primum _
+CAUSA|_ sui (Spinoza)
+SUI|causa _
+NATURA|Deus sive _ (Spinoza)
+DEUS|_ sive natura
+LIBERUM|_ arbitrium
+ARBITRIUM|liberum _ (wola)
+UMYSŁ|ciało a _
+ŚWIADOMY|_ umysł
+ZOMBI|filozoficzny bez przeżyć
+RYLE|Gilbert, Oxford
+DENNETT|Daniel, świadomość
+CHALMERS|trudny problem
+NAGEL|nietoperz (esej)
+SEARLE|John, chiński pokój
+JACKSON|pokój Mary (filozof)
+FODOR|język myśli (filozof)
+SKINNER|Walden Two
+WATSON|behawioryzm (1913)
+PIAGET|egocentryzm dziecka
+FREUD|kozetka w Wiedniu
+JUNG|Typy psychologiczne
+ERIKSON|rozwój psychospołeczny
+ALLPORT|natura uprzedzeń
+SHERIF|obóz Robbers Cave
+LATANE|efekt widza (badacz)
+DARLEY|efekt widza (z Latané)
+GENOVESE|Kitty, efekt widza
+ROSENTHAL|Pigmalion w klasie
+ROSENHAN|pseudopacjenci (1973)
+KRZYWA|_ zapominania
+POWTÓRKI|uczenie przez _
+PAŁAC|_ pamięci (mnemotechnika)
+LOCI|metoda _ (pałac pamięci)
+AKRONIM|mnemotechnika z liter
+CHUNKING|grupowanie (pamięć)
+PRIMING|torowanie (ang.)
+TOROWANIE|priming (pol.)
+OPTYMIZMU|złudzenie _ (ryzyko)
+KONTROLI|złudzenie _ (los)
+FRAMING|efekt ramy (ang.)
+RAMY|efekt _ (framing)
+NIECHĘĆ|_ do straty
+STRATY|awersja do _
+KOSZTÓW|efekt utopionych _
+SUNK|_ cost (utopione koszty)
+NUDGE|impuls (Thaler)
+HOMO|_ oeconomicus
+SIMON|ograniczona racjonalność
+PIANKI|test _ (Mischel)
+MISCHEL|test pianki (Walter)
+NIEŚMIAŁY|wycofany w towarzystwie
+WSTYDLIWY|łatwo się rumieni
+PEWNY|_ siebie
+ODWAGA|cnota mimo strachu
+TCHÓRZ|ucieka przed lękiem
+LENISTWO|grzech główny (gnuśność)
+ZWLEKANIE|prokrastynacja
+NAWYK|automatyczne zachowanie
+NAŁÓG|uzależnienie
+GENIUSZ|wybitny umysł
+MĄDROŚĆ|sofia po polsku
+ROZUM|władza myślenia
+UMYSŁ|psychika
+DUSZA|psyche po polsku
+PSYCHIKA|życie wewnętrzne
+MYŚL|treść umysłu
+INTELEKT|władza poznawcza
+TALENT|wrodzony dar
+SUMIENNY|obowiązkowy
+OTWARTY|ciekawy nowego
+UGODOWY|łatwo idzie na zgodę
+NERWOWY|łatwo się denerwuje
+POGODNY|o usposobieniu
+RADOSNY|pełen radości
+ZAZDROSNY|Otello jako typ
+DUMNY|pełen dumy
+PRÓŻNY|lubi pochwały
+SKROMNY|bez przechwałek
+UPARTY|nieustępliwy
+ZRZĘDA|ciągle narzeka
+MARUDA|zrzęda (pot.)
+PESYMISTA|szklanka do połowy pusta
+OPTYMISTA|szklanka do połowy pełna
+REALISTA|stąpa po ziemi
+MARZYCIEL|buja w obłokach
+IDEALISTA|wierzy w ideały
+CYNIK|nie wierzy w dobro
+SCEPTYK|wątpi we wszystko
+PEDANT|dokładny do przesady
+LIDER|przywódca grupy
+OUTSIDER|z boku grupy
+SAMOTNIK|unika ludzi
+AFEKTYWNY|_ zaburzenie (nastroju)
+SKŁONNOŚĆ|predyspozycja
+ZDOLNOŚĆ|kompetencja
+CECHA|_ charakteru
+WARTOŚĆ|_ moralna
+CEL|po co się działa
+PLAN|zamiar na przyszłość
+DECYZJA|wybór
+WYBÓR|decyzja
+DYLEMAT|trudny wybór
+WAHANIE|niezdecydowanie
+ŻAL|po stracie
+SKARGA|wyraz żalu
+KRYZYS|_ wieku średniego
+DOROSŁOŚĆ|wiek dojrzały
+STAROŚĆ|jesień życia
+MŁODOŚĆ|wiek młody
+DZIECKO|wewnętrzne _ (terapia)
+RODZIC|stan ego: nakazy
+DOROSŁY|stan ego: fakty (Berne)
+GRA|_ psychologiczna (Berne)
+SKRYPT|_ życiowy (Berne)
+TRÓJKĄT|_ dramatyczny (Karpman)
+OFIARA|rola u Karpmana (bierna)
+WYBAWCA|ratownik u Karpmana
+GRANICE|stawianie _
+ASERTYWNY|mówi „nie” bez agresji
+AGRESJA|wrogie zachowanie
+PRZEMOC|krzywdzenie innych
+KONFLIKT|starcie dążeń
+MEDIACJA|rozwiązywanie sporu
+KOMPROMIS|wzajemne ustępstwa
+ZGODA|porozumienie
+DIALOG|filozofia Bubera
+ROZMOWA|dialog
+SŁUCHANIE|aktywne _
+AKTYWNE|_ słuchanie
+KOMUNIKAT|_ „ja” (zamiast „ty”)
+MOWA|_ ciała
+GEST|mowa ciała
+MIMIKA|ruchy mięśni twarzy
+UŚMIECH|wyraz radości
+ŁZY|płyną przy wzruszeniu
+ŚMIECH|najlepsze lekarstwo
+ZIEWANIE|zaraźliwe ziewnięcie
+RUMIENIEC|oznaka wstydu
+DRŻENIE|oznaka strachu
+POT|zimny _ ze strachu
+SERCE|wali ze strachu
+GĘSIA|_ skórka
+MOTYLE|_ w brzuchu
+SOKRATES|nauczyciel Platona
+SOKRATES|wypił cykutę
+PLATON|założyciel Akademii
+EPIKUR|śmierć nas nie dotyczy
+PITAGORAS|wędrówka dusz
+HERAKLIT|ta sama rzeka (dwa razy)
+KSENOFONT|uczeń Sokratesa, Anabaza
+KRATES|cynik z Teb
+TEOFRAST|Charaktery (autor)
+PLUTARCH|Żywoty równoległe
+PROKLOS|neoplatończyk z Aten
+PELAGIUSZ|herezja o łasce
+ORYGENES|apokatastaza (teolog)
+TERTULIAN|credo quia absurdum
+ERIUGENA|Jan Szkot, neoplatonik
+SZKOT|Duns _
+DUNS|_ Szkot
+ECKHART|Mistrz, mistyk nadreński
+KUZAŃCZYK|uczona niewiedza
+BRUNO|Giordano, spalony 1600
+GIORDANO|_ Bruno
+PICO|_ della Mirandola
+FICINO|platonik z Florencji
+GASSENDI|epikurejczyk z Francji
+REID|szkocki common sense
+SMITH|Adam, uczucia moralne
+VICO|filozof z Neapolu
+HERDER|duch narodu (Volksgeist)
+STIRNER|Jedyny i jego własność
+COMTE|pozytywizm (August)
+SPENCER|darwinizm społeczny
+DILTHEY|nauki o duchu
+BRENTANO|intencjonalność
+MEINONG|przedmioty nieistniejące
+SCHELER|etyka wartości (Max)
+JASPERS|sytuacje graniczne
+BUBER|Ja i Ty (Martin)
+MARCEL|Gabriel, być i mieć
+MOUNIER|personalizm
+MARITAIN|neotomizm (Jacques)
+GILSON|Étienne, tomista
+WEIL|Simone, Ciężar i łaska
+RICOEUR|hermeneutyka (Paul)
+GADAMER|Prawda i metoda
+JONAS|Zasada odpowiedzialności
+BARTHES|śmierć autora
+STRAUSS|Lévi-_ (strukturalizm)
+BOURDIEU|kapitał kulturowy
+BADIOU|Alain, wydarzenie
+AGAMBEN|nagie życie (homo sacer)
+HAN|Społeczeństwo zmęczenia
+MOORE|błąd naturalistyczny
+AYER|Język, prawda i logika
+CARNAP|Koło Wiedeńskie
+SCHLICK|neopozytywista
+NEURATH|łódź na morzu (metafora)
+AUSTIN|akty mowy (John)
+GRICE|maksymy konwersacyjne
+KRIPKE|Nazywanie i konieczność
+LEWIS|David, światy możliwe
+PUTNAM|Ziemia bliźniacza
+MACINTYRE|Dziedzictwo cnoty
+TAYLOR|Źródła podmiotowości
+SANDEL|Sprawiedliwość (Harvard)
+PARFIT|Racje i osoby
+FOOT|Philippa, etyka cnót
+ANSCOMBE|Intencja (Elizabeth)
+MURDOCH|Iris, filozofka
+BUTLER|Judith, performatywność
+CHOMSKY|gramatyka uniwersalna
+ZNANIECKI|Florian, socjolog
+LIBELT|O miłości ojczyzny
+WROŃSKI|Hoene-_ (mesjanizm)
+KRĄPIEC|tomizm lubelski
+LEM|Summa technologiae
+SKARGA|Barbara, filozofka
+HELLER|ks. Michał, kosmolog
+TITCHENER|introspekcja (Edward)
+GALTON|psychometria, eugenika
+WECHSLER|skale inteligencji
+TERMAN|Stanford-Binet
+GUILFORD|myślenie dywergencyjne
+STERNBERG|trójkąt miłości
+ARONSON|psychologia społeczna
+HAIDT|Prawy umysł (Jonathan)
+SELIGMAN|psychologia pozytywna
+ROTTER|umiejscowienie kontroli
+BRUNER|Jerome, rusztowanie
+NEISSER|ojciec kognitywizmu
+BROADBENT|filtr uwagi
+TREISMAN|integracja cech (uwaga)
+BADDELEY|pamięć robocza (model)
+TULVING|pamięć epizodyczna
+SPERLING|pamięć ikoniczna (1960)
+PENFIELD|homunkulus korowy
+SPERRY|rozszczepiony mózg
+GAZZANIGA|rozdzielone półkule
+KANDEL|ślimak Aplysia i pamięć
+OLDS|ośrodek nagrody (1954)
+MILNER|Brenda, pacjent H.M.
+LEDOUX|mózg emocjonalny
+PANKSEPP|neuronauka afektywna
+PLUTCHIK|koło emocji
+LAZARUS|stres i radzenie sobie
+SELYE|ojciec pojęcia stresu
+CANNON|walcz albo uciekaj
+BARD|Cannon-_ (teoria emocji)
+LANGE|James-_ (teoria emocji)
+ZAJONC|efekt czystej ekspozycji
+HEIDER|teoria atrybucji
+JANIS|myślenie grupowe
+TAJFEL|grupy minimalne
+MOSCOVICI|wpływ mniejszości
+GOFFMAN|dramaturgia życia
+MEAD|interakcjonizm (George)
+COOLEY|jaźń odzwierciedlona
+DURKHEIM|anomia (socjolog)
+WEBER|Max, socjolog
+SIMMEL|socjologia formalna
+MY|_ i oni (grupy)
+ONI|my i _ (grupa obca)
+LI|rytuał (Konfucjusz)
+REN|cnota u Konfucjusza
+KI|energia życiowa (jap.)
+OSIOWY|czas _ (Jaspers)
+HM|pacjent _ (Molaison)
+APA|psychologowie z USA
+SWPS|uniwersytet psychologów
+MIT|_ jaskini (Platon)
+ŁAD|kosmos (porządek)
+ŚWIAT|_ idei (Platon)
+JEST|byt _ (Parmenides)
+RZEKA|panta rhei
+OGIEŃ|arche Heraklita
+WODA|arche Talesa
+POWIETRZE|arche Anaksymenesa
+ZIEMIA|żywioł Empedoklesa
+LICZBA|arche pitagorejczyków
+ATOM|niepodzielny (Demokryt)
+ŁASKA|dar Boga (Augustyn)
+WIARA|fides po polsku
+ZMYSŁ|_ moralny
+GUST|smak estetyczny (Kant)
+PIĘKNO|kalon (gr.)
+KALOS|piękny (gr.)
+EGO|zasada rzeczywistości
+ID|zasada przyjemności
+JA|_ idealne (Rogers)
+SZOK|_ kulturowy
+MARA|zjawa senna
+AURA|blask oryginału
+MASA|człowiek _ (Ortega)
+TŁUMU|psychologia _ (Le Bon)
+BON|Le _ (psychologia tłumu)
+LE|_ Bon (psychologia tłumu)
+MASKA|persona po łacinie
+LUSTRA|faza _ (Lacan)
+CIAŁO|_ i umysł
+DUSZA|anima po polsku
+DUCH|_ dziejów (Hegel)
+CHAOS|przeciwieństwo kosmosu
+KOSMOS|ład (gr.)
+SIŁA|_ woli
+CHĘĆ|motywacja
+ŻĄDZA|pożądanie
+SKAZANY|_ na wolność (Sartre)
+ROLA|_ społeczna (socjologia)
+STATUS|pozycja w grupie
+PRESTIŻ|uznanie społeczne
+WŁADZA|Foucault: wiedza to _
+KONTROLA|nadzór (Foucault)
+DEWIACJA|odchylenie od normy
+ANOMIA|rozpad norm (Durkheim)
+ALIENACJA|wyobcowanie
+POSŁUSZNY|wykonuje rozkazy
+DYSTANS|_ emocjonalny
+ATRYBUCJA|przypisywanie przyczyn
+BŁĄD|podstawowy _ atrybucji
+STYGMAT|piętno (Goffman)
+PIĘTNO|stygmat
+CHARYZMA|typ władzy (Weber)
+TŁUM|zbiorowość (Le Bon)
+MOTŁOCH|tłum (pejor.)
+PLOTKA|nieoficjalna wieść
+WSPÓLNOTA|Gemeinschaft (pol.)
+RYTUAŁ|obrzęd
+TABU|zakaz społeczny
+TOTEM|_ i tabu (Freud)
+MIT|opowieść założycielska
+ARCHETYP|praobraz w micie
+BOHATER|_ o tysiącu twarzy
+CAMPBELL|monomit (Joseph)
+MONOMIT|podróż bohatera
+PODRÓŻ|_ bohatera (Campbell)
+INICJACJA|obrzęd przejścia
+PRZEJŚCIA|obrzędy _ (van Gennep)
+SACRUM|święte (Eliade)
+PROFANUM|nieświęte (Eliade)
+ELIADE|sacrum i profanum
+FRAZER|Złota gałąź
+TERAPIA|_ rodzinna
+GRUPA|_ wsparcia
+WSPARCIE|pomoc bliskich
+MITYNG|spotkanie AA
+KRYZYS|_ psychiczny
+TELEFON|_ zaufania
+DIAGNOZA|rozpoznanie
+OBJAW|symptom
+SYMPTOM|objaw
+SYNDROM|zespół objawów
+ZESPÓŁ|_ Aspergera (dawniej)
+AUTYZMU|spektrum _
+SPEKTRUM|_ autyzmu
+ASPERGER|Hans, pediatra z Wiednia
+TOURETTE|zespół tików
+TIKI|objaw Tourette'a
+UROJENIE|fałszywe przekonanie
+OMAM|halucynacja
+PARANOJA|urojenia prześladowcze
+KATATONIA|zastygnięcie (objaw)
+CHOROBA|_ dwubiegunowa
+HIPOMANIA|łagodna mania
+DYSTYMIA|przewlekła depresja
+LĘKOWE|zaburzenia _
+NATRĘCTWO|obsesja
+OBSESJA|natrętna myśl
+KOMPULSJA|przymus czynności
+PLACEBO|cukrowa tabletka
+PSYCHOLOG|bada zachowanie i umysł
+BUDDA|Siddhartha Gautama
+BUDDA|Przebudzony
+SANGHA|wspólnota mnichów
+DUKKHA|cierpienie (buddyzm)
+ANATTA|brak stałego ja
+METTA|życzliwość (buddyzm)
+KARUNA|współczucie (buddyzm)
+BODHI|przebudzenie
+ARHAT|wyzwolony mnich
+LAMA|nauczyciel w Tybecie
+DALAJLAMA|przywódca Tybetańczyków
+ZAZEN|medytacja siedząca
+MUDRA|gest dłoni (joga)
+ASANA|pozycja w jodze
+PRANA|oddech życia (joga)
+CZAKRA|ośrodek energii (joga)
+GURU|nauczyciel duchowy
+JOGIN|asceta z Indii
+SADHU|wędrowny asceta
+ASZRAM|pustelnia z guru
+WEDY|święte księgi Indii
+GITA|Bhagawad _
+KRYSZNA|nauczyciel z Gity
+ARDŻUNA|uczeń Kryszny
+SANKHJA|szkoła dualistyczna
+NJAJA|szkoła logiki (Indie)
+DŻINIZM|religia ahimsy
+MAHAWIRA|nauczyciel dżinizmu
+DAODEJING|Księga drogi i cnoty
+XUNZI|natura ludzka jest zła
+MOZI|powszechna miłość
+LEGIZM|szkoła prawa (Chiny)
+ZHUXI|neokonfucjanizm
+WANG|_ Yangming
+YIJING|Księga przemian
+HEKSAGRAM|znak Księgi przemian
+BUSHIDO|kodeks samurajów
+WABI|_-sabi (estetyka)
+SABI|wabi-_ (estetyka)
+IKIGAI|japoński sens życia
+KINTSUGI|złote łatanie
+UBUNTU|jestem, bo jesteśmy
+SUFIZM|mistyka islamu
+DERWISZ|sufi w tańcu
+RUMI|poeta sufi
+KABAŁA|mistyka żydowska
+GNOZA|wiedza zbawcza
+MANI|prorok z Persji (III w.)
+AHURA|_ Mazda
+GRZECH|wykroczenie moralne
+CNOTY|_ kardynalne
+MĘSTWO|cnota kardynalna
+POKORA|przeciwieństwo pychy
+KRYTYKA|_ władzy sądzenia
+NOWY|_ Organon (Bacon)
+TRAKTATY|Dwa _ o rządzie (Locke)
+EMIL|_, czyli o wychowaniu
+LISTY|_ perskie (Monteskiusz)
+DUCHU|O _ praw
+WYZNANIA|autobiografia Rousseau
+ŚWIAT|_ jako wola i przedstawienie
+KULTURA|_ jako źródło cierpień
+MOJŻESZ|_ i monoteizm (Freud)
+CZŁOWIEK|_ w poszukiwaniu sensu
+MIEĆ|_ czy być? (Fromm)
+BYĆ|mieć czy _? (Fromm)
+UCIECZKA|_ od wolności (Fromm)
+SZTUCE|O _ miłości (Fromm)
+MOTYWACJA|_ i osobowość (Maslow)
+PUŁAPKI|_ myślenia (Kahneman)
+MYŚLENIA|Pułapki _
+WPŁYWU|Wywieranie _ na ludzi
+ISTOTA|Człowiek – _ społeczna
+GRAJĄ|W co _ ludzie (Berne)
+PŁYNNA|_ nowoczesność (Bauman)
+BANALNOŚĆ|_ zła (Arendt)
+ZŁA|banalność _ (Arendt)
+DRUGA|_ płeć (Beauvoir)
+PŁEĆ|Druga _ (Beauvoir)
+KARAĆ|Nadzorować i _
+SŁOWA|_ i rzeczy (Foucault)
+RZECZY|Słowa i _ (Foucault)
+PRAWDA|_ i metoda (Gadamer)
+METODA|Prawda i _ (Gadamer)
+CZAS|Bycie i _ (Heidegger)
+MIT|_ Syzyfa (Camus)
+SYZYFA|Mit _ (Camus)
+UPADEK|powieść Camusa (1956)
+MUR|opowiadanie Sartre'a
+MUCHY|dramat Sartre'a
+DRZWIACH|Przy _ zamkniętych
+ŚMIECH|esej Bergsona
+EWOLUCJA|_ twórcza (Bergson)
+TWÓRCZA|Ewolucja _ (Bergson)
+OKRUCHY|_ filozoficzne (Kierkegaard)
+DZIENNIK|_ uwodziciela (Kierkegaard)
+SIEBIE|Do _ (Marek Aureliusz)
+ŻYWOTY|_ filozofów (Diogenes Laertios)
+PRAWA|ostatni dialog Platona
+TOPIKI|Arystoteles o dyskusji
+ANALITYKI|_ pierwsze (Arystoteles)
+KATEGORIE|traktat Arystotelesa
+TEODYCEA|dzieło Leibniza (1710)
+TRAKTAT|_ teologiczno-polityczny
+BADANIA|_ logiczne (Husserl)
+IDEE|_ czystej fenomenologii
+KRYZYS|_ nauk europejskich
+STRUKTURA|_ rewolucji naukowych
+REWOLUCJI|Struktura _ naukowych
+LOGIKA|_ odkrycia naukowego
+ODKRYCIA|Logika _ naukowego
+OTWARTE|Społeczeństwo _ (Popper)
+WROGOWIE|_ społeczeństwa otwartego
+NĘDZA|_ historycyzmu (Popper)
+TEORIA|_ sprawiedliwości (Rawls)
+ANARCHIA|_, państwo i utopia
+MINIMA|_ moralia (Adorno)
+MORALIA|Minima _ (Adorno)
+EROS|_ i cywilizacja (Marcuse)
+DZIEŁO|_ sztuki w dobie reprodukcji
+PASAŻE|dzieło Benjamina
+UMYSŁ|Zniewolony _ (Miłosz)
+FILOZOFIA|_ dramatu (Tischner)
+DRAMATU|Filozofia _ (Tischner)
+WOLNOŚCI|Nieszczęsny dar _
+MYŚLENIE|_ według wartości
+WARTOŚCI|Myślenie według _
+SPÓR|_ o istnienie świata
+ISTNIENIE|Spór o _ świata
+ROBOCIE|Traktat o dobrej _
+DZIEJE|_ sześciu pojęć
+POJĘĆ|Dzieje sześciu _
+SZCZĘŚCIU|O _ (Tatarkiewicz)
+HISTORIA|_ filozofii (Tatarkiewicz)
+ZRZĘDLIWY|wiecznie marudzi
+PORYWCZY|łatwo wpada w gniew
+WYBUCHOWY|choleryczny
+SPOKOJNY|flegmatyczny
+GADATLIWY|mówi bez przerwy
+MILCZĄCY|małomówny
+ZAMKNIĘTY|_ w sobie
+SKRYTY|nie zdradza uczuć
+WRAŻLIWY|łatwo go zranić
+CZUŁY|delikatny w uczuciach
+ZIMNY|bez uczuć (o osobie)
+OSCHŁY|bez ciepła
+SERDECZNY|ciepły wobec ludzi
+ŻYCZLIWY|przychylny
+UCZYNNY|chętnie pomaga
+SAMOLUBNY|egoistyczny
+ZACHŁANNY|chciwy
+CHCIWY|pazerny
+SKĄPY|żal mu grosza
+HOJNY|szczodry
+AROGANCKI|zarozumiały
+POKORNY|uniżony
+ULEGŁY|podatny na wpływ
+NIEPEWNY|pełen wątpliwości
+LĘKLIWY|bojaźliwy
+BOJAŹLIWY|tchórzliwy
+ODWAŻNY|śmiały
+ŚMIAŁY|odważny
+ROZWAŻNY|myśli przed działaniem
+PRZEZORNY|ubezpieczony na zapas
+NAIWNY|łatwowierny
+UFNY|pełen zaufania
+ZAWISTNY|zazdrosny i nieżyczliwy
+MŚCIWY|pamięta krzywdy
+ŁAGODNY|bez agresji
+AGRESYWNY|skłonny do ataku
+PASYWNY|bierny
+BIERNY|pasywny
+AKTYWNY|_ słuchacz
+LENIWY|nie lubi pracy
+PRACOWITY|jak mrówka
+AMBITNY|chce osiągać więcej
+WESOŁY|pogodny
+PONURY|posępny
+CYNICZNY|bez złudzeń co do ludzi
+IRONICZNY|mówi przewrotnie
+DOWCIPNY|ma poczucie humoru
+UWAŻNY|skupiony
+CIERPLIWY|potrafi czekać
+SPIĘTY|zestresowany
+ZŁY|zagniewany
+WŚCIEKŁY|w furii
+OBRAŻONY|czuje się urażony
+ZAKOCHANY|ma motyle w brzuchu
+SZCZĘŚCIE|cel eudajmonizmu
+ROZKOSZ|hedone po polsku
+SPOKÓJ|ataraksja
+RÓWNOWAGA|_ emocjonalna
+HARMONIA|ład duszy
+WUNDT|introspekcja (Lipsk)
+JAMES|Zasady psychologii
+WATSON|John B., behawiorysta
+THORNDIKE|koty w klatkach
+BANDURA|uczenie przez obserwację
+ROGERS|bezwarunkowa akceptacja
+BECK|triada poznawcza
+ELLIS|irracjonalne przekonania
+PERLS|tu i teraz (Fritz)
+BERNE|analiza transakcyjna
+HARLOW|rezusy i miękka matka
+BOWLBY|John, więź z matką
+ASCH|eksperyment z liniami
+FESTINGER|porównania społeczne
+GARDNER|Howard, Harvard
+BINET|Alfred, Francja
+SPEARMAN|analiza czynnikowa
+CATTELL|inteligencja płynna
+EYSENCK|Hans, model PEN
+LEWIN|dynamika grupowa
+LOFTUS|Elizabeth, świadkowie
+THALER|Nobel 2017 (ekonomia)
+CIALDINI|Robert, perswazja
+DWECK|Carol, mindset
+PINKER|Steven, język
+SACKS|Przebudzenia (autor)
+DAMASIO|markery somatyczne
+WYGOTSKI|Myślenie i mowa
+KOHLBERG|dylemat Heinza
+LACAN|Jacques, psychoanaliza
+HORNEY|Karen, neuroza
+YALOM|terapia egzystencjalna
+DĄBROWSKI|Kazimierz, psychiatra
+KĘPIŃSKI|Antoni, Melancholia
+LORENZ|Nobel 1973 (etologia)
+TINBERGEN|Nobel 1973 z Lorenzem
+BREUER|metoda katartyczna
+CHARCOT|neurolog z Paryża
+MESMER|hipnoza (prekursor)
+EKMAN|kłamstwo na twarzy
+MILGRAM|sześć stopni oddalenia
+ZIMBARDO|Stanford, 1971
+KAHNEMAN|myślenie szybkie i wolne
+DESCARTES|Kartezjusz
+PASCAL|Myśli (autor)
+MONTAIGNE|Michel, eseista
+BACON|Nowy Organon (Francis)
+BERKELEY|irlandzki biskup filozof
+FICHTE|idealizm subiektywny
+SCHELLING|idealizm obiektywny
+ENGELS|Anty-Dühring
+MILL|O wolności (autor)
+BENTHAM|Jeremy, utylitarysta
+RUSSELL|Principia Mathematica
+FREGE|Gottlob, logik
+POPPER|Karl, Wiedeń
+KUHN|paradygmat
+QUINE|Willard Van Orman
+RAWLS|John, sprawiedliwość
+NOZICK|Robert, libertarianizm
+SINGER|Peter, etyk z Princeton
+HABERMAS|Jürgen, Frankfurt
+ADORNO|Minima moralia (autor)
+MARCUSE|Herbert, Nowa Lewica
+BENJAMIN|Walter, pasaże
+GRAMSCI|Zeszyty więzienne
+LEVINAS|Emmanuel, etyka
+BERGSON|Nobel 1927 (literatura)
+DELEUZE|Gilles, Anty-Edyp
+LYOTARD|koniec wielkich narracji
+RORTY|Richard, ironista
+DEWEY|uczenie przez działanie
+PEIRCE|Charles S., znaki
+THOREAU|nieposłuszeństwo
+EMERSON|Ralph Waldo
+CYCERON|Marek Tulliusz
+EPIKTET|Encheiridion
+PLOTYN|Enneady
+AUGUSTYN|Państwo Boże
+TOMASZ|Summa teologiczna (imię)
+ANZELM|z Canterbury
+ABELARD|Sic et non
+BOECJUSZ|ostatni Rzymianin
+AWICENNA|Kanon medycyny
+AWERROES|Ibn Ruszd
+ERAZM|z Rotterdamu
+MORUS|kanclerz Henryka VIII
+DIDEROT|Kubuś Fatalista
+MENCJUSZ|natura ludzka dobra
+ZHUANGZI|taoista (Czuang-tsy)
+DEMOKRYT|śmiejący się filozof
+HERAKLIT|płaczący filozof
+PIRRON|zawieszenie sądu
+HIPACJA|neoplatoniczka
+KSANTYPA|kłótliwa żona
+TARSKI|Alfred, Berkeley
+ELZENBERG|Henryk, aksjolog
+BOCHEŃSKI|logik, dominikanin
+WOJTYŁA|Karol, personalizm
+WŁODKOWIC|sobór w Konstancji
+KSENOFONT|Memorabilia
+TEOFRAST|następca Arystotelesa
+PLUTARCH|z Cheronei
+TERTULIAN|z Kartaginy
+ECKHART|Mistrz _
+BRUNO|nieskończone światy
+PICO|O godności człowieka
+COMTE|ojciec socjologii
+SPENCER|Herbert, ewolucjonizm
+DILTHEY|hermeneutyka (Wilhelm)
+BRENTANO|nauczyciel Husserla
+JASPERS|Karl, psychiatra
+BUBER|filozofia dialogu
+MOUNIER|Emmanuel, Esprit
+WEIL|Simone, mistyczka
+RICOEUR|Paul, symbol
+GADAMER|Hans-Georg
+JONAS|Hans, etyka techniki
+BARTHES|Mitologie
+BOURDIEU|habitus
+AGAMBEN|Giorgio, Homo sacer
+MOORE|Principia Ethica
+CARNAP|logiczny empiryzm
+AUSTIN|Jak działać słowami
+KRIPKE|sztywny desygnator
+MACINTYRE|Alasdair, cnoty
+CHOMSKY|Noam, lingwista
+ZNANIECKI|Chłop polski w Europie
+HELLER|Nagroda Templetona
+GALTON|kuzyn Darwina
+STERNBERG|Robert, inteligencja
+HAIDT|fundamenty moralne
+BADDELEY|pętla fonologiczna
+SPERRY|Nobel 1981 (półkule)
+KANDEL|Nobel 2000 (pamięć)
+PLUTCHIK|Robert, emocje
+SELYE|Hans, eustres
+ZAJONC|Robert, facylitacja
+HEIDER|teoria równowagi
+JANIS|Irving, groupthink
+TAJFEL|Henri, tożsamość
+GOFFMAN|Erving, stygmat
+DURKHEIM|Émile, fakt społeczny
+WEBER|Etyka protestancka
+KORCZAK|Jak kochać dziecko
+KOMEŃSKI|Wielka dydaktyka
+HERBART|stopnie formalne
+NEILL|Summerhill
+MAKARENKO|Poemat pedagogiczny
+FROEBEL|twórca przedszkola
+STEINER|szkoły waldorfskie
+FREINET|drukarenka w szkole
+ZŁUDZENIE|_ hazardzisty
+GORĄCEJ|złudzenie _ ręki
+RĘKI|złudzenie gorącej _
+PEWNOŚĆ|nadmierna _ siebie
+AKTORA|efekt _-obserwatora
+FAŁSZYWEJ|efekt _ zgody
+ZGODY|efekt fałszywej _
+WRAŻENIE|pierwsze _
+PLAMKA|ślepa _ (uprzedzenia)
+BAADER|zjawisko _-Meinhof
+MEINHOF|zjawisko Baader-_
+CZĘSTOŚCI|złudzenie _
+APOFENIA|widzenie wzorów w szumie
+WSTECZNA|amnezja _ (przeszłość)
+NASTĘPCZA|amnezja _ (nowe fakty)
+DZIECIĘCA|amnezja _ (wczesne lata)
+FLESZOWA|pamięć _ (silne emocje)
+JAWNA|pamięć _ (deklaratywna)
+UTAJONA|pamięć _ (niejawna)
+WSKAZÓWKA|_ wydobycia (pamięć)
+FISZKA|karta do powtórek
+LEITNERA|pudełko _ (fiszki)
+REAKCJA|_ warunkowa
+ODRUCH|_ bezwarunkowy
+PRÓB|metoda _ i błędów
+BŁĘDÓW|metoda prób i _
+SZYMPANS|Köhler badał jego wgląd
+LABIRYNT|szczury Tolmana
+SZCZUR|labirynt i dźwignia
+GOŁĄB|ptak Skinnera
+DZWONEK|Pawłow i ślina
+ŚLINA|mierzył ją Pawłow
+BOBO|lalka _ (Bandura)
+ALBERT|mały _ (Watson)
+HENRY|_ Molaison (H.M.)
+PHINEAS|_ Gage
+WIKTOR|chłopiec z Aveyronu
+ITARD|wychowawca Wiktora
+ANNA|_ O. (Breuer)
+DORA|przypadek Freuda
+HANS|mały _ (Freud)
+WILK|człowiek-_ (Freud)
+SIATKÓWKA|siedlisko czopków
+CZOPEK|widzi kolory
+PRĘCIK|widzi w półmroku
+ŚLEPA|_ plamka (siatkówka)
+PARALAKSA|wskazówka głębi
+ŚLIMAK|spirala w uchu
+BĘBENEK|błona w uchu
+PRÓG|_ wrażliwości
+ADAPTACJA|przyzwyczajenie zmysłów
+NREM|sen bez ruchów oczu
+DRZEMKA|krótki sen w dzień
+LUNATYZM|chodzenie we śnie
+PARALIŻ|_ senny
+ŚNIENIE|wytwarzanie snów
+RYTM|_ dobowy
+DOBOWY|rytm _
+CHRONOTYP|skowronek albo sowa
+SKOWRONEK|chronotyp poranny
+SOWA|chronotyp wieczorny
+SENNIK|objaśnia sny
+HYPNOS|grecki bóg snu
+BDI|skala depresji Becka
+STAI|inwentarz lęku (skrót)
+NEO|_-PI-R (test osobowości)
+EPQ|kwestionariusz Eysencka
+IAT|test utajonych skojarzeń
+ASD|spektrum autyzmu (skrót)
+UCZUCIE|_ winy
+EMOCJA|_ podstawowa
+TROSKA|zmartwienie
+OBAWA|lęk przed czymś
+TRWOGA|przerażenie
+GROZA|przerażenie (literackie)
+ZGROZA|oburzenie i lęk
+OBURZENIE|gniew moralny
+ŻAŁOŚĆ|smutek (książk.)
+BOLEŚĆ|ból duszy (książk.)
+UDRĘKA|męka
+ROZPACZ|beznadzieja
+OTUCHA|nadzieja w trudzie
+UFNOŚĆ|zaufanie
+WIERNOŚĆ|lojalność
+LOJALNOŚĆ|wierność grupie
+ZDRADA|złamanie zaufania
+ZAWÓD|rozczarowanie
+SENTYMENT|czułość dla przeszłości
+SAUDADE|portugalska tęsknota
+PASJA|namiętność
+ZAPAŁ|entuzjazm
+NIENAWIŚĆ|przeciwieństwo miłości
+WROGOŚĆ|nieprzyjaźń
+URAZA|żal do kogoś
+MŚCIWOŚĆ|chęć odwetu
+HAŃBA|wstyd publiczny
+HONOR|godność osobista
+AMBICJA|dążenie do sukcesu
+PRÓŻNOŚĆ|vanitas
+BUTA|zuchwała pycha
+SPRYT|zmyślność
+BYSTROŚĆ|szybkość umysłu
+GŁUPOTA|przeciwieństwo mądrości
+NAIWNOŚĆ|łatwowierność
+WENA|natchnienie twórcze
+OLŚNIENIE|nagły wgląd
+EUREKA|okrzyk olśnienia
+MYŚLEĆ|cogitare (łac.)
+CZUĆ|odczuwać
+WIEDZIEĆ|znać
+ROZUMIEĆ|pojmować
+ŚNIĆ|mieć sen
+BAĆ|_ się (lęk)
+WSTYDZIĆ|_ się (rumieniec)
+CIESZYĆ|_ się (radość)
+SMUCIĆ|_ się (smutek)
+ZŁOŚCIĆ|_ się (gniew)
+MARTWIĆ|_ się (troska)
+UCZYĆ|_ się (nauka)
+WĄTPIĆ|dubitare (łac.)
+WIERZYĆ|credere (łac.)
+PAMIĘTAĆ|nie zapominać
+ZAPOMNIEĆ|wymazać z pamięci
+DECYDOWAĆ|podejmować wybór
+THYMOS|duma, gniew (Platon)
+SOMA|ciało (gr.)
+SEMA|soma _ (ciało grobem)
+AGATHOS|dobry (gr.)
+KAIROS|właściwy moment (gr.)
+CHRONOS|czas mierzalny (gr.)
+EIDOS|idea, postać (gr.)
+OUSIA|substancja (gr.)
+PHYSIS|natura (gr.)
+NOMOS|prawo, obyczaj (gr.)
+POLIS|państwo-miasto (gr.)
+ZOON|_ politikon
+POLITIKON|zoon _
+AKRAZJA|słabość woli
+SOFROSYNE|umiar (gr.)
+DIKE|sprawiedliwość (gr.)
+ANANKE|konieczność (gr.)
+TYCHE|przypadek, los (gr.)
+MOIRA|przeznaczenie (gr.)
+DAJMONION|głos Sokratesa
+ELENCHOS|sokratejskie zbijanie
+IRONIA|_ sokratejska
+EPOCHE|zawieszenie sądu (gr.)
+HEDONE|przyjemność (gr.)
+PARRESIA|odwaga mówienia prawdy
+ASKESIS|ćwiczenie (gr.)
+HABITUS|nawyk (łac.)
+CONATUS|dążenie (Spinoza)
+APPETITUS|pożądanie (łac.)
+VIRTUS|cnota (łac.)
+PIETAS|pobożność (łac.)
+FIDES|wiara (łac.)
+SPES|nadzieja (łac.)
+CARITAS|miłość (łac.)
+PRUDENTIA|roztropność (łac.)
+FORTITUDO|męstwo (łac.)
+IUSTITIA|sprawiedliwość (łac.)
+SAPIENTIA|mądrość (łac.)
+SCIENTIA|wiedza (łac.)
+OPINIO|mniemanie (łac.)
+VOLUNTAS|wola (łac.)
+AFFECTUS|uczucie (łac.)
+PASSIO|doznanie (łac.)
+ACTUS|akt (łac.)
+POTENTIA|możność (łac.)
+ESSENTIA|istota (łac.)
+ACCIDENS|przypadłość (łac.)
+MUNDUS|świat (łac.)
+MENS|_ sana in corpore sano
+CORPORE|mens sana in _ sano
+SANA|mens _ in corpore sano
+SANO|mens sana in corpore _
+KLINICZNA|psychologia _ (diagnoza)
+SPOŁECZNA|psychologia _ (grupy)
+ROZWOJOWA|psychologia _ (dziecko)
+POZNAWCZA|psychologia _ (umysł)
+SPORTU|psychologia _ (trening)
+PRACY|psychologia _ (HR)
+ZDROWIA|psychologia _ (choroby)
+SĄDOWA|psychologia _ (biegły)
+POZYTYWNA|psychologia _ (Seligman)
+GŁĘBI|psychologia _ (Jung)
+SKALA|_ Likerta
+LIKERTA|skala _
+BATERIA|_ testów
+STEN|jednostka skali (1–10)
+CENTYL|ranga procentowa
+KWARTYL|ćwiartka rozkładu
+PILOTAŻ|badanie wstępne
+KRYZYS|_ replikacji
+STRACH|_ ma wielkie oczy
+DUCH|w zdrowym ciele zdrowy _
+CIELE|w zdrowym _ zdrowy duch
+SERCE|ma swoje racje (Pascal)
+NADZIEJA|_ umiera ostatnia
+CZAS|_ leczy rany
+MIŁOŚĆ|_ jest ślepa
+CIEKAWOŚĆ|_ to pierwszy stopień do piekła
+WIEDZA|_ to potęga (Bacon)
+POTĘGA|wiedza to _ (Bacon)
+NIC|wiem, że _ nie wiem
+MIARĄ|człowiek _ wszechrzeczy
+WILKIEM|człowiek człowiekowi _
+ZWIERZĘ|człowiek to _ polityczne
+ISTNIENIE|_ poprzedza istotę (Sartre)
+ISTOTĘ|istnienie poprzedza _
+INNI|piekło to _ (Sartre)
+DWA|_ razy do tej samej rzeki
+RZEKI|dwa razy do tej samej _
+PŁYNIE|wszystko _ (Heraklit)
+WSZYSTKO|_ płynie (Heraklit)
+MOCY|wola _ (Nietzsche)
+UMARŁ|Bóg _ (Nietzsche)
+OTCHŁAŃ|gdy długo patrzysz w _
+ZABIJE|co nie _, to wzmocni
+WZMOCNI|co nie zabije, to _
+PRAWDA|bliższa niż Platon
+MISTYCYZM|doświadczenie jedności
+ANIMIZM|wiara w duchy przyrody
+ŻYWIOŁ|element (Empedokles)
+MITOS|opowieść (gr.)
+ETYK|filozof moralności
+LOGIK|Tarski lub Gödel
+FILOZOF|miłośnik mądrości
+RETOR|mówca (gr.)
+DIALEKTYK|Hegel lub Marks
+MISTYK|Mistrz Eckhart
+ASCETA|umartwia się
+PUSTELNIK|anachoreta
+EREMITA|pustelnik
+EGOTYZM|mówienie o sobie
+OPTYMIZM|wiara w dobry koniec
+PESYMIZM|czarnowidztwo
+HUMANIZM|człowiek w centrum
+PLATONIZM|świat idei jako realny
+TAOIZM|filozofia Laozi
+BUDDYZM|ośmioraka ścieżka
+HINDUIZM|religia Wed
+MONOTEIZM|wiara w jednego Boga
+POLITEIZM|wielobóstwo
+WITALIZM|siła życiowa (Bergson)
+FINALIZM|celowość w naturze
+LOGICYZM|matematyka to logika
+FORMALIZM|program Hilberta
+HOLIZM|całość ponad części
+ATOMIZM|Demokryt i Leukippos
+INNATYZM|idee wrodzone
+APRIORYZM|wiedza przed zmysłami
+OBYCZAJ|mos (łac.)
+ZASADA|_ złotego środka
+ŚRODEK|złoty _ (Arystoteles)
+ZŁOTY|_ środek
+REGUŁA|złota _ etyki
+HEROIZM|bohaterstwo
+PREDYKAT|orzeczenie w logice
+PODMIOT|subiectum (łac.)
+SĄD|zdanie w logice
+ZDANIE|prawdziwe albo fałszywe
+POJĘCIE|treść i zakres
+ZAKRES|_ nazwy (desygnaty)
+TREŚĆ|_ nazwy (logika)
+NAZWA|_ ogólna (logika)
+SPÓJNIK|_ logiczny
+FUNKTOR|spójnik (logika)
+ZAŁOŻENIE|przesłanka
+WYNIKANIE|relacja logiczna
+ZUPEŁNOŚĆ|cecha systemu (logika)
+MORGANA|prawa de _
+VENNA|diagram _
+EULERA|koła _ (logika)
+STAGIRYTA|Arystoteles (przydomek)
+AKWINATA|święty Tomasz
+DOKTOR|_ Anielski (Tomasz)
+PRZYJAŹŃ|filia po polsku
+ZWIĄZEK|relacja partnerska
+BLISKOŚĆ|intymność
+FLIRT|gra zalotów
+MOBBING|nękanie w pracy
+SZANTAŻ|wymuszanie groźbą
+HAZARD|uzależnienie od gry
+OCENA|_ sytuacji
+OSĄD|sąd o czymś
+PROBLEM|_ do rozwiązania
+STRATEGIA|plan działania
+LATERALNE|myślenie _ (de Bono)
+BONO|Edward de _
+KAPELUSZY|sześć _ (de Bono)
+BURZA|_ mózgów
+MÓZGÓW|burza _
+MAPA|_ myśli (Buzan)
+BUZAN|mapy myśli (Tony)
+AKSON|przewodzi impuls
+MIELINA|osłonka aksonu
+GLEJ|komórki podporowe mózgu
+PÓŁKULA|lewa lub prawa (mózg)
+SPOIDŁO|_ wielkie (mózg)
+ZWÓJ|fałd kory mózgowej
+BRUZDA|rowek w korze
+KOMORA|_ mózgu (z płynem)
+OPONA|osłona mózgu
+CZASZKA|chroni mózg
+IMPULS|sygnał nerwowy
+POTENCJAŁ|_ czynnościowy
+NERWY|puściły mu _
+PSYCHA|głowa, nerwy (pot.)
+DOŁEK|psychiczny spadek (pot.)
+STANFORD|eksperyment więzienny
+YALE|Milgram tu badał
+ATENY|kolebka filozofii
+MILET|szkoła jońska
+ELEA|szkoła Parmenidesa
+EFEZ|miasto Heraklita
+SAMOS|wyspa Pitagorasa
+ABDERA|miasto Demokryta
+STAGIRA|miasto Arystotelesa
+SYNOPA|miasto Diogenesa
+KITION|miasto Zenona stoika
+KRÓLEWIEC|miasto Kanta
+KOPENHAGA|miasto Kierkegaarda
+WIEDEŃ|miasto Freuda
+LIPSK|laboratorium Wundta
+FRANKFURT|Adorno i Horkheimer
+LWÓW|szkoła Twardowskiego
+BAZYLEA|Nietzsche tu wykładał
+TURYN|tu załamał się Nietzsche
+ABSOLUT|Bóg u Hegla (duch)
+AGAPE|caritas po grecku
+AGNOSTYK|Huxley nazwał siebie tak
+AGRESJA|atak z wrogością
+AHIMSA|zasada Gandhiego
+AKT|actus po polsku
+AKTYWNE|słuchanie _ (empatyczne)
+ALTRUISTA|dobroczyńca
+AMBICJA|chęć wybicia się
+AMNEZJA|zanik pamięci
+ANALIZA|_ transakcyjna (Berne)
+ANALNA|druga faza wg Freuda
+ANATTA|nie-ja (buddyzm)
+ANIMA|dusza (łac.)
+ANIMIZM|duchy w drzewach
+ANKIETA|sondaż
+ANOMIA|bezład norm
+ANTYPATIA|niechęć
+APATIA|zobojętnienie
+APORIA|bezdroże (gr.)
+ARCHE|zasada pierwsza
+ARETE|doskonałość (gr.)
+ASCEZA|wyrzeczenia
+ASERTYWNY|stawia granice
+ATARAKSJA|cel epikurejczyków
+ATEIZM|bezbożność
+ATMAN|ja w upaniszadach
+ATOM|_ Demokryta
+ATRYBUCJA|teoria Heidera
+AUTONOMIA|samodzielność
+AUTORYTET|ekspert, któremu ufamy
+BANALNOŚĆ|pospolitość
+BEAUVOIR|Druga płeć (autorka)
+BIERNY|pasywny uczestnik
+BLISKOŚĆ|więź emocjonalna
+BODHI|oświecenie Buddy
+BOJAŹLIWY|płochliwy
+BOLEŚĆ|cierpienie (poet.)
+BRAHMAN|dusza świata
+BROCA|afazja ruchowa (ośrodek)
+BURNOUT|zawodowe wypalenie
+BUSHIDO|droga wojownika
+BYSTROŚĆ|lotność umysłu
+CAUSA|przyczyna (łac.)
+CECHA|właściwość
+CHANDRA|zły humor
+CHAOS|bezład
+CHARAKTER|ethos osoby
+CHCIWY|łasy na pieniądze
+CHOLERYK|porywczy typ
+CIERPLIWY|wytrwały w czekaniu
+CNOTA|virtus (łac.)
+CYNIK|uczeń Antystenesa
+CYNIZM|pogarda dla norm
+CZUŁY|tkliwy
+DECYZJA|wybór drogi
+DEDUKCJA|wnioskowanie Holmesa
+DEIZM|Bóg nie ingeruje
+DEMIURG|rzemieślnik świata
+DEPRESJA|zaburzenie afektywne
+DHARMA|nauka Buddy
+DIAGNOZA|rozpoznanie zaburzenia
+DIALOG|rozmowa dwóch stron
+DOBRO|bonum po polsku
+DOKSA|opinia (gr.)
+DOPAMINA|układ nagrody
+DOWCIPNY|zabawny
+DRZEMKA|sjesta
+DUALIZM|dwie substancje
+DUMA|samozadowolenie
+DUMNY|wyniosły
+DYLEMAT|dwa złe wyjścia
+DYSLEKSJA|trudności z czytaniem
+EGOISTA|samolub
+EGOIZM|samolubstwo
+EKSTAZA|zachwyt mistyczny
+EMPATA|wczuwa się w innych
+EMPATIA|wczucie
+ENNUI|nuda (fr.)
+EREMITA|samotnik pustelnik
+ESENCJA|istota
+ESTETYKA|nauka o pięknie
+ETOLOGIA|nauka o zachowaniu
+EUFORIA|radosne uniesienie
+FANTAZJA|wyobraźnia
+FATALIZM|wiara w przeznaczenie
+FATUM|przeznaczenie (łac.)
+FIGURA|kształt na tle
+FIKSACJA|zastój w rozwoju
+FILOZOF|myśliciel
+FLEGMATYK|powolny typ
+FOBIA|lęk przed pająkami (np.)
+FURIA|szał
+GENIUSZ|duch opiekuńczy (łac.)
+GEST|ruch dłoni
+GROZA|horror
+HABITUS|Bourdieu: dyspozycje
+HARMONIA|zgoda części
+HAŃBA|niesława
+HEDONIZM|Arystyp z Cyreny
+HEROIZM|męstwo w działaniu
+HIPNOZA|sugestia w transie
+HUMANIZM|Erazm i renesans
+HYBRIS|zuchwałość wobec bogów
+IDEA|forma (Platon)
+IDEALISTA|marzyciel
+ILUZJA|złuda
+IMPULS|bodziec do działania
+INDUKCJA|metoda Bacona
+INSTYNKT|popęd wrodzony
+INTELEKT|nous po polsku
+INTUICJA|bezpośredni wgląd
+INTYMNOŚĆ|zażyłość
+IRONIA|kpina na opak
+IZOLACJA|osamotnienie
+JAŹŃ|ego (Jung)
+KARMA|prawo czynu
+KATHARSIS|oczyszczenie emocji
+KOMPLEKS|zespół myśli i uczuć
+KOMPROMIS|złoty środek w sporze
+KONFLIKT|spór
+KOSMOS|uporządkowany świat
+KOSZMAR|zmora
+KOZETKA|sofa w gabinecie
+LENISTWO|gnuśność
+LIDER|przywódca zespołu
+LOGOS|słowo (gr.)
+LOJALNOŚĆ|wierność
+LUNATYK|somnambulik
+MARZYCIEL|fantasta
+MASKA|persona
+MEDIACJA|pośrednictwo
+MIMIKA|grymasy
+MISTYKA|unia z Absolutem
+MONADA|jedność (Leibniz)
+MOTYW|pobudka
+MĄDROŚĆ|roztropność
+MĘSTWO|odwaga
+NADZIEJA|cnota teologalna
+NAIWNY|prostoduszny
+NARCYZ|kochał swoje odbicie
+NARCYZM|samouwielbienie
+NAWYK|przyzwyczajenie
+NERWOWY|nerwus
+NIENAWIŚĆ|wrogość
+NIEPOKÓJ|lęk (lekki)
+NIHILIZM|nic nie ma wartości
+NIRWANA|stan wygaszenia
+NUDA|znudzenie
+OBAWA|niepokój
+OBRAŻONY|urażony
+OBSESJA|natrętna idea
+OCENA|ewaluacja
+ODRAZA|obrzydzenie
+OFIARA|poszkodowany
+OPTYMISTA|widzi jasną stronę
+OPTYMIZM|pogoda ducha
+ORGANON|narzędzie (gr.)
+OUTSIDER|odmieniec
+PANIKA|popłoch
+PARANOJA|urojenia (choroba)
+PASJA|hobby z zapałem
+PASYWNY|nieczynny
+PEDANT|drobiazgowy
+PERCEPCJA|spostrzeganie
+PERSWAZJA|namowa
+PESYMISTA|czarnowidz
+PIĘKNO|kalokagatia (część)
+POGARDA|lekceważenie
+POGODNY|wesoły
+POJĘCIE|idea w umyśle
+POKORA|uniżoność
+POKORNY|skromny
+POLIS|gród (gr.)
+PONURY|smętny
+POPĘD|pęd (Freud)
+PORYWCZY|gwałtowny
+POSTAWA|nastawienie
+PRAXIS|praktyka
+PRESTIŻ|renoma
+PRÓŻNOŚĆ|marność
+PRÓŻNY|pyszałkowaty
+PSYCHE|umysł (gr.)
+PSYCHIKA|umysłowość
+PYCHA|superbia (łac.)
+RADOSNY|uradowany
+RADOŚĆ|wesołość
+REALISTA|pragmatyk
+REALIZM|trzeźwość oceny
+ROZPACZ|desperacja
+ROZUM|intelekt
+RYTUAŁ|ceremonia
+SACRUM|świętość
+SAMOOCENA|poczucie wartości
+SAMOTNIK|odludek
+SANGWINIK|żywy temperament
+SCEPTYK|niedowiarek
+SKROMNY|bez pychy
+SKRUCHA|żal za grzechy
+SKĄPY|sknera
+SMUTEK|melancholia
+SOFISTA|mędrek
+SPOKÓJ|cisza ducha
+SPRYT|chytrość
+STRES|napięcie
+SUMIENIE|głos wewnętrzny
+SYMPATIA|życzliwość
+SYMPTOM|oznaka
+TABU|zakazany temat
+TALENT|dar
+TEST|sprawdzian umiejętności
+TRAUMA|rana duszy
+TROSKA|opieka
+UFNOŚĆ|ufanie
+UMYSŁ|rozum
+UPARTY|zawzięty
+WGLĄD|zrozumienie
+WIARA|ufność w Boga
+ZACHWYT|uwielbienie
+ZAPAŁ|zaangażowanie
+ZAUFANIE|ufność
+ZAWISTNY|zazdrośnik
+ZAZDROŚĆ|zielone oczy
+ZDRADA|wiarołomstwo
+ZEMSTA|rewanż
+ŻAL|skrucha
+TREMA|nerwy przed występem
+TRICKSTER|Loki jako archetyp
+TRWOGA|lęk przed grozą
+TRÓJKĄT|_ miłości (Sternberg)
+TULVING|Endel, pamięć
+TĘSKNOTA|saudade po polsku
+UCZYNNY|skory do pomocy
+UFNY|łatwowierny z dobroci
+UGODOWY|zgodliwy
+ULEGŁY|posłuszny innym
+UPARTY|jak osioł
+UROJENIE|objaw psychozy
+UTOPIA|idealne państwo
+UWAŻNOŚĆ|bycie tu i teraz
+UWAŻNY|czujny
+UŚMIECH|grymas radości
+WAHANIE|rozterka
+WECHSLER|David, testy IQ
+WIERNOŚĆ|dochowanie słowa
+WOLTER|Kandyd (autor)
+WRAŻLIWY|czuły na bodźce
+WROGOŚĆ|niechęć wobec obcych
+WSTYDLIWY|nieśmiały
+WYBUCHOWY|porywczy
+WYPALENIE|burnout po polsku
+WYWIAD|_ kliniczny
+WŚCIEKŁY|rozjuszony
+ZACHŁANNY|łapczywy
+ZAKOCHANY|zadurzony
+ZAMKNIĘTY|introwertyczny
+ZAPOMNIEĆ|stracić z pamięci
+ZAWÓD|zawiedzione nadzieje
+ZAZDROSNY|o kochanka zawistny
+ZAZEN|praktyka zen na siedząco
+ZDUMIENIE|osłupienie
+ZGROZA|przerażenie i oburzenie
+ZIMNY|chłodny emocjonalnie
+ZRZĘDA|gderacz
+ZRZĘDLIWY|gderliwy
+ZWLEKANIE|odkładanie na później
+ZŁY|rozgniewany
+ŁAGODNY|spokojny z natury
+ŚMIAŁY|zuchwały
+ŻAŁOBA|czas po stracie
+ŻAŁOŚĆ|rzewność
+ŻYCZLIWY|serdeczny
+ŻĄDZA|namiętne pragnienie
+ACT|terapia Hayesa (skrót)
+ADHD|zaburzenie uwagi (skrót)
+AFAZJA|zaburzenie mowy
+AGNOZJA|zaburzenie rozpoznawania
+AKRAZJA|wiem, a nie robię
+AKROFOBIA|lęk przed wysokością
+ALBERT|_ Ellis (REBT)
+ANHEDONIA|brak przyjemności
+ANNA|_ Freud (córka)
+APRAKSJA|zaburzenie czynności
+ATENY|miasto Sokratesa
+BAZYLEA|uczelnia Nietzschego
+BIG|_ Five (cechy)
+BOBO|lalka w eksperymencie
+BUZAN|Tony, mapy myśli
+CBT|terapia Becka (skrót)
+CHRONOTYP|rytm snu i czuwania
+CZOPEK|fotoreceptor kolorów
+DBT|terapia Linehan (skrót)
+DORA|pacjentka Freuda
+DSM|_-5 (klasyfikacja)
+DYSGRAFIA|kłopot z pismem
+DYSTYMIA|przewlekła chandra
+EFEZ|Heraklit stąd pochodził
+ELEA|Zenon i Parmenides
+EMDR|terapia traumy (skrót)
+EPQ|test Eysencka (skrót)
+FLOW|stan przepływu (ang.)
+FMRI|rezonans mózgu (skrót)
+FOMO|strach przed pominięciem
+FOTOFOBIA|światłowstręt
+FREINET|Célestin, pedagog
+FROEBEL|Friedrich, pedagog
+GAGE|wypadek z prętem (1848)
+HANS|_ Eysenck
+HENRY|pacjent H.M. (imię)
+HIPOMANIA|lżejsza mania
+HYPNOS|brat Tanatosa
+IAT|test postaw utajonych
+ICD|_-11 (klasyfikacja WHO)
+INSOMNIA|bezsenność (łac.)
+ITARD|Jean, dziki chłopiec
+KATATONIA|osłupienie ruchowe
+KITION|stoik Zenon stąd
+KOMORA|_ boczna mózgu
+LIPSK|Wundt tu wykładał
+LUNATYZM|sennowłóctwo
+LWÓW|Twardowski tu uczył
+MBTI|Myers-Briggs (skrót)
+MIELINA|biała istota (osłonka)
+MILET|Tales stąd
+MMPI|test Minnesota (skrót)
+NEO|test Big Five (_-PI)
+NREM|sen wolnofalowy
+OCD|natręctwa (ang. skrót)
+PARALIŻ|_ przysenny
+PET|tomograf mózgu (skrót)
+PRĘCIK|fotoreceptor nocny
+PTP|Polskie Tow. Psych.
+PTSD|zespół pourazowy
+SAMOS|Pitagoras stąd
+SENNIK|książka o snach
+STAGIRA|Arystoteles stąd
+STAI|test lęku (skrót)
+SWPS|uczelnia psychologiczna
+SYNOPA|Diogenes stąd
+TAT|test Murraya (skrót)
+TMS|stymulacja mózgu (skrót)
+TURYN|koń i Nietzsche
+WAIS|test Wechslera (dorośli)
+WISC|test Wechslera (dzieci)
+YALE|eksperyment Milgrama
+ZAZEN|siedzenie w zen
+ADORNO|Theodor W., filozof
+AGAMBEN|włoski filozof
+ALTHUSSER|Louis, marksista
+ANSCOMBE|Elizabeth, etyczka
+ARIELY|Dan, psycholog
+ARONSON|Elliot, psycholog
+AYER|Alfred Jules, empirysta
+BADIOU|Alain, maoista filozof
+BANDURA|Albert, Kanada
+BARTHES|Roland, semiolog
+BOURDIEU|Pierre, socjolog
+BREUER|Josef, lekarz z Wiednia
+BRUNER|Jerome, psycholog
+BUBER|Martin, chasydyzm
+CARNAP|Rudolf, logik
+CATTELL|Raymond, psycholog
+CHARCOT|Jean-Martin, lekarz
+CIALDINI|Robert, wpływ społeczny
+COMTE|Auguste, pozytywista
+COOLEY|Charles H., socjolog
+DAMASIO|Antonio, neurolog
+DILTHEY|Wilhelm, filozof
+DURKHEIM|ojciec socjologii (Fr.)
+DWECK|Carol, psycholożka
+EKMAN|Paul, emocje na twarzy
+ELLIS|Albert, psycholog
+ERICKSON|Milton, terapeuta
+EYSENCK|Hans, psycholog
+FESTINGER|Leon, psycholog
+FICINO|Marsilio, platonik
+FRAZER|James, antropolog
+FREGE|logik z Jeny
+GADAMER|filozof z Heidelbergu
+GALTON|Francis, statystyk
+GARDNER|Howard, psycholog
+GASSENDI|Pierre, filozof
+GOFFMAN|Erving, socjolog
+GOLEMAN|Daniel, psycholog
+GORGIASZ|sofista i retor
+GRAMSCI|Antonio, marksista
+GRICE|Paul, filozof języka
+GUILFORD|Joy Paul, psycholog
+HABERMAS|Jürgen, filozof
+HAIDT|Jonathan, psycholog
+HARLOW|Harry, psycholog
+HEIDER|Fritz, psycholog
+HERBART|Johann F., pedagog
+HERDER|Johann Gottfried
+HORNEY|Karen, psychoanalityczka
+JAMES|William, pragmatysta
+JANET|Pierre, psycholog
+JANIS|Irving, psycholog
+JASPERS|Karl, egzystencjalista
+KANDEL|Eric, neurobiolog
+KĘPIŃSKI|Antoni, psychiatra
+KLEIN|Melanie, analityczka
+KOFFKA|Kurt, Gestalt
+KOHLBERG|Lawrence, psycholog
+KORCZAK|Janusz, pedagog
+KOMEŃSKI|Jan Amos, pedagog
+KRIPKE|Saul, logik
+KUHN|Thomas, historyk nauki
+LACAN|Jacques, analityk
+LAKATOS|Imre, filozof nauki
+LAZARUS|Richard, psycholog
+LEDOUX|Joseph, neurobiolog
+LEWIN|Kurt, pole sił
+LOFTUS|Elizabeth, psycholożka
+LYOTARD|Jean-François
+MARCEL|Gabriel, filozof
+MARCUSE|Herbert, filozof
+MARITAIN|Jacques, tomista
+MEINONG|Alexius, filozof
+MESMER|Franz, lekarz
+MILNER|Brenda, neuropsycholożka
+MOSCOVICI|Serge, psycholog
+MOUNIER|Emmanuel, personalista
+NEISSER|Ulric, psycholog
+NEURATH|Otto, filozof
+NOZICK|Robert, filozof
+PANKSEPP|Jaak, neurobiolog
+PARFIT|Derek, filozof
+PEIRCE|Charles S., pragmatysta
+PENFIELD|Wilder, neurochirurg
+PERLS|Fritz, terapeuta
+PINKER|Steven, psycholog
+PLUTCHIK|Robert, koło uczuć
+QUINE|Willard, logik
+RAWLS|John, filozof
+REICH|Wilhelm, psychoanalityk
+RICOEUR|Paul, hermeneuta
+ROGERS|Carl, psycholog
+RORTY|Richard, filozof
+ROTTER|Julian, psycholog
+SANDEL|Michael, filozof
+SCHELER|Max, fenomenolog
+SCHLICK|Moritz, filozof
+SELIGMAN|Martin, psycholog
+SELYE|Hans, endokrynolog
+SIMMEL|Georg, socjolog
+SINGER|Peter, etyk
+SPEARMAN|Charles, psycholog
+SPERLING|George, psycholog
+SPERRY|Roger, neurobiolog
+STERNBERG|Robert, triarchia
+STIRNER|Max, anarchista
+TAJFEL|Henri, psycholog
+TAYLOR|Charles, filozof
+TERMAN|Lewis, psycholog
+THALER|Richard, ekonomista
+THORNDIKE|Edward, koneksjonizm
+TINBERGEN|Niko, etolog
+TITCHENER|Edward, strukturalista
+TOLMAN|Edward, mapy mentalne
+TREISMAN|Anne, psycholożka
+TULVING|Endel, psycholog
+TVERSKY|Amos, psycholog
+WATSON|John B., psycholog
+WEBER|Max, socjolog niemiecki
+WINNICOTT|Donald, pediatra
+WUNDT|Wilhelm, psycholog
+WYGOTSKI|Lew, psycholog
+YALOM|Irvin, psychiatra
+ZAJONC|Robert, ekspozycja
+ZIMBARDO|Philip, psycholog
+FLYNNA|efekt _ (wzrost IQ)
+MOZARTA|efekt _ (muzyka a IQ)
+STREISAND|efekt _ (cenzura)
+MATEUSZA|efekt św. _ (Merton)
+KULESZOWA|efekt _ (montaż)
+POLLYANNY|efekt _ (optymizm)
+GARCII|efekt _ (awersja)
+TETRIS|efekt _ (klocki w snach)
+PROTEUSZA|efekt _ (awatar)
+BLISKOŚCI|prawo _ (grupowanie)
+CIĄGŁOŚCI|prawo _ (linie)
+DWULATKA|bunt _
+NIEBO|_ gwiaździste nade mną
+MORALNE|prawo _ we mnie
+JASKINI|mit _ (Platon)
+CIENIE|na ścianie jaskini
+ŁÓDŹ|_ Neuratha
+LATARNIA|Diogenes w dzień z nią
+BECZKA|dom Diogenesa
+SŁOŃCA|nie zasłaniaj mi _
+NERON|uczeń Seneki
+ŚRODKI|cel uświęca _
+UŚWIĘCA|cel _ środki
+MNOŻYĆ|bytów nie należy _
+BYTÓW|nie mnożyć _ (Ockham)
+CZŁOWIEK|_ rodzi się wolny (Rousseau)
+KAJDANACH|a wszędzie jest w _
+DZIKUS|szlachetny _
+OGRÓD|uprawiać swój _ (Wolter)
+ŚWIATÓW|najlepszy z możliwych _
+GRANICE|_ mojego języka (Wittgenstein)
+MILCZEĆ|trzeba _ (Wittgenstein)
+SOWA|_ Minerwy (Hegel)
+MINERWY|sowa _ (Hegel)
+ZMIERZCHU|sowa wylatuje o _
+WIDMO|_ krąży po Europie
+OPIUM|_ ludu (Marks)
+LUDU|opium _ (Marks)
+ZMIENIĆ|świat trzeba _ (Marks)
+ŻÓŁW|Achilles i _
+ACHILLES|_ i żółw (Zenon)
+STRZAŁY|paradoks _ (Zenon)
+MOTYLU|Zhuangzi śnił o _
+KAMIEŃ|toczy go Syzyf
+GŁAZ|syzyfowy ciężar
+WINOGRONA|kwaśne _ (lis z bajki)
+CYTRYNY|słodkie _ (wymówka)
+HORMON|kortyzol to _ stresu
+TOM|teoria umysłu (skrót)
+SMART|cele _ (mierzalne)
+NIE|asertywne słowo
+ANGST|lęk (niem., Kierkegaard)
+SEHNSUCHT|niemiecka tęsknota
+TOSKA|rosyjska tęsknota
+HIRAETH|walijska tęsknota
+DOLCE|_ far niente
+TEST|_ Rorschacha
+PLAM|test _ atramentowych
+DRZEWA|test _ (Koch)
+SZONDI|test zdjęć twarzy
+RAVENA|matryce _
+MATRYCE|_ Ravena
+INTENCJA|zamiar (fenomenologia)
+REDUKCJA|_ fenomenologiczna
+NOEMA|przedmiot aktu (Husserl)
+NOEZA|akt myślenia (Husserl)
+DASEIN|bycie-tu (Heidegger)
+SORGE|troska (Heidegger)
+DAS|_ Man (Heidegger)
+MAN|das _ (Heidegger)
+ALETHEIA|nieskrytość (prawda)
+ERGON|dzieło, funkcja (gr.)
+ENERGEIA|akt (gr.)
+DYNAMIS|możność (gr.)
+SKEPSIS|badanie (gr.)
+MAKSYMA|reguła działania (Kant)
+POSTULAT|_ praktycznego rozumu
+PRAWDA|_ korespondencyjna
+MORENO|twórca psychodramy
+SOCJOGRAM|mapa relacji w grupie
+GENOGRAM|drzewo rodziny w terapii
+HELLINGER|ustawienia rodzinne
+COACHING|wsparcie w rozwoju
+MENTORING|wsparcie doświadczonego
+GABINET|_ psychologa
+KAPITAŁ|_ kulturowy (Bourdieu)
+ELITA|wąska grupa rządząca
+KLASA|_ społeczna (Marks)
+WARSTWA|_ społeczna (status)
+MOBILNOŚĆ|_ społeczna (awans)
+ABDERA|Protagoras też stąd
+ACCIDENS|cecha nieistotna (łac.)
+ACTUS|_ purus (Bóg)
+AFFECTUS|stan uczuciowy (łac.)
+AGATHOS|kalos kai _
+AKCYDENS|przypadłość
+AKSON|neuryt
+ANALITYKI|_ wtóre (Arystoteles)
+ANAMNEZA|przypomnienie (Platon)
+ANANKE|bogini konieczności
+ANTYNOMIA|sprzeczne twierdzenia
+APEJRON|bezkres (gr.)
+APOFENIA|złudne wzorce
+APPETITUS|żądza (łac.)
+ARBITRIUM|osąd (łac.)
+ARDŻUNA|łucznik z Mahabharaty
+ARHAT|święty mnich (buddyzm)
+ASKESIS|trening stoika
+ASZRAM|wspólnota w Indiach
+ATMAN|dusza (hinduizm)
+BACULUM|kij (łac.)
+BELLUM|wojna (łac.)
+BODHI|drzewo _ (Budda)
+BONUM|_ commune (dobro wspólne)
+BRUZDA|_ środkowa (mózg)
+CAUSA|_ finalis (cel)
+CHAOS|początek wg Hezjoda
+CIRCULUS|błędne koło (łac.)
+CONATUS|wola przetrwania
+CONDITIO|_ humana
+CYKUTA|szczwół plamisty
+DAODEJING|dzieło Laozi
+DASEIN|jestestwo
+DIKE|bogini sprawiedliwości
+DUKKHA|niezadowolenie (pali)
+ELENCHOS|zbijanie tez (Sokrates)
+ENERGEIA|urzeczywistnienie (gr.)
+ENS|_ realissimum (Bóg)
+EPISTEME|Foucault: pole wiedzy
+EPOCHE|nawias (Husserl)
+FIDES|_ et ratio (encyklika)
+FORTITUDO|siła ducha (łac.)
+FRONEZIS|mądrość praktyczna
+GNOZA|poznanie tajemne
+HEKSAGRAM|sześć linii (Yijing)
+HYLE|tworzywo (gr.)
+IUSTITIA|bogini z wagą
+KAIROS|bóg sposobności
+KARUNA|litość (buddyzm)
+LIBERUM|wolny (łac.)
+LOCI|miejsca (łac.)
+MAJA|zasłona złudzeń
+MALUM|_ necessarium
+METTA|miłująca dobroć
+MOIRA|jedna z trzech Prządek
+MOVENS|poruszający (łac.)
+MUNDUS|_ vult decipi
+NOMOS|ustawa (gr.)
+NOUS|intelekt (gr.)
+OUSIA|istota (gr.)
+PARRESIA|szczerość (gr.)
+PASSIO|cierpienie (łac.)
+PERCIPI|być postrzeganym (łac.)
+PHYSIS|przyroda (gr.)
+PIETAS|cnota Eneasza
+PNEUMA|duch (gr.)
+POTENTIA|moc (łac.)
+PRIMUM|pierwszy (łac.)
+PRUDENTIA|cnota kardynalna (łac.)
+RATIO|_ status (racja stanu)
+SAMSARA|koło narodzin
+SANGHA|zakon buddyjski
+SAPIENTIA|sofia po łacinie
+SCIENTIA|_ potentia est
+SEMA|znak (gr.)
+SOFROSYNE|powściągliwość
+SOMA|_ sema (ciało grobem)
+SPES|_ ultima dea
+SPIRITUS|_ movens (sprawca)
+STORGE|przywiązanie (gr.)
+SUMMUM|najwyższe (łac.)
+TECHNE|sztuka (gr.)
+TYCHE|bogini losu
+VIRTUS|dzielność (łac.)
+WABI|surowa prostota
+SABI|patyna czasu
+XUNZI|konfucjanista realista
+YIJING|I Ching
+ZOON|zwierzę (gr.)
+JOŃSKA|szkoła _ (Milet)
+ELEACKA|szkoła _ (Parmenides)
+CYREŃSKA|szkoła _ (Arystyp)
+STOICKA|_ postawa
+SCEPTYCKA|szkoła _ (Pirron)
+PORTYK|stoa po polsku
+LICEUM|szkoła od Likejonu
+TY|Ja-_ (Buber)
+ONO|das Es (pol.)
+NAD|_-ja (superego)
+SELF|jaźń (ang.)
+GHOSTING|urwanie kontaktu (ang.)
+HISTERIA|zbiorowa panika (pot.)
+IRYTACJA|zdenerwowanie
+KOMPULSJA|przymus (OCD)
+LAPSUS|przejęzyczenie
+MANIA|_ wielkości
+MARUDA|narzeka na wszystko
+NAŁÓG|nawyk szkodliwy
+OMAM|złudzenie zmysłowe
+PSYCHOZA|zaburzenie z urojeniami
+SKUPIENIE|pełna uwaga
+CNOTY|trzy _ teologalne
+DIALEKTYK|mistrz sporu
+EGOTYZM|ciągłe „ja, ja, ja”
+ETYK|Kotarbiński lub Singer
+FINALIZM|teleologia
+FORMALIZM|nacisk na formę
+HOLIZM|całościowe ujęcie
+INNATYZM|natywizm
+LOGICYZM|Frege i Russell
+MONIZM|jedna substancja
+PANTEIZM|Bóg w naturze
+PLATONIZM|filozofia Akademii
+PLURALIZM|wielość poglądów
+SOLIPSYZM|tylko mój umysł istnieje
+TEIZM|Bóg osobowy
+TOMIZM|Akwinata jako szkoła
+WITALIZM|élan vital
+ATOMIZM|niepodzielne cząstki
+MONOTEIZM|jeden Bóg
+POLITEIZM|wielu bogów
+TAOIZM|filozofia drogi (Chiny)
+HINDUIZM|religia Indii
+BUDDYZM|nauka o nirwanie
+DŻINIZM|religia Mahawiry
+SUFIZM|derwisze i Rumi
+LEGIZM|Han Feizi
+MISTYCYZM|unia z Bogiem
+PESYMIZM|Schopenhauer
+KRATES|mąż Hipparchii
+PROKLOS|Elementy teologii
+PELAGIUSZ|mnich z Brytanii
+ORYGENES|teolog z Aleksandrii
+ERIUGENA|O podziale natury
+SZKOT|Jan Duns, franciszkanin
+KUZAŃCZYK|kardynał i filozof
+GIORDANO|Bruno (imię)
+REID|Thomas, Szkocja
+GILSON|historyk filozofii
+STRAUSS|Smutek tropików (autor)
+HAN|Byung-Chul, filozof
+FOOT|Philippa (wagonik)
+MURDOCH|Iris, powieściopisarka
+BUTLER|Judith, gender
+LIBELT|Karol, filozof narodowy
+KRĄPIEC|Mieczysław, dominikanin
+SKARGA|Barbara, Ślad i obecność
+LENISTWO|_ społeczne
+GRUPOWE|myślenie _
+KOZIOŁ|_ ofiarny
+WIZERUNEK|autoprezentacja
+PIERWSZE|_ wrażenie
+ODCZUCIE|wrażenie, uczucie
+PRZEŻYCIE|doświadczenie wewnętrzne
+REFLEKSJA|namysł nad sobą
+NAMYSŁ|zastanowienie
+ZADUMA|zamyślenie
+TRANS|stan hipnotyczny
+SZCZYTOWE|doświadczenie _ (Maslow)
+POTRZEBA|_ bezpieczeństwa (Maslow)
+UZNANIE|potrzeba _ (Maslow)
+SAMOTNY|bez nikogo bliskiego
+ZALEŻNY|niesamodzielny
+SYMBIOZA|_ z matką (Mahler)
+SEPARACJA|oddzielenie od matki
+SPÓJNOŚĆ|_ grupy
+GRIT|wytrwałość (Duckworth)
+SILNA|_ wola (charakter)
+ODROCZONA|_ gratyfikacja
+SŁABOŚĆ|_ woli (akrazja)
+RUTYNA|codzienny schemat
+BRZUCHU|motyle w _
+GARDLE|gula w _
+GULA|_ w gardle (wzruszenie)
+DRESZCZ|_ emocji
+KREW|zimna _ (opanowanie)
+ZIMNA|_ krew (opanowanie)
+ISTOTA|esencja
+FAŁSZ|przeciwieństwo prawdy
+BRZYDOTA|przeciwieństwo piękna
+WZNIOSŁE|piękne i _ (Burke)
+TRAGIZM|konflikt racji
+KOMIZM|źródło śmiechu
+SYMBOL|znak z naddatkiem
+ZNAK|signum (łac.)
+SEMIOTYKA|nauka o znakach
+DYSKURS|Foucault: władza mowy
+NARRACJA|wielka _ (Lyotard)
+ROMANTYZM|uczucie ponad rozum
+ARGUMENT|racja w sporze
+RACJA|_ dostateczna (Leibniz)
+ZASADA|_ racji dostatecznej
+POLEMIKA|spór na argumenty
+DYSPUTA|średniowieczny spór
+KWESTIA|quaestio (scholastyka)
+PAMIĘĆ|_ długotrwała
+JĘZYK|_ myśli (Fodor)
+TOKSYCZNY|_ związek
+RED|_ flag w związku
+FLAG|red _ (ostrzeżenie)
+LOVE|_ bombing
+BOMBING|love _
+TRIGGER|wyzwalacz emocji
+COPING|radzenie sobie (ang.)
+MINDSET|nastawienie (Dweck)
+WELLBEING|dobrostan (ang.)
+DOBROSTAN|wellbeing (pol.)
+AUTYZM|spektrum zaburzeń
+JĄKANIE|zacinanie się w mowie
+MUTYZM|_ wybiórczy
+DEMENCJA|otępienie
+ALZHEIMER|choroba otępienna
+OTĘPIENIE|demencja
+DELIRIUM|majaczenie
+CHARAKTER|_ to los (Heraklit)
+PERMA|model Seligmana
+WIECZNOŚĆ|czas bez końca
+CHWILA|łap ją (carpe diem)
+HEIDEGGER|filozof z Messkirch
+HUSSERL|ojciec fenomenologii
+ARENDT|Kondycja ludzka
+FOUCAULT|Michel, biowładza
+DERRIDA|Jacques, różnia
+INGARDEN|Roman, fenomenolog
+TISCHNER|Józef, góral filozof
+KANT|Królewiec, 1724–1804
+HEGEL|filozof z Jeny i Berlina
+NIETZSCHE|Fryderyk, Bazylea
+SARTRE|odmówił Nobla (1964)
+CAMUS|Nobel 1957
+DIOGENES|nazywany Psem
+SENEKA|O krótkości życia
+LOCKE|ojciec liberalizmu
+HOBBES|suweren Lewiatan
+MARKS|Karol, Trewir
+SPINOZA|szlifierz soczewek
+LEIBNIZ|rachunek różniczkowy
+TALES|przewidział zaćmienie
+HERAKLIT|Ciemny (przydomek)
+ROUSSEAU|Umowa społeczna (autor)
+WOLTER|Traktat o tolerancji
+ADLER|Alfred, Wiedeń
+PIAGET|Jean, Genewa
+FROMM|Erich, humanista
+JUNG|dawny uczeń Freuda
+PLOTYN|emanacja z Jedni
+AUGUSTYN|z Hippony
+TOMASZ|pięć dróg (dowody)
+ANZELM|Proslogion
+ACHILLES|ścigał żółwia (paradoks)
+ADAPTACJA|przystosowanie
+AGRESYWNY|napastliwy
+AKRONIM|skrótowiec z liter
+AKWINATA|Doktor Anielski
+ALETHEIA|prawda (gr.)
+ALZHEIMER|Alois, psychiatra
+AMBITNY|z aspiracjami
+ANGST|Heidegger: trwoga
+APA|Amerykańskie Tow. Psych.
+ARGUMENT|dowód w dyskusji
+AROGANCKI|bezczelny
+ASCETA|pustelnik z wyboru
+ASD|autyzm (skrót ang.)
+AUTYZM|zaburzenie rozwoju
+BAADER|_-Meinhof (iluzja częstości)
+BATERIA|zestaw testów
+BECZKA|mieszkanie cynika
+BOHATER|archetyp z monomitu
+BONO|de _ (lateralne)
+BRZYDOTA|szpetota
+BURZA|_ mózgów (Osborn)
+BUTA|arogancja
+BĘBENEK|membrana ucha
+CAMPBELL|Joseph, mitolog
+CARITAS|agape (łac.)
+CHALMERS|David, świadomość
+CHOCHOŁ|błąd erystyczny
+CHUNKING|porcjowanie informacji
+CIENIE|złudzenia u Platona
+COACHING|trening rozwoju
+COPING|strategie zaradcze
+CYNICZNY|szyderczy
+CZAKRA|koło (sanskr.)
+DALAJLAMA|Tenzin Gjaco
+DELIRIUM|stan zamroczenia
+DEMENCJA|zanik pamięci (choroba)
+DENNETT|Daniel, Tufts
+DERWISZ|wirujący mistyk
+DEWIACJA|zachowanie odbiegające
+DOBROSTAN|dobre samopoczucie
+DOŁEK|chandra (pot.)
+DRESZCZ|ciarki
+DYSKURS|wywód
+DYSPUTA|debata
+DZIKUS|natura u Rousseau
+DZWONEK|bodziec warunkowy
+ELIADE|Mircea, religioznawca
+ELITA|śmietanka towarzyska
+EUREKA|znalazłem! (gr.)
+FAŁSZ|kłamstwo
+FISZKA|karteczka do nauki
+FLIRT|zaloty
+FODOR|Jerry, kognitywista
+GABINET|pokój terapeuty
+GENOGRAM|mapa rodziny
+GENOVESE|ofiara z Queens (1964)
+GOŁĄB|Skinner uczył go grać
+GRIT|zawziętość (ang.)
+GUST|smak (estetyka)
+GŁAZ|kamień Syzyfa
+GŁUPOTA|bezmyślność
+HAZARD|gra o pieniądze
+HELLINGER|Bert, terapeuta
+HOJNY|wspaniałomyślny
+HORMON|endokrynny przekaźnik
+IKIGAI|powód, by wstać rano
+INICJACJA|wtajemniczenie
+INTENCJA|skierowanie ku czemuś
+IRONICZNY|kpiący
+JACKSON|Frank, qualia
+JAWNA|pamięć świadoma
+JĄKANIE|niepłynność mowy
+KABAŁA|kabalistyka
+KOMIZM|śmieszność
+KONTROLA|panowanie nad czymś
+KOPENHAGA|stolica Kierkegaarda
+KRYSZNA|awatar Wisznu
+KWESTIA|problem
+LABIRYNT|test pamięci szczurów
+LATARNIA|lampa Diogenesa
+LICZBA|zasada (Pitagoras)
+LOGIK|Łukasiewicz lub Tarski
+LĘKLIWY|bojący się wszystkiego
+MAKSYMA|zasada postępowania
+MARA|widziadło
+MASA|tłum bez twarzy
+MILCZĄCY|cichy
+MINDSET|sposób myślenia
+MISCHEL|Walter, osobowość
+MISTYK|kontemplacyjny
+MITOS|mit (gr.)
+MITYNG|zebranie AA
+MOBBING|dręczenie w pracy
+MORENO|Jacob, psychodrama
+MOTŁOCH|hołota
+MOZI|filozof z Chin (mohizm)
+MUDRA|gest symboliczny
+MUTYZM|milczenie (zaburzenie)
+MYŚLEĆ|rozumować
+MŚCIWOŚĆ|pamiętliwość
+MŚCIWY|pamiętliwy
+NAGEL|Thomas, filozof
+NAIWNOŚĆ|prostoduszność
+NAMYSŁ|rozwaga
+NARRACJA|opowieść o sobie
+NATRĘCTWO|kompulsja
+NERON|wychowanek Seneki
+ARYSTYP|hedonista z Cyreny
+HIPPIASZ|sofista z Elidy
+PRODIKOS|sofista z Keos
+TRAZYMACH|sofista z Państwa
+KALLIKLES|rozmówca w Gorgiaszu
+MELISSOS|eleata z Samos
+ARCHYTAS|pitagorejczyk z Tarentu
+FILOLAOS|pitagorejczyk
+ALKMEON|lekarz z Krotonu
+KROTON|szkoła Pitagorasa
+CHRYZYP|stoik z Soloj
+KLEANTES|Hymn do Zeusa (stoik)
+PANAJTIOS|stoik z Rodos
+KARNEADES|sceptyk z Akademii
+SEKSTUS|_ Empiryk
+EMPIRYK|Sekstus _
+FILON|_ z Aleksandrii
+JAMBLICH|neoplatończyk z Syrii
+ROSCELIN|nominalista
+BERNARD|_ z Clairvaux
+ALBERT|_ Wielki (scholastyk)
+ROGER|_ Bacon
+BURIDAN|osioł (filozof)
+ORESME|Mikołaj, scholastyk
+WITELON|optyk ze Śląska
+STANISŁAW|_ ze Skarbimierza
+GROCJUSZ|prawo natury
+PUFENDORF|prawo natury i narodów
+WOLFF|Christian, racjonalista
+HOLBACH|materialista oświecenia
+CONDILLAC|sensualizm (opat)
+HUTCHESON|zmysł moralny
+PALEY|zegarmistrz (argument)
+BURKE|Edmund, wzniosłość
+BOLZANO|Bernard, logik z Pragi
+LOTZE|Hermann, filozof
+FECHNER|psychofizyka
+HELMHOLTZ|fizjologia percepcji
+MACH|empiriokrytycyzm
+BRADLEY|Francis H., idealista
+SIDGWICK|Metody etyki
+WHITEHEAD|filozofia procesu
+OAKESHOTT|konserwatysta z LSE
+BERLIN|Isaiah, dwie wolności
+POLANYI|wiedza milcząca
+TOULMIN|model argumentacji
+HARE|preskryptywizm
+ROSS|obowiązki prima facie
+MACKIE|teoria błędu (etyka)
+STRAWSON|Indywidua (książka)
+DAVIDSON|zdarzenia mentalne
+SELLARS|mit danego
+DREYFUS|krytyk SI (Hubert)
+BACHELARD|poetyka przestrzeni
+MURRAY|test TAT (Henry)
+ATKINSON|model magazynowy pamięci
+CRAIK|poziomy przetwarzania
+PAIVIO|podwójne kodowanie
+GIBSON|afordancje (James)
+MARR|trzy poziomy wyjaśnień
+KELLY|konstrukty osobiste
+MCCRAE|Big Five z Costą
+COSTA|Big Five z McCrae
+AA|Anonimowi Alkoholicy
+NA|Anonimowi Narkomani
+AB|_ ovo (od początku)
+EX|_ nihilo (z niczego)
+IN|_ abstracto
+SE|per _ (samo w sobie)
+NE|_ quid nimis
+ET|sic _ non (Abelard)
+YI|prawość (Konfucjusz)
+DO|droga (jap.)
+WA|harmonia (jap.)
+MA|pauza, pustka (jap.)
+MU|nic (koan zen)
+TA|transakcje Berne'a
+EI|EQ inaczej (skrót)
+CR|reakcja warunkowa
+CS|bodziec warunkowy (ang.)
+US|bodziec bezwarunkowy
+UR|odruch bezwarunkowy
+RT|czas reakcji (skrót)
+SD|odchylenie standardowe
+DF|stopnie swobody (skrót)
+CI|przedział ufności
+OR|iloraz szans (skrót)
+RR|ryzyko względne (skrót)
+NS|nieistotne statystycznie
+K|kompleks _ (EEG snu)
+M|średnia (symbol)
+Z|wynik _ (standaryzowany)
+T|wynik _ (skala tenowa)
+F|test _ (ANOVA)
+H|_0, hipoteza zerowa
+U|test _ Manna-Whitneya
+W|test _ Wilcoxona
+V|_ Craméra (siła związku)
+Q|metoda _-sort
+WHO|wydaje klasyfikację ICD
+MRI|rezonans magnetyczny
+GAD|lęk uogólniony (skrót)
+SAD|depresja sezonowa
+BPD|osobowość z pogranicza
+NPD|narcystyczna osobowość
+DDA|syndrom dorosłych dzieci
+DID|osobowość mnoga (skrót)
+GSR|reakcja skórna (skrót)
+ERP|potencjał wywołany
+HPA|oś stresu (skrót)
+PFC|kora przedczołowa
+DMN|sieć spoczynkowa mózgu
+LTP|długotrwałe wzmocnienie
+STM|pamięć krótkotrwała
+LTM|pamięć długotrwała
+TOT|na końcu języka (skrót)
+WEIRD|próby z Zachodu (skrót)
+MBSR|program uważności
+IFS|terapia części (skrót)
+EFT|terapia emocji (skrót)
+SFBT|terapia krótkoterminowa
+TSR|terapia na rozwiązaniach
+LAO|_-cy, autor Tao
+MENG|_-cy (Mencjusz)
+ZHU|_ Xi (neokonfucjanista)
+DAO|tao (pinyin)
+YANG|yin i _
+XIN|serce-umysł (Chiny)
+AUM|om (zapis)
+VITA|ars longa, _ brevis
+ALTER|_ ego
+NIL|_ admirari (stoicy)
+LEX|_ naturalis
+IUS|_ naturale
+RES|_ cogitans (Kartezjusz)
+COGITANS|res _
+EXTENSA|res _ (ciało)
+VIS|_ vitalis
+VITALIS|vis _
+OVO|ab _
+PER|_ se
+NIHILO|ex _
+SIC|_ et non (Abelard)
+ZEW|wewnętrzny _ (powołanie)
+ŻAR|_ namiętności
+DAR|Nieszczęsny _ wolności
+LUZ|stan odprężenia
+JAD|_ zazdrości
+WCST|test sortowania kart
+TMT|test łączenia punktów
+MMSE|test pamięci (demencja)
+MOCA|test funkcji poznawczych
+ADOS|diagnoza autyzmu (test)
+GHQ|kwestionariusz zdrowia
+PANAS|skala afektu (skrót)
+SWLS|skala satysfakcji
+HADS|skala lęku i depresji
+PSS|skala stresu (skrót)
+PHQ|_-9 (depresja)
+GAF|skala funkcjonowania
+SCID|wywiad kliniczny (skrót)
+ANOVA|analiza wariancji
+SEM|równania strukturalne
+EFA|eksploracyjna analiza
+CFA|konfirmacyjna analiza
+RCT|badanie z randomizacją
+IRB|komisja etyczna (USA)
+JOGA|filozofia z Indii
+SUTRA|tekst buddyjski
+OK|ja jestem _ (Harris)
+ME|I i _ (Mead)
+DU|Ich und _ (Buber)
+ICH|_ und Du (Buber)
+MS|średni kwadrat (ANOVA)
+SS|suma kwadratów (skrót)
+SE|błąd standardowy (skrót)
+IV|zmienna niezależna
+DV|zmienna zależna (ang.)
+OT|terapia zajęciowa
+SI|integracja sensoryczna
+WM|pamięć robocza (ang.)
+IDOLE|_ plemienia (Bacon)
+OUN|ośrodkowy układ nerwowy
+AUN|układ autonomiczny
+ACC|zakręt obręczy (skrót)
+VTA|pole brzuszne nakrywki
+MAO|enzym (inhibitory _)
+BDNF|czynnik wzrostu neuronów
+SCN|zegar biologiczny
+EMG|zapis pracy mięśni
+EOG|zapis ruchów oczu
+PSG|polisomnografia (skrót)
+PAX|pokój (łac.)
+DEI|imago _ (obraz Boga)
+IMAGO|obraz rodzica (Jung)
+LUB|alternatywa (spójnik)
+ALBO|alternatywa wykluczająca
+ORAZ|koniunkcja (spójnik)
+JEŻELI|implikacja (spójnik)
+IFF|wtedy i tylko wtedy
+XOR|albo-albo w logice
+AMOK|szał (malajski)
+MANA|osobowość _ (Jung)
+RANK|Otto, trauma narodzin
+KOCH|test drzewa (Karl)
+MAIN|Mary, przywiązanie
+HULL|Clark, teoria popędu
+GALL|frenologia (Franz)
+ROSCH|prototypy pojęć
+MAY|Rollo _, psycholog
+AL|_-Farabi (filozof)
+IBN|_ Sina (Awicenna)
+SINA|Ibn _ (Awicenna)
+RUSZD|Ibn _ (Awerroes)
+BA|dusza-ptak (Egipt)
+ZA|argumenty _ i przeciw
+OD|_ ogółu do szczegółu
+ŻE|wiem, _ nic nie wiem
+AT|TA po polsku (Berne)
+ŁZA|kropla żalu
+JĘK|wyraz cierpienia
+LEŃ|nie chce mu się
+LIS|kwaśne winogrona (bajka)
+KOT|_ Schrödingera
+PTF|towarzystwo filozofów
+IFIS|instytut PAN (filozofia)
+KUL|lubelska szkoła tomizmu
+APS|akademia pedagogów
+OFC|kora oczodołowa (skrót)
+SMA|dodatkowe pole ruchowe
+CSF|płyn mózgowo-rdzeniowy
+BBB|bariera krew-mózg (ang.)
+CNS|OUN po angielsku
+PNS|obwodowy układ (ang.)
+ACH|acetylocholina (skrót)
+NMDA|receptor glutaminianu
+SPSS|statystyka od IBM
+OLS|najmniejsze kwadraty
+ICC|zgodność ocen (skrót)
+CTT|klasyczna teoria testów
+IRT|teoria odpowiedzi
+MOS|obyczaj (łac.)
+EON|byt duchowy u gnostyków
+KAMI|bóstwa shintō
+KENSHO|wgląd w naturę (zen)
+MUSHIN|umysł bez umysłu (zen)
+AMAE|potrzeba bycia kochanym
+MONO|_ no aware
+AWARE|mono no _
+YUGEN|głęboka tajemniczość
+IKI|elegancja (jap.)
+TAI|_ chi
+SHEN|duch (chiń.)
+XIAO|szacunek dla rodziców
+ZHI|mądrość (Konfucjusz)
+JUNZI|szlachetny (Konfucjusz)
+SAT|byt (sanskr.)
+CIT|świadomość (sanskr.)
+ANANDA|błogość (sanskr.)
+RTA|ład kosmiczny (Wedy)
+JAMA|zasady etyczne (joga)
+PURUSZA|duch (sankhja)
+PRAKRITI|materia (sankhja)
+GUNA|cecha natury (sankhja)
+TAMAS|bezwład (guna)
+RADŻAS|aktywność (guna)
+SATTWA|czystość (guna)
+MOKSZA|wyzwolenie (hinduizm)
+BHAKTI|oddanie (hinduizm)
+TAPAS|asceza (sanskr.)
+TANTRA|nurt ezoteryczny (Indie)
+HEXIS|sprawność (Arystoteles)
+AITIA|przyczyna (gr.)
+NOESIS|myślenie (gr.)
+DIANOIA|rozumowanie (gr.)
+PISTIS|wiara (gr.)
+EIKASIA|domysł (Platon)
+AISTHESIS|postrzeżenie (gr.)
+AGON|zmaganie (gr.)
+WO|_ Es war (Freud)
+AN|Ding _ sich (Kant)
+EW|elektrowstrząsy (skrót)
+XI|Zhu _ (neokonfucjanista)
+FA|prawo w legizmie
+PRO|_ et contra
+CONTRA|pro et _
+QUA|sine _ non
+SHI|przewaga położenia
+SHU|wzajemność (Konfucjusz)
+WEN|kultura (Konfucjusz)
+PAN|Instytut Psychologii _
+BOLD|sygnał w fMRI
+DTI|obrazowanie dyfuzji
+MEG|magnetoencefalografia
+NIRS|spektroskopia mózgu
+SPECT|tomografia emisyjna
+ECT|elektrowstrząsy (ang.)
+DBS|głęboka stymulacja mózgu
+VNS|stymulacja nerwu X
+TDCS|stymulacja prądem stałym
+MANOVA|wielowymiarowa wariancja
+ANCOVA|analiza kowariancji
+MODA|dominanta (statystyka)
+RANGA|_ Spearmana (korelacja)
+OUTLIER|obserwacja odstająca
+ROZRZUT|zmienność wyników
+SKOŚNOŚĆ|asymetria rozkładu
+KURTOZA|spłaszczenie rozkładu
+BYCIE|esse po polsku
+RUCH|zmiana (Arystoteles)
+KANON|_ Polikleta (piękno)
+ZMORA|nocny dusiołek
+UROK|czar osobisty
+WDZIĘK|powab, gracja
+POWAB|urok (książk.)
+SWÓJ|_ czy obcy (grupy)
+ZŁUDA|iluzja
+MAMIDŁO|zwodnicza zjawa
+UŁUDA|fałszywa nadzieja
+WIZJA|halucynacja (mistyczna)
+MAYO|Elton, efekt Hawthorne
+RUSH|Benjamin, psychiatra
+PINEL|zdjął łańcuchy chorym
+TUKE|terapia moralna (York)
+DIX|Dorothea, reformatorka
+BEERS|Clifford, higiena
+MAHLER|Margaret, separacja
+SPITZ|René, choroba sierocińca
+HALL|G. Stanley, adolescencja
+BURT|Cyril, inteligencja
+KAGAN|Jerome, temperament
+LAING|R.D., antypsychiatria
+SZASZ|mit choroby psychicznej
+BASAGLIA|antypsychiatria (Włochy)
+HART|H.L.A., filozof prawa
+RAZ|Joseph, filozof prawa
+SEN|Amartya, zdolności
+YOUNG|Iris Marion, filozofka
