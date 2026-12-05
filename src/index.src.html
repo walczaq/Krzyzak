@@ -74,6 +74,8 @@ body.ingame{overflow:hidden}
 .seg.lad{row-gap:8px}.seg.lad button{min-height:50px;font-size:17px}.seg.lad button small{font-size:11px}.seg.lad button:disabled{opacity:.45;border-style:dashed}
 .tag{margin:-2px 0 8px;font-size:14px;color:var(--mut);line-height:1.35}
 .status p.zm{font-size:13px;margin:0 0 4px;color:var(--bad);font-weight:600}
+.status p.cb{font-size:15px;line-height:1.25;font-weight:600}.status p.cb b{color:var(--mut);margin-right:3px}
+.seg button.dim{opacity:.45}
 .boardwrap.tall{place-items:start center}.seg.s4{grid-template-columns:repeat(4,minmax(0,1fr))}.seg.s5{grid-template-columns:repeat(5,minmax(0,1fr))}.seg.s4 button,.seg.s5 button{padding:6px 2px;font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 14px}
 .chips button{min-height:40px;border:2px solid var(--ink);border-radius:999px;padding:6px 13px;background:var(--bg);font-weight:700;font-size:14px}
@@ -137,6 +139,8 @@ body.ingame{overflow:hidden}
 .h{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:1px 2px;min-height:0}
 .h .t{display:block;max-width:100%;max-height:100%;overflow:hidden;font-family:var(--fc);font-stretch:72%;font-weight:700;text-transform:uppercase;line-height:1.16;padding:.1em 0 .04em;font-size:var(--fs,9px);overflow-wrap:normal;word-break:normal;hyphens:manual}
 .h.brk .t{overflow-wrap:anywhere}
+.h.tight .t{line-height:1.02;padding:0}
+.h.cut .t{-webkit-mask-image:linear-gradient(to bottom,#000 68%,transparent);mask-image:linear-gradient(to bottom,#000 68%,transparent)}
 .bl{display:inline-block;width:.95em;height:.75em;border-bottom:.13em solid currentColor;margin:0 .06em;vertical-align:baseline}
 .h.em .t{font-size:calc(var(--cs)*.56);line-height:1;text-transform:none;font-stretch:100%;overflow:visible}
 .q.two .h.em .t{font-size:calc(var(--cs)*.34)}
@@ -246,7 +250,8 @@ h4{margin:14px 0 6px;font-size:17px}
       </div></div>
       <div class="lbl">Kategoria</div>
       <div class="chips" id="themeSeg"></div>
-      <div id="lvlBox"><div class="lbl">Poziom</div>
+      <p class="tag" id="thNote" hidden>W kategorii wszystkie hasła są na poziomie ultra.</p>
+      <div id="lvlBox"><div class="lbl" id="lvlLbl">Poziom</div>
       <div class="seg s4" id="lvlSeg">
         <button type="button" data-v="1">Łatwy<small>do 12 lat</small></button>
         <button type="button" data-v="2">Średni<small>do 18</small></button>
@@ -346,10 +351,11 @@ const ladderButtons = (cl, top, cap = LTOP) => LADDER.slice(1).map((x, j) => {
 }).join('');
 const capNote = th => { const cap = capOf(th), t = th ? themeOf(th) : null; return t && cap < LTOP ? `W kategorii ${t.name} plansze Razem do poziomu ${cap} (${LADDER[cap].name}). Większe ułożymy, gdy dopiszemy hasła.` : ''; };
 const TCS = [0, 29, 13, 7, 5];
+const ULTRA_MSG = 'Kategorie są na poziomie ultra. Łatwiejsze hasła są w kategorii Ogólna.';
 const choiceLabel = c => {
   const th = c && c.th && themeOf(c.th) ? themeOf(c.th).name : '';
   if (c && c.co && c.cl) return 'poziom ' + c.cl + (th ? ' · ' + th : '');
-  return th || 'ogólna, ' + LVL[(c && c.lv) || 3];
+  return th ? th + ', ultra' : 'ogólna, ' + LVL[(c && c.lv) || 3];
 };
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
@@ -406,14 +412,14 @@ function ask(title, text, okLabel) {
   });
 }
 const HELP = `<h4>Jak grać</h4><ul>
-<li>To skandynawka: hasło stoi w niebieskim polu, a strzałka pokazuje, gdzie wpisać odpowiedź. Hasła są krótkie: synonimy, skróty, symbole, uzupełnianki (<b>_</b> to brakujący kawałek) i obrazki.</li>
+<li>To skandynawka: hasło stoi w niebieskim polu, a strzałka pokazuje, gdzie wpisać odpowiedź. Hasła są krótkie: synonimy, skróty, symbole, uzupełnianki (<b>_</b> to brakujący kawałek) i obrazki. Dotknij hasła, a całe pojawi się nad planszą.</li>
 <li>Każdy ma <b>5 kafelków</b> z literami, których brakuje na planszy. W swojej turze przeciągasz kafelki na pola albo dotykasz pola, a potem kafelka. Potem <b>Zatwierdź</b>.</li>
 <li><b>+1</b> za każdy dobry kafelek, <b>−1</b> za zły (zły wraca na stojak). Kto uzupełni hasło, dostaje dodatkowo tyle punktów, ile ma ono liter.</li>
 <li><b>Komplet:</b> wszystkie 5 kafelków dobrze w jednym ruchu daje <b>+10</b>.</li>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka (zawsze na inne litery niż oddane) i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
-<li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria pojawia się na liście, gdy ma co najmniej 3000 haseł. Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50).</li>
+<li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria pojawia się na liście, gdy ma co najmniej 3000 haseł. Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). Kategorie są zawsze na poziomie ultra: to hasła dla znawców tematu.</li>
 <li><b>Razem</b> (gra na żywo): jeden wspólny stojak z 6 kafelkami i bez tur, kładziecie kiedy chcecie. Każdy kafelek sprawdza się od razu: dobry zostaje, zły wraca (−1). Punkty i czas są wspólne. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo. <b>Przeciwko sobie</b>: ruch na zmianę, wygrywa ten, kto ma więcej punktów.</li>
 <li><b>Czas</b> w grze na żywo działa jak zegar szachowy: każdy ma swoje minuty na całą grę, a odlicza się tylko w jego turze (pierwszy ruch każdego gracza jest za darmo). Komu skończy się czas, ten przegrywa, niezależnie od punktów.</li>
 <li>Telefon pamięta hasła z Waszych gier (wymieniacie się tą pamięcią w pokoju), więc nowa plansza bierze słowa, których jeszcze nie było. Wracają tylko krótkie łączniki typu „i”, „na”, „AR”, za każdym razem z inną podpowiedzią.</li></ul>
@@ -551,14 +557,16 @@ function choiceButtons(c) {
 function renderLobby() {
   for (const b of $('sizeSeg').children) b.setAttribute('aria-pressed', String(b.dataset.v === me.size));
   $('themeSeg').innerHTML = choiceButtons(me);
-  $('lvlBox').hidden = !!me.th || !!me.co;
+  const thOn = !!themeOf(me.th);
+  $('lvlBox').hidden = !!me.co; $('thNote').hidden = !(thOn && me.co);
+  $('lvlLbl').textContent = thOn ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom';
   $('sizeBox').hidden = !!me.co; $('ladBox').hidden = !me.co; $('zmBox').hidden = !!me.co;
   for (const b of $('zmSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.zm));
   const cap = capOf(me.th);
   me.cl = Math.max(1, Math.min(coTop(), cap || 1, me.cl));
   $('ladSeg').innerHTML = ladderButtons(me.cl, coTop(), cap);
   $('ladNote').textContent = capNote(me.th); $('ladNote').hidden = !capNote(me.th);
-  for (const b of $('lvlSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.lv));
+  for (const b of $('lvlSeg').children) { const v = +b.dataset.v; b.setAttribute('aria-pressed', String(thOn ? v === 4 : v === me.lv)); b.classList.toggle('dim', thOn && v !== 4); }
   for (const b of $('tcSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.tc));
   for (const b of $('coSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.co));
   $('tcLbl').textContent = me.co ? 'Czas na grę razem (wspólny)' : 'Czas na grę na żywo (każdy gracz)';
@@ -597,7 +605,12 @@ $('gameList').addEventListener('click', async e => {
 });
 $('sizeSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.size = b.dataset.v; LS.set('krzk3:size', me.size); renderLobby(); };
 $('themeSeg').onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; me.th = b.dataset.th; LS.set('krzk3:th', me.th); renderLobby(); };
-$('lvlSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.lv = +b.dataset.v; LS.set('krzk3:lv', String(me.lv)); renderLobby(); };
+$('lvlSeg').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const v = +b.dataset.v;
+  if (themeOf(me.th)) { if (v === 4) return; me.th = ''; LS.set('krzk3:th', ''); toast(ULTRA_MSG, 3500); }
+  me.lv = v; LS.set('krzk3:lv', String(me.lv)); renderLobby();
+};
 $('tcSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.tc = +b.dataset.v; LS.set('krzk3:tc', String(me.tc)); renderLobby(); };
 $('coSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.co = +b.dataset.v ? 1 : 0; LS.set('krzk3:co', String(me.co)); renderLobby(); };
 $('zmBox').addEventListener('click', e => { if (e.target.closest('[data-zmhelp]')) openSheet('Końcówka ze zmyłkami', ZM_HELP); });
@@ -1041,7 +1054,7 @@ function fitClues(root) {
   const cs = (root.querySelector('.q') || {}).clientWidth || 44;
   const fs = hs.map(h => { const two = h.parentNode.classList.contains('two'), n = h.textContent.length; return cs * (two ? (n <= 4 ? .26 : n <= 9 ? .21 : .19) : (n <= 4 ? .3 : n <= 9 ? .25 : .22)); });
   hs.forEach((h, i) => h.style.setProperty('--fs', fs[i].toFixed(1) + 'px'));
-  hs.forEach(h => h.classList.remove('brk'));
+  hs.forEach(h => h.classList.remove('brk', 'tight', 'cut'));
   const MIN = Math.max(6.5, cs * .15);
   for (let pass = 0; pass < 2; pass++) {
     for (let round = 0; round < 16; round++) {
@@ -1055,6 +1068,18 @@ function fitClues(root) {
     if (!still.length) break;
     still.forEach(h => h.classList.add('brk'));
   }
+  // last resort: tighter lines and a slightly smaller font; what still does not fit is marked (tap shows the whole clue)
+  const over = h => { const t = h.firstChild; return t.scrollWidth > t.clientWidth + 0.5 || t.scrollHeight > t.clientHeight + 0.5; };
+  const tight = hs.filter(over);
+  if (!tight.length) return;
+  tight.forEach(h => h.classList.add('tight'));
+  const MIN2 = Math.max(5.8, cs * .135);
+  for (let round = 0; round < 12; round++) {
+    let any = false;
+    tight.forEach(h => { const i = hs.indexOf(h); if (over(h) && fs[i] > MIN2) { fs[i] = Math.max(MIN2, fs[i] - 0.3); h.style.setProperty('--fs', fs[i].toFixed(2) + 'px'); any = true; } });
+    if (!any) break;
+  }
+  tight.forEach(h => { if (over(h)) h.classList.add('cut'); });
 }
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (G && G.puz) fitClues($('board')); fitClues($('mini')); });
 
@@ -1105,7 +1130,7 @@ function tapCell(k) {
 $('board').addEventListener('click', e => {
   if (!G || !G.puz) return;
   const h = e.target.closest('.h');
-  if (h) { select(h.dataset.id, null); return; }
+  if (h) { select(h.dataset.id, null); if (h.classList.contains('cut') && !$('status').querySelector('.cb')) toast(fullClue(h.dataset.id), 3500); return; }
   const el = e.target.closest('[data-k]'); if (el) tapCell(+el.dataset.k);
 });
 function tapTile(ri) {
@@ -1415,8 +1440,15 @@ const ZM_HELP = `<p>Końcówka ze zmyłkami zmniejsza rolę szczęścia na konie
 <p><b>Przykład:</b> masz A, K, O, Ż, Ź. Wolne pola potrzebują tylko A, K i O, więc Ż i Ź to zmyłki. Kładziesz A, K i O dobrze w jednym ruchu: +3 za kafelki i +10 za komplet. Na koniec gry Ż i Ź dają jeszcze +2.</p>`;
 const ZM_TXT = 'Końcówka ze zmyłkami: worek jest pusty, a na stojakach są litery, które nigdzie nie pasują. Zostaw je: każda da +1 na koniec. Położona to −1.';
 function statusHTML() {
-  const s = statusCore();
+  const s = statusCore() || clueBar();
   return G.st && G.st.zon && !G.st.over ? '<p class="zm">Zmyłki w grze: zostawiona +1, położona −1.</p>' + s : s;
+}
+// the selected clue written out in full (clue cells are small and long clues may not fit)
+const fullClue = id => { const e = G && G.puz ? G.puz.byId.get(id) : null; return e ? (e.dir === 'a' ? '→ ' : '↓ ') + e.clue.replace(/_/g, '___') : ''; };
+function clueBar() {
+  const e = G.sel && G.puz ? G.puz.byId.get(G.sel) : null;
+  if (!e || G.st.over || G.swap || EMOJI_RE.test(e.clue)) return '';
+  return `<p class="cb"><b>${e.dir === 'a' ? '→' : '↓'}</b>${esc(e.clue).replace(/_/g, '<span class="bl"></span>')}</p>`;
 }
 function statusCore() {
   const st = G.st;
@@ -1426,13 +1458,13 @@ function statusCore() {
     if (G.seat === -1) return '<p>Oglądasz grę.</p><button class="btn" data-act="seat" type="button">Dołącz</button>';
     if (G.seat == null) return '<p>Wybierz, kim jesteś w tej grze.</p><button class="btn pri" data-act="seat" type="button">Wybierz</button>';
     if (G.seat === 0 && !(G.names && G.names[1])) return '<p>Gość jeszcze nie dołączył. Możesz zaczynać.</p><button class="btn" data-act="invite" type="button">Link</button>';
-    return G.moves.length ? '' : '<p><b>Razem:</b> wspólne kafelki, kładziecie kiedy chcecie. Najlepiej obok siebie albo przy rozmowie głosowej lub wideo.</p>';
+    return G.moves.length || G.sel ? '' : '<p><b>Razem:</b> wspólne kafelki, kładziecie kiedy chcecie. Najlepiej obok siebie albo przy rozmowie głosowej lub wideo.</p>';
   }
-  if (st.np === 1) return G.tent.size || G.moves.length ? '' : '<p>Przeciągnij kafelek na pole, gdzie pasuje.</p>';
+  if (st.np === 1) return G.tent.size || G.moves.length || G.sel ? '' : '<p>Przeciągnij kafelek na pole, gdzie pasuje.</p>';
   if (myTurn() && (G.tent.size || G.moves.length > 1)) return '';
   if (G.seat === -1) return `<p>Oglądasz grę. Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>.</p><button class="btn" data-act="seat" type="button">Dołącz</button>`;
   if (G.seat == null) return '<p>Wybierz, kim jesteś w tej grze.</p><button class="btn pri" data-act="seat" type="button">Wybierz</button>';
-  if (myTurn()) return G.tent.size ? '' : `<p><b>Twój ruch.</b>${G.moves.length > 1 ? '' : ' Przeciągnij kafelek na pole, gdzie pasuje.'}</p>`;
+  if (myTurn()) return G.tent.size || G.sel ? '' : `<p><b>Twój ruch.</b>${G.moves.length > 1 ? '' : ' Przeciągnij kafelek na pole, gdzie pasuje.'}</p>`;
   const waitingGuest = G.seat === 0 && !(G.names && G.names[1]);
   return `<p>Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>. ${waitingGuest ? 'Gość jeszcze nie dołączył.' : isCoop() ? 'Zobaczysz go od razu, gdy partner zatwierdzi ruch.' : 'Zobaczysz go od razu po zatwierdzeniu ruchu przez przeciwnika.'}</p>${waitingGuest ? '<button class="btn" data-act="invite" type="button">Link</button>' : ''}`;
 }
@@ -1545,7 +1577,7 @@ function newRoomSheet() {
     c.cl = Math.max(1, Math.min(c.cl, capOf(c.th) || 1));
     $('sheetBody').innerHTML = `<div class="lbl">Kategoria</div><div class="chips" data-k="th">${choiceButtons(c)}</div>
       ${c.co ? `<div class="lbl">Poziom drużyny</div><div class="seg s5 lad" data-k="cl">${ladderButtons(c.cl, coTop(), capOf(c.th))}</div>${capNote(c.th) ? `<p class="tag">${esc(capNote(c.th))}</p>` : ''}` : ''}
-      ${c.th || c.co ? '' : `<div class="lbl">Poziom</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${c.lv === v}">${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
+      ${c.co ? (themeOf(c.th) ? '<p class="tag">W kategorii wszystkie hasła są na poziomie ultra.</p>' : '') : `<div class="lbl">${themeOf(c.th) ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom'}</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${themeOf(c.th) ? v === 4 : c.lv === v}"${themeOf(c.th) && v !== 4 ? ' class="dim"' : ''}>${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
       <div class="lbl">Gra</div><div class="seg s2" data-k="co"><button type="button" data-v="0" aria-pressed="${!c.co}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.co}">Razem<small>wspólne kafelki</small></button></div>
       <div class="lbl">${c.co ? 'Czas (wspólny)' : 'Czas (każdy gracz)'}</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
       ${c.co ? '' : `<div class="lbl">Końcówka</div><div class="seg s2" data-k="zm"><button type="button" data-v="0" aria-pressed="${!c.zm}">Zwykła<small>bez niespodzianek</small></button><button type="button" data-v="1" aria-pressed="${!!c.zm}">Ze zmyłkami<small>kafelki-pułapki</small></button></div>
@@ -1559,6 +1591,7 @@ function newRoomSheet() {
     if (b.dataset.a === 'go') { $('sheetBody').onclick = null; newRoomGame(c); return; }
     const k = b.parentElement && b.parentElement.dataset.k;
     if (b.disabled) return;
+    if (k === 'lv' && themeOf(c.th)) { if (+b.dataset.v === 4) return; c.th = ''; toast(ULTRA_MSG, 3500); }
     if (k === 'th') c.th = b.dataset.th; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'co') c.co = +b.dataset.v ? 1 : 0; else if (k === 'cl') c.cl = +b.dataset.v; else if (k === 'zm') c.zm = +b.dataset.v ? 1 : 0; else return;
     draw();
   };

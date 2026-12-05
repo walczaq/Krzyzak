@@ -92,3 +92,5 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   bajki i anime, kino polskie i seriale TVP/TVN/Polsat, seriale HBO i Netflix, klasyka Hollywood i Europy, Bond,
   horrory, gatunki, żargon planu, festiwale i studia); z kategorii usunięte hasła spoza tematu (np. Japonia, telewizory).
 - 2026-12-04: kategoria AI przemianowana na „Informatyka i AI” (ma też hasła o programowaniu, sprzęcie i sieci, np. e-mail, HTML); identyfikator `ai` bez zmian, więc stare gry i pokoje działają.
+- 2026-12-05: kategorie oznaczone jako poziom ultra (lobby, podpis gry, Zasady); pasek z pełnym hasłem nad planszą po dotknięciu
+  hasła, ciaśniejsze dopasowanie tekstu w polach z dwoma hasłami (na Dużej obcinało ok. 6% haseł kategorii, teraz prawie nic).

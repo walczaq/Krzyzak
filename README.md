@@ -6,7 +6,7 @@ Skandynawka na kafelkach dla dwojga, na żywo w przeglądarce telefonu. Bez kont
 
 ## Jak grać
 
-- Hasła stoją w niebieskich polach, strzałka pokazuje, gdzie wpisać odpowiedź. Hasła są krótkie: synonimy, skróty, symbole, uzupełnianki (`_` to brakujący kawałek, np. `_ALOG` → DI), frazeologizmy i obrazki.
+- Hasła stoją w niebieskich polach, strzałka pokazuje, gdzie wpisać odpowiedź. Hasła są krótkie: synonimy, skróty, symbole, uzupełnianki (`_` to brakujący kawałek, np. `_ALOG` → DI), frazeologizmy i obrazki. Dotknij hasła, a całe pojawi się nad planszą (długie hasła nie zawsze mieszczą się w polu).
 - Każdy ma 5 kafelków z brakującymi literami. Przeciągasz je na pola (albo dotykasz pola, a potem kafelka) i zatwierdzasz.
 - +1 za dobry kafelek, −1 za zły, premia za uzupełnione hasło (tyle punktów, ile liter), +10 za komplet: wszystkie 5 kafelków dobrze w jednym ruchu.
 - Wymiana kafelków, podpowiedź za 2 punkty, pas. Koniec, gdy plansza jest pełna albo przez 6 tur nikt nie położy kafelka.
@@ -23,7 +23,7 @@ Inny serwer ntfy można podać w adresie: `?serwer=https://moj-ntfy.example`.
 
 ## Kategorie, poziomy, czas
 
-- **Kategoria**: „Ogólna” albo temat (Kino i seriale, Motorsport, Motoryzacja, Psychologia i filozofia, Informatyka i AI…). W kategorii **cała plansza składa się wyłącznie z haseł tej kategorii**, dlatego kategoria pojawia się w lobby dopiero od 3000 par (niepełnej nie widać). Tematy to pliki `src/tematy/NN_id.txt`: pierwsza linia `@ Nazwa`, potem pary `ODPOWIEDŹ|hasło` z banku, `= nagłówek` (cała sekcja banku) albo `=! nagłówek` (sekcja tylko dla tej kategorii, nie trafia do gry ogólnej). Plan dopisywania haseł: `docs/ROADMAP.md`.
+- **Kategoria**: „Ogólna” albo temat (Kino i seriale, Motorsport, Motoryzacja, Psychologia i filozofia, Informatyka i AI…). W kategorii **cała plansza składa się wyłącznie z haseł tej kategorii**, dlatego kategoria pojawia się w lobby dopiero od 3000 par (niepełnej nie widać). Kategorie są zawsze na poziomie ultra (hasła dla znawców tematu), łatwiejsze poziomy są w ogólnej. Tematy to pliki `src/tematy/NN_id.txt`: pierwsza linia `@ Nazwa`, potem pary `ODPOWIEDŹ|hasło` z banku, `= nagłówek` (cała sekcja banku) albo `=! nagłówek` (sekcja tylko dla tej kategorii, nie trafia do gry ogólnej). Plan dopisywania haseł: `docs/ROADMAP.md`.
 - **Poziom** (tylko w kategorii ogólnej): `src/poziomy.txt`, wiersze `POZIOM|ODPOWIEDŹ|hasło`, 1 = zna 12-latek, 2 = do 18 lat, 3 = do 30, 4 = do 50. Plansza bierze hasła do wybranego poziomu i woli te z dokładnie tym poziomem. Hasło bez wpisu liczy się jako 3.
 - `node tools/meta.js` sprawdza oba pliki (każda para musi być w banku), `build.py` wkłada je do strony w skróconej postaci.
 - **Czas** w grze na żywo: zegar szachowy, 29 / 13 / 7 / 5 minut na gracza. Gra na czas ma kod w formacie 4 (czas na gracza, chwila utworzenia, przy każdym ruchu sekundy od poprzedniego); ruch typu 3 oznacza koniec czasu i przegraną gracza, który był na ruchu. Pierwszy ruch każdego gracza nie zabiera czasu. Gry bez czasu mają dalej format 3.
