@@ -332,12 +332,25 @@
       [i => glue(i) || unseen(i), 2, 50],
       [i => glue(i) || !(seen.get(i) > now - 30), 3, 40],
       [i => glue(i) || !(seen.get(i) > now - 10), 4, 40],
+      [i => bank[i].s.length <= 3 || unseen(i), 6, themed ? 200 : 40],
+      [i => bank[i].s.length <= 3 || !(seen.get(i) > now - 5), 7, themed ? 200 : 40],
       [null, 5, 240]
     ];
+    // last resort: among the boards found, prefer the one with the fewest recently seen clues and answers
+    const repeats = ents => {
+      let v = 0;
+      for (const e of ents) {
+        const g = seen.get(e.bi), k = bank[e.bi].s.length >= 3 ? 1 : 0.5;
+        if (g != null) v += k * (g > now - 1 ? 10 : g > now - 3 ? 6 : g > now - 10 ? 3 : 1);
+        else if (ansSeen.has(bank[e.bi].s) && bank[e.bi].s.length >= 3) v += 1;
+      }
+      return v;
+    };
+    const lastScorer = ents => (scorer ? scorer(ents) : 0) - repeats(ents);
     for (const [tierOk, tier, tries] of tiers) {
       const allow = both(tierOk, base);
       const idx = tierOk ? bankIndex(bank, allow, mult) : bankIndex(bank, base, mult, key + (themed ? 'T' : ''));
-      const lay = generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer);
+      const lay = generateWith(bank, cfg, seed, idx, allow, age, tries, pref, tierOk ? scorer : lastScorer, tierOk ? 0 : 16);
       if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); if (themed) Object.defineProperty(lay, 'strict', { value: 'all' }); return lay; }
     }
     return null;
@@ -362,9 +375,9 @@
     }
     return null;
   }
-  function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer) {
+  function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer, want0) {
     let best = null, found = 0;
-    const want = scorer ? 8 : 5;
+    const want = want0 || (scorer ? 8 : 5);
     for (let att = 0; att < tries && found < want; att++) {
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
       const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80)), age, pref);

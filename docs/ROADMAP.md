@@ -94,3 +94,7 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 - 2026-12-04: kategoria AI przemianowana na „Informatyka i AI” (ma też hasła o programowaniu, sprzęcie i sieci, np. e-mail, HTML); identyfikator `ai` bez zmian, więc stare gry i pokoje działają.
 - 2026-12-05: kategorie oznaczone jako poziom ultra (lobby, podpis gry, Zasady); pasek z pełnym hasłem nad planszą po dotknięciu
   hasła, ciaśniejsze dopasowanie tekstu w polach z dwoma hasłami (na Dużej obcinało ok. 6% haseł kategorii, teraz prawie nic).
+- 2026-12-06: powtórki w kategoriach: generator miał za mało prób i od 2. gry brał hasła bez patrzenia na historię; nowe stopnie
+  (krótkie odpowiedzi wolne, dłuższe tylko nowe / nie z 5 ostatnich gier) i wybór planszy z najmniejszą liczbą powtórek.
+  Długie odpowiedzi prawie się nie powtarzają; krótkie (1–2 litery) wciąż tak, bo kategoria ma ich mało: do zrobienia
+  więcej haseł do krótkich odpowiedzi w kategoriach. Wycofane AMUR|bożek miłości z łukiem (po polsku Amor).
