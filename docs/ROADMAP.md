@@ -98,3 +98,5 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   (krótkie odpowiedzi wolne, dłuższe tylko nowe / nie z 5 ostatnich gier) i wybór planszy z najmniejszą liczbą powtórek.
   Długie odpowiedzi prawie się nie powtarzają; krótkie (1–2 litery) wciąż tak, bo kategoria ma ich mało: do zrobienia
   więcej haseł do krótkich odpowiedzi w kategoriach. Wycofane AMUR|bożek miłości z łukiem (po polsku Amor).
+- 2026-12-06: prawie bez haseł jednoliterowych: jednoliterowe hasło znika, gdy jego kratkę przecina dłuższe słowo,
+  a pole na hasło zostaje puste (szare). Było ok. 3–4,5 na planszę, teraz ok. 0–0,3.

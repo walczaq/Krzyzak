@@ -254,7 +254,8 @@
     return { g, words: words.slice() };
   }
 
-  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word and the clue cell keeps another clue.
+  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word. A clue cell left without
+  // any clue is shown as a blank field (players asked for fewer one-letter clues, a blank is better).
   function pruneSingles(words, C) {
     const key = (r, c) => r * C + c;
     const clueOf = w => (w.dir === 'a' ? key(w.r, w.c - 1) : key(w.r - 1, w.c));
@@ -267,7 +268,7 @@
         const k = cellsOf(w)[0], q = clueOf(w);
         const crossed = out.some((v, j) => j !== i && v.dir !== w.dir && v.len >= 2 && cellsOf(v).includes(k));
         const shared = out.some((v, j) => j !== i && clueOf(v) === q);
-        if (crossed && shared) { out.splice(i, 1); changed = true; break; }
+        if (crossed) { out.splice(i, 1); changed = true; break; } // the clue cell may stay empty (a blank field)
       }
     }
     return out;
