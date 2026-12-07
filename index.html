@@ -27366,9 +27366,9 @@ AMUR|bożek miłości z łukiem
     return { g, words: words.slice() };
   }
 
-  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word. Players asked for fewer of
-  // them, but not none: about one per 28 cells stays (S 2, M 3, L 3); the others leave a blank field.
-  function pruneSingles(words, C, keep) {
+  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word and the clue cell keeps another
+  // clue. (Dropping them also when the clue cell is left empty gave blank fields; players prefer a one-letter clue.)
+  function pruneSingles(words, C) {
     const key = (r, c) => r * C + c;
     const clueOf = w => (w.dir === 'a' ? key(w.r, w.c - 1) : key(w.r - 1, w.c));
     const cellsOf = w => { const a = []; for (let i = 0; i < w.len; i++) a.push(w.dir === 'a' ? key(w.r, w.c + i) : key(w.r + i, w.c)); return a; };
@@ -27380,8 +27380,7 @@ AMUR|bożek miłości z łukiem
         const k = cellsOf(w)[0], q = clueOf(w);
         const crossed = out.some((v, j) => j !== i && v.dir !== w.dir && v.len >= 2 && cellsOf(v).includes(k));
         const shared = out.some((v, j) => j !== i && clueOf(v) === q);
-        // always drop it when the clue cell keeps another clue; leave the cell blank only while there are more than `keep`
-        if (crossed && (shared || out.filter(v => v.len === 1).length > keep)) { out.splice(i, 1); changed = true; break; }
+        if (crossed && shared) { out.splice(i, 1); changed = true; break; }
       }
     }
     return out;
@@ -27428,9 +27427,11 @@ AMUR|bożek miłości z łukiem
     const key = L + '|' + (o.key || '') + (ex ? '|x' + seed : '');
     // a category (theme) board uses only the category's own clues, every word of it; nothing from outside
     const both = (a, b) => (a && b ? i => a(i) && b(i) : a || b);
+    // boards found before the best is chosen (fewer one-letter clues); category boards are slow to find, so fewer there
+    const wantT = themed ? 0 : 16;
     const base = themed ? both(themed, lvOk) : lvOk;
     if (!seen || !seen.size) {
-      const lay = generateWith(bank, cfg, seed, bankIndex(bank, base, mult, key + (themed ? 'T' : '')), base, null, 240, pref, scorer);
+      const lay = generateWith(bank, cfg, seed, bankIndex(bank, base, mult, key + (themed ? 'T' : '')), base, null, 240, pref, scorer, wantT);
       if (lay && themed) Object.defineProperty(lay, 'strict', { value: 'all' });
       return lay;
     }
@@ -27464,7 +27465,7 @@ AMUR|bożek miłości z łukiem
     for (const [tierOk, tier, tries] of tiers) {
       const allow = both(tierOk, base);
       const idx = tierOk ? bankIndex(bank, allow, mult) : bankIndex(bank, base, mult, key + (themed ? 'T' : ''));
-      const lay = generateWith(bank, cfg, seed, idx, allow, age, tries, pref, tierOk ? scorer : lastScorer, tierOk ? 0 : 16);
+      const lay = generateWith(bank, cfg, seed, idx, allow, age, tries, pref, tierOk ? scorer : lastScorer, tierOk ? wantT : 16);
       if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); if (themed) Object.defineProperty(lay, 'strict', { value: 'all' }); return lay; }
     }
     return null;
@@ -27491,12 +27492,12 @@ AMUR|bożek miłości z łukiem
   }
   function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer, want0) {
     let best = null, found = 0;
-    const want = want0 || (scorer ? 8 : 5);
+    const want = want0 || (scorer ? 8 : 12);
     for (let att = 0; att < tries && found < want; att++) {
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
       const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80)), age, pref);
       if (!res) continue;
-      const words = pruneSingles(res.words, cfg.C, Math.round(cfg.R * cfg.C / 28));
+      const words = pruneSingles(res.words, cfg.C);
       // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
       const qOf = w => (w.dir === 'a' ? w.r * cfg.C + w.c - 1 : (w.r - 1) * cfg.C + w.c);
       const perQ = new Map();
@@ -27521,7 +27522,7 @@ AMUR|bożek miłości z łukiem
       // prefer grids whose shared clue cells hold short clues and with few one-letter answers
       let pen = 0;
       for (const q of puz.clues.values()) if (q.a && q.d) for (const id of [q.a, q.d]) { const n = clueLen(puz.byId.get(id).clue); if (n > 12) pen += n - 12; }
-      pen += 2 * puz.entries.filter(e => e.ans.length === 1).length + Math.max(0, puz.entries.filter(e => e.ans.length === 2).length - 6);
+      pen += 8 * puz.entries.filter(e => e.ans.length === 1).length + Math.max(0, puz.entries.filter(e => e.ans.length === 2).length - 6);
       const val = (scorer ? scorer(ents) : 0) - pen;
       if (!best || val > best.val) best = { val, lay };
       if (!scorer && pen <= 3) break;

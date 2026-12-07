@@ -104,3 +104,9 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   puste pola w kolorze pól z hasłami, zakreskowane, zamiast szarych. Ten sam tekst hasła nie trafia dwa razy na jedną planszę
   (było „żeby” dwa razy). W polu z dwoma hasłami dłuższe dostaje więcej miejsca; długie słowa łamią się z dywizem (KLASYFIKA-CJA),
   a gdy dalej się nie mieszczą, skracają się (skrót → skr., krótkotrwała → krótko.).
+- 2026-12-07 (2): Filip woli hasła jednoliterowe niż puste pola: z powrotem bez pustych pól (jednoliterowe znika tylko,
+  gdy jego pole ma drugie hasło). Silniej wybierana plansza z mniejszą liczbą jednoliterowych (kara 8 zamiast 2):
+  Ogólna ok. 1 / 2,5 / 3,3 na S/M/L (było 2 / 2,9 / 3,5). Kategorie bez zmian (ok. 2,5 / 4 / 4,5): mają za mało krótkich
+  odpowiedzi, sztywny limit psuje układanie (psychologia M/L 0 z 8). Do zrobienia: więcej haseł 2–3-literowych w kategoriach.
+  Sprawdzone i odrzucone: zakaz pól z hasłami w 2. kolumnie/wierszu (Ogólna 1 na planszę, ale kategorie się nie układają),
+  pomijanie haseł do jednej litery w trakcie układania (więcej jednoliterowych).

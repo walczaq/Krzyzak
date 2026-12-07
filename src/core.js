@@ -258,9 +258,9 @@
     return { g, words: words.slice() };
   }
 
-  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word. Players asked for fewer of
-  // them, but not none: about one per 28 cells stays (S 2, M 3, L 3); the others leave a blank field.
-  function pruneSingles(words, C, keep) {
+  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word and the clue cell keeps another
+  // clue. (Dropping them also when the clue cell is left empty gave blank fields; players prefer a one-letter clue.)
+  function pruneSingles(words, C) {
     const key = (r, c) => r * C + c;
     const clueOf = w => (w.dir === 'a' ? key(w.r, w.c - 1) : key(w.r - 1, w.c));
     const cellsOf = w => { const a = []; for (let i = 0; i < w.len; i++) a.push(w.dir === 'a' ? key(w.r, w.c + i) : key(w.r + i, w.c)); return a; };
@@ -272,8 +272,7 @@
         const k = cellsOf(w)[0], q = clueOf(w);
         const crossed = out.some((v, j) => j !== i && v.dir !== w.dir && v.len >= 2 && cellsOf(v).includes(k));
         const shared = out.some((v, j) => j !== i && clueOf(v) === q);
-        // always drop it when the clue cell keeps another clue; leave the cell blank only while there are more than `keep`
-        if (crossed && (shared || out.filter(v => v.len === 1).length > keep)) { out.splice(i, 1); changed = true; break; }
+        if (crossed && shared) { out.splice(i, 1); changed = true; break; }
       }
     }
     return out;
@@ -388,7 +387,7 @@
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
       const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80)), age, pref);
       if (!res) continue;
-      const words = pruneSingles(res.words, cfg.C, Math.round(cfg.R * cfg.C / 28));
+      const words = pruneSingles(res.words, cfg.C);
       // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
       const qOf = w => (w.dir === 'a' ? w.r * cfg.C + w.c - 1 : (w.r - 1) * cfg.C + w.c);
       const perQ = new Map();
@@ -413,7 +412,7 @@
       // prefer grids whose shared clue cells hold short clues and with few one-letter answers
       let pen = 0;
       for (const q of puz.clues.values()) if (q.a && q.d) for (const id of [q.a, q.d]) { const n = clueLen(puz.byId.get(id).clue); if (n > 12) pen += n - 12; }
-      pen += 2 * puz.entries.filter(e => e.ans.length === 1).length + Math.max(0, puz.entries.filter(e => e.ans.length === 2).length - 6);
+      pen += 8 * puz.entries.filter(e => e.ans.length === 1).length + Math.max(0, puz.entries.filter(e => e.ans.length === 2).length - 6);
       const val = (scorer ? scorer(ents) : 0) - pen;
       if (!best || val > best.val) best = { val, lay };
       if (!scorer && pen <= 3) break;
