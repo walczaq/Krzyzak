@@ -115,6 +115,7 @@
     for (const i of list) { const v = pref(i); if (v > top) { top = v; out = [i]; } else if (v === top) out.push(i); }
     return out;
   }
+  const lc = (bank, i) => bank[i].lc || (bank[i].lc = bank[i].c.toLowerCase());
   function pickClue(bank, list, rng, age, pref) {
     list = list.length && bank[list[0]].s.length <= 2 ? prefer(freshest(list, age), pref) : freshest(prefer(list, pref), age);
     if (list.length > 1) {
@@ -126,7 +127,7 @@
   function fillGrid(bank, idx, cfg, rng, budget, age, pref) {
     const R = cfg.R, C = cfg.C, root = idx.root;
     const g = Array.from({ length: R }, (_, r) => Array.from({ length: C }, (_, c) => (r === 0 || c === 0 ? '#' : null)));
-    const usedNode = new Set(), usedSingle = new Set();
+    const usedNode = new Set(), usedSingle = new Set(), usedTxt = new Set();
     const hClued = Array.from({ length: R }, () => new Array(C).fill(false));
     const qRight = Array.from({ length: R }, () => new Array(C).fill(null));
     const words = [];
@@ -155,19 +156,22 @@
       if (L === 1) {
         if (ones >= cfg.max1) return null;
         const l = idx.single.get(g[r0][c0]);
-        const free = prefer(freshest(l ? l.filter(i => !usedSingle.has(i)) : [], age), pref);
+        const free = prefer(freshest(l ? l.filter(i => !usedSingle.has(i) && !usedTxt.has(lc(bank, i))) : [], age), pref);
         ones++;
         if (!free.length) return () => { ones--; };
-        const si = free[Math.floor(rng() * free.length)];
-        usedSingle.add(si); words.push({ r: r0, c: c0, dir, len: 1, bi: si });
-        return () => { ones--; usedSingle.delete(si); words.pop(); };
+        const si = free[Math.floor(rng() * free.length)], tk = lc(bank, si);
+        usedSingle.add(si); usedTxt.add(tk); words.push({ r: r0, c: c0, dir, len: 1, bi: si });
+        return () => { ones--; usedSingle.delete(si); usedTxt.delete(tk); words.pop(); };
       }
       if (L === 2 && twos >= cfg.max2) return null;
       if (!node || !node.end || usedNode.has(node)) return null;
       usedNode.add(node); if (L === 2) twos++;
-      const bi = pickClue(bank, node.end, rng, age, pref);
-      words.push({ r: r0, c: c0, dir, len: L, bi });
-      return () => { usedNode.delete(node); if (L === 2) twos--; words.pop(); };
+      // one clue text appears at most once on a board (e.g. „żeby” for both ABY and BY)
+      const ok = node.end.filter(i => !usedTxt.has(lc(bank, i)));
+      if (!ok.length) { usedNode.delete(node); if (L === 2) twos--; return null; }
+      const bi = pickClue(bank, ok, rng, age, pref), tk = lc(bank, bi);
+      usedTxt.add(tk); words.push({ r: r0, c: c0, dir, len: L, bi });
+      return () => { usedNode.delete(node); usedTxt.delete(tk); if (L === 2) twos--; words.pop(); };
     }
     function closeH(r, cEnd, hs, hn) {
       const before = words.length;
@@ -254,9 +258,9 @@
     return { g, words: words.slice() };
   }
 
-  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word. A clue cell left without
-  // any clue is shown as a blank field (players asked for fewer one-letter clues, a blank is better).
-  function pruneSingles(words, C) {
+  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word. Players asked for fewer of
+  // them, but not none: about one per 28 cells stays (S 2, M 3, L 3); the others leave a blank field.
+  function pruneSingles(words, C, keep) {
     const key = (r, c) => r * C + c;
     const clueOf = w => (w.dir === 'a' ? key(w.r, w.c - 1) : key(w.r - 1, w.c));
     const cellsOf = w => { const a = []; for (let i = 0; i < w.len; i++) a.push(w.dir === 'a' ? key(w.r, w.c + i) : key(w.r + i, w.c)); return a; };
@@ -268,7 +272,8 @@
         const k = cellsOf(w)[0], q = clueOf(w);
         const crossed = out.some((v, j) => j !== i && v.dir !== w.dir && v.len >= 2 && cellsOf(v).includes(k));
         const shared = out.some((v, j) => j !== i && clueOf(v) === q);
-        if (crossed) { out.splice(i, 1); changed = true; break; } // the clue cell may stay empty (a blank field)
+        // always drop it when the clue cell keeps another clue; leave the cell blank only while there are more than `keep`
+        if (crossed && (shared || out.filter(v => v.len === 1).length > keep)) { out.splice(i, 1); changed = true; break; }
       }
     }
     return out;
@@ -383,7 +388,7 @@
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
       const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80)), age, pref);
       if (!res) continue;
-      const words = pruneSingles(res.words, cfg.C);
+      const words = pruneSingles(res.words, cfg.C, Math.round(cfg.R * cfg.C / 28));
       // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
       const qOf = w => (w.dir === 'a' ? w.r * cfg.C + w.c - 1 : (w.r - 1) * cfg.C + w.c);
       const perQ = new Map();

@@ -100,3 +100,7 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   więcej haseł do krótkich odpowiedzi w kategoriach. Wycofane AMUR|bożek miłości z łukiem (po polsku Amor).
 - 2026-12-06: prawie bez haseł jednoliterowych: jednoliterowe hasło znika, gdy jego kratkę przecina dłuższe słowo,
   a pole na hasło zostaje puste (szare). Było ok. 3–4,5 na planszę, teraz ok. 0–0,3.
+- 2026-12-07: środek między skrajnościami: ok. 1 hasło jednoliterowe i ok. 2 puste pola na planszę (zostaje do R·C/28 jednoliterowych);
+  puste pola w kolorze pól z hasłami, zakreskowane, zamiast szarych. Ten sam tekst hasła nie trafia dwa razy na jedną planszę
+  (było „żeby” dwa razy). W polu z dwoma hasłami dłuższe dostaje więcej miejsca; długie słowa łamią się z dywizem (KLASYFIKA-CJA),
+  a gdy dalej się nie mieszczą, skracają się (skrót → skr., krótkotrwała → krótko.).

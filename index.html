@@ -132,14 +132,14 @@ body.ingame{overflow:hidden}
 .c span{pointer-events:none}
 .corner{background:var(--band);color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;font-size:calc(var(--cs)*.2);line-height:1.05;letter-spacing:.02em}
 .corner b{display:block;font-size:calc(var(--cs)*.34)}
-.x{background:var(--soft2)}
+.x{background:var(--qbg);background-image:repeating-linear-gradient(135deg,transparent 0 5px,rgba(128,128,128,.28) 5px 6px)}
 .q{background:var(--qbg);color:var(--qink);display:grid;grid-template-rows:1fr;cursor:pointer;z-index:1}
 .q.two{grid-template-rows:1fr 1fr}
 .q.two .h+.h{border-top:1px solid rgba(128,128,128,.4);border-top:1px solid color-mix(in srgb,var(--qink) 35%,transparent)}
 .h{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:1px 2px;min-height:0}
 .h .t{display:block;max-width:100%;max-height:100%;overflow:hidden;font-family:var(--fc);font-stretch:72%;font-weight:700;text-transform:uppercase;line-height:1.16;padding:.1em 0 .04em;font-size:var(--fs,9px);overflow-wrap:normal;word-break:normal;hyphens:manual}
 .h.brk .t{overflow-wrap:anywhere}
-.h.tight .t{line-height:1.02;padding:0}
+.h.tight .t{line-height:1.08;padding:.08em 0 0}
 .h.cut .t{-webkit-mask-image:linear-gradient(to bottom,#000 68%,transparent);mask-image:linear-gradient(to bottom,#000 68%,transparent)}
 .bl{display:inline-block;width:.95em;height:.75em;border-bottom:.13em solid currentColor;margin:0 .06em;vertical-align:baseline}
 .h.em .t{font-size:calc(var(--cs)*.56);line-height:1;text-transform:none;font-stretch:100%;overflow:visible}
@@ -27223,6 +27223,7 @@ AMUR|bożek miłości z łukiem
     for (const i of list) { const v = pref(i); if (v > top) { top = v; out = [i]; } else if (v === top) out.push(i); }
     return out;
   }
+  const lc = (bank, i) => bank[i].lc || (bank[i].lc = bank[i].c.toLowerCase());
   function pickClue(bank, list, rng, age, pref) {
     list = list.length && bank[list[0]].s.length <= 2 ? prefer(freshest(list, age), pref) : freshest(prefer(list, pref), age);
     if (list.length > 1) {
@@ -27234,7 +27235,7 @@ AMUR|bożek miłości z łukiem
   function fillGrid(bank, idx, cfg, rng, budget, age, pref) {
     const R = cfg.R, C = cfg.C, root = idx.root;
     const g = Array.from({ length: R }, (_, r) => Array.from({ length: C }, (_, c) => (r === 0 || c === 0 ? '#' : null)));
-    const usedNode = new Set(), usedSingle = new Set();
+    const usedNode = new Set(), usedSingle = new Set(), usedTxt = new Set();
     const hClued = Array.from({ length: R }, () => new Array(C).fill(false));
     const qRight = Array.from({ length: R }, () => new Array(C).fill(null));
     const words = [];
@@ -27263,19 +27264,22 @@ AMUR|bożek miłości z łukiem
       if (L === 1) {
         if (ones >= cfg.max1) return null;
         const l = idx.single.get(g[r0][c0]);
-        const free = prefer(freshest(l ? l.filter(i => !usedSingle.has(i)) : [], age), pref);
+        const free = prefer(freshest(l ? l.filter(i => !usedSingle.has(i) && !usedTxt.has(lc(bank, i))) : [], age), pref);
         ones++;
         if (!free.length) return () => { ones--; };
-        const si = free[Math.floor(rng() * free.length)];
-        usedSingle.add(si); words.push({ r: r0, c: c0, dir, len: 1, bi: si });
-        return () => { ones--; usedSingle.delete(si); words.pop(); };
+        const si = free[Math.floor(rng() * free.length)], tk = lc(bank, si);
+        usedSingle.add(si); usedTxt.add(tk); words.push({ r: r0, c: c0, dir, len: 1, bi: si });
+        return () => { ones--; usedSingle.delete(si); usedTxt.delete(tk); words.pop(); };
       }
       if (L === 2 && twos >= cfg.max2) return null;
       if (!node || !node.end || usedNode.has(node)) return null;
       usedNode.add(node); if (L === 2) twos++;
-      const bi = pickClue(bank, node.end, rng, age, pref);
-      words.push({ r: r0, c: c0, dir, len: L, bi });
-      return () => { usedNode.delete(node); if (L === 2) twos--; words.pop(); };
+      // one clue text appears at most once on a board (e.g. „żeby” for both ABY and BY)
+      const ok = node.end.filter(i => !usedTxt.has(lc(bank, i)));
+      if (!ok.length) { usedNode.delete(node); if (L === 2) twos--; return null; }
+      const bi = pickClue(bank, ok, rng, age, pref), tk = lc(bank, bi);
+      usedTxt.add(tk); words.push({ r: r0, c: c0, dir, len: L, bi });
+      return () => { usedNode.delete(node); usedTxt.delete(tk); if (L === 2) twos--; words.pop(); };
     }
     function closeH(r, cEnd, hs, hn) {
       const before = words.length;
@@ -27362,9 +27366,9 @@ AMUR|bożek miłości z łukiem
     return { g, words: words.slice() };
   }
 
-  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word. A clue cell left without
-  // any clue is shown as a blank field (players asked for fewer one-letter clues, a blank is better).
-  function pruneSingles(words, C) {
+  // Drops one-letter clues the solver does not need: the cell is crossed by a longer word. Players asked for fewer of
+  // them, but not none: about one per 28 cells stays (S 2, M 3, L 3); the others leave a blank field.
+  function pruneSingles(words, C, keep) {
     const key = (r, c) => r * C + c;
     const clueOf = w => (w.dir === 'a' ? key(w.r, w.c - 1) : key(w.r - 1, w.c));
     const cellsOf = w => { const a = []; for (let i = 0; i < w.len; i++) a.push(w.dir === 'a' ? key(w.r, w.c + i) : key(w.r + i, w.c)); return a; };
@@ -27376,7 +27380,8 @@ AMUR|bożek miłości z łukiem
         const k = cellsOf(w)[0], q = clueOf(w);
         const crossed = out.some((v, j) => j !== i && v.dir !== w.dir && v.len >= 2 && cellsOf(v).includes(k));
         const shared = out.some((v, j) => j !== i && clueOf(v) === q);
-        if (crossed) { out.splice(i, 1); changed = true; break; } // the clue cell may stay empty (a blank field)
+        // always drop it when the clue cell keeps another clue; leave the cell blank only while there are more than `keep`
+        if (crossed && (shared || out.filter(v => v.len === 1).length > keep)) { out.splice(i, 1); changed = true; break; }
       }
     }
     return out;
@@ -27491,7 +27496,7 @@ AMUR|bożek miłości z łukiem
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
       const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80)), age, pref);
       if (!res) continue;
-      const words = pruneSingles(res.words, cfg.C);
+      const words = pruneSingles(res.words, cfg.C, Math.round(cfg.R * cfg.C / 28));
       // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
       const qOf = w => (w.dir === 'a' ? w.r * cfg.C + w.c - 1 : (w.r - 1) * cfg.C + w.c);
       const perQ = new Map();
@@ -28702,6 +28707,12 @@ function fitClues(root) {
   const hs = [...root.querySelectorAll('.h:not(.em)')];
   if (!hs.length) return;
   const cs = (root.querySelector('.q') || {}).clientWidth || 44;
+  // a cell with two clues gives the longer clue more room (within 34-66 %)
+  for (const q of root.querySelectorAll('.q.two')) {
+    const [x, y] = [...q.children].map(h => h.classList.contains('em') ? 4 : h.textContent.replace(/\u00AD/g, '').length + 6);
+    const a = Math.min(.66, Math.max(.34, x / (x + y)));
+    q.style.gridTemplateRows = `${a.toFixed(3)}fr ${(1 - a).toFixed(3)}fr`;
+  }
   const fs = hs.map(h => { const two = h.parentNode.classList.contains('two'), n = h.textContent.length; return cs * (two ? (n <= 4 ? .26 : n <= 9 ? .21 : .19) : (n <= 4 ? .3 : n <= 9 ? .25 : .22)); });
   hs.forEach((h, i) => h.style.setProperty('--fs', fs[i].toFixed(1) + 'px'));
   hs.forEach(h => h.classList.remove('brk', 'tight', 'cut'));
@@ -28713,10 +28724,11 @@ function fitClues(root) {
       hs.forEach((h, i) => { if (over[i] && fs[i] > MIN) { fs[i] = Math.max(MIN, fs[i] - (fs[i] > 9 ? 0.7 : 0.35)); h.style.setProperty('--fs', fs[i].toFixed(2) + 'px'); any = true; } });
       if (!any) break;
     }
-    // words that still do not fit at the smallest size may break mid-word
+    // words that still do not fit at the smallest size: first long words may break with a hyphen (KLASYFIKAC-JA), then anywhere
     const still = hs.filter(h => { const t = h.firstChild; return t.scrollWidth > t.clientWidth + 0.5 || t.scrollHeight > t.clientHeight + 0.5; });
     if (!still.length) break;
-    still.forEach(h => h.classList.add('brk'));
+    if (pass === 0) still.forEach(h => { for (const n of h.firstChild.childNodes) if (n.nodeType === 3) n.data = n.data.replace(/\p{L}{8,}/gu, w => w.slice(0, 3) + w.slice(3, -3).replace(/(\p{L})/gu, '$1\u00AD') + w.slice(-3)); });
+    else still.forEach(h => h.classList.add('brk'));
   }
   // last resort: tighter lines and a slightly smaller font; what still does not fit is marked (tap shows the whole clue)
   const over = h => { const t = h.firstChild; return t.scrollWidth > t.clientWidth + 0.5 || t.scrollHeight > t.clientHeight + 0.5; };
@@ -28729,7 +28741,20 @@ function fitClues(root) {
     tight.forEach(h => { const i = hs.indexOf(h); if (over(h) && fs[i] > MIN2) { fs[i] = Math.max(MIN2, fs[i] - 0.3); h.style.setProperty('--fs', fs[i].toFixed(2) + 'px'); any = true; } });
     if (!any) break;
   }
-  tight.forEach(h => { if (over(h)) h.classList.add('cut'); });
+  // still too long: shorten the longest words (krótkotrwała -> krótkot.) and brackets, a few steps at most
+  for (const h of tight) {
+    for (let step = 0; step < 4 && over(h); step++) {
+      const nodes = [...h.firstChild.childNodes].filter(n => n.nodeType === 3);
+      nodes.forEach(n => { n.data = n.data.replace(/\u00AD/g, ''); });
+      const sk = nodes.find(n => n.data.includes('(skrót)'));
+      if (sk) { sk.data = sk.data.replace('(skrót)', '(skr.)'); continue; }
+      let best = null, bl = 8;
+      for (const n of nodes) for (const w of n.data.match(/[\p{L}]{9,}/gu) || []) if (w.length > bl) { best = [n, w]; bl = w.length; }
+      if (best) best[0].data = best[0].data.replace(best[1], best[1].slice(0, 6) + '.');
+      else { const n = nodes.find(n => /\(([^)]*)\)/.test(n.data)); if (!n) break; n.data = n.data.replace(/\(([^)]*)\)/, '$1'); }
+    }
+    if (over(h)) h.classList.add('cut');
+  }
 }
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (G && G.puz) fitClues($('board')); fitClues($('mini')); });
 
