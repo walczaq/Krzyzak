@@ -1,0 +1,139 @@
+# Psychologia i filozofia 2
+MO|_zi, twórca moizmu
+WU|_ wei, taoistyczne niedziałanie
+DE|cnota i moc w taoizmie
+DE|modalność _ dicto
+RE|modalność de _
+ES|id po niemiecku (Freud)
+DA|_sein (Heidegger)
+TE|Tao _ king (Laozi)
+LA|_ Mettrie, Człowiek-maszyna
+EF|funkcje wykonawcze
+SUI|causa _ (Spinoza)
+HOC|hipoteza ad _
+MAS|Bunt _ (Ortega y Gasset)
+JEŻ|_ i lis (Isaiah Berlin)
+EST|Berkeley: esse _ percipi
+ADD|ADHD bez nadruchliwości
+MDD|duża depresja (skr.)
+IPT|terapia interpersonalna
+SES|status socjoekonomiczny
+ANS|układ autonomiczny
+EDA|aktywność skóry (skr.)
+ABA|terapia behawioralna
+XUN|_zi, konfucjanista
+KOT|w klatce Thorndike'a
+GĘŚ|wdrukowanie u Lorenza
+PĘD|_ życiowy (Bergson)
+NAD|_człowiek (Nietzsche)
+LEW|wielbłąd, _, dziecko
+ICH|ego po niemiecku (Freud)
+HANS|Mądry _, koń liczący
+PIES|_ Pawłowa
+LALKA|_ Bobo (Bandura)
+GOŁĄB|ptak w skrzynce Skinnera
+WAZA|_ Rubina (figura i tło)
+ZAJĄC|kaczka czy _ (złudzenie)
+POKÓJ|_ Amesa (złudzenie)
+MUCHA|_ w butelce (Wittgenstein)
+STATEK|_ Tezeusza
+DEMON|zły _ Kartezjusza
+TABU|Totem i _ (Freud)
+TŁUM|psychologia _ (Le Bon)
+BUNT|_ mas (Ortega y Gasset)
+ERGO|cogito, _ sum
+RASA|tabula _ (Locke)
+FATI|amor _ (Nietzsche)
+RHEI|panta _ (Heraklit)
+AUDE|sapere _ (Kant)
+ESSE|_ est percipi (Berkeley)
+DEUS|_ sive natura (Spinoza)
+SIVE|Deus _ natura (Spinoza)
+NOUS|umysł u Anaksagorasa
+KOAN|zagadka w zen
+CHAN|chiński odpowiednik zen
+KONG|_zi, czyli Konfucjusz
+MENG|_zi, czyli Mencjusz
+STOA|szkoła Zenona z Kition
+JAŹŃ|archetyp całości u Junga
+OPÓR|_ w psychoanalizie
+ANNA|_ Freud, psychoanalityczka
+RANK|Otto _, trauma narodzin
+BECK|Aaron _ (CBT)
+REBT|terapia Ellisa (skr.)
+HEBB|reguła uczenia (neurony)
+HULL|teoria popędu, Clark _
+BARD|teoria Cannona-_
+MBTI|typologia Myers-Briggs
+STAI|inwentarz lęku (skr.)
+MMSE|test na otępienie
+MMPI|wielowymiarowy inwentarz
+WAIS|skala Wechslera (skr.)
+WISC|Wechsler dla dzieci
+EMDR|terapia ruchami oczu
+SSRI|leki typu fluoksetyny
+GABA|neuroprzekaźnik hamujący
+MBSR|uważność wg Kabat-Zinna
+SFBT|terapia na rozwiązaniach
+EDYPA|kompleks _ (Freud)
+ARCHE|praprzyczyna jończyków
+TELOS|cel u Arystotelesa
+DOKSA|mniemanie u Platona
+ARETE|cnota po grecku
+ANIMA|kobiecy archetyp u Junga
+NOEMA|treść aktu (Husserl)
+ELLIS|twórca REBT
+PERLS|twórca terapii Gestalt
+LANGE|teoria emocji Jamesa-_
+SELYE|ojciec badań nad stresem
+LEWIN|Kurt _, teoria pola
+KLEIN|Melanie _, psychoanaliza
+WEBER|prawo _a-Fechnera
+POPĘD|Trieb u Freuda
+EPOCHE|zawieszenie sądu
+APATIA|stoicki brak namiętności
+LORENZ|wdrukowanie u gęsi
+HARLOW|małpy i miłość matki
+FRANKL|twórca logoterapii
+MILLER|magiczna siódemka
+STROOP|efekt kolor-słowo
+TOLMAN|mapy poznawcze szczurów
+YERKES|prawo _a-Dodsona
+PERSONA|maska u Junga
+TANATOS|popęd śmierci u Freuda
+ELEKTRY|kompleks _ (Jung)
+WYGOTSKI|strefa najbl. rozwoju
+ATARAKSJA|spokój ducha u Epikura
+NIC|_ nicuje (Heidegger)
+SĄD|_ analityczny (Kant)
+BYT|_ dla siebie (Sartre)
+ŁUK|_ i lira (Heraklit)
+LIRA|łuk i _ (Heraklit)
+ATOM|niepodzielny u Demokryta
+KOŁO|błędne _ w dowodzie
+GNIEW|drugi etap żałoby
+ŚLAD|_ pamięciowy (engram)
+ENGRAM|ślad pamięciowy
+AMOK|szał (zespół kulturowy)
+FUGA|_ dysocjacyjna
+WGLĄD|olśnienie (psychologia)
+SESJA|spotkanie z terapeutą
+PLAMY|test _ Rorschacha
+STEN|jednostka skali 1–10
+STANIN|skala dziewiątkowa
+SUB|_ specie aeternitatis
+VIA|_ negativa (teologia)
+ORDO|_ amoris (Augustyn)
+ACTUS|_ purus (Tomasz)
+PURUS|actus _ (Bóg)
+TE|nosce _ ipsum
+OMNES|bellum omnium contra _
+SUI|_ generis
+TERAZ|tu i _ (Gestalt)
+GEN|Samolubny _ (Dawkins)
+DUCH|_ absolutny (Hegel)
+RZECZ|_ sama w sobie (Kant)
+MONADA|substancja u Leibniza
+PIĘKNO|prawda, dobro i _
+TYP|_ A osobowości
+KARA|_ w warunkowaniu

@@ -241,3 +241,35 @@ LIDER|przywódca
 ARS|_ longa, vita brevis
 EGO|alter _
 YIN|_ i yang
+=! Psychologia i filozofia 2
+BOBO|lalka _ (Bandura)
+POKÓJ|chiński _ (Searle)
+MÓZG|_ w naczyniu (Putnam)
+SOWA|_ Minerwy (Hegel)
+OSIOŁ|_ Buridana
+TOTEM|_ i tabu (Freud)
+AMOR|_ fati (Nietzsche)
+MOCY|wola _ (Nietzsche)
+WOLA|_ mocy (Nietzsche)
+ASCH|eksperyment z liniami
+ATMAN|jaźń w hinduizmie
+BERNE|W co grają ludzie
+YALOM|terapia egzystencjalna
+OGRÓD|szkoła Epikura
+CYKUTA|trucizna Sokratesa
+IRONIA|_ sokratejska
+BOWLBY|teoria przywiązania
+LIKEJON|szkoła Arystotelesa
+APEJRON|bezkres Anaksymandra
+KOHLBERG|etapy rozwoju moralnego
+DAJMONION|głos Sokratesa
+OGIEŃ|arche Heraklita
+WODA|arche Talesa
+SZOK|_ kulturowy
+SKALA|_ Likerta
+ALTER|_ ego
+NOSCE|_ te ipsum
+IPSUM|nosce te _
+BELLUM|_ omnium contra omnes
+NOUMEN|rzecz sama w sobie
+ŚRODEK|złoty _ (Arystoteles)

@@ -705,3 +705,4 @@ M|litera em
 OŚ|koła
 XR|rzeczywistość mieszana
 AMUR|bożek miłości z łukiem
+KLAMKA|wywieszka na _

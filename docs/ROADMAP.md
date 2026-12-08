@@ -110,3 +110,7 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   odpowiedzi, sztywny limit psuje układanie (psychologia M/L 0 z 8). Do zrobienia: więcej haseł 2–3-literowych w kategoriach.
   Sprawdzone i odrzucone: zakaz pól z hasłami w 2. kolumnie/wierszu (Ogólna 1 na planszę, ale kategorie się nie układają),
   pomijanie haseł do jednej litery w trakcie układania (więcej jednoliterowych).
+- 2026-12-08: Psychologia: +138 par (`32_psyche2.txt`, sekcja „Psychologia i filozofia 2”) i 31 odwołań do par z banku,
+  w tym 39 odpowiedzi 2–3-literowych (DE, WU, MO, ES, DA, TE, SUI, HOC, MAS, JEŻ, EST, GEN, VIA, SUB...). Jednoliterowych
+  na planszę prawie bez zmian (S 2,3, M 4,1, L 5,0): potrzeba kilkuset krótkich par, nie kilkudziesięciu.
+  Wycofane: KLAMKA|wywieszka na _ (do „na _” pasuje klamce/klamkę).
