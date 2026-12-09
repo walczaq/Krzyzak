@@ -10,6 +10,8 @@ Skandynawka na kafelkach dla dwojga, na żywo w przeglądarce telefonu. Bez kont
 - Każdy ma 5 kafelków z brakującymi literami. Przeciągasz je na pola (albo dotykasz pola, a potem kafelka) i zatwierdzasz.
 - +1 za dobry kafelek, −1 za zły, premia za uzupełnione hasło (tyle punktów, ile liter), +10 za komplet: wszystkie 5 kafelków dobrze w jednym ruchu.
 - Wymiana kafelków, podpowiedź za 2 punkty, pas. Koniec, gdy plansza jest pełna albo przez 6 tur nikt nie położy kafelka.
+- **Plansze**: Mała, Średnia, Duża i Olbrzymia (13 × 14, z długimi odpowiedziami do 12 liter; przybliżanie dwoma palcami albo przyciskiem ⊕). Olbrzymia tylko w kategorii Ogólna.
+- **Motto** (Duża i Olbrzymia, nie w Razem): pola z cyferkami składają się w przysłowie, sentencję albo frazeologizm z `src/motta.txt`, pokazane pod planszą. Kafelek w polu z cyferką liczy się podwójnie. W swojej turze można zgadnąć całe motto: trafione +2 za każdą brakującą jeszcze literę, pudło −2, zgadywanie kończy turę. W kodzie gry (format 11) flaga 8 i numer motta; ruch zgadywania ma bajt z ustawionym bitem 7 (bit 0: trafione).
 
 ## Gra na żywo
 

@@ -10102,3 +10102,104 @@
 1|SITO|_ do mąki
 3|TROP|_ zwierzyny
 2|TURA|druga _ wyborów
+1|AFGANISTAN|kraj ze stolicą w Kabulu
+1|BANGLADESZ|kraj ze stolicą w Dhace
+1|KAZACHSTAN|stolica: Astana
+2|TADŻYKISTAN|stolica: Duszanbe
+2|TURKMENISTAN|stolica: Aszchabad
+2|UZBEKISTAN|stolica: Taszkent
+1|MADAGASKAR|wyspa lemurów
+1|SZWAJCARIA|kraj zegarków i serów
+1|PORTUGALIA|stolica: Lizbona
+2|MAURETANIA|stolica: Nawakszut
+2|AZERBEJDŻAN|kraj ze stolicą w Baku
+1|LUKSEMBURG|księstwo nad Mozelą
+1|CZARNOGÓRA|stolica: Podgorica
+3|MIKRONEZJA|wyspiarski kraj Pacyfiku
+1|CZĘSTOCHOWA|miasto Jasnej Góry
+1|SANDOMIERZ|miasto ojca Mateusza
+2|TARNOBRZEG|miasto nad Wisłą, siarka
+1|ŚWINOUJŚCIE|miasto na Uznamie
+1|WASZYNGTON|stolica USA
+2|FILADELFIA|miasto Dzwonu Wolności
+1|KALIFORNIA|stan z Los Angeles
+1|MANCHESTER|miasto United i City
+2|BIRMINGHAM|drugie miasto Anglii
+2|JEROZOLIMA|miasto Ściany Płaczu
+2|ALEKSANDRIA|egipskie miasto Faros
+2|JOHANNESBURG|największe miasto RPA
+1|MIKROFALÓWKA|podgrzewa w kuchni
+1|KALKULATOR|liczy za ucznia
+1|WYDAWNICTWO|wydaje książki
+1|BIBLIOTEKA|wypożyczalnia książek
+1|UNIWERSYTET|uczelnia z wydziałami
+1|POLITECHNIKA|uczelnia techniczna
+1|NAUCZYCIELKA|pani w szkole
+1|PIELĘGNIARKA|siostra na oddziale
+1|DZIENNIKARZ|pisze do gazety
+1|PROGRAMISTA|pisze kod
+1|MATEMATYKA|królowa nauk
+2|ASTRONOMIA|nauka o gwiazdach
+1|PSYCHOLOGIA|nauka o zachowaniu
+2|SOCJOLOGIA|nauka o społeczeństwie
+2|ARCHEOLOGIA|wykopaliska jako nauka
+2|METEOROLOGIA|nauka o pogodzie
+2|KARDIOLOGIA|dział medycyny od serca
+2|STOMATOLOG|lekarz od zębów
+1|WETERYNARZ|lekarz zwierząt
+3|ANESTEZJOLOG|usypia przed operacją
+1|PRZYJACIEL|najbliższy kolega
+2|KONSTYTUCJA|ustawa zasadnicza
+2|DEMOKRACJA|rządy ludu
+2|MINISTERSTWO|resort rządu
+2|DYPLOMACJA|sztuka negocjacji państw
+2|OŚWIECENIE|epoka rozumu (XVIII w.)
+2|POZYTYWIZM|epoka Prusa
+3|IMPRESJONIZM|kierunek Moneta
+3|SURREALIZM|kierunek Dalego
+2|ARCHITEKTURA|sztuka budowania
+2|KOMPOZYTOR|pisze muzykę
+2|FILHARMONIA|sala symfoników
+2|WIOLONCZELA|smyczek między kolanami
+3|KASTANIETY|klapki do flamenco
+1|OŚMIORNICA|ma osiem ramion
+2|KAŁAMARNICA|głowonóg na kalmary
+1|ROZGWIAZDA|morska gwiazda
+2|SALAMANDRA|płaz w żółte plamy
+3|BAZYLISZEK|potwór ze Starówki
+1|SŁONECZNIK|kwiat z pestkami
+2|PRZEBIŚNIEG|zakwita spod śniegu
+3|RODODENDRON|różanecznik
+3|BUGENWILLA|pnącze z przykwiatkami
+2|CHRYZANTEMA|kwiat na 1 listopada
+1|DMUCHAWIEC|mlecz z puchem
+1|PIETRUSZKA|nać do zupy
+1|SZCZYPIOREK|zielony do twarożku
+1|RZODKIEWKA|czerwona bulwka
+1|BRZOSKWINIA|owoc z meszkiem
+2|NEKTARYNKA|gładka brzoskwinia
+1|MANDARYNKA|owoc świąteczny
+1|POMARAŃCZA|owoc na sok
+1|CZEKOLADA|tabliczka z kakao
+1|MARMOLADA|słodkie do pączka
+1|SZARLOTKA|ciasto z jabłkami
+1|PRZEDSZKOLE|dla 3–6-latków
+1|RESTAURACJA|lokal z kelnerami
+2|PRZYCHODNIA|tu przyjmuje lekarz
+1|AUTOSTRADA|szybka droga płatna
+1|SKRZYŻOWANIE|miejsce przecięcia dróg
+2|SYGNALIZACJA|światła na skrzyżowaniu
+1|DESKOROLKA|deska na kółkach
+2|LODOŁAMACZ|statek kruszący lód
+1|LOKOMOTYWA|ciągnie wagony (Tuwim)
+1|KOSZYKÓWKA|gra z obręczą
+1|GIMNASTYKA|ćwiczenia na poręczach
+2|ŁYŻWIARSTWO|jazda figurowa i szybka
+2|WIOŚLARSTWO|sport z ósemkami
+2|KAJAKARSTWO|sport z K1, K2 i K4
+2|ŻEGLARSTWO|sport pod żaglami
+2|SZERMIERKA|sport z szablą i szpadą
+2|MISTRZOSTWA|zawody o tytuł
+1|PRZYJACIÓŁKA|najbliższa koleżanka
+1|SAMOCHODZIK|Pan _ i templariusze
+1|PRZEWODNIK|oprowadza turystów

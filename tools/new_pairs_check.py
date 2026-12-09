@@ -1,6 +1,6 @@
 """Checks new clue pairs before they go into the bank.
 python3 -I tools/new_pairs_check.py DIR   (every *.txt in DIR: lines ANSWER|clue, '#' lines are comments)
-Reports: bad answer letters, answers over 9 letters (never placed), clues over 24 characters, duplicates (in the new
+Reports: bad answer letters, answers over 12 letters (never read; 10-12 only fit the giant board), clues over 24 characters, duplicates (in the new
 files, in the bank, retired pairs), the answer (or its stem) inside its clue, and clue words the Polish dictionary
 does not know (needs KRZ_DICT, see tools/plcheck.py; skipped when the dictionary is missing)."""
 import glob, re, sys, os, collections
@@ -33,7 +33,7 @@ for f in sorted(glob.glob(os.path.join(src, '*.txt'))):
         a, c = [x.strip() for x in l.split('|', 1)]
         k = (a, c)
         if not ANS.match(a): issues.append((f, n, l, 'answer chars')); continue
-        if len(a) > 9: issues.append((f, n, l, 'too long for grid (%d)' % len(a)))
+        if len(a) > 12: issues.append((f, n, l, 'too long for grid (%d)' % len(a)))
         if len(c) > 24 and not c.startswith('_'): issues.append((f, n, l, 'clue %d chars' % len(c)))
         if k in seen: issues.append((f, n, l, 'dup in new')); continue
         if k in retired: issues.append((f, n, l, 'RETIRED pair')); continue

@@ -118,3 +118,9 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   pasy wykluczały tylko odpowiedzi od 3 liter, więc hasła do 1–2 liter powtarzały się, 7–15 na planszę X4) i przy
   podmianie na krótsze hasło w polu z dwoma hasłami (stąd np. dwa razy „Agent _ (MIB)”). Filip wybrał drogę 1:
   dalej dopisujemy krótkie hasła do kategorii.
+- 2026-12-09: Olbrzymia plansza 13 × 14 (rozmiar G, otwarta jak X2, z przybliżaniem dwoma palcami i przyciskiem ⊕),
+  na start jedna albo dwie długie odpowiedzi (10–12 liter) wpisane z ramki, reszta układa się wokół; tylko Ogólna
+  (kategorie nie zapełniają jej: 0 z 3). +101 długich par (`33_dlugie.txt`, z poziomami). Motto z cyferek na Dużej
+  i Olbrzymiej (`src/motta.txt`, 140 mott): litery w polach z cyferką ×2, zgadywanie całego motta +2 za brakującą
+  literę / −2. Duża ma pasujące motto w ok. 2/3 plansz, więc gra próbuje do 4 plansz. Do zrobienia: więcej krótkich
+  mott z częstymi literami, więcej długich odpowiedzi, motto w Razem (osobne kodowanie ruchów).

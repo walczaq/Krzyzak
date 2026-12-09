@@ -76,7 +76,7 @@ body.ingame{overflow:hidden}
 .status p.zm{font-size:13px;margin:0 0 4px;color:var(--bad);font-weight:600}
 .status p.cb{font-size:15px;line-height:1.25;font-weight:600}.status p.cb b{color:var(--mut);margin-right:3px}
 .seg button.dim{opacity:.45}
-.boardwrap.tall{place-items:start center}.seg.s4{grid-template-columns:repeat(4,minmax(0,1fr))}.seg.s5{grid-template-columns:repeat(5,minmax(0,1fr))}.seg.s4 button,.seg.s5 button{padding:6px 2px;font-size:14px}
+.boardwrap.tall{place-items:start center}.boardwrap.wide{place-items:start safe center;touch-action:pan-x pan-y}.seg.s4{grid-template-columns:repeat(4,minmax(0,1fr))}.seg.s5{grid-template-columns:repeat(5,minmax(0,1fr))}.seg.s4 button,.seg.s5 button{padding:6px 2px;font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 14px}
 .chips button{min-height:40px;border:2px solid var(--ink);border-radius:999px;padding:6px 13px;background:var(--bg);font-weight:700;font-size:14px}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -130,6 +130,17 @@ body.ingame{overflow:hidden}
 .board>div{position:relative;user-select:none;-webkit-user-select:none}
 .c{background:var(--paper);display:grid;place-items:center;line-height:1;font-weight:800;font-size:calc(var(--cs)*.56);cursor:pointer}
 .c span{pointer-events:none}
+.c i.mn{position:absolute;left:2px;top:1px;font-size:max(8px,calc(var(--cs)*.21));font-style:normal;font-weight:700;color:var(--mut);line-height:1;pointer-events:none}
+.c.mo{background:color-mix(in srgb,var(--paper) 82%,#d9b437)}
+.motto{display:flex;align-items:center;gap:8px;padding:6px 10px;border-top:1px solid var(--line);background:var(--soft)}
+.motto .mw{flex:1;display:flex;flex-wrap:wrap;gap:3px 9px;min-width:0}
+.motto .wd{display:flex;gap:2px}
+.motto .wd b{position:relative;width:15px;height:23px;border-bottom:2px solid var(--mut);display:grid;place-items:end center;font-size:13px;line-height:1;font-weight:800}
+.motto .wd b i{position:absolute;top:-1px;left:0;right:0;text-align:center;font-size:7px;font-style:normal;font-weight:600;color:var(--mut)}
+.motto .wd b.f{border-color:var(--ink)}
+.motto.done .mw{font-weight:700;font-size:15px;display:block}
+.motto.done small{display:block;font-weight:500;color:var(--mut);font-size:12px}
+.motto button{flex:none;padding:7px 10px;font-size:14px}
 .corner{background:var(--band);color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;font-size:calc(var(--cs)*.2);line-height:1.05;letter-spacing:.02em}
 .corner b{display:block;font-size:calc(var(--cs)*.34)}
 .x{background:var(--qbg);background-image:repeating-linear-gradient(135deg,transparent 0 5px,rgba(128,128,128,.28) 5px 6px)}
@@ -243,11 +254,12 @@ h4{margin:14px 0 6px;font-size:17px}
       <p class="tag">Połączcie umysły i wejdźcie na wyższe poziomy. Ułożona cała plansza otwiera następny.</p>
       <div class="seg s5 lad" id="ladSeg"></div><p class="tag" id="ladNote" hidden></p></div>
       <div id="sizeBox"><div class="lbl">Plansza</div>
-      <div class="seg" id="sizeSeg">
+      <div class="seg s4" id="sizeSeg">
         <button type="button" data-v="S">Mała<small>7 × 8</small></button>
         <button type="button" data-v="M">Średnia<small>8 × 10</small></button>
         <button type="button" data-v="L">Duża<small>9 × 10</small></button>
-      </div></div>
+        <button type="button" data-v="G">Olbrzymia<small>13 × 14</small></button>
+      </div><p class="tag" id="sizeNote" hidden></p></div>
       <div class="lbl">Kategoria</div>
       <div class="chips" id="themeSeg"></div>
       <p class="tag" id="thNote" hidden>W kategorii wszystkie hasła są na poziomie ultra.</p>
@@ -287,11 +299,13 @@ h4{margin:14px 0 6px;font-size:17px}
   <header class="gbar">
     <button class="ib" id="backBtn" type="button" aria-label="Wróć do listy gier">‹</button>
     <div class="gtitle"><b id="gTitle">Krzyżak</b><span id="gSub"></span></div>
+    <button class="ib" id="zoomBtn" type="button" aria-label="Przybliż planszę" hidden>⊕</button>
     <button class="ib" id="menuBtn" type="button" aria-label="Więcej opcji">⋯</button>
   </header>
   <div class="scores" id="scores"></div>
   <div class="status" id="status"></div>
   <div class="boardwrap" id="boardWrap"><div class="board" id="board" aria-label="Plansza krzyżówki"></div></div>
+  <div class="motto" id="motto" hidden></div>
   <div class="tray" id="tray">
     <div class="rack" id="rack"></div>
     <div class="acts" id="acts"></div>
@@ -313,6 +327,9 @@ h4{margin:14px 0 6px;font-size:17px}
 @@RETIRED@@
 </script>
 <script type="application/json" id="meta">@@META@@</script>
+<script type="text/plain" id="motta">
+@@MOTTA@@
+</script>
 <script>
 /*@@CORE@@*/
 </script>
@@ -324,6 +341,9 @@ const BANK = K.parseBank(document.getElementById('bank').textContent, document.g
 // difficulty of every clue (1 = a 12-year-old knows it ... 4 = for erudites) and the themes, compiled by tools/meta.js
 const META = (() => { try { return JSON.parse(document.getElementById('meta').textContent); } catch (e) { return null; } })();
 const LEVELS = new Uint8Array(BANK.length).fill(3);
+// mottos (src/motta.txt): [text, source]; the number in a game code is the index here, so the list only grows
+const MOTTA = document.getElementById('motta').textContent.split('\n').filter(l => l.trim() && l[0] !== '#').map(l => l.split('|').map(x => x.trim()));
+const MOTTO_SIZES = new Set(['L', 'G']);
 if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < META.lv.length; i++) LEVELS[i] = +META.lv[i] || 3;
 const THEMES = (META && Array.isArray(META.th) ? META.th : []).map(t => {
   const mask = new Uint8Array(BANK.length); let i = 0;
@@ -365,7 +385,7 @@ const LS = {
   del(k) { try { localStorage.removeItem(k); } catch (e) {} },
   json(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
 };
-const SIZEL = { S: 'mała', M: 'średnia', L: 'duża', T3: '3 × 3', T4: '4 × 4', T5: '5 × 5', T6: '6 × 6', X2: '2× duża', X3: '3× duża', X4: '4× duża' };
+const SIZEL = { S: 'mała', M: 'średnia', L: 'duża', G: 'olbrzymia', T3: '3 × 3', T4: '4 × 4', T5: '5 × 5', T6: '6 × 6', X2: '2× duża', X3: '3× duża', X4: '4× duża' };
 const KEYRE = /^[a-ząćęłńóśźżqvx]$/i;
 const EMOJI_RE = (() => { try { return new RegExp('^(?:\\p{Extended_Pictographic}|\\uFE0F|\\u200D)+$', 'u'); } catch (e) { return new RegExp('^(?:' + K.PIC_SET + '|\\uFE0F|\\u200D)+$'); } })();
 const orv = (v, d) => (v != null ? v : d); // a ?? b for older iPhones
@@ -378,7 +398,7 @@ const SRV = (() => { try { const u = new URLSearchParams(location.search).get('s
 const TOPIC = rid => 'krzyzak-' + rid;
 const me = {
   name: cleanName(LS.get('krzk3:me')),
-  size: ['S', 'M', 'L'].includes(LS.get('krzk3:size')) ? LS.get('krzk3:size') : 'M',
+  size: ['S', 'M', 'L', 'G'].includes(LS.get('krzk3:size')) ? LS.get('krzk3:size') : 'M',
   th: themeOf(LS.get('krzk3:th')) ? LS.get('krzk3:th') : '',
   lv: [1, 2, 3, 4].includes(+LS.get('krzk3:lv')) ? +LS.get('krzk3:lv') : 3,
   tc: TCS.includes(+LS.get('krzk3:tc')) ? +LS.get('krzk3:tc') : 0,
@@ -418,6 +438,8 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Komplet:</b> wszystkie 5 kafelków dobrze w jednym ruchu daje <b>+10</b>.</li>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka (zawsze na inne litery niż oddane) i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
+<li><b>Motto</b> (Duża i Olbrzymia plansza): pola z małymi cyferkami składają się w przysłowie, sentencję albo frazeologizm, widoczne pod planszą. Kafelek w polu z cyferką liczy się <b>podwójnie</b>. W swojej turze możesz <b>zgadnąć</b> całe motto: trafione daje <b>+2</b> za każdą jego literę, której jeszcze nie ma na planszy, pudło <b>−2</b>. Zgadywanie kończy turę.</li>
+<li><b>Olbrzymia plansza</b> (13 × 14) ma długie odpowiedzi, do 12 liter. Przybliżasz ją dwoma palcami albo przyciskiem ⊕ u góry.</li>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
 <li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria pojawia się na liście, gdy ma co najmniej 3000 haseł. Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). Kategorie są zawsze na poziomie ultra: to hasła dla znawców tematu.</li>
 <li><b>Razem</b> (gra na żywo): jeden wspólny stojak z 6 kafelkami i bez tur, kładziecie kiedy chcecie. Każdy kafelek sprawdza się od razu: dobry zostaje, zły wraca (−1). Punkty i czas są wspólne. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo. <b>Przeciwko sobie</b>: ruch na zmianę, wygrywa ten, kto ma więcej punktów.</li>
@@ -440,7 +462,7 @@ const store = {
   saveSolo(code, c) { const o = store.solo(); LS.set('krzk3:solo', JSON.stringify({ code, upd: Date.now(), c: c || (o && o.c) || null })); }
 };
 function decodeSafe(code) {
-  try { const dec = K.decodeGame(BANK, code); const rep = K.replay(BANK, dec.def, dec.moves); return { def: dec.def, moves: dec.moves, puz: rep.puz, st: rep.st }; }
+  try { const dec = K.decodeGame(BANK, code); if (dec.def.mo != null && MOTTA[dec.def.mo]) dec.def.mt = MOTTA[dec.def.mo][0]; const rep = K.replay(BANK, dec.def, dec.moves); return { def: dec.def, moves: dec.moves, puz: rep.puz, st: rep.st }; }
   catch (e) { return e && e.bankMismatch ? { err: 'bank' } : null; }
 }
 
@@ -555,7 +577,9 @@ function choiceButtons(c) {
     .map(t => `<button type="button" data-th="${esc(t.id)}" aria-pressed="${c.th === t.id}">${esc(t.name)}</button>`).join('');
 }
 function renderLobby() {
-  for (const b of $('sizeSeg').children) b.setAttribute('aria-pressed', String(b.dataset.v === me.size));
+  const thSel = !!themeOf(me.th);
+  for (const b of $('sizeSeg').children) { b.setAttribute('aria-pressed', String(b.dataset.v === me.size && !(thSel && b.dataset.v === 'G'))); b.classList.toggle('dim', thSel && b.dataset.v === 'G'); }
+  $('sizeNote').hidden = !(thSel && me.size === 'G'); $('sizeNote').textContent = G_MSG;
   $('themeSeg').innerHTML = choiceButtons(me);
   const thOn = !!themeOf(me.th);
   $('lvlBox').hidden = !!me.co; $('thNote').hidden = !(thOn && me.co);
@@ -603,7 +627,12 @@ $('gameList').addEventListener('click', async e => {
     renderLobby();
   }
 });
-$('sizeSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.size = b.dataset.v; LS.set('krzk3:size', me.size); renderLobby(); };
+$('sizeSeg').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  me.size = b.dataset.v; LS.set('krzk3:size', me.size);
+  if (me.size === 'G' && themeOf(me.th)) { me.th = ''; LS.set('krzk3:th', ''); toast(G_MSG, 4000); }
+  renderLobby();
+};
 $('themeSeg').onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; me.th = b.dataset.th; LS.set('krzk3:th', me.th); renderLobby(); };
 $('lvlSeg').onclick = e => {
   const b = e.target.closest('button'); if (!b) return;
@@ -622,7 +651,18 @@ $('soloBtn').onclick = () => createSolo();
 
 // c: { th: theme id ('' = general), lv: difficulty 1-4 (only for the general category), tc: minutes per player (0 = no clock),
 //      co: 1 = together (one team score, live games only) }
+const recentMotta = () => { try { const a = JSON.parse(LS.get('krzk3:mo') || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
+// a motto whose every letter has its own cell on this board, one not shown lately if possible; null if none fits
+function pickMotto(lay, seed) {
+  const puz = K.buildPuzzle(BANK, lay); if (!puz) return null;
+  const recent = new Set(recentMotta()), ok = [];
+  MOTTA.forEach(([t], i) => { if (K.mottoCells(puz, t, seed)) ok.push(i); });
+  const fresh = ok.filter(i => !recent.has(i)), from = fresh.length ? fresh : ok;
+  return from.length ? from[seed % from.length] : null;
+}
+const G_MSG = 'Olbrzymia plansza jest tylko w kategorii Ogólna: kategorie mają za mało haseł, żeby ją zapełnić.';
 async function makeDef(np, first, names, size, c) {
+  if (size === 'G' && c && c.th && !(c.co && LADDER[c.cl])) { toast(G_MSG, 5000); return null; }
   const lad = c && c.co && LADDER[c.cl] ? LADDER[c.cl] : null;
   if (lad && c.th && c.cl > capOf(c.th)) { toast('W tej kategorii jest za mało haseł na tak dużą planszę. Wybierz niższy poziom.', 5000); return null; }
   if (lad) size = lad.s;
@@ -635,8 +675,12 @@ async function makeDef(np, first, names, size, c) {
     const opts = t ? { theme: t.mask, key: t.id } : { level: lad ? lad.lv : (c && c.lv) || 3, levels: LEVELS, key: 'lv' };
     const lay = K.generate(BANK, size, seed, seen, opts);
     if (lay) {
+      // a motto on large boards (not playing together): some board lacks the letters of every motto; try a few
+      const mo = lad || !MOTTO_SIZES.has(size) ? null : pickMotto(lay, seed);
+      if (MOTTO_SIZES.has(size) && !lad && mo == null && i < 3) continue;
       $('toast').classList.remove('on');
       const def = { seed, np, first, names, lay, sw2: 1 };
+      if (mo != null) { def.mo = mo; def.mt = MOTTA[mo][0]; LS.set('krzk3:mo', JSON.stringify([mo, ...recentMotta()].slice(0, 60))); }
       if (np === 2 && c && c.tc) { def.tc = c.tc * 60; def.t0 = Math.floor(Date.now() / 1000); }
       if (np === 2 && c && c.co) { def.co = 1; def.sim = 1; def.t0 = Math.floor(Date.now() / 1000); }
       else if (c && c.zm) def.zm = 1;
@@ -1028,7 +1072,9 @@ function boardHTML(puz, letterCell, cornerTxt) {
 function buildBoard() {
   const p = G.puz, b = $('board');
   b.style.gridTemplateColumns = `repeat(${p.cols}, var(--cs))`;
-  b.innerHTML = boardHTML(p, k => `<div class="c" data-k="${k}"><span></span></div>`, cornerLabel());
+  // motto cells: their number in the saying (a cell holds one letter of it)
+  G.moN = new Map(); if (G.st && G.st.mo) G.st.mo.cells.forEach((k, i) => G.moN.set(k, i + 1));
+  b.innerHTML = boardHTML(p, k => `<div class="c" data-k="${k}"><span></span>${G.moN.has(k) ? `<i class="mn">${G.moN.get(k)}</i>` : ''}</div>`, cornerLabel());
   G.els = new Map();
   for (const el of b.querySelectorAll('[data-k]')) G.els.set(+el.dataset.k, { el, sp: el.firstChild });
   G.hels = new Map();
@@ -1041,12 +1087,46 @@ function sizeBoard() {
   if (!G || !G.puz) return;
   const w = $('boardWrap'), p = G.puz;
   const fitW = Math.floor((w.clientWidth - 16 - p.cols) / p.cols), fitH = Math.floor((w.clientHeight - 12 - p.rows) / p.rows);
-  const tall = p.rows > 12;
-  w.classList.toggle('tall', tall);
-  const cs = tall ? Math.max(30, Math.min(60, fitW)) : Math.max(30, Math.min(66, Math.min(fitW, Math.max(fitH, 36))));
+  const tall = p.rows > 12, wide = p.cols > 9;
+  w.classList.toggle('tall', tall); w.classList.toggle('wide', wide);
+  $('zoomBtn').hidden = !wide;
+  let cs = tall ? Math.max(30, Math.min(60, fitW)) : Math.max(30, Math.min(66, Math.min(fitW, Math.max(fitH, 36))));
+  // a wide board fits the screen width at zoom 1; pinch or the ⊕ button enlarge it up to 64 px cells
+  if (wide) { const fit = Math.max(20, Math.min(60, fitW)); G.zmax = Math.max(1, 64 / fit); G.zoom = Math.min(G.zoom || 1, G.zmax); cs = Math.round(fit * G.zoom); $('zoomBtn').textContent = G.zoom > 1.05 ? '⊖' : '⊕'; }
   if (G.cs !== cs) { G.cs = cs; $('board').style.setProperty('--cs', cs + 'px'); fitClues($('board')); }
 }
 new ResizeObserver(() => sizeBoard()).observe($('boardWrap'));
+// zoom of wide boards: keeps the point at (cx, cy) on the screen where it was
+function setZoom(z, cx, cy) {
+  if (!G || !G.puz) return;
+  const w = $('boardWrap'), r = w.getBoundingClientRect();
+  const x = cx == null ? r.width / 2 : cx - r.left, y = cy == null ? r.height / 2 : cy - r.top;
+  const fx = (w.scrollLeft + x) / Math.max(1, w.scrollWidth), fy = (w.scrollTop + y) / Math.max(1, w.scrollHeight);
+  G.zoom = Math.max(1, Math.min(G.zmax || 2, z));
+  sizeBoard();
+  w.scrollLeft = fx * w.scrollWidth - x; w.scrollTop = fy * w.scrollHeight - y;
+}
+$('zoomBtn').onclick = () => setZoom(G && G.zoom > 1.05 ? 1 : Math.min(2, (G && G.zmax) || 2));
+{
+  const w = $('boardWrap'), b = $('board');
+  let pz = null;
+  const dist = e => Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+  const mid = e => [(e.touches[0].clientX + e.touches[1].clientX) / 2, (e.touches[0].clientY + e.touches[1].clientY) / 2];
+  w.addEventListener('touchstart', e => {
+    if (e.touches.length !== 2 || !G || !G.puz || !w.classList.contains('wide')) return;
+    const [mx, my] = mid(e), br = b.getBoundingClientRect();
+    pz = { d: dist(e), z: G.zoom || 1, mx, my, cur: G.zoom || 1 };
+    b.style.transformOrigin = `${mx - br.left}px ${my - br.top}px`;
+  }, { passive: true });
+  w.addEventListener('touchmove', e => {
+    if (!pz || e.touches.length !== 2) return;
+    e.preventDefault();
+    pz.cur = Math.max(1, Math.min(G.zmax || 2, pz.z * dist(e) / pz.d));
+    b.style.transform = `scale(${pz.cur / pz.z})`;
+  }, { passive: false });
+  const end = e => { if (!pz || e.touches.length >= 2) return; const z = pz.cur; b.style.transform = ''; const { mx, my } = pz; pz = null; setZoom(z, mx, my); };
+  w.addEventListener('touchend', end); w.addEventListener('touchcancel', end);
+}
 // shrinks clue text until it fits its half of the cell
 function fitClues(root) {
   const hs = [...root.querySelectorAll('.h:not(.em)')];
@@ -1209,13 +1289,50 @@ function flash(pop, miss, last) {
   const mine = G;
   setTimeout(() => G === mine && paint(), 950); setTimeout(() => G === mine && paint(), 6100);
 }
+// the motto strip under the board: the saying's letters fill in as their cells are filled; whole once guessed or at the end
+function paintMotto() {
+  const m = $('motto'), mo = G.st && !G.st.sim ? G.st.mo : null;
+  m.hidden = !mo;
+  if (!mo) return;
+  const src = (MOTTA[G.def.mo] || [])[1] || '';
+  const whole = mo.solved >= 0 || G.st.over;
+  m.classList.toggle('done', whole);
+  if (whole) {
+    m.innerHTML = `<div class="mw">„${esc(mo.text)}”<small>${esc(src)}${mo.solved >= 0 && G.st.np === 2 ? ` · odgadł${mo.solved === myP() ? 'eś' : ': ' + esc(nameOfP(mo.solved))}` : ''}</small></div>`;
+    return;
+  }
+  let i = 0;
+  const words = mo.text.split(/\s+/).map(w => {
+    let h = '';
+    for (const ch of K.mottoLetters(w)) { const k = mo.cells[i++], own = G.st.owner.has(k); h += `<b class="${own ? 'f' : ''}"><i>${i}</i>${own ? esc(G.puz.letters.get(k).ch) : ''}</b>`; }
+    return h ? `<span class="wd">${h}</span>` : '';
+  }).join('');
+  const can = myTurn() && !G.st.over;
+  m.innerHTML = `<div class="mw" aria-label="Motto">${words}</div>${can ? '<button class="btn" type="button" data-act="motto">Zgadnij</button>' : ''}`;
+}
+function guessMotto() {
+  if (!G || !myTurn() || !G.st.mo || G.st.mo.solved >= 0) return;
+  const left = G.st.mo.cells.filter(k => !G.st.owner.has(k)).length;
+  openSheet('Zgadnij motto', `<p>Wpisz całe motto (wielkość liter, spacje i przecinki się nie liczą). Trafione: <b>+${2 * left}</b> (2 za każdą brakującą literę). Pudło: <b>−2</b>. Zgadywanie kończy ruch.</p>
+    <input id="moIn" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:100%;font-size:17px;padding:10px;margin:6px 0 12px">
+    <button class="btn pri" type="button" id="moGo" style="width:100%">Zgadnij</button>`);
+  const inp = $('moIn'); setTimeout(() => inp.focus(), 50);
+  const go = () => {
+    const v = K.mottoLetters(inp.value); if (!v) return;
+    const ok = v === K.mottoLetters(G.st.mo.text) ? 1 : 0;
+    closeSheet(); commit({ t: 4, ok });
+  };
+  $('moGo').onclick = go; inp.onkeydown = e => { if (e.key === 'Enter') go(); };
+}
 function summary(r) {
   const who = G.st.np === 1 ? 'Ruch' : r.p === myP() ? 'Twój ruch' : nameOfP(r.p);
+  if (r.t === 4) return r.motto != null ? `${who}: motto odgadnięte! +${r.motto}` : `${who}: pudło w motcie −2`;
   if (r.t === 1) return `${who}: wymiana ${r.swapped} ${plural(r.swapped, 'kafelka', 'kafelków', 'kafelków')}${r.h ? `, podpowiedź −${r.h * K.HINT_COST}` : ''}`;
   if (r.t === 2) return `${who}: pas${r.h ? `, podpowiedź −${r.h * K.HINT_COST}` : ''}`;
   const parts = [`${r.tiles} ${plural(r.tiles, 'kafelek', 'kafelki', 'kafelków')}`];
   if (r.miss) parts.push(`${r.miss} ${plural(r.miss, 'pudło', 'pudła', 'pudeł')}`);
   if (r.words.length) parts.push((r.words.length > 1 ? 'hasła ' : 'hasło ') + r.words.map(id => G.puz.byId.get(id).ans).join(', '));
+  if (r.mo) parts.push(`motto ×2 +${r.mo}`);
   if (r.all) parts.push(`komplet +${K.ALL_BONUS}`);
   if (r.h) parts.push(`podpowiedź −${r.h * K.HINT_COST}`);
   return `${who}: ${r.pts >= 0 ? '+' : ''}${r.pts} (${parts.join(', ')})`;
@@ -1496,7 +1613,7 @@ function paint() {
   const e = G.sel ? puz.byId.get(G.sel) : null, selCells = new Set(e ? e.cells : []);
   for (const [k, { el, sp }] of G.els) {
     const own = st.owner.get(k), t = tentAt(k);
-    let cls = 'c', txt = '';
+    let cls = G.moN && G.moN.has(k) ? 'c mo' : 'c', txt = '';
     if (own === -1) { cls += ' R'; txt = puz.letters.get(k).ch; }
     else if (own !== undefined) { cls += ' P'; txt = puz.letters.get(k).ch; el.style.setProperty('--pc', `var(--p${own})`); el.style.setProperty('--pcd', `var(--q${own})`); }
     else if (t !== null) { cls += ' T'; txt = st.racks[myP()][t]; }
@@ -1513,6 +1630,7 @@ function paint() {
   if (G.puz.rows > 12 && G.selCell != null && G.selCell !== G.shownCell) { G.shownCell = G.selCell; const c = G.els.get(G.selCell); if (c) c.el.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
   $('scores').innerHTML = scoresHTML();
   $('status').innerHTML = statusHTML();
+  paintMotto();
   const sim = !!st.sim, rack = sim ? st.rack.map(id => st.tiles[id]) : st.racks[isSeat(myP()) ? myP() : 0], mine = myTurn(), hide = st.np === 2 && !sim && !isSeat(G.seat);
   $('rack').classList.toggle('six', sim);
   let rh = '';
@@ -1657,6 +1775,7 @@ document.addEventListener('click', async e => {
   else if (act === 'swap' || act === 'swapx') toggleSwap();
   else if (act === 'swapgo') doSwap();
   else if (act === 'hint') hint();
+  else if (act === 'motto') guessMotto();
   else if (act === 'pass') { closeSheet(); pass(); }
   else if (act === 'next') { const rc = (store.room(G.rid) || {}).c || {}; closeSheet(); newRoomGame({ th: rc.th || '', lv: 0, tc: rc.tc || 0, co: 1, cl: +a.dataset.v }); }
   else if (act === 'quit') { closeSheet(); if (await ask('Zakończyć grę?', 'Oboje zobaczycie wynik drużyny.', 'Zakończ')) commitSim({ t: 3 }); }

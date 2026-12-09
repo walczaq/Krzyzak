@@ -1,0 +1,142 @@
+# Motta z cyferek na dużych planszach: jedna linia = jedno motto, „tekst|źródło” (źródło można pominąć).
+# Numer motta w kodzie gry to jego kolejność wśród linii bez #. Dopisuj tylko na końcu, nie zmieniaj i nie usuwaj linii.
+Kto rano wstaje, temu Pan Bóg daje|przysłowie
+Gdzie kucharek sześć, tam nie ma co jeść|przysłowie
+Lepszy wróbel w garści niż gołąb na dachu|przysłowie
+Nie chwal dnia przed zachodem słońca|przysłowie
+Co nagle, to po diable|przysłowie
+Kto pod kim dołki kopie, ten sam w nie wpada|przysłowie
+Apetyt rośnie w miarę jedzenia|przysłowie
+Baba z wozu, koniom lżej|przysłowie
+Bez pracy nie ma kołaczy|przysłowie
+Cicha woda brzegi rwie|przysłowie
+Darowanemu koniowi nie zagląda się w zęby|przysłowie
+Jak sobie pościelesz, tak się wyśpisz|przysłowie
+Kropla drąży skałę|przysłowie
+Kto pyta, nie błądzi|przysłowie
+Mądry Polak po szkodzie|przysłowie
+Nie ma tego złego, co by na dobre nie wyszło|przysłowie
+Nie ma róży bez kolców|przysłowie
+Prawdziwych przyjaciół poznaje się w biedzie|przysłowie
+Ziarnko do ziarnka, a zbierze się miarka|przysłowie
+Wszystkie drogi prowadzą do Rzymu|przysłowie
+Kłamstwo ma krótkie nogi|przysłowie
+Każdy jest kowalem swojego losu|przysłowie
+Lepiej późno niż wcale|przysłowie
+Nie wszystko złoto, co się świeci|przysłowie
+Mowa jest srebrem, a milczenie złotem|przysłowie
+Gdy kota nie ma, myszy harcują|przysłowie
+Nie od razu Kraków zbudowano|przysłowie
+Co dwie głowy, to nie jedna|przysłowie
+Kto mieczem wojuje, od miecza ginie|przysłowie
+Gość w dom, Bóg w dom|przysłowie
+Zgoda buduje, niezgoda rujnuje|przysłowie
+Do trzech razy sztuka|przysłowie
+Prawda w oczy kole|przysłowie
+Strach ma wielkie oczy|przysłowie
+Kuj żelazo, póki gorące|przysłowie
+Nie taki diabeł straszny, jak go malują|przysłowie
+Pierwsze koty za płoty|przysłowie
+Lepszy rydz niż nic|przysłowie
+Wszędzie dobrze, ale w domu najlepiej|przysłowie
+Tonący brzytwy się chwyta|przysłowie
+Jedna jaskółka wiosny nie czyni|przysłowie
+Grosz do grosza, a będzie kokosza|przysłowie
+Co się odwlecze, to nie uciecze|przysłowie
+Kto się lubi, ten się czubi|przysłowie
+Niedaleko pada jabłko od jabłoni|przysłowie
+Nadzieja umiera ostatnia|przysłowie
+Przez żołądek do serca|przysłowie
+Słowo się rzekło, kobyłka u płotu|przysłowie
+Jaki pan, taki kram|przysłowie
+Czym skorupka za młodu nasiąknie, tym na starość trąci|przysłowie
+Myślę, więc jestem|Kartezjusz
+Wiem, że nic nie wiem|Sokrates
+Poznaj samego siebie|napis w Delfach
+Wszystko płynie|Heraklit
+Człowiek jest miarą wszechrzeczy|Protagoras
+Człowiek człowiekowi wilkiem|Hobbes za Plautem
+Chwytaj dzień|Horacy
+Nic, co ludzkie, nie jest mi obce|Terencjusz
+Nie wchodzi się dwa razy do tej samej rzeki|Heraklit
+Dziel i rządź|maksyma rzymska
+Przybyłem, zobaczyłem, zwyciężyłem|Juliusz Cezar
+Kości zostały rzucone|Juliusz Cezar
+Chcesz pokoju, szykuj się do wojny|Wegecjusz
+Życie krótkie, sztuka długa|Hipokrates
+W zdrowym ciele zdrowy duch|Juwenalis
+Twarde prawo, ale prawo|maksyma prawnicza
+Czas to pieniądz|Benjamin Franklin
+Wiedza to potęga|Francis Bacon
+Być albo nie być|Szekspir, Hamlet
+Polacy nie gęsi, iż swój język mają|Mikołaj Rej
+Pieniądze nie śmierdzą|Wespazjan
+Mierz siłę na zamiary|Adam Mickiewicz, Oda do młodości
+Lepsze jest wrogiem dobrego|Wolter
+Historia nauczycielką życia|Cyceron
+Nieznajomość prawa szkodzi|maksyma prawnicza
+Błądzić jest rzeczą ludzką|maksyma łacińska
+Natura nie znosi próżni|maksyma łacińska
+Cnota leży pośrodku|maksyma łacińska
+Przez trudy do gwiazd|maksyma łacińska
+Póki oddycham, mam nadzieję|maksyma łacińska
+Miłość wszystko zwycięża|Wergiliusz
+Po pierwsze nie szkodzić|zasada lekarska
+Powtarzanie jest matką wiedzy|maksyma łacińska
+Słowa ulatują, pismo zostaje|maksyma łacińska
+Uczymy się nie dla szkoły, lecz dla życia|za Seneką
+Głos ludu głosem Boga|maksyma łacińska
+Chleba i igrzysk|Juwenalis
+Dokąd idziesz, Panie|apokryficzne Dzieje Piotra
+Módl się i pracuj|reguła benedyktyńska
+Umarli uczą żywych|maksyma łacińska
+Czas ucieka|maksyma łacińska
+Wszystko, co moje, noszę ze sobą|maksyma łacińska
+Śpiesz się powoli|maksyma łacińska
+Pamiętaj o śmierci|maksyma łacińska
+Fortuna sprzyja śmiałym|maksyma łacińska
+Mieć muchy w nosie|frazeologizm
+Wziąć nogi za pas|frazeologizm
+Obiecywać gruszki na wierzbie|frazeologizm
+Mieć węża w kieszeni|frazeologizm
+Rzucać perły przed wieprze|frazeologizm
+Wylać dziecko z kąpielą|frazeologizm
+Szukać igły w stogu siana|frazeologizm
+Owijać w bawełnę|frazeologizm
+Bujać w obłokach|frazeologizm
+Złapać byka za rogi|frazeologizm
+Gra niewarta świeczki|frazeologizm
+Pięta achillesowa|frazeologizm
+Syzyfowa praca|frazeologizm
+Puszka Pandory|frazeologizm
+Koń trojański|frazeologizm
+Węzeł gordyjski|frazeologizm
+Nić Ariadny|frazeologizm
+Stajnia Augiasza|frazeologizm
+Miecz Damoklesa|frazeologizm
+Pyrrusowe zwycięstwo|frazeologizm
+Kość niezgody|frazeologizm
+Między młotem a kowadłem|frazeologizm
+Wyjść jak Zabłocki na mydle|frazeologizm
+Ni pies, ni wydra|frazeologizm
+Kręcić bicz na siebie|frazeologizm
+Pisać palcem po wodzie|frazeologizm
+Mieć głowę na karku|frazeologizm
+Mieć asa w rękawie|frazeologizm
+Robić z igły widły|frazeologizm
+Dzielić skórę na niedźwiedziu|frazeologizm
+Nosić drewno do lasu|frazeologizm
+Gonić w piętkę|frazeologizm
+Wpuścić kogoś w maliny|frazeologizm
+Trzymać rękę na pulsie|frazeologizm
+Wiedzieć, gdzie raki zimują|frazeologizm
+Zjeść z kimś beczkę soli|frazeologizm
+Wywołać wilka z lasu|frazeologizm
+Spaść jak grom z jasnego nieba|frazeologizm
+Siedzieć jak na szpilkach|frazeologizm
+Grać pierwsze skrzypce|frazeologizm
+Mieć złote ręce|frazeologizm
+Dolewać oliwy do ognia|frazeologizm
+Chodzić z głową w chmurach|frazeologizm
+Wyważać otwarte drzwi|frazeologizm
+Ziarnko piasku na pustyni|frazeologizm

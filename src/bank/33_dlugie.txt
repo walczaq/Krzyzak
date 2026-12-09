@@ -1,0 +1,102 @@
+# Długie
+AFGANISTAN|kraj ze stolicą w Kabulu
+BANGLADESZ|kraj ze stolicą w Dhace
+KAZACHSTAN|stolica: Astana
+TADŻYKISTAN|stolica: Duszanbe
+TURKMENISTAN|stolica: Aszchabad
+UZBEKISTAN|stolica: Taszkent
+MADAGASKAR|wyspa lemurów
+SZWAJCARIA|kraj zegarków i serów
+PORTUGALIA|stolica: Lizbona
+MAURETANIA|stolica: Nawakszut
+AZERBEJDŻAN|kraj ze stolicą w Baku
+LUKSEMBURG|księstwo nad Mozelą
+CZARNOGÓRA|stolica: Podgorica
+MIKRONEZJA|wyspiarski kraj Pacyfiku
+CZĘSTOCHOWA|miasto Jasnej Góry
+SANDOMIERZ|miasto ojca Mateusza
+TARNOBRZEG|miasto nad Wisłą, siarka
+ŚWINOUJŚCIE|miasto na Uznamie
+WASZYNGTON|stolica USA
+FILADELFIA|miasto Dzwonu Wolności
+KALIFORNIA|stan z Los Angeles
+MANCHESTER|miasto United i City
+BIRMINGHAM|drugie miasto Anglii
+JEROZOLIMA|miasto Ściany Płaczu
+ALEKSANDRIA|egipskie miasto Faros
+JOHANNESBURG|największe miasto RPA
+MIKROFALÓWKA|podgrzewa w kuchni
+KALKULATOR|liczy za ucznia
+WYDAWNICTWO|wydaje książki
+BIBLIOTEKA|wypożyczalnia książek
+UNIWERSYTET|uczelnia z wydziałami
+POLITECHNIKA|uczelnia techniczna
+NAUCZYCIELKA|pani w szkole
+PIELĘGNIARKA|siostra na oddziale
+DZIENNIKARZ|pisze do gazety
+PROGRAMISTA|pisze kod
+MATEMATYKA|królowa nauk
+ASTRONOMIA|nauka o gwiazdach
+PSYCHOLOGIA|nauka o zachowaniu
+SOCJOLOGIA|nauka o społeczeństwie
+ARCHEOLOGIA|wykopaliska jako nauka
+METEOROLOGIA|nauka o pogodzie
+KARDIOLOGIA|dział medycyny od serca
+STOMATOLOG|lekarz od zębów
+WETERYNARZ|lekarz zwierząt
+ANESTEZJOLOG|usypia przed operacją
+PRZYJACIEL|najbliższy kolega
+KONSTYTUCJA|ustawa zasadnicza
+DEMOKRACJA|rządy ludu
+MINISTERSTWO|resort rządu
+DYPLOMACJA|sztuka negocjacji państw
+OŚWIECENIE|epoka rozumu (XVIII w.)
+POZYTYWIZM|epoka Prusa
+IMPRESJONIZM|kierunek Moneta
+SURREALIZM|kierunek Dalego
+ARCHITEKTURA|sztuka budowania
+KOMPOZYTOR|pisze muzykę
+FILHARMONIA|sala symfoników
+WIOLONCZELA|smyczek między kolanami
+KASTANIETY|klapki do flamenco
+OŚMIORNICA|ma osiem ramion
+KAŁAMARNICA|głowonóg na kalmary
+ROZGWIAZDA|morska gwiazda
+SALAMANDRA|płaz w żółte plamy
+BAZYLISZEK|potwór ze Starówki
+SŁONECZNIK|kwiat z pestkami
+PRZEBIŚNIEG|zakwita spod śniegu
+RODODENDRON|różanecznik
+BUGENWILLA|pnącze z przykwiatkami
+CHRYZANTEMA|kwiat na 1 listopada
+DMUCHAWIEC|mlecz z puchem
+PIETRUSZKA|nać do zupy
+SZCZYPIOREK|zielony do twarożku
+RZODKIEWKA|czerwona bulwka
+BRZOSKWINIA|owoc z meszkiem
+NEKTARYNKA|gładka brzoskwinia
+MANDARYNKA|owoc świąteczny
+POMARAŃCZA|owoc na sok
+CZEKOLADA|tabliczka z kakao
+MARMOLADA|słodkie do pączka
+SZARLOTKA|ciasto z jabłkami
+PRZEDSZKOLE|dla 3–6-latków
+RESTAURACJA|lokal z kelnerami
+PRZYCHODNIA|tu przyjmuje lekarz
+AUTOSTRADA|szybka droga płatna
+SKRZYŻOWANIE|miejsce przecięcia dróg
+SYGNALIZACJA|światła na skrzyżowaniu
+DESKOROLKA|deska na kółkach
+LODOŁAMACZ|statek kruszący lód
+LOKOMOTYWA|ciągnie wagony (Tuwim)
+KOSZYKÓWKA|gra z obręczą
+GIMNASTYKA|ćwiczenia na poręczach
+ŁYŻWIARSTWO|jazda figurowa i szybka
+WIOŚLARSTWO|sport z ósemkami
+KAJAKARSTWO|sport z K1, K2 i K4
+ŻEGLARSTWO|sport pod żaglami
+SZERMIERKA|sport z szablą i szpadą
+MISTRZOSTWA|zawody o tytuł
+PRZYJACIÓŁKA|najbliższa koleżanka
+SAMOCHODZIK|Pan _ i templariusze
+PRZEWODNIK|oprowadza turystów
