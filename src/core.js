@@ -300,8 +300,10 @@
     const L = Math.max(0, Math.min(4, o.level | 0)), lvs = L ? o.levels : null, th = o.theme || null;
     const lvOf = i => (lvs && lvs[i]) || 3;
     const ex = o.exclude || null; // answers already used elsewhere on the same board (bands)
+    const exT = o.excludeTxt || null; // and their clue texts (no clue twice on one board, short answers included)
     const lvOk0 = lvs ? i => lvOf(i) <= L : null;
-    const lvOk = ex ? (lvOk0 ? i => lvOk0(i) && !(bank[i].s.length >= 3 && ex.has(bank[i].s)) : i => !(bank[i].s.length >= 3 && ex.has(bank[i].s))) : lvOk0;
+    const exOk = i => !(bank[i].s.length >= 3 && ex.has(bank[i].s)) && !(exT && exT.has(lc(bank, i)));
+    const lvOk = ex ? (lvOk0 ? i => lvOk0(i) && exOk(i) : exOk) : lvOk0;
     const themed = th ? i => th[i] === 1 : null;
     const lean = lvs && L > 1;
     const mult = themed || lean ? i => (themed && themed(i) ? 12 : 1) * (lean ? [3, 1.6][L - lvOf(i)] || 1 : 1) : null;
@@ -363,14 +365,14 @@
   // tall boards: bands of rows filled one after another (no answer of 3+ letters twice), stacked into one board
   function generateBands(bank, cfg, seed, seen, o) {
     for (let att = 0; att < 3; att++) {
-      const ents = [], used = new Set(o.exclude || []);
+      const ents = [], used = new Set(o.exclude || []), usedTxt = new Set(o.excludeTxt || []);
       let top = 0, ok = true;
       for (let b = 0; b < cfg.bands.length && ok; b++) {
         const R = cfg.bands[b], key = 'band' + R + 'x' + cfg.C;
         SIZES[key] = SIZES[key] || { R, C: cfg.C, max1: Math.round(R * cfg.C / 9), max2: Math.round(R * cfg.C / 7.5), q: 0.15, open: R > 10 };
-        const lay = generate(bank, key, (seed + Math.imul(b + 1, 0x85EBCA6B) + att * 7919) >>> 0, seen, Object.assign({}, o, { exclude: used }));
+        const lay = generate(bank, key, (seed + Math.imul(b + 1, 0x85EBCA6B) + att * 7919) >>> 0, seen, Object.assign({}, o, { exclude: used, excludeTxt: usedTxt }));
         if (!lay) { ok = false; break; }
-        for (const e of lay.ents) { ents.push({ bi: e.bi, r: e.r + top, c: e.c, dir: e.dir }); used.add(bank[e.bi].s); }
+        for (const e of lay.ents) { ents.push({ bi: e.bi, r: e.r + top, c: e.c, dir: e.dir }); used.add(bank[e.bi].s); usedTxt.add(lc(bank, e.bi)); }
         top += R;
       }
       if (ok) {
@@ -393,6 +395,8 @@
       const perQ = new Map();
       for (const w of words) perQ.set(qOf(w), (perQ.get(qOf(w)) || 0) + 1);
       const byAns = answersIndex(bank);
+      // swapping in a shorter clue must not repeat a clue text already on the board
+      const onBoard = new Set(words.map(w => lc(bank, w.bi)));
       const ents = words.map(w => {
         let bi = w.bi;
         if (perQ.get(qOf(w)) > 1) {
@@ -400,8 +404,12 @@
           if (allow) { const ok = alts.filter(allow); if (ok.length) alts = ok; }
           if (pref) { const p0 = pref(bi); const ok = alts.filter(i => pref(i) >= p0); if (ok.length) alts = ok; }
           if (age) alts = freshest(alts, age);
+          alts = alts.filter(i => i === bi || !onBoard.has(lc(bank, i)));
           const short = Math.min(...alts.map(i => clueLen(bank[i].c)));
-          if (clueLen(bank[bi].c) > short) { const sh = alts.filter(i => clueLen(bank[i].c) === short); bi = sh[Math.floor(rng() * sh.length)]; }
+          if (clueLen(bank[bi].c) > short) {
+            const sh = alts.filter(i => clueLen(bank[i].c) === short), nb = sh[Math.floor(rng() * sh.length)];
+            onBoard.delete(lc(bank, bi)); onBoard.add(lc(bank, nb)); bi = nb;
+          }
         }
         return { bi, r: w.r, c: w.c, dir: w.dir };
       });

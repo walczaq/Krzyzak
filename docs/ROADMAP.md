@@ -114,3 +114,7 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   w tym 39 odpowiedzi 2–3-literowych (DE, WU, MO, ES, DA, TE, SUI, HOC, MAS, JEŻ, EST, GEN, VIA, SUB...). Jednoliterowych
   na planszę prawie bez zmian (S 2,3, M 4,1, L 5,0): potrzeba kilkuset krótkich par, nie kilkudziesięciu.
   Wycofane: KLAMKA|wywieszka na _ (do „na _” pasuje klamce/klamkę).
+- 2026-12-09: żadne hasło nie powtarza się na jednej planszy, także na wysokich (X3/X4 składanych z pasów: wcześniej
+  pasy wykluczały tylko odpowiedzi od 3 liter, więc hasła do 1–2 liter powtarzały się, 7–15 na planszę X4) i przy
+  podmianie na krótsze hasło w polu z dwoma hasłami (stąd np. dwa razy „Agent _ (MIB)”). Filip wybrał drogę 1:
+  dalej dopisujemy krótkie hasła do kategorii.
