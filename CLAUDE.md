@@ -49,7 +49,8 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome`. Błędy �
 
 - `src/motta.txt`: linie `tekst|źródło`. Numer motta w kodzie gry to kolejność linii bez `#`, więc **dopisuj tylko na końcu**, nie zmieniaj i nie usuwaj.
 - Motto losuje się na Dużej i Olbrzymiej planszy (w Razem także na 2×–4× Duża), gdy każda jego litera ma osobne pole na planszy. Krótkie motta z częstymi literami pasują najczęściej.
-- Tylko przysłowia, frazeologizmy i stare sentencje (bez współczesnych cytatów chronionych prawem autorskim); źródło tylko pewne.
+- Słabe motto wycofujesz linią `#- tekst` (dokładnie jak w liście) na końcu pliku: nowe gry go nie losują, stare grają dalej.
+- Tylko prawdziwe, utarte przysłowia, frazeologizmy i stare sentencje (nie luźne porównania ani wymyślone warianty) (bez współczesnych cytatów chronionych prawem autorskim); źródło tylko pewne.
 
 ## Kategorie
 

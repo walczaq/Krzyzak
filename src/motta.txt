@@ -256,3 +256,9 @@ Polak, Węgier, dwa bratanki|przysłowie
 Za wolność naszą i waszą|hasło powstańcze
 Bóg, Honor, Ojczyzna|dewiza Wojska Polskiego
 Kto ma uszy, niechaj słucha|Ewangelia
+# Wycofane: linia „#- tekst” (dokładnie jak w liście wyżej) sprawia, że nowe gry nie losują tego motta; stare grają dalej.
+#- Ziarnko piasku na pustyni
+#- Darmo nic nie ma
+#- Nie ma rady na brak rady
+#- Ranne wstawanie, to zdrowie
+#- Prawda zawsze wypłynie
