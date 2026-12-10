@@ -809,11 +809,17 @@ async function flushPending(n) {
   try {
     const r = await fetch(`${SRV}/${n.topic}`, { method: 'POST', body: JSON.stringify(next) });
     ok = r.ok;
-    if (r.status === 429) { const ra = +r.headers.get('Retry-After'); wait = ra > 0 ? Math.min(120, ra) * 1000 : 15000; }
+    if (r.status === 429) {
+      const ra = +r.headers.get('Retry-After'); wait = ra > 0 ? Math.min(120, ra) * 1000 : 15000;
+      // the free server takes about 250 messages a day from one internet connection (both phones on the same Wi-Fi share it)
+      n.limited = Date.now();
+      if (!n.limitTold) { n.limitTold = true; toast('Darmowy serwer na dziś nie przyjmuje więcej ruchów z tego internetu (limit ok. 250 wiadomości dziennie, wspólny dla telefonów w tym samym Wi-Fi). Przełącz telefon z Wi-Fi na dane komórkowe: zaległe ruchy wyślą się same.', 12000); }
+    }
   } catch (e) { ok = false; }
   n.sending = false;
   if (!n.alive) return;
   if (ok) {
+    n.limited = 0;
     if (n.extra && n.extra[0] === next) n.extra.shift(); else if (n.pending === next) n.pending = null;
     flushPending(n);
   } else {
@@ -1486,11 +1492,11 @@ function flyTile(r) {
   setTimeout(() => { g.style.opacity = '0'; }, r.miss ? 650 : 480);
   setTimeout(() => g.remove(), 900);
 }
-// my moves go out in small packets: the first one at once, then at most one packet every 1.5 s (the free server
-// allows about 250 messages a day per phone)
+// my moves go out in small packets: the first one at once, then at most one packet every 4 s (the free server takes
+// about 250 messages a day per internet connection, shared by phones on the same Wi-Fi)
 function queueCoop() {
   const n = NET; if (!n || G.kind !== 'room' || n.coopT) return;
-  n.coopT = setTimeout(sendCoop, Math.max(120, (n.coopLast || 0) + 1500 - Date.now()));
+  n.coopT = setTimeout(sendCoop, Math.max(120, (n.coopLast || 0) + 4000 - Date.now()));
 }
 function sendCoop() {
   const n = NET; if (!n) return;
@@ -1569,7 +1575,8 @@ function paintSub() {
   let dot = 'wait', txt = 'Łączenie…';
   if (n && n.status === 'ok') { dot = 'ok'; txt = 'Na żywo'; }
   else if (n && n.status === 'off') { dot = 'off'; txt = 'Brak połączenia'; }
-  if (n && (n.pending || (n.extra && n.extra.length))) txt += n.status === 'ok' ? ' · wysyłam…' : ' · ruch czeka na wysłanie';
+  if (n && n.limited) { dot = 'off'; txt = 'Serwer odrzuca ruchy (limit na dziś)'; }
+  else if (n && (n.pending || (n.extra && n.extra.length))) txt += n.status === 'ok' ? ' · wysyłam…' : ' · ruch czeka na wysłanie';
   const filled = G.st ? ` · ${G.st.owner.size}/${G.puz.letters.size} liter` : '';
   sub.innerHTML = `<i class="${dot}"></i>${esc(txt)}${lab}${esc(filled)}`;
 }
