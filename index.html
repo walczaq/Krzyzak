@@ -28254,13 +28254,32 @@ Kto ma uszy, niechaj słucha|Ewangelia
     }
     return out.length ? out : null;
   }
+  // a guessed motto (games with the fill rule, def.mf) puts its missing letters on the board at once, as revealed
+  // letters (owner -1); for each, one tile with that letter leaves the game: from the bag if it is there, else from a rack
+  function fillMotto(puz, st, take) {
+    const out = [];
+    for (const k of st.mo.cells) if (!st.owner.has(k)) { st.owner.set(k, -1); out.push(k); take(puz.letters.get(k).ch); }
+    return out;
+  }
+  function takeTile(st, ch, p) {
+    const i = st.deck.indexOf(ch); if (i >= 0) { st.deck.splice(i, 1); return; }
+    for (const q of [p, ...st.racks.map((_, j) => j).filter(j => j !== p)]) {
+      const j = st.racks[q].indexOf(ch);
+      if (j >= 0) { st.racks[q].splice(j, 1); if (q !== p && st.deck.length) st.racks[q].push(st.deck.shift()); return; }
+    }
+  }
+  function takeCoopTile(st, ch) {
+    const i = st.deck.findIndex(id => st.tiles[id] === ch); if (i >= 0) { st.deck.splice(i, 1); return; }
+    const j = st.rack.findIndex(id => st.tiles[id] === ch);
+    if (j >= 0) { if (st.deck.length) st.rack[j] = st.deck.shift(); else st.rack.splice(j, 1); }
+  }
   function newState(puz, def) {
     if (def.sim) return newCoopState(puz, def);
     const { owner, deck } = dealBase(puz, def);
     const np = def.np === 1 ? 1 : 2;
     const st = { np, first: np === 2 && def.first === 1 ? 1 : 0, turn: 0, owner, racks: [], deck, scores: new Array(np).fill(0), dry: 0, over: false, end: '', last: null, history: [],
       sw2: def.sw2 ? 1 : 0, zm: def.zm ? 1 : 0, zon: 0, zbonus: null, seed: def.seed >>> 0, mo: null };
-    if (def.mt) { const cells = mottoCells(puz, def.mt, def.seed); if (cells) st.mo = { text: def.mt, cells, set: new Set(cells), solved: -1 }; }
+    if (def.mt) { const cells = mottoCells(puz, def.mt, def.seed); if (cells) st.mo = { text: def.mt, cells, set: new Set(cells), solved: -1, fill: !!def.mf }; }
     for (let p = 0; p < np; p++) st.racks.push(st.deck.splice(0, RACK));
     return st;
   }
@@ -28279,7 +28298,7 @@ Kto ma uszy, niechaj słucha|Ewangelia
     const ids = deck.map((_, i) => i);
     const st = { np: 2, sim: 1, owner, tiles: deck, rack: ids.slice(0, RACK_CO), deck: ids.slice(RACK_CO), scores: [0, 0], over: false, end: '',
       last: null, history: [], dropped: [], start: null, limit: Infinity, mo: null };
-    if (def.mt) { const cells = mottoCells(puz, def.mt, def.seed); if (cells) st.mo = { text: def.mt, cells, set: new Set(cells), solved: -1 }; }
+    if (def.mt) { const cells = mottoCells(puz, def.mt, def.seed); if (cells) st.mo = { text: def.mt, cells, set: new Set(cells), solved: -1, fill: !!def.mf }; }
     return st;
   }
   function applyCoop(puz, st, mv) {
@@ -28311,8 +28330,10 @@ Kto ma uszy, niechaj słucha|Ewangelia
     else if (mv.t === 4) {
       // motto guess (anyone, any time): right = +2 for each of its letters still missing, wrong = -2; once guessed, later guesses drop
       if (!st.mo || st.mo.solved >= 0) return null;
-      if (mv.ok) { st.mo.solved = p; res.motto = 2 * st.mo.cells.filter(k => !st.owner.has(k)).length; res.pts = res.motto; }
-      else { res.mottoMiss = true; res.pts = -2; }
+      if (mv.ok) {
+        st.mo.solved = p; res.motto = 2 * st.mo.cells.filter(k => !st.owner.has(k)).length; res.pts = res.motto;
+        if (st.mo.fill) res.filled = fillMotto(puz, st, ch => takeCoopTile(st, ch));
+      } else { res.mottoMiss = true; res.pts = -2; }
     }
     else return null;
     st.scores[p] += res.pts;
@@ -28430,8 +28451,10 @@ Kto ma uszy, niechaj słucha|Ewangelia
     } else if (mv.t === 4) {
       // guessing the motto: right = +2 for each of its letters still missing on the board; wrong = -2. Ends the turn.
       if (!st.mo || st.mo.solved >= 0) throw bad('motto');
-      if (mv.ok) { st.mo.solved = p; res.motto = 2 * st.mo.cells.filter(k => !st.owner.has(k)).length; res.pts += res.motto; }
-      else { res.mottoMiss = true; res.pts -= 2; }
+      if (mv.ok) {
+        st.mo.solved = p; res.motto = 2 * st.mo.cells.filter(k => !st.owner.has(k)).length; res.pts += res.motto;
+        if (st.mo.fill) res.filled = fillMotto(puz, st, ch => takeTile(st, ch, p));
+      } else { res.mottoMiss = true; res.pts -= 2; }
     } else if (mv.t !== 2) throw bad('type');
     res.pts -= h * HINT_COST;
     st.scores[p] += res.pts;
@@ -28580,16 +28603,17 @@ Kto ma uszy, niechaj słucha|Ewangelia
     // format byte: 3 plain, 4 with a clock, 5 together in turns (first co-op version), 6 the same with a clock,
     // 7 together at the same time (shared rack), 8 the same with a team clock, 9 and 10 = 3 and 4 with the swap rule
     // "new tiles never repeat a letter given back" (co-op 7 and 8 always have it); 12 and 13 = 7 and 8 with a motto
-    // (its number right after the bank signature)
+    // (its number right after the bank signature), 14 and 15 = 12 and 13 where a guessed motto fills its cells (also
+    // flag 16 in format 11)
     const w = writer(), n = bank.length, sig = bankSig(bank, n), timed = def.tc > 0, sim = !!def.sim && def.np === 2;
     // 11: plain or clocked games with a flags byte (1 clock, 2 new swap rule, 4 decoys, 8 motto: its number follows)
     // and cells as varints; a motto guess is a move whose head byte has bit 7 set (bit 0: the guess was right)
     const coop = !sim && def.co === 1 && def.np === 2, f11 = !sim && !coop;
     const smo = sim && def.mo != null;
-    w.u8(sim ? (smo ? (timed ? 13 : 12) : timed ? 8 : 7) : coop ? (timed ? 6 : 5) : 11); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    w.u8(sim ? (smo ? (def.mf ? (timed ? 15 : 14) : timed ? 13 : 12) : timed ? 8 : 7) : coop ? (timed ? 6 : 5) : 11); w.uv(n); w.u8(sig >> 8); w.u8(sig);
     if (smo) w.uv(def.mo);
     const mo = f11 && def.mo != null;
-    if (f11) { w.u8((timed ? 1 : 0) | (def.sw2 ? 2 : 0) | (def.zm ? 4 : 0) | (mo ? 8 : 0)); if (mo) w.uv(def.mo); }
+    if (f11) { w.u8((timed ? 1 : 0) | (def.sw2 ? 2 : 0) | (def.zm ? 4 : 0) | (mo ? 8 : 0) | (mo && def.mf ? 16 : 0)); if (mo) w.uv(def.mo); }
     w.uv(def.seed >>> 0); w.u8(def.np); if (def.np === 2) w.u8(def.first === 1 ? 1 : 0);
     w.str(def.names[0]); if (def.np === 2) w.str(def.names[1]);
     if (timed) { w.uv(def.tc); w.uv(def.t0 || 0); } else if (sim) w.uv(def.t0 || 0);
@@ -28614,13 +28638,13 @@ Kto ma uszy, niechaj słucha|Ewangelia
     if (fnv16(body) !== sum) throw bad('checksum');
     const r = reader(body);
     const fmt = r.u8();
-    if (fmt < FMT || fmt > 13) { const e = bad('format'); if (fmt > 13 && fmt < 20) e.bankMismatch = true; throw e; }
+    if (fmt < FMT || fmt > 15) { const e = bad('format'); if (fmt > 15 && fmt < 24) e.bankMismatch = true; throw e; }
     const n = r.uv(), sig = (r.u8() << 8) | r.u8();
-    const smo = fmt === 12 || fmt === 13 ? r.uv() : null;
+    const smo = fmt >= 12 && fmt <= 15 ? r.uv() : null;
     const flags = fmt === 11 ? r.u8() : 0;
-    if (flags > 15) throw bad('flags');
+    if (flags > 31 || (flags & 16 && !(flags & 8))) throw bad('flags');
     const mo = flags & 8 ? r.uv() : smo;
-    const timed = fmt === 4 || fmt === 6 || fmt === 8 || fmt === 10 || fmt === 13 || !!(flags & 1), sim = fmt === 7 || fmt === 8 || fmt === 12 || fmt === 13, coop = fmt === 5 || fmt === 6;
+    const timed = fmt === 4 || fmt === 6 || fmt === 8 || fmt === 10 || fmt === 13 || fmt === 15 || !!(flags & 1), sim = fmt === 7 || fmt === 8 || (fmt >= 12 && fmt <= 15), coop = fmt === 5 || fmt === 6;
     const sw2 = fmt === 9 || fmt === 10 || !!(flags & 2), zm = !!(flags & 4), f11 = fmt === 11;
     if (n > bank.length || bankSig(bank, n) !== sig) { const e = bad('bank'); e.bankMismatch = true; throw e; }
     const seed = r.uv() >>> 0, np = r.u8();
@@ -28643,6 +28667,7 @@ Kto ma uszy, niechaj słucha|Ewangelia
       const def = { seed, np, first, names, lay: { rows, cols, ents }, sim: 1, co: 1, t0 };
       if (tc) def.tc = tc;
       if (mo != null) def.mo = mo;
+      if (fmt >= 14) def.mf = 1;
       return { def, moves };
     }
     const nm = r.uv();
@@ -28664,6 +28689,7 @@ Kto ma uszy, niechaj słucha|Ewangelia
     if (sw2) def.sw2 = 1;
     if (zm) def.zm = 1;
     if (mo != null) def.mo = mo;
+    if (flags & 16) def.mf = 1;
     return { def, moves };
   }
   function sizeOf(lay) { for (const k of Object.keys(SIZES)) if (SIZES[k].R === lay.rows && SIZES[k].C === lay.cols) return k; return 'M'; }
@@ -28798,7 +28824,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Komplet:</b> wszystkie 5 kafelków dobrze w jednym ruchu daje <b>+10</b>.</li>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka (zawsze na inne litery niż oddane) i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
-<li><b>Motto</b> (Duża, Olbrzymia, a w Razem też 2×–4× Duża): pola z małymi cyferkami składają się w przysłowie, sentencję albo frazeologizm, widoczne pod planszą. Kafelek w polu z cyferką liczy się <b>podwójnie</b>. Możesz <b>zgadnąć</b> całe motto (w zwykłej grze w swojej turze, i to kończy turę; w Razem w każdej chwili): trafione daje <b>+2</b> za każdą jego literę, której jeszcze nie ma na planszy, pudło <b>−2</b>.</li>
+<li><b>Motto</b> (Duża, Olbrzymia, a w Razem też 2×–4× Duża): pola z małymi cyferkami składają się w przysłowie, sentencję albo frazeologizm, widoczne pod planszą. Kafelek w polu z cyferką liczy się <b>podwójnie</b>. Możesz <b>zgadnąć</b> całe motto (w zwykłej grze w swojej turze, i to kończy turę; w Razem w każdej chwili): trafione daje <b>+2</b> za każdą jego literę, której jeszcze nie ma na planszy, a te litery od razu wskakują na planszę (ich kafelki znikają z gry); pudło <b>−2</b>.</li>
 <li><b>Olbrzymia plansza</b> (13 × 14) i <b>2× Olbrzymia</b> (13 × 28, przewijana w dół) mają długie odpowiedzi, do 12 liter. Przybliżasz je dwoma palcami albo przyciskiem ⊕ u góry.</li>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
 <li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria pojawia się na liście, gdy ma co najmniej 3000 haseł. Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). Kategorie są zawsze na poziomie ultra: to hasła dla znawców tematu.</li>
@@ -29040,7 +29066,7 @@ async function makeDef(np, first, names, size, c) {
       if (MOTTO_SIZES.has(size) && mo == null && i < 3) continue;
       $('toast').classList.remove('on');
       const def = { seed, np, first, names, lay, sw2: 1 };
-      if (mo != null) { def.mo = mo; def.mt = MOTTA[mo][0]; LS.set('krzk3:mo', JSON.stringify([mo, ...recentMotta()].slice(0, 60))); }
+      if (mo != null) { def.mo = mo; def.mt = MOTTA[mo][0]; def.mf = 1; LS.set('krzk3:mo', JSON.stringify([mo, ...recentMotta()].slice(0, 60))); }
       if (np === 2 && c && c.tc) { def.tc = c.tc * 60; def.t0 = Math.floor(Date.now() / 1000); }
       if (np === 2 && c && c.co) { def.co = 1; def.sim = 1; def.t0 = Math.floor(Date.now() / 1000); }
       else if (c && c.zm) def.zm = 1;
@@ -29354,7 +29380,7 @@ function remoteState(g, prev, d, fromPoll) {
   if (myTurn()) for (const [ri, k] of tent) if (ri < G.st.racks[myP()].length && !G.st.owner.has(k)) G.tent.set(ri, k);
   const r = G.st.last;
   if (r && !mineSent && !fromPoll) {
-    flash(r.cells, r.missCells, r.cells);
+    flash(r.cells.concat(r.filled || []), r.missCells, r.cells.concat(r.filled || []));
     toast(summary(r), 4200);
     if (r.zon) setTimeout(() => toast(ZM_TXT, 7000), 4300);
     moveAlert(summary(r) + (myTurn() ? '. Twój ruch!' : ''), myTurn());
@@ -29674,7 +29700,7 @@ function paintMotto() {
 function guessMotto() {
   if (!G || !myTurn() || !G.st.mo || G.st.mo.solved >= 0) return;
   const left = G.st.mo.cells.filter(k => !G.st.owner.has(k)).length;
-  openSheet('Zgadnij motto', `<p>Wpisz całe motto (wielkość liter, spacje i przecinki się nie liczą). Trafione: <b>+${2 * left}</b> (2 za każdą brakującą literę). Pudło: <b>−2</b>.${G.st.sim ? '' : ' Zgadywanie kończy ruch.'}</p>
+  openSheet('Zgadnij motto', `<p>Wpisz całe motto (wielkość liter, spacje i przecinki się nie liczą). Trafione: <b>+${2 * left}</b> (2 za każdą brakującą literę)${G.st.mo.fill ? ', a litery od razu wskoczą na planszę' : ''}. Pudło: <b>−2</b>.${G.st.sim ? '' : ' Zgadywanie kończy ruch.'}</p>
     <input id="moIn" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:100%;font-size:17px;padding:10px;margin:6px 0 12px">
     <button class="btn pri" type="button" id="moGo" style="width:100%">Zgadnij</button>`);
   const inp = $('moIn'); setTimeout(() => inp.focus(), 50);
@@ -29688,7 +29714,7 @@ function guessMotto() {
 }
 function summary(r) {
   const who = G.st.np === 1 ? 'Ruch' : r.p === myP() ? 'Twój ruch' : nameOfP(r.p);
-  if (r.t === 4) return r.motto != null ? `${who}: motto odgadnięte! +${r.motto}` : `${who}: pudło w motcie −2`;
+  if (r.t === 4) return r.motto != null ? `${who}: motto odgadnięte! +${r.motto}${r.filled && r.filled.length ? ' (litery wskoczyły na planszę)' : ''}` : `${who}: pudło w motcie −2`;
   if (r.t === 1) return `${who}: wymiana ${r.swapped} ${plural(r.swapped, 'kafelka', 'kafelków', 'kafelków')}${r.h ? `, podpowiedź −${r.h * K.HINT_COST}` : ''}`;
   if (r.t === 2) return `${who}: pas${r.h ? `, podpowiedź −${r.h * K.HINT_COST}` : ''}`;
   const parts = [`${r.tiles} ${plural(r.tiles, 'kafelek', 'kafelki', 'kafelków')}`];
@@ -29715,7 +29741,7 @@ function commit(mv) {
     if (NET) publish(NET, stMsg(G.rid, r), true);
   }
   if (res.flag) { paint(); setTimeout(() => G && G.st && G.st.over && showResults(), 600); return; }
-  flash(res.cells, res.missCells, []);
+  flash(res.cells.concat(res.filled || []), res.missCells, []);
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
   toast((res.all ? 'KOMPLET! ' : '') + summary(res), 3600);
@@ -29741,7 +29767,7 @@ function commitSim(mv) {
     if (res.words.length) toast(`${res.words.length > 1 ? 'Hasła' : 'Hasło'} ${res.words.map(id => G.puz.byId.get(id).ans).join(', ')}! +${res.pts}`, 2200);
     else if (res.miss) toast(`Nie pasuje: −${K.WRONG_COST}`, 1500);
   } else if (res && res.t === 1) toast(`Wymiana: ${res.swapped} ${plural(res.swapped, 'kafelek', 'kafelki', 'kafelków')}`, 1800);
-  else if (res && res.t === 4) toast(res.motto != null ? `Motto odgadnięte! +${res.motto}` : 'Pudło w motcie: −2', 2600);
+  else if (res && res.t === 4) { if (res.filled) flash(res.filled, [], res.filled); toast(res.motto != null ? `Motto odgadnięte! +${res.motto}${res.filled && res.filled.length ? ', litery na planszy' : ''}` : 'Pudło w motcie: −2', 2600); }
   else if (!res && mv.t === 4) toast('Motto już odgadnięte.', 2000);
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
@@ -29774,7 +29800,7 @@ function simMerge(moves, fromPoll) {
   const fresh = G.st.history.filter(r => !beforeKeys.has(r.p + ':' + r.ts));
   const lost = G.st.dropped.filter(m => m.p === G.seat && beforeKeys.has(K.coopKey(m)) && !oldDrop.has(K.coopKey(m)));
   const pop = [], miss = [];
-  for (const r of fresh) { pop.push(...r.cells); miss.push(...r.missCells); }
+  for (const r of fresh) { pop.push(...r.cells, ...(r.filled || [])); miss.push(...r.missCells); }
   if (pop.length || miss.length) flash(pop, miss, pop);
   if (G.selTile != null && G.st.rack[G.selTile] !== oldSt.rack[G.selTile]) G.selTile = null;
   if (G.swap) G.swapSel.clear();

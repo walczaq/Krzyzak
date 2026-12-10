@@ -64,4 +64,4 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome`. Błędy �
 
 ## Kod gry (skrót)
 
-`src/core.js`: bank, generator, zasady, kody gier (formaty 3–11, opis przy `encodeGame`). Formaty: 3/4 zwykła/z zegarem (stare), 5/6 Razem na zmianę (stare), 7/8 Razem jednocześnie, 11 z bajtem flag (zegar, nowa wymiana, zmyłki, motto), 12/13 = 7/8 z mottem. Zmiany zasad wprowadzaj tak, by stare kody grały po staremu (flaga albo nowy format).
+`src/core.js`: bank, generator, zasady, kody gier (formaty 3–11, opis przy `encodeGame`). Formaty: 3/4 zwykła/z zegarem (stare), 5/6 Razem na zmianę (stare), 7/8 Razem jednocześnie, 11 z bajtem flag (zegar, nowa wymiana, zmyłki, motto, 16: odgadnięte motto wykłada litery), 12/13 = 7/8 z mottem, 14/15 = 12/13 z wykładaniem liter. Zmiany zasad wprowadzaj tak, by stare kody grały po staremu (flaga albo nowy format).

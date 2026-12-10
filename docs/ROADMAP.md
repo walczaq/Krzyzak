@@ -133,3 +133,4 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   G ok. 0,1–1,2 s, G2 ok. 0,3–0,7 s w node). +90 par (`33_dlugie.txt`), +116 mott (razem 256).
 - 2026-12-10 (4): wycofywanie mott liniami `#- tekst` w `src/motta.txt`; wycofane: Ziarnko piasku na pustyni, Darmo nic nie ma, Nie ma rady na brak rady, Ranne wstawanie to zdrowie, Prawda zawsze wypłynie.
 - 2026-12-10 (5): nad mottem jedno słowo podpowiedzi (przysłowie, frazeologizm, sentencja, filozofia, literatura, Biblia, hymn, dewiza), wyliczane ze źródła w `motta.txt`.
+- 2026-12-10 (6): odgadnięte motto od razu wykłada brakujące litery na planszę (jako odsłonięte), a z gry znika po jednym kafelku tej litery (najpierw z worka, potem ze stojaka). Nowe gry: flaga 16 (format 11), formaty 14/15 (Razem); starsze gry z mottem grają po staremu.

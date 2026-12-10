@@ -4,7 +4,7 @@ import asyncio, json
 from playwright.async_api import async_playwright
 BASE = 'http://127.0.0.1:8765/index.html?serwer=http://127.0.0.1:8766'
 errors = []
-MO = "() => { const G = window.__krz.G, m = G.st.mo; return m ? JSON.stringify([m.text, m.solved, G.st.scores.reduce((a, b) => a + (b || 0), 0), G.moves.length]) : 'null'; }"
+MO = "() => { const G = window.__krz.G, m = G.st.mo; return m ? JSON.stringify([m.text, m.solved, G.st.scores.reduce((a, b) => a + (b || 0), 0), G.moves.length, m.cells.every(k => G.st.owner.has(k))]) : 'null'; }"
 async def guess(pg, text):
     await pg.click('#motto [data-act="motto"]'); await pg.fill('#moIn', text); await pg.click('#moGo'); await pg.wait_for_timeout(500)
 async def main():
@@ -23,7 +23,7 @@ async def main():
             await guess(S, 'to na pewno nie to'); m1 = json.loads(await S.evaluate(MO))
             await guess(S, mo[0].upper()); m2 = json.loads(await S.evaluate(MO))
             strip = await S.inner_text('#motto'); print('solo after wrong', m1, 'after right', m2, 'strip', strip.replace('\n', ' | '))
-            ok &= m1[1] == -1 and m1[2] == -2 and m2[1] == 0 and m2[2] > 0 and mo[0] in strip
+            ok &= m1[1] == -1 and m1[2] == -2 and m2[1] == 0 and m2[2] > 0 and mo[0] in strip and m2[4] and not m1[4]
         else: print('(no motto fitted this board)')
         # 2) Razem on level 7 (Duża): both phones see the motto, B misses, A guesses, B sees it solved
         A = await (await b.new_context(**phone)).new_page(); B = await (await b.new_context(**phone)).new_page()
@@ -42,7 +42,7 @@ async def main():
             await guess(A, text.lower()); await A.wait_for_timeout(3000)
             ma, mb = json.loads(await A.evaluate(MO)), json.loads(await B.evaluate(MO))
             strip = await B.inner_text('#motto'); print('after guesses A', ma, 'B', mb, '| B strip', strip.replace('\n', ' | '))
-            ok &= ma == mb and ma[1] == 0 and text in strip
+            ok &= ma == mb and ma[1] == 0 and text in strip and ma[4]
             code = await A.evaluate("() => window.__krz.G.code"); print('format byte', await A.evaluate("(c) => window.__krz.K ? window.__krz.K.fromB62(c)[0] : (window.KrzCore ? KrzCore.fromB62(c)[0] : -1)", code))
         else: ok = False; print('no motto in Razem')
         await b.close()
