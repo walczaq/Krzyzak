@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="krz-build" content="47c8e398bfbe">
+<meta name="krz-build" content="93401e94f653">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f0f10">
 <meta name="description" content="Krzyżak: skandynawka na kafelkach dla dwojga. Gracie na żywo, każdy na swoim telefonie.">
@@ -30092,7 +30092,7 @@ async function copyLink() {
 // the other phone merges it (together: every move from both; in turns: the longer game wins) and keeps playing
 async function syncLink() {
   const r = store.room(G.rid); if (!r || !r.code) return;
-  const url = location.origin + location.pathname + location.search + '#pokoj-' + G.rid + '~' + r.at + '~' + r.code;
+  const url = location.origin + location.pathname + location.search + '#pokoj-' + G.rid + '-' + r.at + '-' + r.code;
   try { await navigator.share({ title: 'Krzyżak', text: 'Stan naszej gry, otwórz u siebie:', url }); return; } catch (e) {}
   try { await navigator.clipboard.writeText(url); toast('Skopiowano link ze stanem gry. Wyślij go drugiej osobie.', 4000); return; } catch (e) {}
   openSheet('Stan gry', `<p>Skopiuj ten link i wyślij drugiej osobie:</p><textarea readonly style="width:100%;height:9em;font-size:12px">${esc(url)}</textarea>`);
@@ -30246,8 +30246,10 @@ document.addEventListener('keydown', e => {
 
 /* routing */
 function route() {
-  const h = location.hash;
-  const sy = h.match(/^#pokoj-([a-z0-9]{6,16})~(\d+)~([0-9A-Za-z]+)$/);
+  let h = location.hash;
+  try { h = decodeURIComponent(h); } catch (e) {}
+  // messengers may escape "~" (older sync links) or add junk after the code
+  const sy = h.match(/^#pokoj-([a-z0-9]{6,16})[-~](\d{10,})[-~]([0-9A-Za-z]{12,})/);
   if (sy) {
     // a link with the other phone's game state: merge it into this phone's copy of the room, then open the room
     const r = store.room(sy[1]), g = decodeSafe(sy[3]);
@@ -30259,6 +30261,8 @@ function route() {
       setTimeout(() => toast(after !== before ? 'Stan gry wczytany z linku. Wyślij teraz swój stan z menu ⋯, jeśli druga osoba też coś zgubiła.' : 'Ten telefon miał już wszystkie ruchy z linku.', 5000), 800);
       void was;
     } else if (g && g.err === 'bank') toast('Ta gra jest z nowszej wersji Krzyżaka. Odśwież stronę.', 5000);
+    else if (!r) setTimeout(() => toast('Ten telefon (ta przeglądarka) nie zna tej gry. Otwórz link w przeglądarce, w której grasz, np. skopiuj go do Chrome.', 7000), 900);
+    else if (!g) setTimeout(() => toast('Link jest ucięty albo uszkodzony. Skopiuj go jeszcze raz w całości.', 6000), 900);
     history.replaceState(null, '', location.pathname + location.search + '#pokoj-' + sy[1]);
     openRoom(sy[1]); return;
   }

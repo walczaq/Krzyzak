@@ -30,13 +30,13 @@ async def main():
         for _ in range(2): await B.evaluate(PLAY, await B.evaluate(PICK)); await B.wait_for_timeout(150)
         sa, sb = await A.evaluate(ST), await B.evaluate(ST); print('diverged A', sa, 'B', sb)
         # A sends its state as a link (clipboard fallback shows it in a sheet)
-        url = await A.evaluate("() => { const r = JSON.parse(localStorage.getItem('krzk3:r:' + window.__krz.G.rid)); return location.origin + location.pathname + location.search + '#pokoj-' + window.__krz.G.rid + '~' + r.at + '~' + r.code; }")
+        url = await A.evaluate("() => { const r = JSON.parse(localStorage.getItem('krzk3:r:' + window.__krz.G.rid)); return location.origin + location.pathname + location.search + '#pokoj-' + window.__krz.G.rid + '-' + r.at + '-' + r.code; }")
         await B.goto(url); await B.wait_for_timeout(2500)
         sb2 = await B.evaluate(ST); h = await B.evaluate("() => location.hash"); print('B after A link', sb2, 'hash', h)
-        url2 = await B.evaluate("() => { const r = JSON.parse(localStorage.getItem('krzk3:r:' + window.__krz.G.rid)); return location.origin + location.pathname + location.search + '#pokoj-' + window.__krz.G.rid + '~' + r.at + '~' + r.code; }")
+        url2 = await B.evaluate("() => { const r = JSON.parse(localStorage.getItem('krzk3:r:' + window.__krz.G.rid)); return location.origin + location.pathname + location.search + '#pokoj-' + window.__krz.G.rid + '-' + r.at + '-' + r.code; }")
         await A.goto(url2); await A.wait_for_timeout(2500)
         sa2 = await A.evaluate(ST); print('A after B link', sa2)
-        ok &= sb2[0] == 5 and sa2 == sb2 and '~' not in h
+        ok &= sb2[0] == 5 and sa2 == sb2 and h.count('-') == 1
         await b.close()
     print('ERRORS', errors); ok &= not errors
     print('OK' if ok else 'FAIL')
