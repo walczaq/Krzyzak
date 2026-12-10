@@ -132,3 +132,4 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   układają się ok. 5× szybciej (krótszy limit kroków na jedno wypełnienie, jedna długa odpowiedź na start zamiast dwóch:
   G ok. 0,1–1,2 s, G2 ok. 0,3–0,7 s w node). +90 par (`33_dlugie.txt`), +116 mott (razem 256).
 - 2026-12-10 (4): wycofywanie mott liniami `#- tekst` w `src/motta.txt`; wycofane: Ziarnko piasku na pustyni, Darmo nic nie ma, Nie ma rady na brak rady, Ranne wstawanie to zdrowie, Prawda zawsze wypłynie.
+- 2026-12-10 (5): nad mottem jedno słowo podpowiedzi (przysłowie, frazeologizm, sentencja, filozofia, literatura, Biblia, hymn, dewiza), wyliczane ze źródła w `motta.txt`.

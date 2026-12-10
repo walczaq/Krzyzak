@@ -133,7 +133,8 @@ body.ingame{overflow:hidden}
 .c i.mn{position:absolute;left:2px;top:1px;font-size:max(8px,calc(var(--cs)*.21));font-style:normal;font-weight:700;color:var(--mut);line-height:1;pointer-events:none}
 .c.mo{background:color-mix(in srgb,var(--paper) 82%,#d9b437)}
 .motto{display:flex;align-items:center;gap:8px;padding:6px 10px;border-top:1px solid var(--line);background:var(--soft)}
-.motto .mw{flex:1;display:flex;flex-wrap:wrap;gap:3px 9px;min-width:0}
+.motto .mw{flex:1;display:flex;flex-wrap:wrap;gap:3px 9px;min-width:0;align-items:flex-end}
+.motto .mk{flex-basis:100%;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-bottom:1px}
 .motto .wd{display:flex;gap:2px}
 .motto .wd b{position:relative;width:15px;height:23px;border-bottom:2px solid var(--mut);display:grid;place-items:end center;font-size:13px;line-height:1;font-weight:800}
 .motto .wd b i{position:absolute;top:-1px;left:0;right:0;text-align:center;font-size:7px;font-style:normal;font-weight:600;color:var(--mut)}
@@ -28686,6 +28687,19 @@ const LEVELS = new Uint8Array(BANK.length).fill(3);
 // mottos (src/motta.txt): [text, source]; the number in a game code is the index here, so the list only grows
 const MOTTA = document.getElementById('motta').textContent.split('\n').filter(l => l.trim() && l[0] !== '#').map(l => l.split('|').map(x => x.trim()));
 // retired mottos („#- tekst” lines): kept in the list for old games, never picked for a new one
+// a one-word hint shown with an unsolved motto, taken from its source
+function mottoKind(src) {
+  src = src || '';
+  if (/^przysłowie/.test(src)) return 'przysłowie';
+  if (/^frazeologizm/.test(src)) return 'frazeologizm';
+  if (/Dzieje Piotra/.test(src)) return 'apokryf';
+  if (/Księga|Ewangelia|Modlitwa/.test(src)) return 'Biblia';
+  if (/Sokrates|Heraklit|Protagoras|Kartezjusz|Nietzsche|Marks|Arystoteles|Hobbes|Bacon|Delfach/.test(src)) return 'filozofia';
+  if (/Mickiewicz|Norwid|Rej|Szekspir|Horacy|Wergiliusz|Terencjusz|Juwenalis/.test(src)) return 'literatura';
+  if (/Mazurek/.test(src)) return 'hymn';
+  if (/hasło|dewiza/.test(src)) return 'dewiza';
+  return 'sentencja';
+}
 const MOTTA_OFF = new Set(document.getElementById('motta').textContent.split('\n').filter(l => l.startsWith('#-')).map(l => l.slice(2).trim()));
 const MOTTO_SIZES = new Set(['L', 'G', 'G2', 'X2', 'X3', 'X4']);
 if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < META.lv.length; i++) LEVELS[i] = +META.lv[i] || 3;
@@ -29655,7 +29669,7 @@ function paintMotto() {
     return h ? `<span class="wd">${h}</span>` : '';
   }).join('');
   const can = myTurn() && !G.st.over;
-  m.innerHTML = `<div class="mw" aria-label="Motto">${words}</div>${can ? '<button class="btn" type="button" data-act="motto">Zgadnij</button>' : ''}`;
+  m.innerHTML = `<div class="mw" aria-label="Motto"><span class="mk">${esc(mottoKind(src))}</span>${words}</div>${can ? '<button class="btn" type="button" data-act="motto">Zgadnij</button>' : ''}`;
 }
 function guessMotto() {
   if (!G || !myTurn() || !G.st.mo || G.st.mo.solved >= 0) return;
