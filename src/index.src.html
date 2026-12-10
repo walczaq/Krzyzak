@@ -343,7 +343,7 @@ const META = (() => { try { return JSON.parse(document.getElementById('meta').te
 const LEVELS = new Uint8Array(BANK.length).fill(3);
 // mottos (src/motta.txt): [text, source]; the number in a game code is the index here, so the list only grows
 const MOTTA = document.getElementById('motta').textContent.split('\n').filter(l => l.trim() && l[0] !== '#').map(l => l.split('|').map(x => x.trim()));
-const MOTTO_SIZES = new Set(['L', 'G']);
+const MOTTO_SIZES = new Set(['L', 'G', 'X2', 'X3', 'X4']);
 if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < META.lv.length; i++) LEVELS[i] = +META.lv[i] || 3;
 const THEMES = (META && Array.isArray(META.th) ? META.th : []).map(t => {
   const mask = new Uint8Array(BANK.length); let i = 0;
@@ -440,7 +440,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Komplet:</b> wszystkie 5 kafelków dobrze w jednym ruchu daje <b>+10</b>.</li>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka (zawsze na inne litery niż oddane) i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
-<li><b>Motto</b> (Duża i Olbrzymia plansza): pola z małymi cyferkami składają się w przysłowie, sentencję albo frazeologizm, widoczne pod planszą. Kafelek w polu z cyferką liczy się <b>podwójnie</b>. W swojej turze możesz <b>zgadnąć</b> całe motto: trafione daje <b>+2</b> za każdą jego literę, której jeszcze nie ma na planszy, pudło <b>−2</b>. Zgadywanie kończy turę.</li>
+<li><b>Motto</b> (Duża, Olbrzymia, a w Razem też 2×–4× Duża): pola z małymi cyferkami składają się w przysłowie, sentencję albo frazeologizm, widoczne pod planszą. Kafelek w polu z cyferką liczy się <b>podwójnie</b>. Możesz <b>zgadnąć</b> całe motto (w zwykłej grze w swojej turze, i to kończy turę; w Razem w każdej chwili): trafione daje <b>+2</b> za każdą jego literę, której jeszcze nie ma na planszy, pudło <b>−2</b>.</li>
 <li><b>Olbrzymia plansza</b> (13 × 14) ma długie odpowiedzi, do 12 liter. Przybliżasz ją dwoma palcami albo przyciskiem ⊕ u góry.</li>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
 <li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria pojawia się na liście, gdy ma co najmniej 3000 haseł. Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). Kategorie są zawsze na poziomie ultra: to hasła dla znawców tematu.</li>
@@ -677,9 +677,9 @@ async function makeDef(np, first, names, size, c) {
     const opts = t ? { theme: t.mask, key: t.id } : { level: lad ? lad.lv : (c && c.lv) || 3, levels: LEVELS, key: 'lv' };
     const lay = K.generate(BANK, size, seed, seen, opts);
     if (lay) {
-      // a motto on large boards (not playing together): some board lacks the letters of every motto; try a few
-      const mo = lad || !MOTTO_SIZES.has(size) ? null : pickMotto(lay, seed);
-      if (MOTTO_SIZES.has(size) && !lad && mo == null && i < 3) continue;
+      // a motto on large boards: some board lacks the letters of every motto; try a few
+      const mo = !MOTTO_SIZES.has(size) ? null : pickMotto(lay, seed);
+      if (MOTTO_SIZES.has(size) && mo == null && i < 3) continue;
       $('toast').classList.remove('on');
       const def = { seed, np, first, names, lay, sw2: 1 };
       if (mo != null) { def.mo = mo; def.mt = MOTTA[mo][0]; LS.set('krzk3:mo', JSON.stringify([mo, ...recentMotta()].slice(0, 60))); }
@@ -1293,14 +1293,15 @@ function flash(pop, miss, last) {
 }
 // the motto strip under the board: the saying's letters fill in as their cells are filled; whole once guessed or at the end
 function paintMotto() {
-  const m = $('motto'), mo = G.st && !G.st.sim ? G.st.mo : null;
+  const m = $('motto'), mo = G.st ? G.st.mo : null;
   m.hidden = !mo;
   if (!mo) return;
   const src = (MOTTA[G.def.mo] || [])[1] || '';
   const whole = mo.solved >= 0 || G.st.over;
   m.classList.toggle('done', whole);
   if (whole) {
-    m.innerHTML = `<div class="mw">„${esc(mo.text)}”<small>${esc(src)}${mo.solved >= 0 && G.st.np === 2 ? ` · odgadł${mo.solved === myP() ? 'eś' : ': ' + esc(nameOfP(mo.solved))}` : ''}</small></div>`;
+    const who = mo.solved < 0 || G.st.np !== 2 ? '' : mo.solved === (G.st.sim ? G.seat : myP()) ? ' · odgadłeś' : ' · odgadł(a): ' + esc(G.st.sim ? G.names[mo.solved] || '' : nameOfP(mo.solved));
+    m.innerHTML = `<div class="mw">„${esc(mo.text)}”<small>${esc(src)}${who}</small></div>`;
     return;
   }
   let i = 0;
@@ -1315,14 +1316,15 @@ function paintMotto() {
 function guessMotto() {
   if (!G || !myTurn() || !G.st.mo || G.st.mo.solved >= 0) return;
   const left = G.st.mo.cells.filter(k => !G.st.owner.has(k)).length;
-  openSheet('Zgadnij motto', `<p>Wpisz całe motto (wielkość liter, spacje i przecinki się nie liczą). Trafione: <b>+${2 * left}</b> (2 za każdą brakującą literę). Pudło: <b>−2</b>. Zgadywanie kończy ruch.</p>
+  openSheet('Zgadnij motto', `<p>Wpisz całe motto (wielkość liter, spacje i przecinki się nie liczą). Trafione: <b>+${2 * left}</b> (2 za każdą brakującą literę). Pudło: <b>−2</b>.${G.st.sim ? '' : ' Zgadywanie kończy ruch.'}</p>
     <input id="moIn" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:100%;font-size:17px;padding:10px;margin:6px 0 12px">
     <button class="btn pri" type="button" id="moGo" style="width:100%">Zgadnij</button>`);
   const inp = $('moIn'); setTimeout(() => inp.focus(), 50);
   const go = () => {
     const v = K.mottoLetters(inp.value); if (!v) return;
     const ok = v === K.mottoLetters(G.st.mo.text) ? 1 : 0;
-    closeSheet(); commit({ t: 4, ok });
+    closeSheet();
+    if (G.st.sim) commitSim({ t: 4, ok }); else commit({ t: 4, ok });
   };
   $('moGo').onclick = go; inp.onkeydown = e => { if (e.key === 'Enter') go(); };
 }
@@ -1381,6 +1383,8 @@ function commitSim(mv) {
     if (res.words.length) toast(`${res.words.length > 1 ? 'Hasła' : 'Hasło'} ${res.words.map(id => G.puz.byId.get(id).ans).join(', ')}! +${res.pts}`, 2200);
     else if (res.miss) toast(`Nie pasuje: −${K.WRONG_COST}`, 1500);
   } else if (res && res.t === 1) toast(`Wymiana: ${res.swapped} ${plural(res.swapped, 'kafelek', 'kafelki', 'kafelków')}`, 1800);
+  else if (res && res.t === 4) toast(res.motto != null ? `Motto odgadnięte! +${res.motto}` : 'Pudło w motcie: −2', 2600);
+  else if (!res && mv.t === 4) toast('Motto już odgadnięte.', 2000);
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
   if (G.st.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1200);
@@ -1423,7 +1427,9 @@ function simMerge(moves, fromPoll) {
     const theirs = fresh.filter(r => r.p !== G.seat && r.t === 0);
     if (theirs.length) moveAlert(`${rivalName()}: ${theirs.filter(r => r.tiles).length} ${plural(theirs.filter(r => r.tiles).length, 'kafelek', 'kafelki', 'kafelków')} na planszy`, false, true);
     const words = fresh.filter(r => r.p !== G.seat).flatMap(r => r.words);
-    if (lost.length) toast(`Ten kafelek wziął już ${rivalName()}.`, 2200);
+    const solved = fresh.find(r => r.p !== G.seat && r.t === 4 && r.motto != null);
+    if (solved) { toast(`${rivalName()} odgadł(a) motto! +${solved.motto}`, 3000); moveAlert(`${rivalName()} odgadł(a) motto`, false, true); }
+    else if (lost.length) toast(`Ten kafelek wziął już ${rivalName()}.`, 2200);
     else if (words.length) toast(`${rivalName()}: ${words.map(id => G.puz.byId.get(id).ans).join(', ')}!`, 2200);
   }
   if (G.st.over && !oldSt.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1400);

@@ -543,15 +543,18 @@
   // A move: { p, ts, t, ... }; ts = milliseconds since def.t0, always above every ts the phone has already seen, so a
   // move comes after everything its player could see. Every phone sorts the moves by (ts, p) and replays them; a move
   // that no longer fits (the other player took that tile or filled that cell a moment earlier) is skipped everywhere.
-  // t: 0 place { id: tile, k: cell } (checked at once: good stays, wrong costs a point), 1 swap { ids }, 2 hint, 3 end.
+  // t: 0 place { id: tile, k: cell } (checked at once: good stays, wrong costs a point), 1 swap { ids }, 2 hint, 3 end,
+  // 4 motto guess { ok } (head byte bit 3 set, bit 0 = right; only in games with a motto, formats 12 and 13).
   const RACK_CO = 6;
   const coopKey = m => m.p + ':' + m.ts;
   const coopSort = moves => moves.slice().sort((a, b) => a.ts - b.ts || a.p - b.p);
   function newCoopState(puz, def) {
     const { owner, deck } = dealBase(puz, def);
     const ids = deck.map((_, i) => i);
-    return { np: 2, sim: 1, owner, tiles: deck, rack: ids.slice(0, RACK_CO), deck: ids.slice(RACK_CO), scores: [0, 0], over: false, end: '',
-      last: null, history: [], dropped: [], start: null, limit: Infinity };
+    const st = { np: 2, sim: 1, owner, tiles: deck, rack: ids.slice(0, RACK_CO), deck: ids.slice(RACK_CO), scores: [0, 0], over: false, end: '',
+      last: null, history: [], dropped: [], start: null, limit: Infinity, mo: null };
+    if (def.mt) { const cells = mottoCells(puz, def.mt, def.seed); if (cells) st.mo = { text: def.mt, cells, set: new Set(cells), solved: -1 }; }
+    return st;
   }
   function applyCoop(puz, st, mv) {
     if (st.over) return null;
@@ -563,6 +566,7 @@
       res.slot = at;
       if (st.tiles[mv.id] === puz.letters.get(k).ch) {
         st.owner.set(k, p); res.cells.push(k); res.tiles = 1; res.pts = 1;
+        if (st.mo && st.mo.set.has(k)) { res.mo = 1; res.pts += 1; } // a numbered (motto) cell counts twice
         if (st.deck.length) st.rack[at] = st.deck.shift(); else st.rack.splice(at, 1);
         const x = puz.letters.get(k);
         for (const id of [x.a, x.d]) { if (!id) continue; const e = puz.byId.get(id); if (e.cells.every(c => st.owner.has(c))) { res.words.push(id); res.pts += e.ans.length; } }
@@ -578,6 +582,12 @@
       res.swapped = ids.length;
     } else if (mv.t === 2) { res.h = 1; res.pts = -HINT_COST; }
     else if (mv.t === 3) { st.over = true; st.end = 'quit'; }
+    else if (mv.t === 4) {
+      // motto guess (anyone, any time): right = +2 for each of its letters still missing, wrong = -2; once guessed, later guesses drop
+      if (!st.mo || st.mo.solved >= 0) return null;
+      if (mv.ok) { st.mo.solved = p; res.motto = 2 * st.mo.cells.filter(k => !st.owner.has(k)).length; res.pts = res.motto; }
+      else { res.mottoMiss = true; res.pts = -2; }
+    }
     else return null;
     st.scores[p] += res.pts;
     if (st.owner.size === puz.letters.size) { st.over = true; st.end = 'full'; }
@@ -800,7 +810,7 @@
     w.uv(list.length);
     let prev = 0;
     for (const m of list) {
-      w.u8((m.t & 3) | ((m.p ? 1 : 0) << 2)); w.uv(Math.max(0, m.ts - prev)); prev = Math.max(prev, m.ts);
+      w.u8(m.t === 4 ? 8 | (m.ok ? 1 : 0) | ((m.p ? 1 : 0) << 2) : (m.t & 3) | ((m.p ? 1 : 0) << 2)); w.uv(Math.max(0, m.ts - prev)); prev = Math.max(prev, m.ts);
       if (m.t === 0) { w.uv(m.id); w.uv(m.k); }
       else if (m.t === 1) { w.u8(m.ids.length); for (const i of m.ids) w.uv(i); }
     }
@@ -811,10 +821,12 @@
     const moves = [];
     let ts = 0;
     for (let i = 0; i < nm; i++) {
-      const head = r.u8(), t = head & 3, p = (head >> 2) & 1;
+      const head = r.u8(), p = (head >> 2) & 1, guess = !!(head & 8), t = guess ? 4 : head & 3;
+      if (head & 0xf0 || (guess && head & 2)) throw bad('type');
       ts += r.uv();
       const m = { p, ts, t };
-      if (t === 0) { m.id = r.uv(); m.k = r.uv(); }
+      if (guess) m.ok = head & 1;
+      else if (t === 0) { m.id = r.uv(); m.k = r.uv(); }
       else if (t === 1) { const c = r.u8(); if (!c || c > RACK_CO) throw bad('swap'); m.ids = []; for (let j = 0; j < c; j++) m.ids.push(r.uv()); }
       moves.push(m);
     }
@@ -841,12 +853,15 @@
   function encodeGame(bank, def, moves) {
     // format byte: 3 plain, 4 with a clock, 5 together in turns (first co-op version), 6 the same with a clock,
     // 7 together at the same time (shared rack), 8 the same with a team clock, 9 and 10 = 3 and 4 with the swap rule
-    // "new tiles never repeat a letter given back" (co-op 7 and 8 always have it)
+    // "new tiles never repeat a letter given back" (co-op 7 and 8 always have it); 12 and 13 = 7 and 8 with a motto
+    // (its number right after the bank signature)
     const w = writer(), n = bank.length, sig = bankSig(bank, n), timed = def.tc > 0, sim = !!def.sim && def.np === 2;
     // 11: plain or clocked games with a flags byte (1 clock, 2 new swap rule, 4 decoys, 8 motto: its number follows)
     // and cells as varints; a motto guess is a move whose head byte has bit 7 set (bit 0: the guess was right)
     const coop = !sim && def.co === 1 && def.np === 2, f11 = !sim && !coop;
-    w.u8(sim ? (timed ? 8 : 7) : coop ? (timed ? 6 : 5) : 11); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    const smo = sim && def.mo != null;
+    w.u8(sim ? (smo ? (timed ? 13 : 12) : timed ? 8 : 7) : coop ? (timed ? 6 : 5) : 11); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    if (smo) w.uv(def.mo);
     const mo = f11 && def.mo != null;
     if (f11) { w.u8((timed ? 1 : 0) | (def.sw2 ? 2 : 0) | (def.zm ? 4 : 0) | (mo ? 8 : 0)); if (mo) w.uv(def.mo); }
     w.uv(def.seed >>> 0); w.u8(def.np); if (def.np === 2) w.u8(def.first === 1 ? 1 : 0);
@@ -873,12 +888,13 @@
     if (fnv16(body) !== sum) throw bad('checksum');
     const r = reader(body);
     const fmt = r.u8();
-    if (fmt < FMT || fmt > 11) { const e = bad('format'); if (fmt > 11 && fmt < 16) e.bankMismatch = true; throw e; }
+    if (fmt < FMT || fmt > 13) { const e = bad('format'); if (fmt > 13 && fmt < 20) e.bankMismatch = true; throw e; }
     const n = r.uv(), sig = (r.u8() << 8) | r.u8();
+    const smo = fmt === 12 || fmt === 13 ? r.uv() : null;
     const flags = fmt === 11 ? r.u8() : 0;
     if (flags > 15) throw bad('flags');
-    const mo = flags & 8 ? r.uv() : null;
-    const timed = fmt === 4 || fmt === 6 || fmt === 8 || fmt === 10 || !!(flags & 1), sim = fmt === 7 || fmt === 8, coop = fmt === 5 || fmt === 6;
+    const mo = flags & 8 ? r.uv() : smo;
+    const timed = fmt === 4 || fmt === 6 || fmt === 8 || fmt === 10 || fmt === 13 || !!(flags & 1), sim = fmt === 7 || fmt === 8 || fmt === 12 || fmt === 13, coop = fmt === 5 || fmt === 6;
     const sw2 = fmt === 9 || fmt === 10 || !!(flags & 2), zm = !!(flags & 4), f11 = fmt === 11;
     if (n > bank.length || bankSig(bank, n) !== sig) { const e = bad('bank'); e.bankMismatch = true; throw e; }
     const seed = r.uv() >>> 0, np = r.u8();
@@ -897,8 +913,10 @@
     if (sim) {
       const moves = readCoopMoves(r);
       if (r.left() !== 0) throw bad('trailing');
+      if (mo == null && moves.some(m => m.t === 4)) throw bad('type');
       const def = { seed, np, first, names, lay: { rows, cols, ents }, sim: 1, co: 1, t0 };
       if (tc) def.tc = tc;
+      if (mo != null) def.mo = mo;
       return { def, moves };
     }
     const nm = r.uv();

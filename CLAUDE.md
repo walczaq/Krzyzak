@@ -23,7 +23,7 @@ node test/engine_test.js             # generator, zasady, kody gier (rtFail: 0, 
 # testy w przeglądarce: najpierw serwery
 python3 -m http.server 8765 --bind 127.0.0.1 &  python3 test/mock_ntfy.py &
 python3 test/live_test.py; python3 test/clock_test.py; python3 test/coop_test.py; python3 test/ladder_test.py
-python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py
+python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py; python3 test/motto_test.py
 ```
 
 Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome`. Błędy ładowania fontów Google (ERR_TUNNEL) są normalne w piaskownicy.
@@ -48,7 +48,7 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome`. Błędy �
 ## Motta
 
 - `src/motta.txt`: linie `tekst|źródło`. Numer motta w kodzie gry to kolejność linii bez `#`, więc **dopisuj tylko na końcu**, nie zmieniaj i nie usuwaj.
-- Motto losuje się na Dużej i Olbrzymiej planszy (nie w Razem), gdy każda jego litera ma osobne pole na planszy. Krótkie motta z częstymi literami pasują najczęściej.
+- Motto losuje się na Dużej i Olbrzymiej planszy (w Razem także na 2×–4× Duża), gdy każda jego litera ma osobne pole na planszy. Krótkie motta z częstymi literami pasują najczęściej.
 - Tylko przysłowia, frazeologizmy i stare sentencje (bez współczesnych cytatów chronionych prawem autorskim); źródło tylko pewne.
 
 ## Kategorie
@@ -63,4 +63,4 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome`. Błędy �
 
 ## Kod gry (skrót)
 
-`src/core.js`: bank, generator, zasady, kody gier (formaty 3–11, opis przy `encodeGame`). Formaty: 3/4 zwykła/z zegarem (stare), 5/6 Razem na zmianę (stare), 7/8 Razem jednocześnie, 11 z bajtem flag (zegar, nowa wymiana, zmyłki). Zmiany zasad wprowadzaj tak, by stare kody grały po staremu (flaga albo nowy format).
+`src/core.js`: bank, generator, zasady, kody gier (formaty 3–11, opis przy `encodeGame`). Formaty: 3/4 zwykła/z zegarem (stare), 5/6 Razem na zmianę (stare), 7/8 Razem jednocześnie, 11 z bajtem flag (zegar, nowa wymiana, zmyłki, motto), 12/13 = 7/8 z mottem. Zmiany zasad wprowadzaj tak, by stare kody grały po staremu (flaga albo nowy format).

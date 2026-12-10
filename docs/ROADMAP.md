@@ -126,3 +126,5 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   mott z częstymi literami, więcej długich odpowiedzi, motto w Razem (osobne kodowanie ruchów).
 - 2026-12-10: Olbrzymia także w Razem: poziom 11 drabinki (po 4× Duża; kto doszedł do 4× Duża, ma go od razu).
   Kategorie mają ją wyłączoną (za mało haseł). Motto w Razem dalej do zrobienia.
+- 2026-12-10 (2): motto w Razem (Duża, 2×–4× Duża, Olbrzymia): format 12/13 = 7/8 z numerem motta, ruch zgadywania
+  (bit 3 w bajcie ruchu), zgadywać można w każdej chwili, drugi telefon widzi odgadnięte motto. Test: `test/motto_test.py`.

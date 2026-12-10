@@ -28051,15 +28051,18 @@ Ziarnko piasku na pustyni|frazeologizm
   // A move: { p, ts, t, ... }; ts = milliseconds since def.t0, always above every ts the phone has already seen, so a
   // move comes after everything its player could see. Every phone sorts the moves by (ts, p) and replays them; a move
   // that no longer fits (the other player took that tile or filled that cell a moment earlier) is skipped everywhere.
-  // t: 0 place { id: tile, k: cell } (checked at once: good stays, wrong costs a point), 1 swap { ids }, 2 hint, 3 end.
+  // t: 0 place { id: tile, k: cell } (checked at once: good stays, wrong costs a point), 1 swap { ids }, 2 hint, 3 end,
+  // 4 motto guess { ok } (head byte bit 3 set, bit 0 = right; only in games with a motto, formats 12 and 13).
   const RACK_CO = 6;
   const coopKey = m => m.p + ':' + m.ts;
   const coopSort = moves => moves.slice().sort((a, b) => a.ts - b.ts || a.p - b.p);
   function newCoopState(puz, def) {
     const { owner, deck } = dealBase(puz, def);
     const ids = deck.map((_, i) => i);
-    return { np: 2, sim: 1, owner, tiles: deck, rack: ids.slice(0, RACK_CO), deck: ids.slice(RACK_CO), scores: [0, 0], over: false, end: '',
-      last: null, history: [], dropped: [], start: null, limit: Infinity };
+    const st = { np: 2, sim: 1, owner, tiles: deck, rack: ids.slice(0, RACK_CO), deck: ids.slice(RACK_CO), scores: [0, 0], over: false, end: '',
+      last: null, history: [], dropped: [], start: null, limit: Infinity, mo: null };
+    if (def.mt) { const cells = mottoCells(puz, def.mt, def.seed); if (cells) st.mo = { text: def.mt, cells, set: new Set(cells), solved: -1 }; }
+    return st;
   }
   function applyCoop(puz, st, mv) {
     if (st.over) return null;
@@ -28071,6 +28074,7 @@ Ziarnko piasku na pustyni|frazeologizm
       res.slot = at;
       if (st.tiles[mv.id] === puz.letters.get(k).ch) {
         st.owner.set(k, p); res.cells.push(k); res.tiles = 1; res.pts = 1;
+        if (st.mo && st.mo.set.has(k)) { res.mo = 1; res.pts += 1; } // a numbered (motto) cell counts twice
         if (st.deck.length) st.rack[at] = st.deck.shift(); else st.rack.splice(at, 1);
         const x = puz.letters.get(k);
         for (const id of [x.a, x.d]) { if (!id) continue; const e = puz.byId.get(id); if (e.cells.every(c => st.owner.has(c))) { res.words.push(id); res.pts += e.ans.length; } }
@@ -28086,6 +28090,12 @@ Ziarnko piasku na pustyni|frazeologizm
       res.swapped = ids.length;
     } else if (mv.t === 2) { res.h = 1; res.pts = -HINT_COST; }
     else if (mv.t === 3) { st.over = true; st.end = 'quit'; }
+    else if (mv.t === 4) {
+      // motto guess (anyone, any time): right = +2 for each of its letters still missing, wrong = -2; once guessed, later guesses drop
+      if (!st.mo || st.mo.solved >= 0) return null;
+      if (mv.ok) { st.mo.solved = p; res.motto = 2 * st.mo.cells.filter(k => !st.owner.has(k)).length; res.pts = res.motto; }
+      else { res.mottoMiss = true; res.pts = -2; }
+    }
     else return null;
     st.scores[p] += res.pts;
     if (st.owner.size === puz.letters.size) { st.over = true; st.end = 'full'; }
@@ -28308,7 +28318,7 @@ Ziarnko piasku na pustyni|frazeologizm
     w.uv(list.length);
     let prev = 0;
     for (const m of list) {
-      w.u8((m.t & 3) | ((m.p ? 1 : 0) << 2)); w.uv(Math.max(0, m.ts - prev)); prev = Math.max(prev, m.ts);
+      w.u8(m.t === 4 ? 8 | (m.ok ? 1 : 0) | ((m.p ? 1 : 0) << 2) : (m.t & 3) | ((m.p ? 1 : 0) << 2)); w.uv(Math.max(0, m.ts - prev)); prev = Math.max(prev, m.ts);
       if (m.t === 0) { w.uv(m.id); w.uv(m.k); }
       else if (m.t === 1) { w.u8(m.ids.length); for (const i of m.ids) w.uv(i); }
     }
@@ -28319,10 +28329,12 @@ Ziarnko piasku na pustyni|frazeologizm
     const moves = [];
     let ts = 0;
     for (let i = 0; i < nm; i++) {
-      const head = r.u8(), t = head & 3, p = (head >> 2) & 1;
+      const head = r.u8(), p = (head >> 2) & 1, guess = !!(head & 8), t = guess ? 4 : head & 3;
+      if (head & 0xf0 || (guess && head & 2)) throw bad('type');
       ts += r.uv();
       const m = { p, ts, t };
-      if (t === 0) { m.id = r.uv(); m.k = r.uv(); }
+      if (guess) m.ok = head & 1;
+      else if (t === 0) { m.id = r.uv(); m.k = r.uv(); }
       else if (t === 1) { const c = r.u8(); if (!c || c > RACK_CO) throw bad('swap'); m.ids = []; for (let j = 0; j < c; j++) m.ids.push(r.uv()); }
       moves.push(m);
     }
@@ -28349,12 +28361,15 @@ Ziarnko piasku na pustyni|frazeologizm
   function encodeGame(bank, def, moves) {
     // format byte: 3 plain, 4 with a clock, 5 together in turns (first co-op version), 6 the same with a clock,
     // 7 together at the same time (shared rack), 8 the same with a team clock, 9 and 10 = 3 and 4 with the swap rule
-    // "new tiles never repeat a letter given back" (co-op 7 and 8 always have it)
+    // "new tiles never repeat a letter given back" (co-op 7 and 8 always have it); 12 and 13 = 7 and 8 with a motto
+    // (its number right after the bank signature)
     const w = writer(), n = bank.length, sig = bankSig(bank, n), timed = def.tc > 0, sim = !!def.sim && def.np === 2;
     // 11: plain or clocked games with a flags byte (1 clock, 2 new swap rule, 4 decoys, 8 motto: its number follows)
     // and cells as varints; a motto guess is a move whose head byte has bit 7 set (bit 0: the guess was right)
     const coop = !sim && def.co === 1 && def.np === 2, f11 = !sim && !coop;
-    w.u8(sim ? (timed ? 8 : 7) : coop ? (timed ? 6 : 5) : 11); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    const smo = sim && def.mo != null;
+    w.u8(sim ? (smo ? (timed ? 13 : 12) : timed ? 8 : 7) : coop ? (timed ? 6 : 5) : 11); w.uv(n); w.u8(sig >> 8); w.u8(sig);
+    if (smo) w.uv(def.mo);
     const mo = f11 && def.mo != null;
     if (f11) { w.u8((timed ? 1 : 0) | (def.sw2 ? 2 : 0) | (def.zm ? 4 : 0) | (mo ? 8 : 0)); if (mo) w.uv(def.mo); }
     w.uv(def.seed >>> 0); w.u8(def.np); if (def.np === 2) w.u8(def.first === 1 ? 1 : 0);
@@ -28381,12 +28396,13 @@ Ziarnko piasku na pustyni|frazeologizm
     if (fnv16(body) !== sum) throw bad('checksum');
     const r = reader(body);
     const fmt = r.u8();
-    if (fmt < FMT || fmt > 11) { const e = bad('format'); if (fmt > 11 && fmt < 16) e.bankMismatch = true; throw e; }
+    if (fmt < FMT || fmt > 13) { const e = bad('format'); if (fmt > 13 && fmt < 20) e.bankMismatch = true; throw e; }
     const n = r.uv(), sig = (r.u8() << 8) | r.u8();
+    const smo = fmt === 12 || fmt === 13 ? r.uv() : null;
     const flags = fmt === 11 ? r.u8() : 0;
     if (flags > 15) throw bad('flags');
-    const mo = flags & 8 ? r.uv() : null;
-    const timed = fmt === 4 || fmt === 6 || fmt === 8 || fmt === 10 || !!(flags & 1), sim = fmt === 7 || fmt === 8, coop = fmt === 5 || fmt === 6;
+    const mo = flags & 8 ? r.uv() : smo;
+    const timed = fmt === 4 || fmt === 6 || fmt === 8 || fmt === 10 || fmt === 13 || !!(flags & 1), sim = fmt === 7 || fmt === 8 || fmt === 12 || fmt === 13, coop = fmt === 5 || fmt === 6;
     const sw2 = fmt === 9 || fmt === 10 || !!(flags & 2), zm = !!(flags & 4), f11 = fmt === 11;
     if (n > bank.length || bankSig(bank, n) !== sig) { const e = bad('bank'); e.bankMismatch = true; throw e; }
     const seed = r.uv() >>> 0, np = r.u8();
@@ -28405,8 +28421,10 @@ Ziarnko piasku na pustyni|frazeologizm
     if (sim) {
       const moves = readCoopMoves(r);
       if (r.left() !== 0) throw bad('trailing');
+      if (mo == null && moves.some(m => m.t === 4)) throw bad('type');
       const def = { seed, np, first, names, lay: { rows, cols, ents }, sim: 1, co: 1, t0 };
       if (tc) def.tc = tc;
+      if (mo != null) def.mo = mo;
       return { def, moves };
     }
     const nm = r.uv();
@@ -28450,7 +28468,7 @@ const META = (() => { try { return JSON.parse(document.getElementById('meta').te
 const LEVELS = new Uint8Array(BANK.length).fill(3);
 // mottos (src/motta.txt): [text, source]; the number in a game code is the index here, so the list only grows
 const MOTTA = document.getElementById('motta').textContent.split('\n').filter(l => l.trim() && l[0] !== '#').map(l => l.split('|').map(x => x.trim()));
-const MOTTO_SIZES = new Set(['L', 'G']);
+const MOTTO_SIZES = new Set(['L', 'G', 'X2', 'X3', 'X4']);
 if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < META.lv.length; i++) LEVELS[i] = +META.lv[i] || 3;
 const THEMES = (META && Array.isArray(META.th) ? META.th : []).map(t => {
   const mask = new Uint8Array(BANK.length); let i = 0;
@@ -28547,7 +28565,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Komplet:</b> wszystkie 5 kafelków dobrze w jednym ruchu daje <b>+10</b>.</li>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka (zawsze na inne litery niż oddane) i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
-<li><b>Motto</b> (Duża i Olbrzymia plansza): pola z małymi cyferkami składają się w przysłowie, sentencję albo frazeologizm, widoczne pod planszą. Kafelek w polu z cyferką liczy się <b>podwójnie</b>. W swojej turze możesz <b>zgadnąć</b> całe motto: trafione daje <b>+2</b> za każdą jego literę, której jeszcze nie ma na planszy, pudło <b>−2</b>. Zgadywanie kończy turę.</li>
+<li><b>Motto</b> (Duża, Olbrzymia, a w Razem też 2×–4× Duża): pola z małymi cyferkami składają się w przysłowie, sentencję albo frazeologizm, widoczne pod planszą. Kafelek w polu z cyferką liczy się <b>podwójnie</b>. Możesz <b>zgadnąć</b> całe motto (w zwykłej grze w swojej turze, i to kończy turę; w Razem w każdej chwili): trafione daje <b>+2</b> za każdą jego literę, której jeszcze nie ma na planszy, pudło <b>−2</b>.</li>
 <li><b>Olbrzymia plansza</b> (13 × 14) ma długie odpowiedzi, do 12 liter. Przybliżasz ją dwoma palcami albo przyciskiem ⊕ u góry.</li>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
 <li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria pojawia się na liście, gdy ma co najmniej 3000 haseł. Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). Kategorie są zawsze na poziomie ultra: to hasła dla znawców tematu.</li>
@@ -28784,9 +28802,9 @@ async function makeDef(np, first, names, size, c) {
     const opts = t ? { theme: t.mask, key: t.id } : { level: lad ? lad.lv : (c && c.lv) || 3, levels: LEVELS, key: 'lv' };
     const lay = K.generate(BANK, size, seed, seen, opts);
     if (lay) {
-      // a motto on large boards (not playing together): some board lacks the letters of every motto; try a few
-      const mo = lad || !MOTTO_SIZES.has(size) ? null : pickMotto(lay, seed);
-      if (MOTTO_SIZES.has(size) && !lad && mo == null && i < 3) continue;
+      // a motto on large boards: some board lacks the letters of every motto; try a few
+      const mo = !MOTTO_SIZES.has(size) ? null : pickMotto(lay, seed);
+      if (MOTTO_SIZES.has(size) && mo == null && i < 3) continue;
       $('toast').classList.remove('on');
       const def = { seed, np, first, names, lay, sw2: 1 };
       if (mo != null) { def.mo = mo; def.mt = MOTTA[mo][0]; LS.set('krzk3:mo', JSON.stringify([mo, ...recentMotta()].slice(0, 60))); }
@@ -29400,14 +29418,15 @@ function flash(pop, miss, last) {
 }
 // the motto strip under the board: the saying's letters fill in as their cells are filled; whole once guessed or at the end
 function paintMotto() {
-  const m = $('motto'), mo = G.st && !G.st.sim ? G.st.mo : null;
+  const m = $('motto'), mo = G.st ? G.st.mo : null;
   m.hidden = !mo;
   if (!mo) return;
   const src = (MOTTA[G.def.mo] || [])[1] || '';
   const whole = mo.solved >= 0 || G.st.over;
   m.classList.toggle('done', whole);
   if (whole) {
-    m.innerHTML = `<div class="mw">„${esc(mo.text)}”<small>${esc(src)}${mo.solved >= 0 && G.st.np === 2 ? ` · odgadł${mo.solved === myP() ? 'eś' : ': ' + esc(nameOfP(mo.solved))}` : ''}</small></div>`;
+    const who = mo.solved < 0 || G.st.np !== 2 ? '' : mo.solved === (G.st.sim ? G.seat : myP()) ? ' · odgadłeś' : ' · odgadł(a): ' + esc(G.st.sim ? G.names[mo.solved] || '' : nameOfP(mo.solved));
+    m.innerHTML = `<div class="mw">„${esc(mo.text)}”<small>${esc(src)}${who}</small></div>`;
     return;
   }
   let i = 0;
@@ -29422,14 +29441,15 @@ function paintMotto() {
 function guessMotto() {
   if (!G || !myTurn() || !G.st.mo || G.st.mo.solved >= 0) return;
   const left = G.st.mo.cells.filter(k => !G.st.owner.has(k)).length;
-  openSheet('Zgadnij motto', `<p>Wpisz całe motto (wielkość liter, spacje i przecinki się nie liczą). Trafione: <b>+${2 * left}</b> (2 za każdą brakującą literę). Pudło: <b>−2</b>. Zgadywanie kończy ruch.</p>
+  openSheet('Zgadnij motto', `<p>Wpisz całe motto (wielkość liter, spacje i przecinki się nie liczą). Trafione: <b>+${2 * left}</b> (2 za każdą brakującą literę). Pudło: <b>−2</b>.${G.st.sim ? '' : ' Zgadywanie kończy ruch.'}</p>
     <input id="moIn" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:100%;font-size:17px;padding:10px;margin:6px 0 12px">
     <button class="btn pri" type="button" id="moGo" style="width:100%">Zgadnij</button>`);
   const inp = $('moIn'); setTimeout(() => inp.focus(), 50);
   const go = () => {
     const v = K.mottoLetters(inp.value); if (!v) return;
     const ok = v === K.mottoLetters(G.st.mo.text) ? 1 : 0;
-    closeSheet(); commit({ t: 4, ok });
+    closeSheet();
+    if (G.st.sim) commitSim({ t: 4, ok }); else commit({ t: 4, ok });
   };
   $('moGo').onclick = go; inp.onkeydown = e => { if (e.key === 'Enter') go(); };
 }
@@ -29488,6 +29508,8 @@ function commitSim(mv) {
     if (res.words.length) toast(`${res.words.length > 1 ? 'Hasła' : 'Hasło'} ${res.words.map(id => G.puz.byId.get(id).ans).join(', ')}! +${res.pts}`, 2200);
     else if (res.miss) toast(`Nie pasuje: −${K.WRONG_COST}`, 1500);
   } else if (res && res.t === 1) toast(`Wymiana: ${res.swapped} ${plural(res.swapped, 'kafelek', 'kafelki', 'kafelków')}`, 1800);
+  else if (res && res.t === 4) toast(res.motto != null ? `Motto odgadnięte! +${res.motto}` : 'Pudło w motcie: −2', 2600);
+  else if (!res && mv.t === 4) toast('Motto już odgadnięte.', 2000);
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
   if (G.st.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1200);
@@ -29530,7 +29552,9 @@ function simMerge(moves, fromPoll) {
     const theirs = fresh.filter(r => r.p !== G.seat && r.t === 0);
     if (theirs.length) moveAlert(`${rivalName()}: ${theirs.filter(r => r.tiles).length} ${plural(theirs.filter(r => r.tiles).length, 'kafelek', 'kafelki', 'kafelków')} na planszy`, false, true);
     const words = fresh.filter(r => r.p !== G.seat).flatMap(r => r.words);
-    if (lost.length) toast(`Ten kafelek wziął już ${rivalName()}.`, 2200);
+    const solved = fresh.find(r => r.p !== G.seat && r.t === 4 && r.motto != null);
+    if (solved) { toast(`${rivalName()} odgadł(a) motto! +${solved.motto}`, 3000); moveAlert(`${rivalName()} odgadł(a) motto`, false, true); }
+    else if (lost.length) toast(`Ten kafelek wziął już ${rivalName()}.`, 2200);
     else if (words.length) toast(`${rivalName()}: ${words.map(id => G.puz.byId.get(id).ans).join(', ')}!`, 2200);
   }
   if (G.st.over && !oldSt.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1400);
