@@ -2,6 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
+<meta name="krz-build" content="@@BUILD@@">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f0f10">
 <meta name="description" content="Krzyżak: skandynawka na kafelkach dla dwojga. Gracie na żywo, każdy na swoim telefonie.">
@@ -216,6 +217,8 @@ body.ingame{overflow:hidden}
 .big{font-size:clamp(28px,7vw,40px);line-height:1.05;margin:6px 0 4px;font-weight:800;text-wrap:balance}
 h4{margin:14px 0 6px;font-size:17px}
 @media (min-width:700px){.sheet{align-items:center}.sheetIn{border-radius:18px;border:3px solid var(--ink)}}
+.upd{position:fixed;left:8px;right:8px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;background:#e7c94a;color:#141414;border-radius:12px;padding:10px 12px;display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;line-height:1.25;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.upd[hidden]{display:none}.upd button{flex:none;background:#141414;color:#fff;border:0;border-radius:10px;padding:9px 14px;font:inherit}
 .toast{position:fixed;left:50%;top:60px;transform:translate(-50%,-10px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:700;font-size:15px;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none;z-index:40;max-width:min(92vw,520px);text-align:center;line-height:1.3}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){.spider,.c.miss,.c.pop span{animation:none}.toast,.tl{transition:none}}
@@ -321,6 +324,7 @@ h4{margin:14px 0 6px;font-size:17px}
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="upd" id="upd" role="alert" hidden><span>Jest nowa wersja Krzyżaka. Odśwież, żeby oba telefony grały tak samo.</span><button type="button" id="updBtn">Odśwież</button></div>
 
 <script type="text/plain" id="bank">
 @@BANK@@
@@ -847,6 +851,7 @@ function roomMessage(rid, d, fromPoll) {
     if (NET && NET.rid === rid && (d.at > (NET.serverAt || 0) || (d.at === NET.serverAt && d.n > NET.serverN))) { NET.serverAt = d.at; NET.serverN = d.n; }
     if (Array.isArray(d.nm)) d.nm.forEach((nm, s) => { if (s !== r.seat || !r.names[s]) setName(s, nm); });
     const mine = d.at === r.at && r.code ? decodeSafe(r.code) : null, theirs = mine && !mine.err && mine.def.sim ? decodeSafe(d.g) : null;
+    if (mine && !mine.err && mine.def.sim && (!theirs || theirs.err)) checkUpdate(true); // the partner's game does not read here: maybe a newer version
     if (theirs && !theirs.err && theirs.def.sim && theirs.def.seed === mine.def.seed) {
       // the same game played together: keep every move from both phones
       keysIn(theirs.moves);
@@ -858,6 +863,7 @@ function roomMessage(rid, d, fromPoll) {
       }
     } else if (d.at > (r.at || 0) || (d.at === r.at && d.n > r.n)) {
       const g = decodeSafe(d.g);
+      if (!g || g.err) checkUpdate(true);
       if (g && g.err === 'bank') { if (!fromPoll || !r.code) toast('Ta gra jest z nowszej wersji Krzyżaka. Odśwież stronę.', 5000); }
       else if (g && g.moves.length === d.n) { prev = { at: r.at, n: r.n }; r.code = d.g; r.at = d.at; r.n = d.n; adopted = g; dirty = true; if (d.c) r.c = cleanChoice(d.c); }
     } else if (d.at === r.at && d.n === r.n && d.g !== r.code && r.code) {
@@ -867,7 +873,7 @@ function roomMessage(rid, d, fromPoll) {
       if (g && !g.err && g.moves.length === d.n && tsOf(g) < tsOf(mine)) { prev = { at: r.at, n: r.n - 1 }; r.code = d.g; adopted = g; dirty = true; }
     }
   } else if (d.t === 'cm' && typeof d.m === 'string' && d.at === r.at && r.code) {
-    let pk = null; try { pk = K.decodeCoopMoves(d.m); } catch (e) {}
+    let pk = null; try { pk = K.decodeCoopMoves(d.m); } catch (e) { checkUpdate(true); }
     const mine = pk && decodeSafe(r.code);
     if (mine && !mine.err && mine.def.sim && pk.seed === mine.def.seed) {
       keysIn(pk.moves);
@@ -1061,8 +1067,23 @@ async function askNotify() {
   toast(p === 'granted' ? 'Gdy gra jest w tle, dostaniesz powiadomienie o ruchu.' : 'Powiadomienia są zablokowane w ustawieniach przeglądarki.', 4000);
 }
 function notifyTurn() { if (document.visibilityState !== 'visible') document.title = '● Twój ruch · Krzyżak'; }
+// a page left open for hours may be older than the partner's: compare its build id with the server's copy and offer a reload
+const BUILD = (document.querySelector('meta[name="krz-build"]') || {}).content || '';
+let updAt = 0;
+async function checkUpdate(force) {
+  if (!BUILD || BUILD[0] === '@' || (!force && Date.now() - updAt < 120000)) return;
+  updAt = Date.now();
+  try {
+    const t = await (await fetch(location.pathname + '?v=' + Date.now(), { cache: 'no-store' })).text();
+    const m = t.match(/name="krz-build" content="([0-9a-f]+)"/);
+    if (m && m[1] !== BUILD) $('upd').hidden = false;
+  } catch (e) {}
+}
+$('updBtn').onclick = () => location.reload();
+setInterval(() => document.visibilityState === 'visible' && checkUpdate(), 300000);
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') {
+    checkUpdate();
     document.title = TITLE;
     if (NET && NET.alive) { poll(NET, false); if (!NET.es) connect(NET); flushPending(NET); }
   }
@@ -1856,7 +1877,7 @@ function route() {
 addEventListener('hashchange', route);
 buildMini(); renderLobby(); route();
 setInterval(() => { if (!G) renderLobby(); }, 60000);
-window.__krz = { get G() { return G; }, get NET() { return NET; }, BANK, K, LEVELS, THEMES, me, hiMsg };
+window.__krz = { get G() { return G; }, get NET() { return NET; }, BANK, K, LEVELS, THEMES, me, hiMsg, checkUpdate };
 window.__krzOK = true;
 }
 </script>
