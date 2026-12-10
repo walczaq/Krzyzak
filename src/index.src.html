@@ -254,11 +254,12 @@ h4{margin:14px 0 6px;font-size:17px}
       <p class="tag">Połączcie umysły i wejdźcie na wyższe poziomy. Ułożona cała plansza otwiera następny.</p>
       <div class="seg s5 lad" id="ladSeg"></div><p class="tag" id="ladNote" hidden></p></div>
       <div id="sizeBox"><div class="lbl">Plansza</div>
-      <div class="seg s4" id="sizeSeg">
+      <div class="seg s5" id="sizeSeg">
         <button type="button" data-v="S">Mała<small>7 × 8</small></button>
         <button type="button" data-v="M">Średnia<small>8 × 10</small></button>
         <button type="button" data-v="L">Duża<small>9 × 10</small></button>
         <button type="button" data-v="G">Olbrzymia<small>13 × 14</small></button>
+        <button type="button" data-v="G2">2× Olbrz.<small>13 × 28</small></button>
       </div><p class="tag" id="sizeNote" hidden></p></div>
       <div class="lbl">Kategoria</div>
       <div class="chips" id="themeSeg"></div>
@@ -343,7 +344,7 @@ const META = (() => { try { return JSON.parse(document.getElementById('meta').te
 const LEVELS = new Uint8Array(BANK.length).fill(3);
 // mottos (src/motta.txt): [text, source]; the number in a game code is the index here, so the list only grows
 const MOTTA = document.getElementById('motta').textContent.split('\n').filter(l => l.trim() && l[0] !== '#').map(l => l.split('|').map(x => x.trim()));
-const MOTTO_SIZES = new Set(['L', 'G', 'X2', 'X3', 'X4']);
+const MOTTO_SIZES = new Set(['L', 'G', 'G2', 'X2', 'X3', 'X4']);
 if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < META.lv.length; i++) LEVELS[i] = +META.lv[i] || 3;
 const THEMES = (META && Array.isArray(META.th) ? META.th : []).map(t => {
   const mask = new Uint8Array(BANK.length); let i = 0;
@@ -360,10 +361,10 @@ const LADDER = [null,
   { s: 'T3', lv: 1, name: '3 × 3' }, { s: 'T4', lv: 1, name: '4 × 4' }, { s: 'T5', lv: 1, name: '5 × 5' },
   { s: 'T6', lv: 2, name: '6 × 6' }, { s: 'S', lv: 2, name: 'Mała' }, { s: 'M', lv: 2, name: 'Średnia' },
   { s: 'L', lv: 3, name: 'Duża' }, { s: 'X2', lv: 3, name: '2× Duża' }, { s: 'X3', lv: 4, name: '3× Duża' }, { s: 'X4', lv: 4, name: '4× Duża' },
-  { s: 'G', lv: 4, name: 'Olbrzymia' }];
+  { s: 'G', lv: 4, name: 'Olbrzymia' }, { s: 'G2', lv: 4, name: '2× Olbrzymia' }];
 // the giant board came after the ladder was played: who reached 4× Duża has it open already
 const LTOP = LADDER.length - 1;
-const coTop = () => { const t = Math.max(1, Math.min(LTOP, +LS.get('krzk3:coTop') || 1)); return t === LTOP - 1 ? LTOP : t; };
+const coTop = () => { const t = Math.max(1, Math.min(LTOP, +LS.get('krzk3:coTop') || 1)); return t === 10 ? 11 : t; };
 const ladderOf = lay => { const k = K.sizeOf(lay), i = LADDER.findIndex(x => x && x.s === k); return i > 0 ? i : 0; };
 // highest ladder level a category can fill with its own clues (src/rozmiary_kategorii.txt); the general category has no limit
 const capOf = th => { const t = th ? themeOf(th) : null; const i = t && t.cap ? LADDER.findIndex(x => x && x.s === t.cap) : -1; return i > 0 ? i : t && t.cap === '-' ? 0 : LTOP; };
@@ -387,7 +388,7 @@ const LS = {
   del(k) { try { localStorage.removeItem(k); } catch (e) {} },
   json(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
 };
-const SIZEL = { S: 'mała', M: 'średnia', L: 'duża', G: 'olbrzymia', T3: '3 × 3', T4: '4 × 4', T5: '5 × 5', T6: '6 × 6', X2: '2× duża', X3: '3× duża', X4: '4× duża' };
+const SIZEL = { S: 'mała', M: 'średnia', L: 'duża', G: 'olbrzymia', G2: '2× olbrzymia', T3: '3 × 3', T4: '4 × 4', T5: '5 × 5', T6: '6 × 6', X2: '2× duża', X3: '3× duża', X4: '4× duża' };
 const KEYRE = /^[a-ząćęłńóśźżqvx]$/i;
 const EMOJI_RE = (() => { try { return new RegExp('^(?:\\p{Extended_Pictographic}|\\uFE0F|\\u200D)+$', 'u'); } catch (e) { return new RegExp('^(?:' + K.PIC_SET + '|\\uFE0F|\\u200D)+$'); } })();
 const orv = (v, d) => (v != null ? v : d); // a ?? b for older iPhones
@@ -400,7 +401,7 @@ const SRV = (() => { try { const u = new URLSearchParams(location.search).get('s
 const TOPIC = rid => 'krzyzak-' + rid;
 const me = {
   name: cleanName(LS.get('krzk3:me')),
-  size: ['S', 'M', 'L', 'G'].includes(LS.get('krzk3:size')) ? LS.get('krzk3:size') : 'M',
+  size: ['S', 'M', 'L', 'G', 'G2'].includes(LS.get('krzk3:size')) ? LS.get('krzk3:size') : 'M',
   th: themeOf(LS.get('krzk3:th')) ? LS.get('krzk3:th') : '',
   lv: [1, 2, 3, 4].includes(+LS.get('krzk3:lv')) ? +LS.get('krzk3:lv') : 3,
   tc: TCS.includes(+LS.get('krzk3:tc')) ? +LS.get('krzk3:tc') : 0,
@@ -441,7 +442,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Wymień</b> zamienia wybrane kafelki na nowe z worka (zawsze na inne litery niż oddane) i kończy turę. <b>Podpowiedź</b> pokazuje, gdzie pasuje jeden kafelek, za 2 punkty. Bez kafelków na planszy przycisk Zatwierdź zmienia się w <b>Pas</b>.</li>
 <li>Gra kończy się, gdy plansza jest pełna albo gdy przez 6 tur nikt nie położy kafelka.</li>
 <li><b>Motto</b> (Duża, Olbrzymia, a w Razem też 2×–4× Duża): pola z małymi cyferkami składają się w przysłowie, sentencję albo frazeologizm, widoczne pod planszą. Kafelek w polu z cyferką liczy się <b>podwójnie</b>. Możesz <b>zgadnąć</b> całe motto (w zwykłej grze w swojej turze, i to kończy turę; w Razem w każdej chwili): trafione daje <b>+2</b> za każdą jego literę, której jeszcze nie ma na planszy, pudło <b>−2</b>.</li>
-<li><b>Olbrzymia plansza</b> (13 × 14) ma długie odpowiedzi, do 12 liter. Przybliżasz ją dwoma palcami albo przyciskiem ⊕ u góry.</li>
+<li><b>Olbrzymia plansza</b> (13 × 14) i <b>2× Olbrzymia</b> (13 × 28, przewijana w dół) mają długie odpowiedzi, do 12 liter. Przybliżasz je dwoma palcami albo przyciskiem ⊕ u góry.</li>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
 <li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria pojawia się na liście, gdy ma co najmniej 3000 haseł. Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). Kategorie są zawsze na poziomie ultra: to hasła dla znawców tematu.</li>
 <li><b>Razem</b> (gra na żywo): jeden wspólny stojak z 6 kafelkami i bez tur, kładziecie kiedy chcecie. Każdy kafelek sprawdza się od razu: dobry zostaje, zły wraca (−1). Punkty i czas są wspólne. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo. <b>Przeciwko sobie</b>: ruch na zmianę, wygrywa ten, kto ma więcej punktów.</li>
@@ -580,8 +581,8 @@ function choiceButtons(c) {
 }
 function renderLobby() {
   const thSel = !!themeOf(me.th);
-  for (const b of $('sizeSeg').children) { b.setAttribute('aria-pressed', String(b.dataset.v === me.size && !(thSel && b.dataset.v === 'G'))); b.classList.toggle('dim', thSel && b.dataset.v === 'G'); }
-  $('sizeNote').hidden = !(thSel && me.size === 'G'); $('sizeNote').textContent = G_MSG;
+  for (const b of $('sizeSeg').children) { const big = b.dataset.v[0] === 'G'; b.setAttribute('aria-pressed', String(b.dataset.v === me.size && !(thSel && big))); b.classList.toggle('dim', thSel && big); }
+  $('sizeNote').hidden = !(thSel && me.size[0] === 'G'); $('sizeNote').textContent = G_MSG;
   $('themeSeg').innerHTML = choiceButtons(me);
   const thOn = !!themeOf(me.th);
   $('lvlBox').hidden = !!me.co; $('thNote').hidden = !(thOn && me.co);
@@ -632,7 +633,7 @@ $('gameList').addEventListener('click', async e => {
 $('sizeSeg').onclick = e => {
   const b = e.target.closest('button'); if (!b) return;
   me.size = b.dataset.v; LS.set('krzk3:size', me.size);
-  if (me.size === 'G' && themeOf(me.th)) { me.th = ''; LS.set('krzk3:th', ''); toast(G_MSG, 4000); }
+  if (me.size[0] === 'G' && themeOf(me.th)) { me.th = ''; LS.set('krzk3:th', ''); toast(G_MSG, 4000); }
   renderLobby();
 };
 $('themeSeg').onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; me.th = b.dataset.th; LS.set('krzk3:th', me.th); renderLobby(); };
@@ -662,13 +663,13 @@ function pickMotto(lay, seed) {
   const fresh = ok.filter(i => !recent.has(i)), from = fresh.length ? fresh : ok;
   return from.length ? from[seed % from.length] : null;
 }
-const G_MSG = 'Olbrzymia plansza jest tylko w kategorii Ogólna: kategorie mają za mało haseł, żeby ją zapełnić.';
+const G_MSG = 'Olbrzymie plansze są tylko w kategorii Ogólna: kategorie mają za mało haseł, żeby je zapełnić.';
 async function makeDef(np, first, names, size, c) {
-  if (size === 'G' && c && c.th && !(c.co && LADDER[c.cl])) { toast(G_MSG, 5000); return null; }
+  if (size[0] === 'G' && c && c.th && !(c.co && LADDER[c.cl])) { toast(G_MSG, 5000); return null; }
   const lad = c && c.co && LADDER[c.cl] ? LADDER[c.cl] : null;
   if (lad && c.th && c.cl > capOf(c.th)) { toast('W tej kategorii jest za mało haseł na tak dużą planszę. Wybierz niższy poziom.', 5000); return null; }
   if (lad) size = lad.s;
-  toast(K.SIZES[size] && K.SIZES[size].R > 12 ? 'Układam dużą krzyżówkę, to potrwa kilka sekund…' : 'Układam krzyżówkę z nowych haseł…', 15000);
+  toast(size === 'G2' ? 'Układam podwójną olbrzymią krzyżówkę, to potrwa kilka sekund…' : K.SIZES[size] && K.SIZES[size].R > 12 ? 'Układam dużą krzyżówkę, to potrwa kilka sekund…' : 'Układam krzyżówkę z nowych haseł…', 30000);
   await new Promise(r => setTimeout(r, 30));
   const seen = seenMap();
   for (let i = 0; i < 6; i++) {
@@ -1719,14 +1720,14 @@ function newRoomSheet() {
   const rc = (store.room(G.rid) || {}).c || {};
   const c = { th: themeOf(rc.th) ? rc.th : '', lv: rc.lv || me.lv, tc: TCS.includes(rc.tc) ? rc.tc : 0, co: (G.def ? G.def.co === 1 : rc.co === 1) ? 1 : 0,
     cl: Math.max(1, Math.min(coTop(), rc.cl || (G.def ? ladderOf(G.def.lay) : 0) || me.cl)), zm: G.def && G.def.zm ? 1 : rc.zm ? 1 : 0 };
-  { const s0 = G.def && G.def.co !== 1 ? K.sizeOf(G.def.lay) : me.size; c.sz = ['S', 'M', 'L', 'G'].includes(s0) ? s0 : 'M'; }
+  { const s0 = G.def && G.def.co !== 1 ? K.sizeOf(G.def.lay) : me.size; c.sz = ['S', 'M', 'L', 'G', 'G2'].includes(s0) ? s0 : 'M'; }
   const draw = () => {
     c.cl = Math.max(1, Math.min(c.cl, capOf(c.th) || 1));
     $('sheetBody').innerHTML = `<div class="lbl">Kategoria</div><div class="chips" data-k="th">${choiceButtons(c)}</div>
       ${c.co ? `<div class="lbl">Poziom drużyny</div><div class="seg s5 lad" data-k="cl">${ladderButtons(c.cl, coTop(), capOf(c.th))}</div>${capNote(c.th) ? `<p class="tag">${esc(capNote(c.th))}</p>` : ''}` : ''}
       ${c.co ? (themeOf(c.th) ? '<p class="tag">W kategorii wszystkie hasła są na poziomie ultra.</p>' : '') : `<div class="lbl">${themeOf(c.th) ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom'}</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${themeOf(c.th) ? v === 4 : c.lv === v}"${themeOf(c.th) && v !== 4 ? ' class="dim"' : ''}>${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
       <div class="lbl">Gra</div><div class="seg s2" data-k="co"><button type="button" data-v="0" aria-pressed="${!c.co}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.co}">Razem<small>wspólne kafelki</small></button></div>
-      ${c.co ? '' : `<div class="lbl">Plansza</div><div class="seg s4" data-k="sz">${[['S', 'Mała', '7 × 8'], ['M', 'Średnia', '8 × 10'], ['L', 'Duża', '9 × 10'], ['G', 'Olbrzymia', '13 × 14']].map(([v, n, d]) => `<button type="button" data-v="${v}" aria-pressed="${c.sz === v && !(themeOf(c.th) && v === 'G')}"${themeOf(c.th) && v === 'G' ? ' class="dim"' : ''}>${n}<small>${d}</small></button>`).join('')}</div>`}
+      ${c.co ? '' : `<div class="lbl">Plansza</div><div class="seg s5" data-k="sz">${[['S', 'Mała', '7 × 8'], ['M', 'Średnia', '8 × 10'], ['L', 'Duża', '9 × 10'], ['G', 'Olbrzymia', '13 × 14'], ['G2', '2× Olbrz.', '13 × 28']].map(([v, n, d]) => `<button type="button" data-v="${v}" aria-pressed="${c.sz === v && !(themeOf(c.th) && v[0] === 'G')}"${themeOf(c.th) && v[0] === 'G' ? ' class="dim"' : ''}>${n}<small>${d}</small></button>`).join('')}</div>`}
       <div class="lbl">${c.co ? 'Czas (wspólny)' : 'Czas (każdy gracz)'}</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
       ${c.co ? '' : `<div class="lbl">Końcówka</div><div class="seg s2" data-k="zm"><button type="button" data-v="0" aria-pressed="${!c.zm}">Zwykła<small>bez niespodzianek</small></button><button type="button" data-v="1" aria-pressed="${!!c.zm}">Ze zmyłkami<small>kafelki-pułapki</small></button></div>
       <p class="tag">Zmyłki: gdy worek się skończy, część kafelków nigdzie nie pasuje. Zostawiona +1, położona −1. Szczegóły w Zasadach.</p>`}
@@ -1740,8 +1741,8 @@ function newRoomSheet() {
     const k = b.parentElement && b.parentElement.dataset.k;
     if (b.disabled) return;
     if (k === 'lv' && themeOf(c.th)) { if (+b.dataset.v === 4) return; c.th = ''; toast(ULTRA_MSG, 3500); }
-    if (k === 'sz' && b.dataset.v === 'G' && themeOf(c.th)) { c.th = ''; toast(G_MSG, 4000); }
-    if (k === 'th') { c.th = b.dataset.th; if (themeOf(c.th) && c.sz === 'G') c.sz = 'L'; } else if (k === 'sz') c.sz = b.dataset.v; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'co') c.co = +b.dataset.v ? 1 : 0; else if (k === 'cl') c.cl = +b.dataset.v; else if (k === 'zm') c.zm = +b.dataset.v ? 1 : 0; else return;
+    if (k === 'sz' && b.dataset.v[0] === 'G' && themeOf(c.th)) { c.th = ''; toast(G_MSG, 4000); }
+    if (k === 'th') { c.th = b.dataset.th; if (themeOf(c.th) && c.sz[0] === 'G') c.sz = 'L'; } else if (k === 'sz') c.sz = b.dataset.v; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'co') c.co = +b.dataset.v ? 1 : 0; else if (k === 'cl') c.cl = +b.dataset.v; else if (k === 'zm') c.zm = +b.dataset.v ? 1 : 0; else return;
     draw();
   };
 }

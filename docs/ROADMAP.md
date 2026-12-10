@@ -128,3 +128,6 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   Kategorie mają ją wyłączoną (za mało haseł). Motto w Razem dalej do zrobienia.
 - 2026-12-10 (2): motto w Razem (Duża, 2×–4× Duża, Olbrzymia): format 12/13 = 7/8 z numerem motta, ruch zgadywania
   (bit 3 w bajcie ruchu), zgadywać można w każdej chwili, drugi telefon widzi odgadnięte motto. Test: `test/motto_test.py`.
+- 2026-12-10 (3): 2× Olbrzymia (G2, 13 × 28 z dwóch pasów olbrzymiej), w zwykłej grze i w Razem (poziom 12). Olbrzymie
+  układają się ok. 5× szybciej (krótszy limit kroków na jedno wypełnienie, jedna długa odpowiedź na start zamiast dwóch:
+  G ok. 0,1–1,2 s, G2 ok. 0,3–0,7 s w node). +90 par (`33_dlugie.txt`), +116 mott (razem 256).

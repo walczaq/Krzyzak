@@ -73,7 +73,9 @@
     T6: { R: 7, C: 7, max1: 5, max2: 7, q: 0.15 },
     X2: { R: 20, C: 9, max1: 20, max2: 24, q: 0.15, open: true },
     X3: { R: 30, C: 9, bands: [20, 10] },
-    X4: { R: 40, C: 9, bands: [20, 20] }
+    X4: { R: 40, C: 9, bands: [20, 20] },
+    // two giant boards stacked (13 wide, 28 rows), built band by band like the tall ladder boards
+    G2: { R: 28, C: 13, bands: [14, 14] }
   };
   const idxCache = new WeakMap();
   // allow(i): which entries may be used; mult(i): how strongly the filler steers towards an entry (theme, difficulty);
@@ -126,11 +128,12 @@
     }
     return list[Math.floor(rng() * list.length)];
   }
-  // one long answer across (from the frame on the left, in a random row) and one down (from the top, in a random column),
+  // one long answer, across (from the frame on the left, in a random row) or down (from the top, in a random column);
+  // the two-answer variant: one across and one down,
   // crossing on a shared letter; a clue cell is forced right after each unless it reaches the edge. null: none fits.
   function placeLong(bank, idx, R, C, rng) {
     const L = idx.long; if (!L || L.length < 2) return null;
-    const two = rng() < 0.5;
+    const two = false; // two crossing long answers made some fills take many times longer; one is enough
     for (let t = 0; t < 40; t++) {
       const a = bank[L[Math.floor(rng() * L.length)]].s, d = two ? bank[L[Math.floor(rng() * L.length)]].s : '';
       if (!two) {
@@ -160,7 +163,7 @@
     const hClued = Array.from({ length: R }, () => new Array(C).fill(false));
     const qRight = Array.from({ length: R }, () => new Array(C).fill(null));
     const words = [];
-    // the giant board starts with one long answer across and one down (each from the frame), then fills around them
+    // the giant board starts with one long answer (from the frame), then fills around it
     const fixed = cfg.long ? placeLong(bank, idx, R, C, rng) : null;
     const vs = new Array(C).fill(1), vn = new Array(C).fill(null);
     let steps = 0, qCount = 0, ones = 0, twos = 0;
@@ -405,7 +408,7 @@
       let top = 0, ok = true;
       for (let b = 0; b < cfg.bands.length && ok; b++) {
         const R = cfg.bands[b], key = 'band' + R + 'x' + cfg.C;
-        SIZES[key] = SIZES[key] || { R, C: cfg.C, max1: Math.round(R * cfg.C / 9), max2: Math.round(R * cfg.C / 7.5), q: 0.15, open: R > 10 };
+        SIZES[key] = SIZES[key] || (cfg.C > 9 ? Object.assign({}, SIZES.G, { R, C: cfg.C, want: 1 }) : { R, C: cfg.C, max1: Math.round(R * cfg.C / 9), max2: Math.round(R * cfg.C / 7.5), q: 0.15, open: R > 10 });
         const lay = generate(bank, key, (seed + Math.imul(b + 1, 0x85EBCA6B) + att * 7919) >>> 0, seen, Object.assign({}, o, { exclude: used, excludeTxt: usedTxt }));
         if (!lay) { ok = false; break; }
         for (const e of lay.ents) { ents.push({ bi: e.bi, r: e.r + top, c: e.c, dir: e.dir }); used.add(bank[e.bi].s); usedTxt.add(lc(bank, e.bi)); }
@@ -420,10 +423,11 @@
   }
   function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer, want0) {
     let best = null, found = 0;
-    const want = cfg.long ? 2 : want0 || (scorer ? 8 : 5); // giant boards are slow to fill: take the better of two
+    const want = cfg.want || (cfg.long ? 2 : want0 || (scorer ? 8 : 5)); // giant boards are slow to fill: the better of two (bands: first)
     for (let att = 0; att < tries && found < want; att++) {
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
-      const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80)), age, pref);
+      // giant boards: a short step budget; a fill that gets stuck is dropped and the next one starts (5x faster overall)
+      const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80) * (cfg.long ? 0.2 : 1)), age, pref);
       if (!res) continue;
       const words = pruneSingles(res.words, cfg.C);
       // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers

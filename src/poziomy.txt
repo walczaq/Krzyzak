@@ -10203,3 +10203,93 @@
 1|PRZYJACIÓŁKA|najbliższa koleżanka
 1|SAMOCHODZIK|Pan _ i templariusze
 1|PRZEWODNIK|oprowadza turystów
+2|ODKURZACZ|wciąga kurz z dywanu
+2|TERMOMETR|mierzy gorączkę
+2|BAROMETR|mierzy ciśnienie
+2|NAUCZYCIEL|pan w szkole
+2|KONTRABAS|największy smyczkowy
+2|NOSOROŻEC|gruboskórny z rogiem
+2|ORANGUTAN|rudy człekokształtny
+2|SKOWRONEK|śpiewa wysoko nad polem
+2|NIETOPERZ|śpi głową w dół
+2|BIEDRONKA|czerwona w kropki
+2|MRÓWKOJAD|ssak z długim jęzorem
+2|PASIKONIK|zielony skoczek z łąki
+2|PRZEPIÓRKA|mały ptak, małe jajka
+2|PŁOMYKÓWKA|sowa z sercowatą twarzą
+2|STOKROTKA|biały kwiatek z trawnika
+2|KONICZYNA|liść na szczęście
+2|TRUSKAWKA|czerwony owoc z pestkami
+2|PORZECZKA|czarna albo czerwona
+2|WINOGRONO|owoc w kiści
+2|CZEREŚNIA|owoc z ogonkiem
+2|GREJPFRUT|gorzkawy cytrus
+2|KAWIARNIA|lokal z espresso
+2|PIEKARNIA|tu kupisz chleb
+2|CUKIERNIA|tu kupisz ptysie
+2|POGOTOWIE|przyjeżdża na sygnale
+2|TROLEJBUS|autobus na drutach
+2|SZYBOWIEC|samolot bez silnika
+2|KATAMARAN|łódź o dwóch kadłubach
+2|NAPASTNIK|strzela gole
+2|SIATKÓWKA|gra z blokiem i zagrywką
+2|KOLARSTWO|sport na rowerze
+2|TAEKWONDO|koreańska sztuka walki
+2|OLIMPIADA|igrzyska co cztery lata
+2|ARCHITEKT|projektuje budynki
+2|HYDRAULIK|naprawia rury
+2|PREZYDENT|głowa państwa
+2|PARLAMENT|Sejm i Senat
+2|AMBASADOR|przedstawiciel kraju
+2|REWOLUCJA|przewrót
+2|ROMANTYZM|epoka Mickiewicza
+2|MALARSTWO|sztuka obrazu
+2|RZEŹBIARZ|tworzy w kamieniu
+2|ORKIESTRA|zespół muzyków
+2|GIMNAZJUM|szkoła z lat 1999–2019
+2|PRZEDWIOŚNIE|powieść Żeromskiego
+2|KRZYŻACY|powieść Sienkiewicza
+2|SKŁODOWSKA|noblistka z Warszawy
+2|PADEREWSKI|pianista i premier
+2|KOŚCIUSZKO|naczelnik insurekcji
+2|PIŁSUDSKI|marszałek z Sulejówka
+2|MICKIEWICZ|autor Pana Tadeusza
+2|SIENKIEWICZ|autor Trylogii
+2|SŁOWACKI|autor Kordiana
+2|ŻEROMSKI|autor Ludzi bezdomnych
+2|KOCHANOWSKI|autor Trenów
+2|REYMONT|autor Chłopów
+2|CHOPIN|kompozytor mazurków
+2|MONIUSZKO|twórca Halki
+2|WYSPIAŃSKI|autor Wesela
+2|MATEJKO|malarz Grunwaldu
+2|KILIMANDŻARO|najwyższy szczyt Afryki
+2|HIMALAJE|góry z Everestem
+2|KORDYLIERY|góry zachodu obu Ameryk
+2|PIRENEJE|góry z Andorą
+2|SKANDYNAWIA|Norwegia i Szwecja
+2|PATAGONIA|kraina na końcu Ameryki
+2|MISSISIPI|rzeka Toma Sawyera
+2|AMAZONKA|rzeka przez Brazylię
+2|WODOSPAD|spada z wysokości
+2|NIAGARA|wodospad USA i Kanady
+2|SAHARA|pustynia z Tuaregami
+2|ANTARKTYDA|kontynent pingwinów
+2|GRENLANDIA|największa wyspa świata
+2|ISLANDIA|wyspa gejzerów
+2|WULKANIZACJA|zakład naprawy opon
+2|TELEFONISTKA|łączyła rozmowy
+2|LISTONOSZKA|przynosi listy
+2|EKSPEDIENTKA|sprzedawczyni
+2|KSIĘGOWOŚĆ|rachunkowość w firmie
+2|BUCHALTERIA|dawniej księgowość
+2|ELEKTROWNIA|wytwarza prąd
+2|CIEPŁOWNIA|grzeje miasto
+2|LATARNIK|nowela Sienkiewicza
+2|DROGOWSKAZ|pokazuje kierunek
+2|KRYMINALISTA|przestępca
+2|PRZEMYTNIK|przewozi nielegalnie
+2|CZAROWNICA|lata na miotle
+2|KRASNOLUDEK|mały w czapce
+2|RUSAŁKA|wodna nimfa słowiańska
+2|STRZYGA|słowiańska upiorzyca

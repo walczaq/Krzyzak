@@ -33,7 +33,7 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome`. Błędy �
 - `src/bank/NN_nazwa.txt`, linie `ODPOWIEDŹ|hasło`. Linia `# Nagłówek` zaczyna sekcję (nagłówek = nazwa sekcji używana przez kategorie). Każdy `#` zaczyna nową sekcję, więc w środku pliku nie pisz innych komentarzy.
 - Kolejność wszystkich linii jest częścią kodu gry. **Dopisuj tylko na końcu ostatniego pliku albo w nowym pliku o wyższym numerze.** Nie zmieniaj i nie usuwaj istniejących linii.
 - Złe hasło wycofujesz: przepisz linię bez zmian do `src/retired.txt` (generator przestaje jej używać), a poprawioną wersję dopisz na końcu banku.
-- Odpowiedź: tylko wielkie litery polskiego alfabetu (A–Z i ĄĆĘŁŃÓŚŹŻ), bez cyfr, spacji i myślników. Odpowiedzi do 9 liter pasują na każdą planszę, 10–12 liter tylko na Olbrzymią (13 × 14). Dłuższych niż 12 parser nie czyta (nie dopisuj ich: zmieniłoby to numerację starych linii).
+- Odpowiedź: tylko wielkie litery polskiego alfabetu (A–Z i ĄĆĘŁŃÓŚŹŻ), bez cyfr, spacji i myślników. Odpowiedzi do 9 liter pasują na każdą planszę, 10–12 liter tylko na olbrzymie (13 × 14 i 13 × 28). Dłuższych niż 12 parser nie czyta (nie dopisuj ich: zmieniłoby to numerację starych linii).
 - Hasło: do 24 znaków (wyjątek: hasło zaczynające się od `_`). `_` w środku hasła oznacza brakujący fragment (uzupełnianka).
 
 ## Jakość haseł (stare błędy, których nie powtarzamy)

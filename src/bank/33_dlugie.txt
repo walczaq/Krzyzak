@@ -100,3 +100,93 @@ MISTRZOSTWA|zawody o tytuł
 PRZYJACIÓŁKA|najbliższa koleżanka
 SAMOCHODZIK|Pan _ i templariusze
 PRZEWODNIK|oprowadza turystów
+ODKURZACZ|wciąga kurz z dywanu
+TERMOMETR|mierzy gorączkę
+BAROMETR|mierzy ciśnienie
+NAUCZYCIEL|pan w szkole
+KONTRABAS|największy smyczkowy
+NOSOROŻEC|gruboskórny z rogiem
+ORANGUTAN|rudy człekokształtny
+SKOWRONEK|śpiewa wysoko nad polem
+NIETOPERZ|śpi głową w dół
+BIEDRONKA|czerwona w kropki
+MRÓWKOJAD|ssak z długim jęzorem
+PASIKONIK|zielony skoczek z łąki
+PRZEPIÓRKA|mały ptak, małe jajka
+PŁOMYKÓWKA|sowa z sercowatą twarzą
+STOKROTKA|biały kwiatek z trawnika
+KONICZYNA|liść na szczęście
+TRUSKAWKA|czerwony owoc z pestkami
+PORZECZKA|czarna albo czerwona
+WINOGRONO|owoc w kiści
+CZEREŚNIA|owoc z ogonkiem
+GREJPFRUT|gorzkawy cytrus
+KAWIARNIA|lokal z espresso
+PIEKARNIA|tu kupisz chleb
+CUKIERNIA|tu kupisz ptysie
+POGOTOWIE|przyjeżdża na sygnale
+TROLEJBUS|autobus na drutach
+SZYBOWIEC|samolot bez silnika
+KATAMARAN|łódź o dwóch kadłubach
+NAPASTNIK|strzela gole
+SIATKÓWKA|gra z blokiem i zagrywką
+KOLARSTWO|sport na rowerze
+TAEKWONDO|koreańska sztuka walki
+OLIMPIADA|igrzyska co cztery lata
+ARCHITEKT|projektuje budynki
+HYDRAULIK|naprawia rury
+PREZYDENT|głowa państwa
+PARLAMENT|Sejm i Senat
+AMBASADOR|przedstawiciel kraju
+REWOLUCJA|przewrót
+ROMANTYZM|epoka Mickiewicza
+MALARSTWO|sztuka obrazu
+RZEŹBIARZ|tworzy w kamieniu
+ORKIESTRA|zespół muzyków
+GIMNAZJUM|szkoła z lat 1999–2019
+PRZEDWIOŚNIE|powieść Żeromskiego
+KRZYŻACY|powieść Sienkiewicza
+SKŁODOWSKA|noblistka z Warszawy
+PADEREWSKI|pianista i premier
+KOŚCIUSZKO|naczelnik insurekcji
+PIŁSUDSKI|marszałek z Sulejówka
+MICKIEWICZ|autor Pana Tadeusza
+SIENKIEWICZ|autor Trylogii
+SŁOWACKI|autor Kordiana
+ŻEROMSKI|autor Ludzi bezdomnych
+KOCHANOWSKI|autor Trenów
+REYMONT|autor Chłopów
+CHOPIN|kompozytor mazurków
+MONIUSZKO|twórca Halki
+WYSPIAŃSKI|autor Wesela
+MATEJKO|malarz Grunwaldu
+KILIMANDŻARO|najwyższy szczyt Afryki
+HIMALAJE|góry z Everestem
+KORDYLIERY|góry zachodu obu Ameryk
+PIRENEJE|góry z Andorą
+SKANDYNAWIA|Norwegia i Szwecja
+PATAGONIA|kraina na końcu Ameryki
+MISSISIPI|rzeka Toma Sawyera
+AMAZONKA|rzeka przez Brazylię
+WODOSPAD|spada z wysokości
+NIAGARA|wodospad USA i Kanady
+SAHARA|pustynia z Tuaregami
+ANTARKTYDA|kontynent pingwinów
+GRENLANDIA|największa wyspa świata
+ISLANDIA|wyspa gejzerów
+WULKANIZACJA|zakład naprawy opon
+TELEFONISTKA|łączyła rozmowy
+LISTONOSZKA|przynosi listy
+EKSPEDIENTKA|sprzedawczyni
+KSIĘGOWOŚĆ|rachunkowość w firmie
+BUCHALTERIA|dawniej księgowość
+ELEKTROWNIA|wytwarza prąd
+CIEPŁOWNIA|grzeje miasto
+LATARNIK|nowela Sienkiewicza
+DROGOWSKAZ|pokazuje kierunek
+KRYMINALISTA|przestępca
+PRZEMYTNIK|przewozi nielegalnie
+CZAROWNICA|lata na miotle
+KRASNOLUDEK|mały w czapce
+RUSAŁKA|wodna nimfa słowiańska
+STRZYGA|słowiańska upiorzyca
