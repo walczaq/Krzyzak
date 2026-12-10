@@ -124,3 +124,5 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   i Olbrzymiej (`src/motta.txt`, 140 mott): litery w polach z cyferką ×2, zgadywanie całego motta +2 za brakującą
   literę / −2. Duża ma pasujące motto w ok. 2/3 plansz, więc gra próbuje do 4 plansz. Do zrobienia: więcej krótkich
   mott z częstymi literami, więcej długich odpowiedzi, motto w Razem (osobne kodowanie ruchów).
+- 2026-12-10: Olbrzymia także w Razem: poziom 11 drabinki (po 4× Duża; kto doszedł do 4× Duża, ma go od razu).
+  Kategorie mają ją wyłączoną (za mało haseł). Motto w Razem dalej do zrobienia.

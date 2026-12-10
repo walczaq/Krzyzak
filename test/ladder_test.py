@@ -19,7 +19,7 @@ async def main():
         await A.goto(BASE); await A.wait_for_timeout(300)
         await A.fill('#meName', 'Filip'); await A.click('#coSeg [data-v="1"]')
         lad = await A.evaluate("() => [document.getElementById('sizeBox').hidden, document.getElementById('ladBox').hidden, [...document.querySelectorAll('#ladSeg button')].map(b => b.disabled ? 0 : 1).join('')]")
-        print('size hidden, ladder hidden, open levels:', lad); ok &= lad[0] and not lad[1] and lad[2] == '1000000000'
+        print('size hidden, ladder hidden, open levels:', lad); ok &= lad[0] and not lad[1] and lad[2] == '10000000000'
         await A.click('#duoBtn'); await A.wait_for_selector('#lnk', timeout=20000); await A.wait_for_timeout(400)
         link = await A.inner_text('#lnk'); await A.keyboard.press('Escape')
         dims = await A.evaluate("() => [window.__krz.G.puz.rows, window.__krz.G.puz.cols, window.__krz.G.puz.letters.size]"); print('level 1 board rows/cols/letters', dims); ok &= dims[:2] == [4, 4]
@@ -48,6 +48,15 @@ async def main():
         info = await C.evaluate("() => { const w = document.getElementById('boardWrap'); return [window.__krz.G.puz.rows, window.__krz.G.puz.cols, w.classList.contains('tall'), w.scrollHeight > w.clientHeight + 50, Math.round(parseFloat(getComputedStyle(document.getElementById('board')).getPropertyValue('--cs')))]; }")
         print('level 10: rows, cols, tall, scrolls, cell px', info, 'made in %.1fs' % (time.time() - t0)); ok &= info[0] == 40 and info[2] and info[3] and info[4] >= 30
         await C.screenshot(path='/tmp/syn/tall.png')
+        # level 11: the giant board together (open as soon as 4x Duża is reached)
+        await C.goto(BASE); await C.evaluate("() => { localStorage.setItem('krzk3:cl', '11'); }")
+        await C.goto(BASE); await C.wait_for_timeout(300)
+        lad = await C.evaluate("() => [...document.querySelectorAll('#ladSeg button')].map(b => b.disabled ? 0 : 1).join('')")
+        t0 = time.time(); await C.click('#soloBtn')
+        await C.wait_for_function("() => window.__krz.G && window.__krz.G.kind === 'solo' && window.__krz.G.puz.cols === 13", timeout=90000)
+        info = await C.evaluate("() => [window.__krz.G.puz.rows, window.__krz.G.puz.cols, window.__krz.G.def.sim, document.getElementById('boardWrap').classList.contains('wide'), !document.getElementById('zoomBtn').hidden]")
+        print('level 11 (giant together): buttons', lad, 'rows, cols, sim, wide, zoom', info, 'made in %.1fs' % (time.time() - t0)); ok &= lad == '11111111111' and info[:2] == [14, 13] and info[3:] == [True, True]
+        await C.screenshot(path='/tmp/syn/giant.png')
         # a category that cannot fill the biggest boards switches those levels off and says why
         await C.goto(BASE); await C.wait_for_timeout(300)
         caps = {}
@@ -55,8 +64,8 @@ async def main():
             await C.click(f'#themeSeg [data-th="{th}"]'); await C.wait_for_timeout(150)
             caps[th] = await C.evaluate("() => [[...document.querySelectorAll('#ladSeg button')].map(b => b.disabled ? 0 : 1).join(''), document.getElementById('ladNote').hidden ? '' : document.getElementById('ladNote').textContent, +localStorage.getItem('krzk3:cl'), [...document.querySelectorAll('#ladSeg button')].findIndex(b => b.getAttribute('aria-pressed') === 'true') + 1]")
         print('ladder with categories:', caps)
-        ok &= caps['motorsport'][0] == '1111111000' and 'do poziomu 7' in caps['motorsport'][1] and caps['motorsport'][3] == 7
-        ok &= caps['motoryzacja'][0] == '1111111111' and caps['motoryzacja'][1] == ''
+        ok &= caps['motorsport'][0] == '11111110000' and 'do poziomu 7' in caps['motorsport'][1] and caps['motorsport'][3] == 7
+        ok &= caps['motoryzacja'][0] == '11111111110' and 'do poziomu 10' in caps['motoryzacja'][1]
         await b.close()
     print('ERRORS', json.dumps(errors, ensure_ascii=False)); print('OK' if ok and not errors else 'FAIL'); sys.exit(0 if ok and not errors else 1)
 asyncio.run(main())

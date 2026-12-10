@@ -28466,9 +28466,11 @@ const LVL = { 1: 'łatwy', 2: 'średni', 3: 'trudny', 4: 'ultra' };
 const LADDER = [null,
   { s: 'T3', lv: 1, name: '3 × 3' }, { s: 'T4', lv: 1, name: '4 × 4' }, { s: 'T5', lv: 1, name: '5 × 5' },
   { s: 'T6', lv: 2, name: '6 × 6' }, { s: 'S', lv: 2, name: 'Mała' }, { s: 'M', lv: 2, name: 'Średnia' },
-  { s: 'L', lv: 3, name: 'Duża' }, { s: 'X2', lv: 3, name: '2× Duża' }, { s: 'X3', lv: 4, name: '3× Duża' }, { s: 'X4', lv: 4, name: '4× Duża' }];
+  { s: 'L', lv: 3, name: 'Duża' }, { s: 'X2', lv: 3, name: '2× Duża' }, { s: 'X3', lv: 4, name: '3× Duża' }, { s: 'X4', lv: 4, name: '4× Duża' },
+  { s: 'G', lv: 4, name: 'Olbrzymia' }];
+// the giant board came after the ladder was played: who reached 4× Duża has it open already
 const LTOP = LADDER.length - 1;
-const coTop = () => Math.max(1, Math.min(LTOP, +LS.get('krzk3:coTop') || 1));
+const coTop = () => { const t = Math.max(1, Math.min(LTOP, +LS.get('krzk3:coTop') || 1)); return t === LTOP - 1 ? LTOP : t; };
 const ladderOf = lay => { const k = K.sizeOf(lay), i = LADDER.findIndex(x => x && x.s === k); return i > 0 ? i : 0; };
 // highest ladder level a category can fill with its own clues (src/rozmiary_kategorii.txt); the general category has no limit
 const capOf = th => { const t = th ? themeOf(th) : null; const i = t && t.cap ? LADDER.findIndex(x => x && x.s === t.cap) : -1; return i > 0 ? i : t && t.cap === '-' ? 0 : LTOP; };
@@ -29818,12 +29820,14 @@ function newRoomSheet() {
   const rc = (store.room(G.rid) || {}).c || {};
   const c = { th: themeOf(rc.th) ? rc.th : '', lv: rc.lv || me.lv, tc: TCS.includes(rc.tc) ? rc.tc : 0, co: (G.def ? G.def.co === 1 : rc.co === 1) ? 1 : 0,
     cl: Math.max(1, Math.min(coTop(), rc.cl || (G.def ? ladderOf(G.def.lay) : 0) || me.cl)), zm: G.def && G.def.zm ? 1 : rc.zm ? 1 : 0 };
+  { const s0 = G.def && G.def.co !== 1 ? K.sizeOf(G.def.lay) : me.size; c.sz = ['S', 'M', 'L', 'G'].includes(s0) ? s0 : 'M'; }
   const draw = () => {
     c.cl = Math.max(1, Math.min(c.cl, capOf(c.th) || 1));
     $('sheetBody').innerHTML = `<div class="lbl">Kategoria</div><div class="chips" data-k="th">${choiceButtons(c)}</div>
       ${c.co ? `<div class="lbl">Poziom drużyny</div><div class="seg s5 lad" data-k="cl">${ladderButtons(c.cl, coTop(), capOf(c.th))}</div>${capNote(c.th) ? `<p class="tag">${esc(capNote(c.th))}</p>` : ''}` : ''}
       ${c.co ? (themeOf(c.th) ? '<p class="tag">W kategorii wszystkie hasła są na poziomie ultra.</p>' : '') : `<div class="lbl">${themeOf(c.th) ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom'}</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${themeOf(c.th) ? v === 4 : c.lv === v}"${themeOf(c.th) && v !== 4 ? ' class="dim"' : ''}>${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
       <div class="lbl">Gra</div><div class="seg s2" data-k="co"><button type="button" data-v="0" aria-pressed="${!c.co}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.co}">Razem<small>wspólne kafelki</small></button></div>
+      ${c.co ? '' : `<div class="lbl">Plansza</div><div class="seg s4" data-k="sz">${[['S', 'Mała', '7 × 8'], ['M', 'Średnia', '8 × 10'], ['L', 'Duża', '9 × 10'], ['G', 'Olbrzymia', '13 × 14']].map(([v, n, d]) => `<button type="button" data-v="${v}" aria-pressed="${c.sz === v && !(themeOf(c.th) && v === 'G')}"${themeOf(c.th) && v === 'G' ? ' class="dim"' : ''}>${n}<small>${d}</small></button>`).join('')}</div>`}
       <div class="lbl">${c.co ? 'Czas (wspólny)' : 'Czas (każdy gracz)'}</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
       ${c.co ? '' : `<div class="lbl">Końcówka</div><div class="seg s2" data-k="zm"><button type="button" data-v="0" aria-pressed="${!c.zm}">Zwykła<small>bez niespodzianek</small></button><button type="button" data-v="1" aria-pressed="${!!c.zm}">Ze zmyłkami<small>kafelki-pułapki</small></button></div>
       <p class="tag">Zmyłki: gdy worek się skończy, część kafelków nigdzie nie pasuje. Zostawiona +1, położona −1. Szczegóły w Zasadach.</p>`}
@@ -29837,14 +29841,15 @@ function newRoomSheet() {
     const k = b.parentElement && b.parentElement.dataset.k;
     if (b.disabled) return;
     if (k === 'lv' && themeOf(c.th)) { if (+b.dataset.v === 4) return; c.th = ''; toast(ULTRA_MSG, 3500); }
-    if (k === 'th') c.th = b.dataset.th; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'co') c.co = +b.dataset.v ? 1 : 0; else if (k === 'cl') c.cl = +b.dataset.v; else if (k === 'zm') c.zm = +b.dataset.v ? 1 : 0; else return;
+    if (k === 'sz' && b.dataset.v === 'G' && themeOf(c.th)) { c.th = ''; toast(G_MSG, 4000); }
+    if (k === 'th') { c.th = b.dataset.th; if (themeOf(c.th) && c.sz === 'G') c.sz = 'L'; } else if (k === 'sz') c.sz = b.dataset.v; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'co') c.co = +b.dataset.v ? 1 : 0; else if (k === 'cl') c.cl = +b.dataset.v; else if (k === 'zm') c.zm = +b.dataset.v ? 1 : 0; else return;
     draw();
   };
 }
 async function newRoomGame(c) {
   if (!G || G.kind !== 'room' || !isSeat(G.seat)) return;
   closeSheet();
-  const size = G.def ? K.sizeOf(G.def.lay) : me.size;
+  const size = !c.co && c.sz ? c.sz : G.def ? K.sizeOf(G.def.lay) : me.size;
   const first = G.def ? 1 - (G.def.first || 0) : 0;
   const def = await makeDef(2, first, [G.names[0] || '', G.names[1] || ''], size, c);
   if (!def || !G || G.kind !== 'room') return;
