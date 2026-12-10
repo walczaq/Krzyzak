@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="krz-build" content="2a093e66562a">
+<meta name="krz-build" content="47c8e398bfbe">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f0f10">
 <meta name="description" content="Krzyżak: skandynawka na kafelkach dla dwojga. Gracie na żywo, każdy na swoim telefonie.">
@@ -30088,6 +30088,15 @@ async function copyLink() {
   try { const r = document.createRange(); r.selectNodeContents($('lnk')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); if (document.execCommand('copy')) { toast('Skopiowano link!'); return; } } catch (e) {}
   toast('Zaznacz link i skopiuj go ręcznie.', 4000);
 }
+// manual sync when the relay server is out of reach (e.g. its daily message limit): the whole game travels in the link,
+// the other phone merges it (together: every move from both; in turns: the longer game wins) and keeps playing
+async function syncLink() {
+  const r = store.room(G.rid); if (!r || !r.code) return;
+  const url = location.origin + location.pathname + location.search + '#pokoj-' + G.rid + '~' + r.at + '~' + r.code;
+  try { await navigator.share({ title: 'Krzyżak', text: 'Stan naszej gry, otwórz u siebie:', url }); return; } catch (e) {}
+  try { await navigator.clipboard.writeText(url); toast('Skopiowano link ze stanem gry. Wyślij go drugiej osobie.', 4000); return; } catch (e) {}
+  openSheet('Stan gry', `<p>Skopiuj ten link i wyślij drugiej osobie:</p><textarea readonly style="width:100%;height:9em;font-size:12px">${esc(url)}</textarea>`);
+}
 async function shareLink() {
   try { await navigator.share({ title: 'Krzyżak', text: `${nameOfP(0)} zaprasza Cię do gry w Krzyżaka!`, url: roomLink() }); } catch (e) {}
 }
@@ -30178,6 +30187,7 @@ $('menuBtn').onclick = () => {
     ${room && isSeat(G.seat) && G.st ? `<button class="btn" data-act="again" type="button">${playing ? 'Zakończ i zacznij nową grę' : 'Nowa gra w tym pokoju'}</button>` : ''}
     ${!room ? '<button class="btn" data-act="again" type="button">Nowa krzyżówka solo</button>' : ''}
     ${room && G.st ? '<button class="btn" data-act="seat" type="button">Zmień gracza na tym urządzeniu</button>' : ''}
+    ${room && G.code ? '<button class="btn" data-act="sync" type="button">Wyślij stan gry linkiem (gdy się rozjechało)</button>' : ''}
     ${room ? `<button class="btn" data-act="snd" type="button">Dźwięk ruchów: ${soundOn() ? 'włączony' : 'wyłączony'}</button>` : ''}
     ${room ? `<button class="btn" data-act="ntf" type="button">${notifOn() ? 'Powiadomienia w tle: włączone' : 'Włącz powiadomienia w tle'}</button>` : ''}
     <button class="btn" data-act="rules" type="button">Zasady</button>
@@ -30199,6 +30209,7 @@ document.addEventListener('click', async e => {
   else if (act === 'snd') { LS.set('krzk3:snd', soundOn() ? '0' : '1'); closeSheet(); toast(soundOn() ? 'Dźwięk ruchów włączony.' : 'Dźwięk ruchów wyłączony.'); if (soundOn()) ding(true); }
   else if (act === 'ntf') { closeSheet(); if (notifOn()) { LS.set('krzk3:ntf', '0'); toast('Powiadomienia w tle wyłączone.'); } else askNotify(); }
   else if (act === 'invite') inviteSheet(false);
+  else if (act === 'sync') { closeSheet(); syncLink(); }
   else if (act === 'copy') copyLink();
   else if (act === 'share') shareLink();
   else if (act === 'close') closeSheet();
@@ -30236,6 +30247,21 @@ document.addEventListener('keydown', e => {
 /* routing */
 function route() {
   const h = location.hash;
+  const sy = h.match(/^#pokoj-([a-z0-9]{6,16})~(\d+)~([0-9A-Za-z]+)$/);
+  if (sy) {
+    // a link with the other phone's game state: merge it into this phone's copy of the room, then open the room
+    const r = store.room(sy[1]), g = decodeSafe(sy[3]);
+    if (r && g && !g.err) {
+      const before = r.n;
+      const was = G; if (G && G.rid === sy[1]) leaveGame();
+      roomMessage(sy[1], { v: 1, t: 'st', g: sy[3], at: +sy[2], n: g.moves.length, cid: 'link' }, true);
+      const after = (store.room(sy[1]) || {}).n;
+      setTimeout(() => toast(after !== before ? 'Stan gry wczytany z linku. Wyślij teraz swój stan z menu ⋯, jeśli druga osoba też coś zgubiła.' : 'Ten telefon miał już wszystkie ruchy z linku.', 5000), 800);
+      void was;
+    } else if (g && g.err === 'bank') toast('Ta gra jest z nowszej wersji Krzyżaka. Odśwież stronę.', 5000);
+    history.replaceState(null, '', location.pathname + location.search + '#pokoj-' + sy[1]);
+    openRoom(sy[1]); return;
+  }
   const m = h.match(/^#pokoj-([a-z0-9]{6,16})$/);
   if (m) { if (!G || G.rid !== m[1]) openRoom(m[1]); return; }
   if (h === '#solo' || h === '#trening') { if (!G || G.kind !== 'solo') openSolo(false); return; }
