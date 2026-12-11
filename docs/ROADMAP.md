@@ -142,3 +142,4 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   telefon–telefon (WebRTC) z ntfy tylko do nawiązania połączenia, (c) zapasowe publiczne serwery ntfy. Zalecane (a),
   ewentualnie z (b) później.
 - 2026-12-11: tryby rozdzielone na Tempo (Turowe / Na żywo) i Grę (Razem / Przeciwko sobie). Nowe: na żywo przeciwko sobie (wyścig, format 16) i turowe razem (format 11, flaga 32). Status połączenia w nagłówku: „Połączono” zamiast „Na żywo”. Test `test/race_test.py`.
+- 2026-12-11 (2): połączenie bezpośrednie telefon–telefon (WebRTC) zamiast serwera dla ruchów: w teście 20–60 ms na ruch, po przeładowaniu łączy się ponownie w ok. 3 s. Serwer tylko przedstawia telefony i trzyma migawkę gry (co najwyżej raz na minutę i przy schowaniu strony). Brak serwera TURN: w części sieci komórkowych połączenie bezpośrednie się nie uda i gra wraca do serwera (paczki co 4 s). Test `test/rtc_test.py`.

@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="krz-build" content="6046e94a96fa">
+<meta name="krz-build" content="2f570ebd4f91">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f0f10">
 <meta name="description" content="Krzyżak: skandynawka na kafelkach dla dwojga. Gracie na żywo, każdy na swoim telefonie.">
@@ -29138,6 +29138,73 @@ async function createRoom() {
 
 /* ---------- live room transport (ntfy.sh) ---------- */
 let NET = null;
+/* ---------- direct phone-to-phone link (WebRTC) ----------
+   Moves travel straight between the two phones (tens of milliseconds). The relay server only introduces them (one
+   message each way: rq, of, an) and keeps occasional snapshots, so a reloaded phone or a phone without the link
+   (strict mobile networks) still catches up through it. */
+const RTC_SID = Math.random().toString(36).slice(2, 12); // this page load (a reloaded phone is a new peer)
+const RTC_ICE = [{ urls: ['stun:stun.l.google.com:19302', 'stun:stun.cloudflare.com:3478'] }];
+const rtcOk = n => !!(n && n.dc && n.dc.readyState === 'open');
+function rtcClose(n) { try { if (n.dc) n.dc.close(); } catch (e) {} try { if (n.pc) n.pc.close(); } catch (e) {} n.dc = null; n.pc = null; n.oid = null; }
+function rtcWanted(n) { const r = store.room(n.rid); return !!(n.alive && r && isSeat(r.seat) && r.names && r.names[0] && r.names[1] && typeof RTCPeerConnection === 'function'); }
+function rtcHello(n) {
+  if (!n || !rtcWanted(n) || rtcOk(n) || (n.rqAt && Date.now() - n.rqAt < 15000)) return;
+  n.rqAt = Date.now();
+  publish(n, { v: 1, t: 'rq', cid: CID, sid: RTC_SID, s: store.room(n.rid).seat });
+}
+async function rtcGather(pc) {
+  if (pc.iceGatheringState === 'complete') return;
+  await new Promise(res => { const t = setTimeout(res, 2500); pc.addEventListener('icegatheringstatechange', () => { if (pc.iceGatheringState === 'complete') { clearTimeout(t); res(); } }); });
+}
+function rtcPc(n, peer) {
+  rtcClose(n);
+  const pc = new RTCPeerConnection({ iceServers: RTC_ICE });
+  n.pc = pc; n.peer = peer; n.pcAt = Date.now();
+  pc.onconnectionstatechange = () => {
+    if (n.pc !== pc) return;
+    if (pc.connectionState === 'failed' || pc.connectionState === 'closed') { rtcClose(n); if (G && G.kind === 'room') paintSub(); setTimeout(() => rtcHello(n), 4000); }
+  };
+  return pc;
+}
+function rtcBind(n, dc) {
+  n.dc = dc;
+  dc.onopen = () => { if (n.dc !== dc) return; if (G && G.kind === 'room') paintSub(); rtcSync(n); };
+  dc.onclose = () => { if (n.dc !== dc) return; n.dc = null; if (G && G.kind === 'room') paintSub(); setTimeout(() => rtcHello(n), 4000); };
+  dc.onmessage = ev => {
+    let d; try { d = JSON.parse(ev.data); } catch (e) { return; }
+    if (d && d.v === 1 && typeof d.t === 'string' && n.alive) { try { roomMessage(n.rid, d, false); } catch (e) { console.error('direct message', e); } }
+  };
+}
+async function rtcSignal(n, d, age) {
+  const r = store.room(n.rid);
+  if (!r || !isSeat(r.seat) || d.cid === CID || d.sid === RTC_SID || typeof RTCPeerConnection !== 'function' || age > 90) return; // old introductions stay on the server
+  try {
+    if (d.t === 'rq') {
+      if (rtcOk(n) && n.peer === d.sid) { rtcSync(n); return; } // the same page again; another page load is a new peer
+      if (r.seat !== 0) { n.rqAt = 0; rtcHello(n); return; } // seat 1 answers with its own introduction; seat 0 makes the offer
+      if (n.pc && n.pc.connectionState === 'connecting' && Date.now() - n.pcAt < 8000) return;
+      const pc = rtcPc(n, d.sid), oid = Math.random().toString(36).slice(2, 10);
+      n.oid = oid;
+      rtcBind(n, pc.createDataChannel('k', { ordered: true }));
+      await pc.setLocalDescription(await pc.createOffer()); await rtcGather(pc);
+      if (n.pc === pc) publish(n, { v: 1, t: 'of', cid: CID, sid: RTC_SID, to: d.sid, oid, sdp: pc.localDescription.sdp });
+    } else if (d.t === 'of' && d.to === RTC_SID && r.seat === 1 && typeof d.sdp === 'string') {
+      const pc = rtcPc(n, d.sid);
+      pc.ondatachannel = ev => rtcBind(n, ev.channel);
+      await pc.setRemoteDescription({ type: 'offer', sdp: d.sdp });
+      await pc.setLocalDescription(await pc.createAnswer()); await rtcGather(pc);
+      if (n.pc === pc) publish(n, { v: 1, t: 'an', cid: CID, sid: RTC_SID, to: d.sid, oid: d.oid, sdp: pc.localDescription.sdp });
+    } else if (d.t === 'an' && d.to === RTC_SID && n.pc && d.oid === n.oid && n.pc.signalingState === 'have-local-offer' && typeof d.sdp === 'string') {
+      await n.pc.setRemoteDescription({ type: 'answer', sdp: d.sdp });
+    }
+  } catch (e) { console.error('direct link', e); }
+}
+function rtcSend(n, obj) { if (!rtcOk(n)) return false; try { n.dc.send(JSON.stringify(obj)); return true; } catch (e) { return false; } }
+// a fresh link: both phones send their whole game, so nothing played while apart is lost
+function rtcSync(n) { const r = store.room(n.rid); if (r && r.code) rtcSend(n, stMsg(n.rid, r)); }
+// moves sent only over the link reach the server as a snapshot at most once a minute (and when the page is hidden)
+function snapLater(n) { if (!n || n.snapT) return; n.snapT = setTimeout(() => snapNow(n), 60000); }
+function snapNow(n) { if (!n || !n.snapT) return; clearTimeout(n.snapT); n.snapT = 0; const r = store.room(n.rid); if (r && r.code && n.alive) publish(n, stMsg(n.rid, r), true, true); }
 function netStatus(s, detail) { if (!NET) return; NET.status = s; NET.detail = detail || ''; if (G && G.kind === 'room') paintSub(); }
 function openNet(rid) {
   closeNet();
@@ -29155,7 +29222,9 @@ function openNet(rid) {
 }
 function closeNet() {
   if (!NET) return;
+  snapNow(NET);
   NET.alive = false;
+  rtcClose(NET);
   if (NET.es) NET.es.close();
   clearTimeout(NET.timer); clearInterval(NET.pollT);
   NET = null;
@@ -29195,9 +29264,12 @@ function onRaw(n, m, fromPoll) {
   n.seen.add(m.id); n.lastId = m.id;
   let d; try { d = JSON.parse(m.message); } catch (e) { return; }
   if (!d || d.v !== 1 || typeof d.t !== 'string') return;
+  if (d.t === 'rq' || d.t === 'of' || d.t === 'an') { rtcSignal(n, d, m.time ? Date.now() / 1000 - m.time : 0); return; }
   roomMessage(n.rid, d, fromPoll);
 }
-function publish(n, obj, latestOnly) {
+function publish(n, obj, latestOnly, serverOnly) {
+  // game messages also go over the direct link at once; the server copy keeps the game for reloads and the other phone
+  if (!serverOnly && obj.t !== 'rq' && obj.t !== 'of' && obj.t !== 'an') rtcSend(n, obj);
   if (latestOnly) n.pending = obj; else (n.extra = n.extra || []).push(obj);
   flushPending(n);
 }
@@ -29248,6 +29320,7 @@ function afterFirstPoll(n) {
     r.lastHi = Date.now(); store.saveRoom(n.rid, r);
   }
   if (G && G.kind === 'room' && G.rid === n.rid) roomReady();
+  rtcHello(n);
 }
 function roomMessage(rid, d, fromPoll) {
   const r = store.room(rid) || { code: '', at: 0, n: -1, names: ['', ''], seat: null };
@@ -29288,7 +29361,9 @@ function roomMessage(rid, d, fromPoll) {
       const merged = K.mergeCoop(mine.moves, pk.moves);
       if (merged.length > mine.moves.length) { r.code = K.encodeGame(BANK, mine.def, merged); r.n = merged.length; dirty = true; simIn = pk.moves; }
     }
-  } else if (d.t === 'hi' && d.cid !== CID) { setName(d.s, d.nm); if (d.hs) mergeSeenList(d.hs); else if (d.h) mergeSeenBits(d.h); }
+  } else if (d.t === 'hi' && d.cid !== CID) {
+    if (!fromPoll && NET && NET.rid === rid) { NET.rqAt = 0; setTimeout(() => rtcHello(NET), 400); } // the partner came online: link up
+    setName(d.s, d.nm); if (d.hs) mergeSeenList(d.hs); else if (d.h) mergeSeenBits(d.h); }
   if (dirty) store.saveRoom(rid, r);
   if (!(G && G.kind === 'room' && G.rid === rid)) return;
   if (namesChanged) { G.names = r.names.slice(); if (d.t === 'hi' && !fromPoll) { toast(`${cleanName(d.nm)} jest w grze!`, 3000); moveAlert(`${cleanName(d.nm)} jest w grze!`, true); } }
@@ -29490,6 +29565,7 @@ async function checkUpdate(force) {
 $('updBtn').onclick = () => location.reload();
 setInterval(() => document.visibilityState === 'visible' && checkUpdate(), 300000);
 document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden' && NET) snapNow(NET);
   if (document.visibilityState === 'visible') {
     checkUpdate();
     document.title = TITLE;
@@ -29897,7 +29973,9 @@ function flyTile(r) {
 // my moves go out in small packets: the first one at once, then at most one packet every 4 s (the free server takes
 // about 250 messages a day per internet connection, shared by phones on the same Wi-Fi)
 function queueCoop() {
-  const n = NET; if (!n || G.kind !== 'room' || n.coopT) return;
+  const n = NET; if (!n || G.kind !== 'room') return;
+  if (rtcOk(n)) { clearTimeout(n.coopT); n.coopT = 0; sendCoop(); return; } // the direct link: every move at once
+  if (n.coopT) return;
   n.coopT = setTimeout(sendCoop, Math.max(120, (n.coopLast || 0) + 4000 - Date.now()));
 }
 function sendCoop() {
@@ -29906,9 +29984,11 @@ function sendCoop() {
   if (!G || !G.st || !G.st.sim || G.rid !== n.rid) return;
   const out = G.moves.filter(m => m.p === G.seat && !n.sentKeys.has(K.coopKey(m)));
   if (!out.length) return;
+  const msg = { v: 1, t: 'cm', at: G.at, m: K.encodeCoopMoves(G.def.seed, out), cid: CID };
+  if (rtcSend(n, msg)) { out.forEach(m => n.sentKeys.add(K.coopKey(m))); snapLater(n); return; }
   out.forEach(m => n.sentKeys.add(K.coopKey(m)));
   n.coopLast = Date.now();
-  publish(n, { v: 1, t: 'cm', at: G.at, m: K.encodeCoopMoves(G.def.seed, out), cid: CID });
+  publish(n, msg, false, true);
 }
 function submit() {
   if (!G || !G.st || !myTurn() || G.st.sim) return;
@@ -29975,7 +30055,8 @@ function paintSub() {
   if (G.kind === 'solo') { sub.innerHTML = `Solo · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}${lab}`; return; }
   const n = NET;
   let dot = 'wait', txt = 'Łączenie…';
-  if (n && n.status === 'ok') { dot = 'ok'; txt = 'Połączono'; }
+  if (n && rtcOk(n)) { dot = 'ok'; txt = 'Połączono bezpośrednio'; }
+  else if (n && n.status === 'ok') { dot = 'ok'; txt = 'Połączono'; }
   else if (n && n.status === 'off') { dot = 'off'; txt = 'Brak połączenia'; }
   if (n && n.limited) { dot = 'off'; txt = 'Serwer odrzuca ruchy (limit na dziś)'; }
   else if (n && (n.pending || (n.extra && n.extra.length))) txt += n.status === 'ok' ? ' · wysyłam…' : ' · ruch czeka na wysłanie';

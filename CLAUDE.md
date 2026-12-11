@@ -23,10 +23,10 @@ node test/engine_test.js             # generator, zasady, kody gier (rtFail: 0, 
 # testy w przeglądarce: najpierw serwery
 python3 -m http.server 8765 --bind 127.0.0.1 &  python3 test/mock_ntfy.py &
 python3 test/live_test.py; python3 test/clock_test.py; python3 test/coop_test.py; python3 test/ladder_test.py
-python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py; python3 test/motto_test.py; python3 test/update_test.py; python3 test/sync_test.py; python3 test/race_test.py
+python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py; python3 test/motto_test.py; python3 test/update_test.py; python3 test/sync_test.py; python3 test/race_test.py; python3 test/rtc_test.py
 ```
 
-Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome`. Błędy ładowania fontów Google (ERR_TUNNEL) są normalne w piaskownicy.
+Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test.py` z flagą `--disable-features=WebRtcHideLocalIpsWithMdns`, żeby dwa konteksty połączyły się bezpośrednio). Błędy ładowania fontów Google (ERR_TUNNEL) są normalne w piaskownicy.
 
 ## Bank haseł: zasady, które chronią trwające gry
 
