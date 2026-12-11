@@ -19,7 +19,7 @@ async def main():
         for nm, pg in (('A', A), ('B', B)): pg.on('pageerror', lambda e, nm=nm: errors.append(f'{nm}: {e}'))
         await A.goto(BASE); await A.evaluate("() => { localStorage.setItem('krzk3:coTop', '6'); localStorage.setItem('krzk3:cl', '5'); }")
         await A.goto(BASE); await A.wait_for_timeout(300); await A.fill('#meName', 'Filip')
-        await A.click('#coSeg [data-v="1"]'); await A.click('#duoBtn')
+        await A.click('#coSeg [data-v="1"]'); await A.click('#rtSeg [data-v="1"]'); await A.click('#duoBtn')
         await A.wait_for_selector('#lnk', timeout=20000); await A.wait_for_timeout(500)
         link = await A.inner_text('#lnk'); await A.keyboard.press('Escape')
         await B.goto(link); await B.wait_for_selector('#joinName', timeout=15000)

@@ -28,7 +28,7 @@ async def main():
         await A.goto(BASE); await A.evaluate("() => { localStorage.setItem('krzk3:coTop', '10'); localStorage.setItem('krzk3:cl', '6'); }")
         await A.goto(BASE); await A.wait_for_timeout(300)
         await A.fill('#meName', 'Filip')
-        await A.click('#coSeg [data-v="1"]'); await A.click('#tcSeg [data-v="5"]')
+        await A.click('#coSeg [data-v="1"]'); await A.click('#rtSeg [data-v="1"]'); await A.click('#tcSeg [data-v="5"]')
         lbl = await A.inner_text('#tcLbl'); print('time label:', lbl); ok &= 'wspólny' in lbl
         await A.click('#duoBtn')
         await A.wait_for_selector('#lnk', timeout=20000); await A.wait_for_timeout(500)

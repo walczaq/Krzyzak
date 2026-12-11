@@ -141,3 +141,4 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   z Durable Objects (ok. 100 tys. zapytań dziennie, wymaga konta Cloudflare Filipa), (b) połączenie bezpośrednie
   telefon–telefon (WebRTC) z ntfy tylko do nawiązania połączenia, (c) zapasowe publiczne serwery ntfy. Zalecane (a),
   ewentualnie z (b) później.
+- 2026-12-11: tryby rozdzielone na Tempo (Turowe / Na żywo) i Grę (Razem / Przeciwko sobie). Nowe: na żywo przeciwko sobie (wyścig, format 16) i turowe razem (format 11, flaga 32). Status połączenia w nagłówku: „Połączono” zamiast „Na żywo”. Test `test/race_test.py`.

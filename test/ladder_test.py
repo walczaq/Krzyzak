@@ -17,7 +17,7 @@ async def main():
         A = await (await b.new_context(**phone)).new_page(); B = await (await b.new_context(**phone)).new_page()
         for nm, pg in (('A', A), ('B', B)): pg.on('pageerror', lambda e, nm=nm: errors.append(f'{nm}: {e}'))
         await A.goto(BASE); await A.wait_for_timeout(300)
-        await A.fill('#meName', 'Filip'); await A.click('#coSeg [data-v="1"]')
+        await A.fill('#meName', 'Filip'); await A.click('#coSeg [data-v="1"]'); await A.click('#rtSeg [data-v="1"]')
         lad = await A.evaluate("() => [document.getElementById('sizeBox').hidden, document.getElementById('ladBox').hidden, [...document.querySelectorAll('#ladSeg button')].map(b => b.disabled ? 0 : 1).join('')]")
         print('size hidden, ladder hidden, open levels:', lad); ok &= lad[0] and not lad[1] and lad[2] == '100000000000'
         await A.click('#duoBtn'); await A.wait_for_selector('#lnk', timeout=20000); await A.wait_for_timeout(400)
@@ -30,7 +30,7 @@ async def main():
         for _ in range(40):
             if not await A.evaluate(SOLVE_ONE): break
             await A.wait_for_timeout(120)
-        await A.wait_for_timeout(2500); await B.wait_for_timeout(500)
+        await A.wait_for_timeout(6000); await B.wait_for_timeout(500)  # live packets go out at most every 4 s
         for nm, pg in (('A', A), ('B', B)):
             t = await pg.evaluate("() => document.getElementById('sheet').hidden ? '' : document.getElementById('sheetBody').innerText")
             top = await pg.evaluate("() => localStorage.getItem('krzk3:coTop')")

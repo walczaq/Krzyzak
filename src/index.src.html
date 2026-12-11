@@ -249,10 +249,15 @@ h4{margin:14px 0 6px;font-size:17px}
     <section class="card" aria-labelledby="hNew">
       <h2 id="hNew">Nowa gra</h2>
       <label class="fld"><span>Twoje imię</span><input id="meName" maxlength="16" autocomplete="nickname" placeholder="np. Filip" enterkeyhint="done"></label>
+      <div class="lbl">Tempo</div>
+      <div class="seg s2" id="rtSeg">
+        <button type="button" data-v="0">Turowe<small>na zmianę</small></button>
+        <button type="button" data-v="1">Na żywo<small>jednocześnie</small></button>
+      </div>
       <div class="lbl">Gra</div>
       <div class="seg s2" id="coSeg">
         <button type="button" data-v="0">Przeciwko sobie<small>wygrywa lepszy</small></button>
-        <button type="button" data-v="1">Razem<small>wspólne kafelki</small></button>
+        <button type="button" data-v="1">Razem<small>wspólny wynik</small></button>
       </div>
       <div id="ladBox" hidden><div class="lbl">Poziom drużyny</div>
       <p class="tag">Połączcie umysły i wejdźcie na wyższe poziomy. Ułożona cała plansza otwiera następny.</p>
@@ -262,7 +267,7 @@ h4{margin:14px 0 6px;font-size:17px}
         <button type="button" data-v="S">Mała<small>7 × 8</small></button>
         <button type="button" data-v="M">Średnia<small>8 × 10</small></button>
         <button type="button" data-v="L">Duża<small>9 × 10</small></button>
-        <button type="button" data-v="G">Olbrzymia<small>13 × 14</small></button>
+        <button type="button" data-v="G">Olbrz.<small>13 × 14</small></button>
         <button type="button" data-v="G2">2× Olbrz.<small>13 × 28</small></button>
       </div><p class="tag" id="sizeNote" hidden></p></div>
       <div class="lbl">Kategoria</div>
@@ -289,7 +294,7 @@ h4{margin:14px 0 6px;font-size:17px}
         <button type="button" data-v="1">Ze zmyłkami<small>kafelki-pułapki</small></button>
       </div>
       <p class="tag">Zmyłki: gdy worek się skończy, część kafelków nigdzie nie pasuje. Zostawiona +1, położona −1. <button class="link" type="button" data-zmhelp="1">Jak to działa?</button></p></div>
-      <button class="primary" id="duoBtn" type="button">Zagraj z kimś na żywo</button>
+      <button class="primary" id="duoBtn" type="button">Zagraj z kimś</button>
       <button class="secondary" id="soloBtn" type="button">Rozwiązywanie solo</button>
       <p class="note">Dostaniesz link do pokoju. Wyślij go raz, np. na Instagramie. Potem każdy ruch pojawia się u drugiej osoby od razu.</p>
     </section>
@@ -398,6 +403,7 @@ const ULTRA_MSG = 'Kategorie są na poziomie ultra. Łatwiejsze hasła są w kat
 const choiceLabel = c => {
   const th = c && c.th && themeOf(c.th) ? themeOf(c.th).name : '';
   if (c && c.co && c.cl) return 'poziom ' + c.cl + (th ? ' · ' + th : '');
+  if (c && (c.rt || c.tm)) return MODE(c) + ' · ' + (th ? th + ', ultra' : 'ogólna, ' + LVL[(c && c.lv) || 3]);
   return th ? th + ', ultra' : 'ogólna, ' + LVL[(c && c.lv) || 3];
 };
 const $ = id => document.getElementById(id);
@@ -425,11 +431,20 @@ const me = {
   th: themeOf(LS.get('krzk3:th')) ? LS.get('krzk3:th') : '',
   lv: [1, 2, 3, 4].includes(+LS.get('krzk3:lv')) ? +LS.get('krzk3:lv') : 3,
   tc: TCS.includes(+LS.get('krzk3:tc')) ? +LS.get('krzk3:tc') : 0,
-  co: LS.get('krzk3:co') === '1' ? 1 : 0,
+  co: LS.get('krzk3:co') === '1' ? 1 : 0, // live and together: the ladder of levels
+  rt: LS.get('krzk3:rt') != null ? (LS.get('krzk3:rt') === '1' ? 1 : 0) : LS.get('krzk3:co') === '1' ? 1 : 0, // 1 live (both at once), 0 in turns
+  tm: LS.get('krzk3:tm') != null ? (LS.get('krzk3:tm') === '1' ? 1 : 0) : LS.get('krzk3:co') === '1' ? 1 : 0, // 1 together (team score), 0 against
   cl: Math.max(1, Math.min(coTop(), +LS.get('krzk3:cl') || coTop())),
   zm: LS.get('krzk3:zm') === '1' ? 1 : 0
 };
-const sel = () => ({ th: me.th, lv: me.lv, tc: me.tc, co: me.co, cl: me.cl, zm: me.zm });
+const sel = () => ({ th: me.th, lv: me.lv, tc: me.tc, co: me.rt && me.tm ? 1 : 0, cl: me.cl, zm: me.zm, rt: me.rt, tm: me.tm });
+// a stored choice from before the split into tempo and team: co meant live and together
+const rtOf = c => (c && c.rt != null ? (c.rt ? 1 : 0) : c && c.co ? 1 : 0);
+const tmOf = c => (c && c.tm != null ? (c.tm ? 1 : 0) : c && c.co ? 1 : 0);
+const MODE = c => (rtOf(c) ? 'na żywo' : 'turowe') + ', ' + (tmOf(c) ? 'razem' : 'przeciwko sobie');
+// the rack this phone plays from in a live game: the shared team rack, or its own rack when racing each other
+const simRackOf = st => (st.vs ? st.prack[G && isSeat(G.seat) ? G.seat : 0] : st.rack);
+const simRack = () => simRackOf(G.st);
 const isCoop = () => !!(G && G.def && G.def.co === 1 && G.st && G.st.np === 2); // one team score (both co-op versions)
 const isSim = () => !!(G && G.st && G.st.sim); // together at the same time: shared rack, no turns
 const simNow = () => Date.now() - G.def.t0 * 1000;
@@ -465,7 +480,8 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Olbrzymia plansza</b> (13 × 14) i <b>2× Olbrzymia</b> (13 × 28, przewijana w dół) mają długie odpowiedzi, do 12 liter. Przybliżasz je dwoma palcami albo przyciskiem ⊕ u góry.</li>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
 <li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria pojawia się na liście, gdy ma co najmniej 3000 haseł. Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). Kategorie są zawsze na poziomie ultra: to hasła dla znawców tematu.</li>
-<li><b>Razem</b> (gra na żywo): jeden wspólny stojak z 6 kafelkami i bez tur, kładziecie kiedy chcecie. Każdy kafelek sprawdza się od razu: dobry zostaje, zły wraca (−1). Punkty i czas są wspólne. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo. <b>Przeciwko sobie</b>: ruch na zmianę, wygrywa ten, kto ma więcej punktów.</li>
+<li><b>Tempo:</b> <b>Turowe</b> to ruch na zmianę. <b>Na żywo</b> to bez tur: kładziecie kafelki jednocześnie, każdy kafelek sprawdza się od razu (dobry zostaje, zły wraca, −1), a zegar, jeśli jest, liczy czas całej gry. Na żywo polecamy grać obok siebie albo przy rozmowie głosowej lub wideo.</li>
+<li><b>Gra:</b> <b>Razem</b> to wspólny wynik (na żywo także wspólny stojak z 6 kafelkami i drabinka poziomów). <b>Przeciwko sobie</b> wygrywa ten, kto ma więcej punktów; na żywo każdy ma swoje 5 kafelków i to wyścig: kto pierwszy zajmie pole, ten ma punkty.</li>
 <li><b>Czas</b> w grze na żywo działa jak zegar szachowy: każdy ma swoje minuty na całą grę, a odlicza się tylko w jego turze (pierwszy ruch każdego gracza jest za darmo). Komu skończy się czas, ten przegrywa, niezależnie od punktów.</li>
 <li>Telefon pamięta hasła z Waszych gier (wymieniacie się tą pamięcią w pokoju), więc nowa plansza bierze słowa, których jeszcze nie było. Wracają tylko krótkie łączniki typu „i”, „na”, „AR”, za każdym razem z inną podpowiedzią.</li></ul>
 <h4>Gra na żywo</h4><ul>
@@ -607,7 +623,8 @@ function renderLobby() {
   const thOn = !!themeOf(me.th);
   $('lvlBox').hidden = !!me.co; $('thNote').hidden = !(thOn && me.co);
   $('lvlLbl').textContent = thOn ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom';
-  $('sizeBox').hidden = !!me.co; $('ladBox').hidden = !me.co; $('zmBox').hidden = !!me.co;
+  me.co = me.rt && me.tm ? 1 : 0;
+  $('sizeBox').hidden = !!me.co; $('ladBox').hidden = !me.co; $('zmBox').hidden = !!me.rt;
   for (const b of $('zmSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.zm));
   const cap = capOf(me.th);
   me.cl = Math.max(1, Math.min(coTop(), cap || 1, me.cl));
@@ -615,8 +632,9 @@ function renderLobby() {
   $('ladNote').textContent = capNote(me.th); $('ladNote').hidden = !capNote(me.th);
   for (const b of $('lvlSeg').children) { const v = +b.dataset.v; b.setAttribute('aria-pressed', String(thOn ? v === 4 : v === me.lv)); b.classList.toggle('dim', thOn && v !== 4); }
   for (const b of $('tcSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.tc));
-  for (const b of $('coSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.co));
-  $('tcLbl').textContent = me.co ? 'Czas na grę razem (wspólny)' : 'Czas na grę na żywo (każdy gracz)';
+  for (const b of $('coSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.tm));
+  for (const b of $('rtSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.rt));
+  $('tcLbl').textContent = me.rt ? 'Czas na całą grę (wspólny zegar)' : 'Czas na grę (każdy gracz)';
   if (document.activeElement !== $('meName')) $('meName').value = me.name;
   const items = [];
   const solo = store.solo();
@@ -635,7 +653,7 @@ function renderLobby() {
     let st = 'Pokój czeka na grę', go = false;
     if (s) {
       if (s.st.over) st = s.co ? `Koniec: razem ${s.st.scores[0] + s.st.scores[1]} pkt` : isSeat(seat) ? `Koniec: ${s.st.scores[seat]} : ${s.st.scores[1 - seat]}` : 'Koniec gry';
-      else if (s.mine) { st = s.st.sim ? 'Gracie razem' : 'Twój ruch'; go = true; }
+      else if (s.mine) { st = s.st.sim ? (s.st.vs ? 'Wyścig trwa' : 'Gracie razem') : 'Twój ruch'; go = true; }
       else st = `Ruch: ${names[K.toMove(s.st)] || (seat === 0 ? 'czeka na gościa' : 'rywal')}`;
     }
     return `<li><div class="gi"><b>${other ? 'Z ' + esc(other) : seat === 0 ? 'Pokój (czeka na gościa)' : 'Pokój'}</b><span class="st${go ? ' go' : ''}">${esc(st)}</span><span>${s ? SIZEL[s.size] + ' · ' : ''}${r.c ? esc(choiceLabel(r.c)) + ' · ' : ''}${s && s.co ? 'razem · ' : ''}${s && s.tc ? s.tc / 60 + ' min · ' : ''}${ago(it.upd)}</span></div>
@@ -664,7 +682,9 @@ $('lvlSeg').onclick = e => {
   me.lv = v; LS.set('krzk3:lv', String(me.lv)); renderLobby();
 };
 $('tcSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.tc = +b.dataset.v; LS.set('krzk3:tc', String(me.tc)); renderLobby(); };
-$('coSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.co = +b.dataset.v ? 1 : 0; LS.set('krzk3:co', String(me.co)); renderLobby(); };
+const setMode = () => { me.co = me.rt && me.tm ? 1 : 0; LS.set('krzk3:co', String(me.co)); LS.set('krzk3:rt', String(me.rt)); LS.set('krzk3:tm', String(me.tm)); renderLobby(); };
+$('coSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.tm = +b.dataset.v ? 1 : 0; setMode(); };
+$('rtSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.rt = +b.dataset.v ? 1 : 0; setMode(); };
 $('zmBox').addEventListener('click', e => { if (e.target.closest('[data-zmhelp]')) openSheet('Końcówka ze zmyłkami', ZM_HELP); });
 $('zmSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.zm = +b.dataset.v ? 1 : 0; LS.set('krzk3:zm', String(me.zm)); renderLobby(); };
 $('ladSeg').onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; me.cl = +b.dataset.v; LS.set('krzk3:cl', String(me.cl)); renderLobby(); };
@@ -673,7 +693,8 @@ $('duoBtn').onclick = () => createRoom();
 $('soloBtn').onclick = () => createSolo();
 
 // c: { th: theme id ('' = general), lv: difficulty 1-4 (only for the general category), tc: minutes per player (0 = no clock),
-//      co: 1 = together (one team score, live games only) }
+//      co: 1 = live and together (the ladder of levels), rt: 1 = live (both at once) / 0 = in turns,
+//      tm: 1 = together (one team score) / 0 = against each other }
 const recentMotta = () => { try { const a = JSON.parse(LS.get('krzk3:mo') || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
 // a motto whose every letter has its own cell on this board, one not shown lately if possible; null if none fits
 function pickMotto(lay, seed) {
@@ -705,8 +726,9 @@ async function makeDef(np, first, names, size, c) {
       const def = { seed, np, first, names, lay, sw2: 1 };
       if (mo != null) { def.mo = mo; def.mt = MOTTA[mo][0]; def.mf = 1; LS.set('krzk3:mo', JSON.stringify([mo, ...recentMotta()].slice(0, 60))); }
       if (np === 2 && c && c.tc) { def.tc = c.tc * 60; def.t0 = Math.floor(Date.now() / 1000); }
-      if (np === 2 && c && c.co) { def.co = 1; def.sim = 1; def.t0 = Math.floor(Date.now() / 1000); }
-      else if (c && c.zm) def.zm = 1;
+      // live: both at once (together: shared rack and team score; against: own racks, a race); in turns: together = team score
+      if (np === 2 && c && rtOf(c)) { def.sim = 1; def.t0 = Math.floor(Date.now() / 1000); if (tmOf(c)) def.co = 1; else def.vs = 1; }
+      else { if (np === 2 && c && tmOf(c)) def.co = 1; if (c && c.zm) def.zm = 1; }
       return def;
     }
   }
@@ -730,7 +752,7 @@ async function createRoom() {
   $('duoBtn').disabled = $('soloBtn').disabled = false;
   if (!def) return;
   const rid = rid8(10);
-  const r = { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: [me.name, ''], seat: 0, fresh: true, c: { th: c.th, lv: c.th || c.co ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0, cl: c.co ? c.cl : 0, zm: c.co ? 0 : c.zm ? 1 : 0 } };
+  const r = { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: [me.name, ''], seat: 0, fresh: true, c: { th: c.th, lv: c.th || c.co ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0, cl: c.co ? c.cl : 0, zm: c.rt ? 0 : c.zm ? 1 : 0, rt: c.rt, tm: c.tm } };
   store.saveRoom(rid, r);
   location.hash = '#pokoj-' + rid;
 }
@@ -829,7 +851,8 @@ async function flushPending(n) {
   if (G && G.kind === 'room') paintSub();
 }
 function stMsg(rid, r) { return { v: 1, t: 'st', g: r.code, at: r.at, n: r.n, nm: r.names, s: r.seat, cid: CID, c: r.c || undefined }; }
-const cleanChoice = c => (c && typeof c === 'object' ? { th: themeOf(c.th) ? c.th : '', lv: [1, 2, 3, 4].includes(c.lv) ? c.lv : 0, tc: TCS.includes(c.tc) ? c.tc : 0, co: c.co === 1 ? 1 : 0, cl: c.cl >= 1 && c.cl <= LTOP ? c.cl | 0 : 0, zm: c.zm === 1 ? 1 : 0 } : null);
+const cleanChoice = c => (c && typeof c === 'object' ? { th: themeOf(c.th) ? c.th : '', lv: [1, 2, 3, 4].includes(c.lv) ? c.lv : 0, tc: TCS.includes(c.tc) ? c.tc : 0, co: c.co === 1 ? 1 : 0, cl: c.cl >= 1 && c.cl <= LTOP ? c.cl | 0 : 0, zm: c.zm === 1 ? 1 : 0,
+  ...(c.rt === 0 || c.rt === 1 ? { rt: c.rt } : {}), ...(c.tm === 0 || c.tm === 1 ? { tm: c.tm } : {}) } : null);
 function afterFirstPoll(n) {
   const r = store.room(n.rid);
   if (!r) return;
@@ -996,7 +1019,7 @@ function takeSeat(s, nm) {
   if (!G.st) { paint(); return; }
   G.tent.clear(); G.swap = false;
   paint();
-  toast(G.st.sim ? `Grasz jako ${nm}. Kładźcie kafelki razem!` : myTurn() ? `Grasz jako ${nm}. Twój ruch!` : `Grasz jako ${nm}. Teraz ruch: ${nameOfP(K.toMove(G.st))}.`, 3600);
+  toast(G.st.sim ? (G.st.vs ? `Grasz jako ${nm}. Wyścig: kładźcie kafelki jednocześnie, każde ze swoich!` : `Grasz jako ${nm}. Kładźcie kafelki razem!`) : myTurn() ? `Grasz jako ${nm}. Twój ruch!` : `Grasz jako ${nm}. Teraz ruch: ${nameOfP(K.toMove(G.st))}.`, 3600);
 }
 function remoteState(g, prev, d, fromPoll) {
   const sameGame = G.def && G.at === d.at;
@@ -1015,7 +1038,7 @@ function remoteState(g, prev, d, fromPoll) {
     setGame(g, { code: d.g, at: d.at, n: d.n });
     G.at = d.at; G.n = d.n; G.code = d.g;
     paint();
-    if (!firstLoad && !mineSent && !fromPoll) { closeSheet(); const t = `Nowa gra! ${G.st.sim ? 'Gracie razem.' : myTurn() ? 'Zaczynasz Ty.' : 'Zaczyna: ' + nameOfP(K.toMove(G.st)) + '.'}`; toast(t, 3600); moveAlert(t, true); }
+    if (!firstLoad && !mineSent && !fromPoll) { closeSheet(); const t = `Nowa gra! ${G.st.sim ? (G.st.vs ? 'Wyścig na żywo.' : 'Gracie razem.') : myTurn() ? 'Zaczynasz Ty.' : 'Zaczyna: ' + nameOfP(K.toMove(G.st)) + '.'}`; toast(t, 3600); moveAlert(t, true); }
     return;
   }
   if (d.n <= G.n) return;
@@ -1245,9 +1268,9 @@ function advance() {
 function placeTile(ri, k, tid) {
   if (G.st.sim) {
     // together: the tile is played at once (no confirm); tid = the tile picked up, in case the partner's move shifted the rack
-    const id = tid != null ? tid : G.st.rack[ri];
+    const id = tid != null ? tid : simRack()[ri];
     G.selTile = null; G.hintK = null;
-    if (id == null || G.st.rack.indexOf(id) < 0) { toast(`Ten kafelek wziął już ${rivalName()}.`, 2200); return; }
+    if (id == null || simRack().indexOf(id) < 0) { toast(`Ten kafelek wziął już ${rivalName()}.`, 2200); return; }
     const x = G.puz.letters.get(k);
     if (!(G.sel && G.puz.byId.get(G.sel).cells.includes(k))) G.sel = x[G.dirPref] || x.a || x.d;
     G.selCell = k;
@@ -1282,7 +1305,7 @@ $('board').addEventListener('click', e => {
 function tapTile(ri) {
   if (!G || !G.st || G.st.over) return;
   if (!myTurn()) { toast(G.seat === -1 || G.st.sim ? 'Oglądasz tę grę.' : `Teraz ruch: ${nameOfP(K.toMove(G.st))}. Kafelki możesz tylko oglądać.`); return; }
-  const rack = G.st.sim ? G.st.rack : G.st.racks[myP()];
+  const rack = G.st.sim ? simRack() : G.st.racks[myP()];
   if (ri >= rack.length) return;
   if (G.swap) { G.swapSel.has(ri) ? G.swapSel.delete(ri) : G.swapSel.add(ri); paint(); return; }
   if (G.tent.has(ri)) return;
@@ -1295,7 +1318,7 @@ $('rack').addEventListener('pointerdown', e => {
   const b = e.target.closest('[data-ri]'); if (!b || !G || !G.st) return;
   const ri = +b.dataset.ri;
   if (G.tent.has(ri)) return;
-  drag = { ri, b, x: e.clientX, y: e.clientY, on: false, id: e.pointerId, ghost: null, over: null, tid: G.st.sim ? G.st.rack[ri] : null };
+  drag = { ri, b, x: e.clientX, y: e.clientY, on: false, id: e.pointerId, ghost: null, over: null, tid: G.st.sim ? simRack()[ri] : null };
 });
 addEventListener('pointermove', e => {
   if (!drag || e.pointerId !== drag.id) return;
@@ -1462,7 +1485,7 @@ function simMerge(moves, fromPoll) {
   const pop = [], miss = [];
   for (const r of fresh) { pop.push(...r.cells, ...(r.filled || [])); miss.push(...r.missCells); }
   if (pop.length || miss.length) flash(pop, miss, pop);
-  if (G.selTile != null && G.st.rack[G.selTile] !== oldSt.rack[G.selTile]) G.selTile = null;
+  if (G.selTile != null && simRack()[G.selTile] !== simRackOf(oldSt)[G.selTile]) G.selTile = null;
   if (G.swap) G.swapSel.clear();
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
@@ -1473,7 +1496,7 @@ function simMerge(moves, fromPoll) {
     const words = fresh.filter(r => r.p !== G.seat).flatMap(r => r.words);
     const solved = fresh.find(r => r.p !== G.seat && r.t === 4 && r.motto != null);
     if (solved) { toast(`${rivalName()} odgadł(a) motto! +${solved.motto}`, 3000); moveAlert(`${rivalName()} odgadł(a) motto`, false, true); }
-    else if (lost.length) toast(`Ten kafelek wziął już ${rivalName()}.`, 2200);
+    else if (lost.length) toast(G.st.vs ? `${rivalName()} był(a) szybszy(-a) na tym polu.` : `Ten kafelek wziął już ${rivalName()}.`, 2200);
     else if (words.length) toast(`${rivalName()}: ${words.map(id => G.puz.byId.get(id).ans).join(', ')}!`, 2200);
   }
   if (G.st.over && !oldSt.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1400);
@@ -1527,11 +1550,11 @@ function doSwap() {
   if (G.swapSel.size > G.st.deck.length) { toast(`W worku są tylko ${G.st.deck.length}.`); return; }
   // a swap never brings back a letter that is given away
   if (G.st.sim || G.st.sw2) {
-    const give = new Set([...G.swapSel].map(i => (G.st.sim ? G.st.tiles[G.st.rack[i]] : G.st.racks[myP()][i])));
+    const give = new Set([...G.swapSel].map(i => (G.st.sim ? G.st.tiles[simRack()[i]] : G.st.racks[myP()][i])));
     const avail = (G.st.sim ? G.st.deck.map(id => G.st.tiles[id]) : G.st.deck).filter(ch => !give.has(ch)).length;
     if (avail < G.swapSel.size) { toast(avail ? `W worku nie ma tylu innych liter (${avail}).` : 'W worku nie ma innych liter.', 3000); return; }
   }
-  if (G.st.sim) { const ids = [...G.swapSel].map(i => G.st.rack[i]).filter(id => id != null); G.swap = false; G.swapSel.clear(); commitSim({ t: 1, ids }); return; }
+  if (G.st.sim) { const ids = [...G.swapSel].map(i => simRack()[i]).filter(id => id != null); G.swap = false; G.swapSel.clear(); commitSim({ t: 1, ids }); return; }
   let mask = 0; for (const i of G.swapSel) mask |= 1 << i;
   commit({ t: 1, h: G.hints, mask });
 }
@@ -1543,10 +1566,10 @@ async function pass() {
 function hint() {
   if (!G || !myTurn() || G.swap) return;
   if (G.st.sim) {
-    const hs = K.findCoopHint(G.puz, G.st, G.sel);
+    const hs = K.findCoopHint(G.puz, G.st, G.sel, G.seat);
     if (!hs) { toast('Brak podpowiedzi dla tych kafelków.'); return; }
     if (!commitSim({ t: 2 })) return;
-    const ri = G.st.rack.indexOf(hs.id); if (ri < 0) return;
+    const ri = simRack().indexOf(hs.id); if (ri < 0) return;
     const x = G.puz.letters.get(hs.k);
     G.hintK = hs.k; G.selTile = ri;
     G.sel = (G.sel && (x.a === G.sel || x.d === G.sel)) ? G.sel : (x.a || x.d); G.selCell = hs.k;
@@ -1569,11 +1592,11 @@ function paintSub() {
   if (!G) return;
   const sub = $('gSub');
   const so = G.kind === 'solo' ? store.solo() : null, rc = G.kind === 'room' ? (store.room(G.rid) || {}).c : so && so.c;
-  const lab = (rc ? ' · ' + esc(choiceLabel(rc)) : '') + (isCoop() ? ' · razem' : '') + (G.def && G.def.zm ? ' · zmyłki' : '');
+  const lab = (rc ? ' · ' + esc(choiceLabel(rc)) : '') + (isCoop() && !(rc && (rc.rt != null || rc.tm != null)) ? ' · razem' : '') + (G.def && G.def.zm ? ' · zmyłki' : '');
   if (G.kind === 'solo') { sub.innerHTML = `Solo · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}${lab}`; return; }
   const n = NET;
   let dot = 'wait', txt = 'Łączenie…';
-  if (n && n.status === 'ok') { dot = 'ok'; txt = 'Na żywo'; }
+  if (n && n.status === 'ok') { dot = 'ok'; txt = 'Połączono'; }
   else if (n && n.status === 'off') { dot = 'off'; txt = 'Brak połączenia'; }
   if (n && n.limited) { dot = 'off'; txt = 'Serwer odrzuca ruchy (limit na dziś)'; }
   else if (n && (n.pending || (n.extra && n.extra.length))) txt += n.status === 'ok' ? ' · wysyłam…' : ' · ruch czeka na wysłanie';
@@ -1607,8 +1630,8 @@ function scoresHTML() {
   if (st.sim) {
     const left = G.def.tc > 0 ? simLeft() : 0;
     const clk = G.def.tc > 0 ? `<span class="clk${left < 30000 ? ' low' : ''}" data-clk="t">${fmtClock(left / 1000)}</span>` : '';
-    return (G.seat === 1 ? [1, 0] : [0, 1]).map(p => `<div class="pl" style="--pc:var(--p${p})"><span class="dot"></span><span class="nm">${esc(nameOfP(p))}${p === G.seat ? ' (Ty)' : ''}</span></div>`).join('')
-      + `<div class="bag team">razem<b>${st.scores[0] + st.scores[1]}</b>${clk}</div><div class="bag">worek<b>${st.deck.length}</b></div>`;
+    return (G.seat === 1 ? [1, 0] : [0, 1]).map(p => `<div class="pl" style="--pc:var(--p${p})"><span class="dot"></span><span class="nm">${esc(nameOfP(p))}${p === G.seat ? ' (Ty)' : ''}</span>${st.vs ? `<b>${st.scores[p]}</b>` : ''}</div>`).join('')
+      + (st.vs ? '' : `<div class="bag team">razem<b>${st.scores[0] + st.scores[1]}</b>${clk}</div>`) + `${st.vs && clk ? `<div class="bag team">czas${clk}</div>` : ''}<div class="bag">worek<b>${st.deck.length}</b></div>`;
   }
   if (st.np === 1) return `<div class="pl turn" style="--pc:var(--p0)"><span class="dot"></span><span class="nm">${esc(nameOfP(0))}</span><b>${st.scores[0]}</b></div><div class="bag">worek<b>${st.deck.length}</b></div>`;
   const order = G.seat === 1 ? [1, 0] : [0, 1];
@@ -1642,13 +1665,13 @@ function clueBar() {
 }
 function statusCore() {
   const st = G.st;
-  if (st.over) return `<p>${st.end === 'time' ? (st.sim ? 'Koniec wspólnego czasu.' : `Koniec czasu: ${esc(nameOfP(st.flag))}.`) : st.end === 'full' ? 'Plansza pełna, koniec gry.' : st.end === 'quit' ? 'Gra zakończona.' : 'Koniec gry: od 6 tur nikt nie położył kafelka.'}</p><button class="btn pri" data-act="res" type="button">Wyniki</button>`;
+  if (st.over) return `<p>${st.end === 'time' ? (st.sim ? 'Koniec czasu gry.' : `Koniec czasu: ${esc(nameOfP(st.flag))}.`) : st.end === 'full' ? 'Plansza pełna, koniec gry.' : st.end === 'quit' ? 'Gra zakończona.' : 'Koniec gry: od 6 tur nikt nie położył kafelka.'}</p><button class="btn pri" data-act="res" type="button">Wyniki</button>`;
   if (G.swap) return `<p>Zaznacz kafelki do wymiany. W worku: ${st.deck.length}.</p>`;
   if (st.sim) {
     if (G.seat === -1) return '<p>Oglądasz grę.</p><button class="btn" data-act="seat" type="button">Dołącz</button>';
     if (G.seat == null) return '<p>Wybierz, kim jesteś w tej grze.</p><button class="btn pri" data-act="seat" type="button">Wybierz</button>';
     if (G.seat === 0 && !(G.names && G.names[1])) return '<p>Gość jeszcze nie dołączył. Możesz zaczynać.</p><button class="btn" data-act="invite" type="button">Link</button>';
-    return G.moves.length || G.sel ? '' : '<p><b>Razem:</b> wspólne kafelki, kładziecie kiedy chcecie. Najlepiej obok siebie albo przy rozmowie głosowej lub wideo.</p>';
+    return G.moves.length || G.sel ? '' : st.vs ? '<p><b>Wyścig na żywo:</b> każde ma swoje kafelki, kładziecie jednocześnie. Kto pierwszy zajmie pole, ten ma punkty.</p>' : '<p><b>Razem:</b> wspólne kafelki, kładziecie kiedy chcecie. Najlepiej obok siebie albo przy rozmowie głosowej lub wideo.</p>';
   }
   if (st.np === 1) return G.tent.size || G.moves.length || G.sel ? '' : '<p>Przeciągnij kafelek na pole, gdzie pasuje.</p>';
   if (myTurn() && (G.tent.size || G.moves.length > 1)) return '';
@@ -1684,7 +1707,7 @@ function paint() {
   $('scores').innerHTML = scoresHTML();
   $('status').innerHTML = statusHTML();
   paintMotto();
-  const sim = !!st.sim, rack = sim ? st.rack.map(id => st.tiles[id]) : st.racks[isSeat(myP()) ? myP() : 0], mine = myTurn(), hide = st.np === 2 && !sim && !isSeat(G.seat);
+  const sim = !!st.sim, rack = sim ? simRack().map(id => st.tiles[id]) : st.racks[isSeat(myP()) ? myP() : 0], mine = myTurn(), hide = st.np === 2 && !sim && !isSeat(G.seat);
   $('rack').classList.toggle('six', sim);
   let rh = '';
   for (let i = 0; i < (sim ? K.RACK_CO : K.RACK); i++) {
@@ -1759,11 +1782,11 @@ function showResults() {
     return;
   }
   if (st.np === 1) title = `${st.end === 'full' ? 'Rozwiązane! ' : 'Koniec: '}${st.scores[0]} pkt`;
-  else if (st.end === 'time') title = 1 - st.flag === G.seat ? 'Wygrywasz na czas!' : `Wygrywa ${nameOfP(1 - st.flag)}!`;
+  else if (st.end === 'time' && !st.sim) title = 1 - st.flag === G.seat ? 'Wygrywasz na czas!' : `Wygrywa ${nameOfP(1 - st.flag)}!`;
   else if (st.scores[0] === st.scores[1]) title = 'Remis!';
   else title = ps[0] === G.seat ? 'Wygrywasz!' : `Wygrywa ${nameOfP(ps[0])}!`;
   openSheet('Wyniki', `<p class="big">${esc(title)}</p>
-    <p>${st.end === 'time' ? `Czas minął: ${esc(nameOfP(st.flag))}. Przegrywa niezależnie od punktów.` : st.end === 'full' ? 'Plansza jest pełna.' : 'Przez 6 tur nikt nie położył kafelka.'}</p>
+    <p>${st.end === 'time' && st.sim ? 'Skończył się czas gry.' : st.end === 'time' ? `Czas minął: ${esc(nameOfP(st.flag))}. Przegrywa niezależnie od punktów.` : st.end === 'quit' ? 'Gra zakończona.' : st.end === 'full' ? 'Plansza jest pełna.' : 'Przez 6 tur nikt nie położył kafelka.'}</p>
     <ol class="res">${ps.map((p, i) => `<li class="${i === 0 && (st.np === 1 || st.scores[0] !== st.scores[1]) ? 'top' : ''}" style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${st.np === 2 && p === G.seat ? ' (Ty)' : ''}${st.zbonus && st.zbonus[p] ? ` <small>(w tym zmyłki +${st.zbonus[p]})</small>` : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
     <div class="stack">${G.kind === 'solo' || isSeat(G.seat) ? `<button class="btn pri" data-act="again" type="button">${st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowa krzyżówka solo'}</button>` : ''}
     <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
@@ -1771,18 +1794,20 @@ function showResults() {
 function newRoomSheet() {
   if (!G || G.kind !== 'room' || !isSeat(G.seat)) return;
   const rc = (store.room(G.rid) || {}).c || {};
-  const c = { th: themeOf(rc.th) ? rc.th : '', lv: rc.lv || me.lv, tc: TCS.includes(rc.tc) ? rc.tc : 0, co: (G.def ? G.def.co === 1 : rc.co === 1) ? 1 : 0,
+  const rt0 = G.def ? (G.def.sim ? 1 : 0) : rtOf(rc), tm0 = G.def ? (G.def.co === 1 ? 1 : 0) : tmOf(rc);
+  const c = { th: themeOf(rc.th) ? rc.th : '', lv: rc.lv || me.lv, tc: TCS.includes(rc.tc) ? rc.tc : 0, co: rt0 && tm0 ? 1 : 0, rt: rt0, tm: tm0,
     cl: Math.max(1, Math.min(coTop(), rc.cl || (G.def ? ladderOf(G.def.lay) : 0) || me.cl)), zm: G.def && G.def.zm ? 1 : rc.zm ? 1 : 0 };
-  { const s0 = G.def && G.def.co !== 1 ? K.sizeOf(G.def.lay) : me.size; c.sz = ['S', 'M', 'L', 'G', 'G2'].includes(s0) ? s0 : 'M'; }
+  { const s0 = G.def && !(G.def.sim && G.def.co === 1) ? K.sizeOf(G.def.lay) : me.size; c.sz = ['S', 'M', 'L', 'G', 'G2'].includes(s0) ? s0 : 'M'; }
   const draw = () => {
     c.cl = Math.max(1, Math.min(c.cl, capOf(c.th) || 1));
     $('sheetBody').innerHTML = `<div class="lbl">Kategoria</div><div class="chips" data-k="th">${choiceButtons(c)}</div>
       ${c.co ? `<div class="lbl">Poziom drużyny</div><div class="seg s5 lad" data-k="cl">${ladderButtons(c.cl, coTop(), capOf(c.th))}</div>${capNote(c.th) ? `<p class="tag">${esc(capNote(c.th))}</p>` : ''}` : ''}
       ${c.co ? (themeOf(c.th) ? '<p class="tag">W kategorii wszystkie hasła są na poziomie ultra.</p>' : '') : `<div class="lbl">${themeOf(c.th) ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom'}</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${themeOf(c.th) ? v === 4 : c.lv === v}"${themeOf(c.th) && v !== 4 ? ' class="dim"' : ''}>${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>do ${[0, 12, 18, 30, 50][v]} lat</small></button>`).join('')}</div>`}
-      <div class="lbl">Gra</div><div class="seg s2" data-k="co"><button type="button" data-v="0" aria-pressed="${!c.co}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.co}">Razem<small>wspólne kafelki</small></button></div>
-      ${c.co ? '' : `<div class="lbl">Plansza</div><div class="seg s5" data-k="sz">${[['S', 'Mała', '7 × 8'], ['M', 'Średnia', '8 × 10'], ['L', 'Duża', '9 × 10'], ['G', 'Olbrzymia', '13 × 14'], ['G2', '2× Olbrz.', '13 × 28']].map(([v, n, d]) => `<button type="button" data-v="${v}" aria-pressed="${c.sz === v && !(themeOf(c.th) && v[0] === 'G')}"${themeOf(c.th) && v[0] === 'G' ? ' class="dim"' : ''}>${n}<small>${d}</small></button>`).join('')}</div>`}
-      <div class="lbl">${c.co ? 'Czas (wspólny)' : 'Czas (każdy gracz)'}</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
-      ${c.co ? '' : `<div class="lbl">Końcówka</div><div class="seg s2" data-k="zm"><button type="button" data-v="0" aria-pressed="${!c.zm}">Zwykła<small>bez niespodzianek</small></button><button type="button" data-v="1" aria-pressed="${!!c.zm}">Ze zmyłkami<small>kafelki-pułapki</small></button></div>
+      <div class="lbl">Tempo</div><div class="seg s2" data-k="rt"><button type="button" data-v="0" aria-pressed="${!c.rt}">Turowe<small>na zmianę</small></button><button type="button" data-v="1" aria-pressed="${!!c.rt}">Na żywo<small>jednocześnie</small></button></div>
+      <div class="lbl">Gra</div><div class="seg s2" data-k="tm"><button type="button" data-v="0" aria-pressed="${!c.tm}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.tm}">Razem<small>wspólny wynik</small></button></div>
+      ${c.co ? '' : `<div class="lbl">Plansza</div><div class="seg s5" data-k="sz">${[['S', 'Mała', '7 × 8'], ['M', 'Średnia', '8 × 10'], ['L', 'Duża', '9 × 10'], ['G', 'Olbrz.', '13 × 14'], ['G2', '2× Olbrz.', '13 × 28']].map(([v, n, d]) => `<button type="button" data-v="${v}" aria-pressed="${c.sz === v && !(themeOf(c.th) && v[0] === 'G')}"${themeOf(c.th) && v[0] === 'G' ? ' class="dim"' : ''}>${n}<small>${d}</small></button>`).join('')}</div>`}
+      <div class="lbl">${c.rt ? 'Czas (wspólny zegar)' : 'Czas (każdy gracz)'}</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>
+      ${c.rt ? '' : `<div class="lbl">Końcówka</div><div class="seg s2" data-k="zm"><button type="button" data-v="0" aria-pressed="${!c.zm}">Zwykła<small>bez niespodzianek</small></button><button type="button" data-v="1" aria-pressed="${!!c.zm}">Ze zmyłkami<small>kafelki-pułapki</small></button></div>
       <p class="tag">Zmyłki: gdy worek się skończy, część kafelków nigdzie nie pasuje. Zostawiona +1, położona −1. Szczegóły w Zasadach.</p>`}
       <div class="stack"><button class="btn pri" data-a="go" type="button">Zacznij nową grę</button></div>`;
   };
@@ -1795,7 +1820,7 @@ function newRoomSheet() {
     if (b.disabled) return;
     if (k === 'lv' && themeOf(c.th)) { if (+b.dataset.v === 4) return; c.th = ''; toast(ULTRA_MSG, 3500); }
     if (k === 'sz' && b.dataset.v[0] === 'G' && themeOf(c.th)) { c.th = ''; toast(G_MSG, 4000); }
-    if (k === 'th') { c.th = b.dataset.th; if (themeOf(c.th) && c.sz[0] === 'G') c.sz = 'L'; } else if (k === 'sz') c.sz = b.dataset.v; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'co') c.co = +b.dataset.v ? 1 : 0; else if (k === 'cl') c.cl = +b.dataset.v; else if (k === 'zm') c.zm = +b.dataset.v ? 1 : 0; else return;
+    if (k === 'th') { c.th = b.dataset.th; if (themeOf(c.th) && c.sz[0] === 'G') c.sz = 'L'; } else if (k === 'sz') c.sz = b.dataset.v; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'rt' || k === 'tm') { c[k] = +b.dataset.v ? 1 : 0; c.co = c.rt && c.tm ? 1 : 0; } else if (k === 'cl') c.cl = +b.dataset.v; else if (k === 'zm') c.zm = +b.dataset.v ? 1 : 0; else return;
     draw();
   };
 }
@@ -1807,14 +1832,14 @@ async function newRoomGame(c) {
   const def = await makeDef(2, first, [G.names[0] || '', G.names[1] || ''], size, c);
   if (!def || !G || G.kind !== 'room') return;
   const r = store.room(G.rid) || {};
-  Object.assign(r, { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: G.names, seat: G.seat, c: { th: c.th, lv: c.th || c.co ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0, cl: c.co ? c.cl : 0, zm: c.co ? 0 : c.zm ? 1 : 0 } });
+  Object.assign(r, { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: G.names, seat: G.seat, c: { th: c.th, lv: c.th || c.co ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0, cl: c.co ? c.cl : 0, zm: c.rt ? 0 : c.zm ? 1 : 0, rt: c.rt, tm: c.tm } });
   store.saveRoom(G.rid, r);
   const g = decodeSafe(r.code);
   G.def = null;
   setGame(g, { code: r.code, at: r.at, n: 0 });
   paint();
   if (NET) publish(NET, stMsg(G.rid, r), true);
-  toast(G.st.sim ? 'Nowa gra! Gracie razem.' : myTurn() ? 'Nowa gra! Zaczynasz Ty.' : `Nowa gra! Zaczyna ${nameOfP(K.toMove(G.st))}.`, 3200);
+  toast(G.st.sim ? (G.st.vs ? 'Nowa gra! Wyścig na żywo.' : 'Nowa gra! Gracie razem.') : myTurn() ? 'Nowa gra! Zaczynasz Ty.' : `Nowa gra! Zaczyna ${nameOfP(K.toMove(G.st))}.`, 3200);
 }
 $('backBtn').onclick = leaveGame;
 $('menuBtn').onclick = () => {
@@ -1872,7 +1897,7 @@ document.addEventListener('keydown', e => {
   if (k.length === 1 && KEYRE.test(k) && !e.metaKey && !(e.ctrlKey && !e.altKey)) {
     e.preventDefault();
     if (!myTurn() || G.swap || G.selCell == null || !isEmpty(G.selCell)) return;
-    const L = k.toLocaleUpperCase('pl'), rack = G.st.sim ? G.st.rack.map(id => G.st.tiles[id]) : G.st.racks[myP()];
+    const L = k.toLocaleUpperCase('pl'), rack = G.st.sim ? simRack().map(id => G.st.tiles[id]) : G.st.racks[myP()];
     const ri = rack.findIndex((ch, i) => ch === L && !G.tent.has(i));
     if (ri < 0) { toast(`Nie masz kafelka ${L}.`); return; }
     placeTile(ri, G.selCell); paint();
