@@ -91,6 +91,10 @@ body.ingame{overflow:hidden}
 .rowh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .link{border:0;background:none;padding:6px 0;font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:44px}
 .games{list-style:none;margin:0;padding:0;display:grid}
+.pack{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.pack button{border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:10px;padding:7px 0 6px;font:inherit;font-weight:800;font-size:16px;line-height:1.1}
+.pack button small{display:block;font-size:10px;font-weight:600;color:var(--mut)}
+.pack button.on{border-color:var(--p0)}.pack button.ok{background:color-mix(in srgb,var(--p0) 22%,var(--soft))}
 .games li{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--soft2)}
 .games li:first-child{border-top:0}
 .games .gi{flex:1;display:grid;gap:2px}
@@ -297,6 +301,12 @@ h4{margin:14px 0 6px;font-size:17px}
       <button class="primary" id="duoBtn" type="button">Zagraj z kimś</button>
       <button class="secondary" id="soloBtn" type="button">Rozwiązywanie solo</button>
       <p class="note">Dostaniesz link do pokoju. Wyślij go raz, np. na Instagramie. Potem każdy ruch pojawia się u drugiej osoby od razu.</p>
+      <p class="note" id="offLink"><a href="krzyzak-offline.html" download="krzyzak-offline.html">Pobierz wersję offline: 50 krzyżówek bez internetu</a></p>
+    </section>
+    <section class="card" id="packCard" aria-labelledby="hPack" hidden>
+      <div class="rowh"><h2 id="hPack">Zeszyt offline: 50 krzyżówek</h2></div>
+      <p class="tag">Działa bez internetu. Od Małej do Olbrzymiej; żadne hasło dłuższych odpowiedzi się nie powtarza.</p>
+      <div class="pack" id="packGrid"></div>
     </section>
     <section class="card" aria-labelledby="hList">
       <div class="rowh"><h2 id="hList">Twoje gry</h2><button class="link" id="helpBtn" type="button">Zasady</button></div>
@@ -338,6 +348,7 @@ h4{margin:14px 0 6px;font-size:17px}
 @@RETIRED@@
 </script>
 <script type="application/json" id="meta">@@META@@</script>
+<script type="application/json" id="pack">@@PACK@@</script>
 <script type="text/plain" id="motta">
 @@MOTTA@@
 </script>
@@ -369,6 +380,8 @@ function mottoKind(src) {
   return 'sentencja';
 }
 const MOTTA_OFF = new Set(document.getElementById('motta').textContent.split('\n').filter(l => l.startsWith('#-')).map(l => l.slice(2).trim()));
+// the offline booklet (krzyzak-offline.html): 50 ready crosswords, null in the online page
+const PACK = (() => { try { const p = JSON.parse(document.getElementById('pack').textContent); return p && Array.isArray(p.games) && p.n <= BANK.length ? p.games : null; } catch (e) { return null; } })();
 const MOTTO_SIZES = new Set(['L', 'G', 'G2', 'X2', 'X3', 'X4']);
 if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < META.lv.length; i++) LEVELS[i] = +META.lv[i] || 3;
 const THEMES = (META && Array.isArray(META.th) ? META.th : []).map(t => {
@@ -615,7 +628,37 @@ function choiceButtons(c) {
   return `<button type="button" data-th="" aria-pressed="${!c.th}">Ogólna</button>` + THEMES.filter(t => t.n >= THEME_MIN)
     .map(t => `<button type="button" data-th="${esc(t.id)}" aria-pressed="${c.th === t.id}">${esc(t.name)}</button>`).join('');
 }
+// the offline booklet: progress of each crossword is kept on this phone (krzk3:pk:N)
+const PK_SIZE = { S: 'Mała', M: 'Średnia', L: 'Duża', G: 'Olbrz.' };
+function renderPack() {
+  $('packCard').hidden = !PACK;
+  if (!PACK) return;
+  $('duoBtn').hidden = $('offLink').hidden = true;
+  $('packGrid').innerHTML = PACK.map((p, i) => {
+    const g = decodeSafe(LS.get('krzk3:pk:' + i) || ''), done = g && !g.err && g.moves.length ? K.replay(BANK, g.def, g.moves).st : null;
+    const cls = done ? (done.over ? 'ok' : 'on') : '';
+    return `<button type="button" data-pk="${i}" class="${cls}">${i + 1}<small>${done && done.over ? '✓ ' + done.scores[0] : PK_SIZE[p.s]}</small></button>`;
+  }).join('');
+}
+function packDef(i) {
+  const p = PACK[i], def = { seed: p.seed, np: 1, first: 0, names: [me.name || 'Ty', ''], lay: p.lay, sw2: 1 };
+  if (p.mo != null && MOTTA[p.mo]) { def.mo = p.mo; def.mt = MOTTA[p.mo][0]; def.mf = 1; }
+  return def;
+}
+function openPack(i) {
+  if (!PACK || !PACK[i]) { leaveGame(); return; }
+  closeNet();
+  let code = LS.get('krzk3:pk:' + i), g = code && decodeSafe(code);
+  if (!g || g.err) { code = K.encodeGame(BANK, packDef(i), []); LS.set('krzk3:pk:' + i, code); g = decodeSafe(code); }
+  closeSheet(); show('game');
+  G = null;
+  setGame(g, { kind: 'solo', seat: 0, code });
+  G.pk = i;
+  paint(); paintSub();
+  if (G.st.over) setTimeout(() => G && G.pk === i && $('sheet').hidden && showResults(), 600);
+}
 function renderLobby() {
+  renderPack();
   const thSel = !!themeOf(me.th);
   for (const b of $('sizeSeg').children) { const big = b.dataset.v[0] === 'G'; b.setAttribute('aria-pressed', String(b.dataset.v === me.size && !(thSel && big))); b.classList.toggle('dim', thSel && big); }
   $('sizeNote').hidden = !(thSel && me.size[0] === 'G'); $('sizeNote').textContent = G_MSG;
@@ -660,6 +703,7 @@ function renderLobby() {
       <button class="gbtn" data-open="${esc(it.rid)}" type="button">Otwórz</button><button class="del" data-del="${esc(it.rid)}" type="button" aria-label="Usuń grę z listy">×</button></li>`;
   }).join('');
 }
+$('packGrid').onclick = e => { const b = e.target.closest('[data-pk]'); if (b) location.hash = '#zeszyt-' + (+b.dataset.pk + 1); };
 $('gameList').addEventListener('click', async e => {
   const o = e.target.closest('[data-open]'), d = e.target.closest('[data-del]');
   if (o) { if (o.dataset.open === 'solo') location.hash = '#solo'; else location.hash = '#pokoj-' + o.dataset.open; }
@@ -1491,7 +1535,7 @@ function commit(mv) {
   G.moves.push(mv);
   G.code = K.encodeGame(BANK, G.def, G.moves);
   G.tent.clear(); G.swap = false; G.swapSel.clear(); G.hints = 0; G.hintK = null; G.selTile = null;
-  if (G.kind === 'solo') store.saveSolo(G.code);
+  if (G.kind === 'solo') { if (G.pk != null) LS.set('krzk3:pk:' + G.pk, G.code); else store.saveSolo(G.code); }
   else {
     G.n = G.moves.length;
     const r = store.room(G.rid) || {};
@@ -1673,7 +1717,7 @@ function paintSub() {
   const sub = $('gSub');
   const so = G.kind === 'solo' ? store.solo() : null, rc = G.kind === 'room' ? (store.room(G.rid) || {}).c : so && so.c;
   const lab = (rc ? ' · ' + esc(choiceLabel(rc)) : '') + (isCoop() && !(rc && (rc.rt != null || rc.tm != null)) ? ' · razem' : '') + (G.def && G.def.zm ? ' · zmyłki' : '');
-  if (G.kind === 'solo') { sub.innerHTML = `Solo · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}${lab}`; return; }
+  if (G.kind === 'solo') { sub.innerHTML = G.pk != null ? `Zeszyt · ${G.pk + 1} z ${PACK.length} · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}` : `Solo · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}${lab}`; return; }
   const n = NET;
   let dot = 'wait', txt = 'Łączenie…';
   if (n && rtcOk(n)) { dot = 'ok'; txt = 'Połączono bezpośrednio'; }
@@ -1869,7 +1913,7 @@ function showResults() {
   openSheet('Wyniki', `<p class="big">${esc(title)}</p>
     <p>${st.end === 'time' && st.sim ? 'Skończył się czas gry.' : st.end === 'time' ? `Czas minął: ${esc(nameOfP(st.flag))}. Przegrywa niezależnie od punktów.` : st.end === 'quit' ? 'Gra zakończona.' : st.end === 'full' ? 'Plansza jest pełna.' : 'Przez 6 tur nikt nie położył kafelka.'}</p>
     <ol class="res">${ps.map((p, i) => `<li class="${i === 0 && (st.np === 1 || st.scores[0] !== st.scores[1]) ? 'top' : ''}" style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${st.np === 2 && p === G.seat ? ' (Ty)' : ''}${st.zbonus && st.zbonus[p] ? ` <small>(w tym zmyłki +${st.zbonus[p]})</small>` : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
-    <div class="stack">${G.kind === 'solo' || isSeat(G.seat) ? `<button class="btn pri" data-act="again" type="button">${st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowa krzyżówka solo'}</button>` : ''}
+    <div class="stack">${G.pk != null ? (PACK[G.pk + 1] ? `<button class="btn pri" data-act="pknext" type="button">Następna krzyżówka (${G.pk + 2} z ${PACK.length})</button>` : '<p><b>Cały zeszyt rozwiązany!</b></p>') : G.kind === 'solo' || isSeat(G.seat) ? `<button class="btn pri" data-act="again" type="button">${st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowa krzyżówka solo'}</button>` : ''}
     <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
 }
 function newRoomSheet() {
@@ -1961,6 +2005,7 @@ document.addEventListener('click', async e => {
   else if (act === 'close') closeSheet();
   else if (act === 'rules') openSheet('Zasady', HELP);
   else if (act === 'lobby') leaveGame();
+  else if (act === 'pknext') { closeSheet(); location.hash = '#zeszyt-' + (G.pk + 2); }
   else if (act === 'seat') { closeSheet(); G.seat = null; seatSheet(); }
   else if (act === 'again') {
     if (G.kind === 'solo') { closeSheet(); me.size = K.sizeOf(G.def.lay); createSolo(); }
@@ -2014,7 +2059,9 @@ function route() {
   }
   const m = h.match(/^#pokoj-([a-z0-9]{6,16})$/);
   if (m) { if (!G || G.rid !== m[1]) openRoom(m[1]); return; }
-  if (h === '#solo' || h === '#trening') { if (!G || G.kind !== 'solo') openSolo(false); return; }
+  if (h === '#solo' || h === '#trening') { if (!G || G.kind !== 'solo' || G.pk != null) openSolo(false); return; }
+  const zk = h.match(/^#zeszyt-(\d{1,3})$/);
+  if (zk) { if (!G || G.pk !== +zk[1] - 1) openPack(+zk[1] - 1); return; }
   if (G) leaveGame();
 }
 addEventListener('hashchange', route);

@@ -341,7 +341,8 @@
     const ex = o.exclude || null; // answers already used elsewhere on the same board (bands)
     const exT = o.excludeTxt || null; // and their clue texts (no clue twice on one board, short answers included)
     const lvOk0 = lvs ? i => lvOf(i) <= L : null;
-    const exOk = i => !(bank[i].s.length >= 3 && ex.has(bank[i].s)) && !(exT && exT.has(lc(bank, i)));
+    const exMin = o.exMin || 3; // answers from this length up never repeat (the offline booklet lets 3-letter ones repeat with another clue)
+    const exOk = i => !(bank[i].s.length >= exMin && ex.has(bank[i].s)) && !(exT && exT.has(lc(bank, i)));
     const lvOk = ex ? (lvOk0 ? i => lvOk0(i) && exOk(i) : exOk) : lvOk0;
     const themed = th ? i => th[i] === 1 : null;
     const lean = lvs && L > 1;

@@ -15,7 +15,8 @@ Plan pracy w segmentach: `docs/ROADMAP.md`. Przed pracą przeczytaj swój segmen
 ## Budowanie i testy
 
 ```
-python3 build.py                     # src/ -> index.html (cała gra w jednym pliku; obok sw.js do powiadomień)
+python3 build.py                     # src/ -> index.html (cała gra w jednym pliku; obok sw.js do powiadomień) i krzyzak-offline.html
+node tools/make_pack.js              # zeszyt offline: 50 krzyżówek bez powtórzeń -> src/zeszyt.json (potem build.py)
 node tools/meta.js                   # poziomy i kategorie: liczności, ostrzeżenia (musi być bez UWAGA)
 python3 tools/check_bank.py          # kontrola całego banku
 python3 -I tools/new_pairs_check.py KATALOG   # nowe pary przed dopisaniem do banku
@@ -23,7 +24,7 @@ node test/engine_test.js             # generator, zasady, kody gier (rtFail: 0, 
 # testy w przeglądarce: najpierw serwery
 python3 -m http.server 8765 --bind 127.0.0.1 &  python3 test/mock_ntfy.py &
 python3 test/live_test.py; python3 test/clock_test.py; python3 test/coop_test.py; python3 test/ladder_test.py
-python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py; python3 test/motto_test.py; python3 test/update_test.py; python3 test/sync_test.py; python3 test/race_test.py; python3 test/rtc_test.py
+python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py; python3 test/motto_test.py; python3 test/update_test.py; python3 test/sync_test.py; python3 test/race_test.py; python3 test/rtc_test.py; python3 test/pack_test.py
 ```
 
 Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test.py` z flagą `--disable-features=WebRtcHideLocalIpsWithMdns`, żeby dwa konteksty połączyły się bezpośrednio). Błędy ładowania fontów Google (ERR_TUNNEL) są normalne w piaskownicy.
@@ -65,3 +66,9 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test
 ## Kod gry (skrót)
 
 `src/core.js`: bank, generator, zasady, kody gier (formaty 3–11, opis przy `encodeGame`). Formaty: 3/4 zwykła/z zegarem (stare), 5/6 Razem na zmianę (stare), 7/8 Razem jednocześnie, 11 z bajtem flag (zegar, nowa wymiana, zmyłki, motto, 16: odgadnięte motto wykłada litery), 12/13 = 7/8 z mottem, 14/15 = 12/13 z wykładaniem liter, 16 = na żywo przeciwko sobie (wyścig, własne stojaki; bajt flag), flaga 32 w 11 = turowe razem. Zmiany zasad wprowadzaj tak, by stare kody grały po staremu (flaga albo nowy format).
+
+## Zeszyt offline
+
+- `krzyzak-offline.html` = ta sama gra z `src/zeszyt.json` w środku: 50 gotowych krzyżówek (10 Małych, 10 Średnich, 15 Dużych z mottem, 15 Olbrzymich z mottem). Działa bez internetu, postęp każdej krzyżówki w `localStorage` (`krzk3:pk:N`).
+- Bez powtórzeń w całym zeszycie: odpowiedzi od 4 liter i hasła odpowiedzi od 3 liter występują raz; 3-literowe odpowiedzi mogą wrócić z innym hasłem, 1–2-literowe biorą najrzadziej użyte hasło; każde motto raz.
+- Zeszyt zapisuje numery linii banku, więc bank dalej tylko dopisujemy. Nowy zeszyt: `node tools/make_pack.js` (zmienia krzyżówki u osób, które mają stary plik, ale nie psuje ich postępu w innych plikach).
