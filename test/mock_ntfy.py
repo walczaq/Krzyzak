@@ -25,6 +25,9 @@ class H(BaseHTTPRequestHandler):
         body = self.rfile.read(int(self.headers.get('Content-Length', 0))).decode('utf-8')
         if len(body.encode()) > 4096:
             self.send_response(413); self.cors(); self.end_headers(); return
+        if topic == '_drop': # tests: the server forgets a room
+            with LOCK: TOPICS.pop(body, None)
+            self.send_response(200); self.cors(); self.send_header('Content-Length', '0'); self.end_headers(); return
         m = {'id': rid(), 'time': int(time.time()), 'event': 'message', 'topic': topic, 'message': body}
         with LOCK:
             TOPICS.setdefault(topic, []).append(m); LOCK.notify_all()

@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="krz-build" content="f5ead1b209eb">
+<meta name="krz-build" content="944d287ebbfe">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f0f10">
 <meta name="description" content="Krzyżak: skandynawka na kafelkach dla dwojga. Gracie na żywo, każdy na swoim telefonie.">
@@ -28801,11 +28801,14 @@ const choiceLabel = c => {
 };
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
+// what the phone's storage refused (full or switched off) stays in MEM for this page load, so the game goes on
+const MEM = new Map();
 const LS = {
-  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
-  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
-  del(k) { try { localStorage.removeItem(k); } catch (e) {} },
-  json(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
+  lost: false,
+  get(k) { if (MEM.has(k)) return MEM.get(k); try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); MEM.delete(k); } catch (e) { MEM.set(k, String(v)); LS.lost = true; } },
+  del(k) { MEM.delete(k); try { localStorage.removeItem(k); } catch (e) {} },
+  json(k, d) { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } }
 };
 const SIZEL = { S: 'mała', M: 'średnia', L: 'duża', G: 'olbrzymia', G2: '2× olbrzymia', T3: '3 × 3', T4: '4 × 4', T5: '5 × 5', T6: '6 × 6', X2: '2× duża', X3: '3× duża', X4: '4× duża' };
 const KEYRE = /^[a-ząćęłńóśźżqvx]$/i;
@@ -29178,6 +29181,7 @@ async function createRoom() {
   const rid = rid8(10);
   const r = { code: K.encodeGame(BANK, def, []), at: Date.now(), n: 0, names: [me.name, ''], seat: 0, fresh: true, c: { th: c.th, lv: c.th || c.co ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0, cl: c.co ? c.cl : 0, zm: c.rt ? 0 : c.zm ? 1 : 0, rt: c.rt, tm: c.tm } };
   store.saveRoom(rid, r);
+  if (LS.lost) setTimeout(() => toast('Ten telefon nie zapisuje gry w pamięci przeglądarki. Gra działa, ale nie zamykaj tej karty.', 8000), 1500);
   location.hash = '#pokoj-' + rid;
 }
 
@@ -29283,6 +29287,7 @@ async function poll(n, first) {
     for (const line of txt.split('\n')) { if (!line.trim()) continue; let m; try { m = JSON.parse(line); } catch (e) { continue; } try { onRaw(n, m, true); } catch (e) { console.error('room message', e); } }
     n.polled = true;
     if (first) netStatus('wait');
+    else if (G && G.kind === 'room' && G.rid === n.rid && !G.readyDone) afterFirstPoll(n); // the first try failed, this one worked
   } catch (e) {
     if (n.alive) netStatus('off');
   }
@@ -29291,10 +29296,10 @@ function connect(n) {
   if (!n.alive) return;
   if (n.es) { n.es.close(); n.es = null; }
   let es;
-  try { es = new EventSource(`${SRV}/${n.topic}/sse${n.lastId ? '?since=' + encodeURIComponent(n.lastId) : ''}`); }
+  try { es = new EventSource(`${SRV}/${n.topic}/sse${n.lastId ? '?since=' + encodeURIComponent(n.lastId) : n.polled ? '?since=all' : ''}`); } // an empty room: miss nothing sent since the poll
   catch (e) { retry(n); return; }
   n.es = es;
-  es.onopen = () => { n.backoff = 1500; netStatus('ok'); flushPending(n); };
+  es.onopen = () => { n.backoff = 1500; netStatus('ok'); flushPending(n); if (!n.polled) poll(n, false); };
   es.onmessage = ev => { let m; try { m = JSON.parse(ev.data); } catch (e) { return; } try { onRaw(n, m, false); } catch (e) { console.error('room message', e); } };
   es.onerror = () => { if (n.es !== es) return; es.close(); n.es = null; netStatus(navigator.onLine === false ? 'off' : 'wait'); retry(n); };
 }
@@ -29310,6 +29315,11 @@ function onRaw(n, m, fromPoll) {
   let d; try { d = JSON.parse(m.message); } catch (e) { return; }
   if (!d || d.v !== 1 || typeof d.t !== 'string') return;
   if (d.t === 'rq' || d.t === 'of' || d.t === 'an') { rtcSignal(n, d, m.time ? Date.now() / 1000 - m.time : 0); return; }
+  if (d.t === 'rs') { // a phone without the game asks for it (during the first poll afterFirstPoll decides what to send)
+    const r = store.room(n.rid);
+    if (d.cid !== CID && n.polled && r && r.code && isSeat(r.seat) && !(n.rsAt && Date.now() - n.rsAt < 10000)) { n.rsAt = Date.now(); publish(n, stMsg(n.rid, r), true); }
+    return;
+  }
   roomMessage(n.rid, d, fromPoll);
 }
 function publish(n, obj, latestOnly, serverOnly) {
@@ -29351,7 +29361,13 @@ const cleanChoice = c => (c && typeof c === 'object' ? { th: themeOf(c.th) ? c.t
   ...(c.rt === 0 || c.rt === 1 ? { rt: c.rt } : {}), ...(c.tm === 0 || c.tm === 1 ? { tm: c.tm } : {}) } : null);
 function afterFirstPoll(n) {
   const r = store.room(n.rid);
-  if (!r) return;
+  if (!r || !r.code) {
+    // nothing here and nothing on the server: say so, and ask a phone that still has the game to send it again
+    if (!n.polled) return;
+    publish(n, { v: 1, t: 'rs', cid: CID });
+    if (G && G.kind === 'room' && G.rid === n.rid) roomReady();
+    return;
+  }
   // the server may have lost the room (12 h cache) or be behind this device: send our latest state
   const gs = r.code ? decodeSafe(r.code) : null, sim = !!(gs && !gs.err && gs.def.sim);
   if (r.code && (sim ? !(n.serverAt >= r.at) : !(n.serverAt > r.at || (n.serverAt === r.at && n.serverN >= r.n)))) publish(n, stMsg(n.rid, r), true);
@@ -29473,7 +29489,7 @@ function openRoom(rid) {
 // first poll finished: decide who this device is
 function roomReady() {
   G.readyDone = true;
-  if (G.empty) { $('status').innerHTML = `<p>Ten pokój jest pusty albo wygasł. Poproś osobę, która Cię zaprosiła, żeby otworzyła grę u siebie: stan wróci sam.</p>`; return; }
+  if (G.empty) { $('status').innerHTML = `<p>Ten pokój jest pusty albo wygasł. Jeśli druga osoba ma tę grę otwartą u siebie, plansza pojawi się tu sama. Jeśli nie, wróćcie strzałką i zacznijcie nową grę.</p>`; return; }
   if (G.seat == null) { seatSheet(); return; }
   // tell what happened while this device was away
   const last = G.st.last;
