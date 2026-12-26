@@ -162,3 +162,6 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 - 2026-12-26 (4): `38_trzy3.txt`: 1676 haseł trzyliterowych, w tym ok. 230 nowych odpowiedzi (REJ, KSW, VHS, TVN, RYB, KÓZ, MYJ, BTW...) i po kilka
   nowych haseł do odpowiedzi, które miały jedno albo dwa. Uzupełnianek z kawałkiem słowa jest teraz ok. 4,6 na planszę na średnim poziomie
   i 2 na trudnym; więcej ich na łatwych poziomach nie dodawać.
+- 2026-12-26 (5): `39_cztery3.txt`: 1174 hasła do odpowiedzi czteroliterowych, które miały tylko jedno hasło.
+  Pomiar (plansza Średnia, gra za grą z pamięcią telefonu): pierwsze powtórzone hasło (3+ litery) na poziomie średnim wracało
+  w 81. grze, po częściach 2–4 dopiero w 182.; na trudnym w 119., teraz ani razu przez 200 gier.
