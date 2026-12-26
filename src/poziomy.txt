@@ -17156,3 +17156,1679 @@
 1|DZ|_iadek i wnuczek
 1|DZ|_wonek do drzwi
 1|DZ|pienią_e w portfelu
+1|TYM|_ razem ci się uda
+1|TYM|im dalej, _ gorzej
+2|TYM|w _ sęk!
+2|TYM|z _ i z owym
+1|MNĄ|chodź ze _!
+1|MNĄ|zostań ze _
+2|MNĄ|przede _ długa droga
+1|DAJ|_ łapę! (do psa)
+1|DAJ|_ mi spokój
+1|DAJ|_ buziaka
+3|DAJ|_, ać ja pobruszę…
+1|WIE|kto to _?
+1|WIE|nikt nie _
+2|WIE|Bóg jeden _
+1|NIĄ|tańczyłem z _
+2|NIĄ|za _ w ogień
+1|IDŹ|_ precz!
+1|IDŹ|_ już spać!
+1|DNI|tydzień ma ich siedem
+2|DNI|jego _ są policzone
+2|DNI|W 80 _ dookoła świata
+2|BYM|co _ bez ciebie zrobił
+2|BYŚ|że_ wiedział!
+2|BYŚ|gdy_ mnie kochał
+1|MÓW|_ głośniej!
+1|MÓW|nic nie _!
+2|MÓW|_ do ręki
+1|UDA|kurze na obiad
+2|UDA|a nuż się _
+2|UDA|od bioder do kolan
+1|ZNA|każdy go _
+1|ZNA|_ się na żartach
+1|MOI|_ drodzy!
+1|MOI|_ rodzice
+1|DAŁ|_ słowo
+2|DAŁ|_ nogę
+2|DAŁ|_ mi kosza
+1|GRY|planszowe lub wideo
+1|GRY|Monopoly i Dixit
+2|GRY|wchodzi do _
+2|LEE|Bruce, mistrz kung-fu
+3|LEE|Harper od Zabić drozda
+3|LEE|Stan od Spider-Mana
+3|LEE|generał Konfederatów
+2|OBU|na _ frontach
+2|OBU|w _ rękach
+1|ŻYŁ|_ sobie król
+2|ŻYŁ|wypruwać sobie _y
+1|IDĄ|_ święta!
+1|IDĄ|_ wakacje!
+1|BOI|_ się duchów
+1|BOI|_ się pająków
+1|RĄK|mam tylko parę _
+2|RĄK|z _ do _
+1|SIŁ|nie mam już _!
+2|SIŁ|równowaga _
+2|SIŁ|resztką _
+2|ZŁĄ|trafił na _ kobietę
+3|ZŁĄ|w _ godzinę
+2|UST|kąciki _
+2|UST|nabrać wody w _a
+1|JEM|_, bo lubię
+1|JEM|_ śniadanie
+2|JEM|kiedy _, nie rozmawiam
+1|KUP|_ bilet!
+2|KUP|_ pan cegłę!
+2|KUP|_ teraz, zapłać później
+1|ŁAP|_ piłkę!
+1|ŁAP|_ złodzieja!
+2|ŁAP|na _u-capu
+1|PIJ|_ mleko!
+2|PIJ|jedz, _ i tańcz
+1|WAŻ|nie _ się!
+2|WAŻ|_ słowa!
+1|LEŻ|komenda dla psa
+2|LEŻ|siad, _, aport
+2|BAŁ|kto by się _?
+2|ŁEZ|śmiać się do _
+2|ŁEZ|padół _
+2|BIŁ|zegar _ północ
+2|BIŁ|dzwon _ na trwogę
+2|ŻYJ|_ i daj żyć innym
+2|ŻYJ|_ chwilą
+2|ŻEŚ|co _ narobił!
+2|DBA|_ o linię
+2|DBA|nie _ o nic
+1|WSI|wakacje na _
+2|WSI|_ spokojna, _ wesoła
+2|SUN|słońce po angielsku
+3|SUN|brytyjski tabloid
+4|SUN|_ Records w Memphis
+2|SKY|niebo po angielsku
+2|SKY|_fall, film o Bondzie
+2|RIP|napis na nagrobku
+3|RIP|spoczywaj w pokoju
+2|ART|pop-_
+2|ART|sztuka po angielsku
+3|ART|_ déco
+2|GOŃ|_ go!
+2|LWY|wśród nich był Daniel
+2|LWY|kamienne przy schodach
+2|LWY|urodzeni w sierpniu
+2|LWA|nie drażnij _
+2|LWA|grzywa _
+2|ŻON|sułtan miał wiele _
+3|ŻON|Henryk VIII miał 6 _
+2|WIŃ|nie _ mnie
+2|GÓR|łańcuch _
+2|GÓR|z _ nad morze
+3|WÓD|jechać do _ (kurort)
+1|NÓG|pająk ma osiem _
+2|NÓG|zwalić z _
+2|NÓG|do _! (do psa)
+1|KÓŁ|ile _ ma rower?
+3|KÓŁ|drewniany na wampira
+2|RÓL|aktor wielu _
+2|RÓL|podział _
+1|ŚNI|_ mi się smok
+2|TLE|w _ gra muzyka
+2|TLE|na _ zamku
+3|DRE|Dr. _, raper
+3|TOŻ|_ to skandal!
+1|NOŚ|_ czapkę, bo mróz
+2|NOŚ|_ kask na rowerze
+3|GIŃ|_, przepadnij!
+2|ICE|_ Cube, raper
+2|ICE|_ tea
+2|ICE|lód po angielsku
+4|ICE|szybka kolej Niemiec
+3|CSI|Zagadki Las Vegas
+2|JAM|Space _
+2|JAM|dżem po angielsku
+3|JAM|Pearl _
+3|JAM|_ session
+1|YES|tak po angielsku
+3|ACE|wybielacz do prania
+3|EVA|_ Perón
+3|EVA|_ Longoria
+3|IVY|_ League
+3|IVY|Poison _
+3|LOU|_ Reed
+3|LOU|_ Bega
+3|JET|_ lag
+3|JET|odrzutowiec (ang.)
+3|VIN|numer nadwozia auta
+3|MEG|córka Griffinów
+3|MEG|film o wielkim rekinie
+3|KID|_ Rock
+3|KID|_ Cudi
+2|BEE|pszczoła po angielsku
+3|BEE|_ Gees
+3|SEX|_ Pistols
+3|SEX|_ appeal
+2|HEY|_ Jude
+3|HEY|zespół Nosowskiej
+3|BIN|_ Laden
+2|KGB|radziecki wywiad
+3|KGB|szpiedzy z Łubianki
+3|NSA|podsłuchuje świat (USA)
+3|NSA|Snowden ją zdradził
+3|LSD|narkotyk hipisów
+2|TVN|stacja z Faktami
+2|TVN|prywatna telewizja
+2|TVP|Jedynka i Dwójka
+3|TVP|abonament idzie na nią
+2|PZU|znany ubezpieczyciel
+2|PCK|Polski Czerwony Krzyż
+2|PCK|pobiera krew (skrót)
+3|ABW|polski kontrwywiad
+4|UOP|poprzednik ABW
+3|WOT|terytorialsi (skrót)
+3|KRS|rejestr sądowy firm
+2|MEN|X-_
+2|MEN|ministerstwo szkół
+2|MEN|mężczyźni po angielsku
+2|ING|bank z lwem
+3|SOP|ochrona prezydenta
+3|MSW|ministerstwo od policji
+3|PPK|pracownicze oszczędności
+2|WHO|_ Let the Dogs Out
+3|WHO|zdrowie całego świata
+3|WHO|The _, zespół z Londynu
+3|MFW|pożycza państwom
+2|NFL|liga z Super Bowl
+3|MLS|liga piłki nożnej w USA
+3|PGE|prąd i Stadion Narodowy
+2|KSW|polskie walki w klatce
+2|UFC|walki w oktagonie
+1|KFC|kubełek kurczaka
+1|KFC|skrzydełka w panierce
+2|BMX|rower do skoków
+3|ATV|quad
+2|SUV|rodzinna terenówka
+2|SUV|modne duże auto
+1|CDN|ciąg dalszy nastąpi
+2|RFN|zachodnie Niemcy
+3|GTI|Golf dla szybkich
+3|PVC|okna i rury z tworzywa
+3|NYC|miasto żółtych taksówek
+3|PCR|test na covid
+2|SPF|filtr w kremie
+2|SPF|30 lub 50 na kremie
+2|TNT|dynamit z Minecrafta
+3|TNT|trotyl
+3|FSB|następczyni KGB
+4|AKA|inaczej zwany
+1|AKA|_demia pana Kleksa
+2|AKA|_cja kwitnie w maju
+1|ŻAB|rechot _
+2|FOK|stado _ na plaży
+2|SÓW|pohukiwanie _
+2|KÓZ|ser z mleka _
+1|RYB|ławica _
+1|RYB|akwarium pełne _
+2|MEW|krzyk _ nad morzem
+2|NUT|gama ma siedem _
+4|NUT|egipska bogini nieba
+2|RAN|lizanie _
+2|RAN|opatrywanie _
+1|DAM|_ znać
+2|DAM|ja ci _!
+2|DAM|szarmancki wobec _
+2|WIN|lista _ w restauracji
+2|WIN|wygrać po angielsku
+2|WIZ|podróż bez _
+1|ZIM|ile lat, ile _!
+2|CEN|wzrost _
+2|CEN|porównywarka _
+3|CEŁ|zniesienie _
+2|DAT|wkuwanie _ na historię
+2|KAS|kolejka do _
+2|MAP|atlas pełen _
+2|RUR|hydraulik od _
+2|WAD|ideał bez _
+1|RYJ|świński pysk
+2|KUJ|_ żelazo, póki gorące
+1|MYJ|_ ręce!
+1|BIJ|_ brawo!
+1|BIJ|nie _!
+2|ŻRE|je jak świnia
+2|KPI|_ sobie ze mnie
+4|KPI|wskaźnik w korpo (skrót)
+2|RŻĄ|konie _
+3|TYŻ|_ piknie!
+2|BAM|bim, _, bom
+2|BAJ|_-_, do jutra!
+1|ŁAŁ|_, super!
+1|BLE|_, nie smakuje!
+2|OPA|_ Gangnam Style
+1|CII|_! Dziecko śpi
+3|FYI|dla twojej informacji
+2|BFF|przyjaciółka na zawsze
+1|OKI|_ doki!
+2|BRO|brat w slangu
+2|BRO|siema, _!
+2|REJ|Mikołaj z Nagłowic
+3|SĄG|stos drewna w lesie
+2|ŁKS|klub z Łodzi
+3|ŁKS|rywal Widzewa
+3|TYR|miasto Fenicjan
+4|TYR|bóg wikingów bez ręki
+4|TUF|skała wulkaniczna
+4|TUM|kolegiata pod Łęczycą
+2|TOI|_ _, kabina
+4|TET|ofensywa _ w Wietnamie
+3|VIS|przedwojenny pistolet
+3|VIS|_-à-_
+2|EKS|były partner
+3|ESY|_-floresy
+3|FIK|_-mik
+2|KOI|_ ból
+3|KOI|japońskie karpie
+3|KUK|kucharz na statku
+2|MYK|sprytna sztuczka
+3|PAP|Polska Agencja Prasowa
+2|PEN|długopis po angielsku
+3|PEN|_ Club, pisarze
+3|PUP|urząd pracy (skrót)
+2|RAF|polscy piloci w Anglii
+3|RAF|królewskie lotnictwo
+2|SKI|narty po angielsku
+4|SKI|après-_
+3|EST|Alea iacta _
+4|EST|id _: to jest
+3|DEI|Opus _
+3|DEI|Agnus _
+4|HIC|_ et nunc
+4|NEC|_ Hercules contra plures
+4|DUM|_ spiro, spero
+2|OUI|francuskie tak
+2|DER|niemiecki przedimek
+3|DAS|_ Auto
+2|UND|niemieckie i
+3|TRE|włoskie trzy
+3|DOS|przodek Windowsa
+3|DOS|hiszpańskie dwa
+2|DOS|MS-_
+3|UNA|_ paloma blanca
+3|CON|_ Air (film)
+4|CON|_ amore
+2|GUN|Top _
+2|GUN|_s N' Roses
+2|FUN|zabawa po angielsku
+1|NEW|_ York
+1|NEW|nowy po angielsku
+2|NEW|_ Balance
+3|NEW|_ Age
+2|OLD|_ Spice
+2|OLD|stary po angielsku
+3|OLD|_ Trafford
+1|BOY|chłopak po angielsku
+3|BOY|_-Żeleński
+1|BAD|zły po angielsku
+2|BAD|Breaking _
+4|BAD|album Jacksona z 1987
+1|DAD|tata po angielsku
+2|SON|syn po angielsku
+1|DAY|dzień po angielsku
+3|DAY|Green _
+3|DAY|D-_
+2|SEA|morze po angielsku
+2|EYE|oko po angielsku
+3|EYE|London _
+2|LEG|noga po angielsku
+1|LEG|_o, duńskie klocki
+1|TEA|herbata po angielsku
+2|TEA|ice _
+1|CAT|kot po angielsku
+2|CAT|_woman, wróg Batmana
+3|CAT|_ Stevens
+2|PIG|świnia po angielsku
+2|COW|krowa po angielsku
+1|TWO|dwa po angielsku
+1|SIX|sześć po angielsku
+1|YOU|ty po angielsku
+1|YOU|I love _
+1|SHE|ona po angielsku
+2|SHE|_rlock Holmes
+2|ALL|_ inclusive
+2|ALL|wszystko po angielsku
+3|ALL|_-in w pokerze
+1|AND|i po angielsku
+2|AND|_y, góry Inków
+2|NOT|to be or _ to be
+2|NOT|_es z adresami
+2|OUT|coming _
+2|OUT|_let z markami
+1|THE|_ End
+1|THE|_ Beatles
+2|THE|_ Voice of Poland
+1|END|happy _
+1|END|koniec po angielsku
+2|WAY|droga po angielsku
+3|WAY|My _, Sinatra
+3|WAY|Milky _, batonik
+2|AIR|_ Force One
+2|AIR|powietrze po angielsku
+3|AIR|_ Jordan, buty
+2|JOB|praca po angielsku
+2|JOB|Steve _s
+2|BED|łóżko po angielsku
+2|SNU|kołysanka do _
+2|SNU|kraina _
+1|PSA|uwaga na _!
+1|PSA|buda dla _
+2|PSA|wyprowadzić _ na spacer
+1|PSU|dać _ kość
+2|OKU|w _ cyklonu
+2|OKU|sól w _
+1|UCH|_, ale jestem zmęczony
+2|BIO|zdrowa żywność (skrót)
+2|GEO|_metria kątów
+2|ZŁE|_ dobrego początki
+2|ZŁE|_ oko
+1|ZŁE|na dobre i na _
+3|RAR|format archiwum
+4|CSS|wygląd strony WWW
+3|VPN|tunel w internecie
+3|VPN|ukrywa adres IP
+3|ALU|felgi ze stopu (skrót)
+3|JAY|_-Z, raper
+3|JAY|_ Gatsby
+3|JOY|_ Division
+4|ROY|_ Orbison
+4|ROY|_ Keane
+4|ZOE|_ Kravitz
+1|PAŃ|toaleta dla _
+1|MAM|_ Talent!
+1|MAM|_ tę moc!
+1|MAM|_ cię!
+2|BYŁ|_ sobie pies
+3|BYŁ|_ sobie chłopiec
+1|TEJ|w _ chwili
+2|TEJ|_ nocy nie zapomnę
+1|WAM|dziękuję _!
+1|WAM|życzę _ szczęścia
+2|WAM|pokój _!
+1|CIĘ|kocham _!
+1|CIĘ|mam _!
+3|DEN|_ Haag
+3|VON|Lars _ Trier
+3|VON|Otto _ Bismarck
+2|PAY|Apple _
+2|PAY|_Pal, płatności
+3|SPY|szpieg po angielsku
+2|KEY|klucz po angielsku
+3|KEY|Alicia _s
+2|OFF|wyłączone (ang.)
+3|OFF|play-_
+2|TAX|_ free
+1|TAX|_i na lotnisko
+2|TOY|_ota z Japonii
+2|LAB|_rador przewodnik
+2|MIX|muzyczna mieszanka
+3|SUB|_kultura punków
+1|TUP|_, _! kroki jeża
+4|DIN|niemiecka norma
+4|HEM|czerwony barwnik krwi
+3|GUL|_, _! indyk
+4|GEB|egipski bóg ziemi
+2|ROB|_ak w jabłku
+3|ROB|_ Roy
+1|NAJ|_lepszy uczeń
+1|MÓC|chcieć to _
+2|MÓC|być w stanie
+1|ABC|elementarz
+1|ABC|początek alfabetu
+1|ACH|_, jak pięknie!
+2|ACH|westchnienie zachwytu
+2|AGA|Agnieszka krócej
+4|AGA|dowódca janczarów
+1|AHA|_! Mam cię!
+3|AHA|zespół od Take on Me
+2|ALF|włochaty kosmita z TV
+2|ALF|polował na kota Tannerów
+4|ALF|Gordon Shumway
+4|AMY|siostra Jo March
+2|ANG|_lik z parasolem
+2|ANG|_ina gardła
+2|EKG|bada rytm serca
+2|EKG|wykres od kardiologa
+3|EKG|elektrody na klatce
+1|ENE|początek wyliczanki
+1|ENE|_rgia z wiatru
+1|GNA|_ jak wiatr
+2|GNA|dokąd tak _?
+1|NAM|pomóż _!
+1|NAM|_iot dla turysty
+4|NAM|Wietnam dla żołnierza
+1|NAS|dla _ dwojga
+1|NAS|kto _ obroni?
+2|NPC|handlarz w grze
+2|NPC|zleca ci misję w grze
+1|ODE|_jdź!
+2|ODE|_ mnie się odczep
+2|OLO|Olek inaczej
+2|ORT|żaba przez rz
+2|ORT|_opeda od kości
+3|ORT|np. ktury
+2|OSP|strażacy ze wsi
+3|OSP|syrena w remizie
+1|OSY|w czarno-żółte paski
+1|OSY|żądlą w sierpniu
+2|OSY|gniazdo na strychu
+2|OWO|ni to, ni _
+2|OWO|to i _
+1|PRA|_dziadek
+2|PRA|_wda w oczy kole
+2|PST|_rąg z rusztu
+3|PST|szept konspiratora
+2|RPG|Wiedźmin lub Skyrim
+2|RPG|kostki i mistrz gry
+4|RPG|ręczny granatnik
+1|SZA|_, śpi dziecko
+1|TKA|pająk _ sieć
+3|TKA|Penelopa _ i pruje
+1|TNĄ|nożyczki _ papier
+2|TNĄ|_ koszty w firmie
+2|TZN|czyli (skrót)
+3|TZN|wyjaśniając (skrót)
+1|ULE|domy pszczół
+1|ULE|stoją w pasiece
+1|WIO|_, koniku!
+1|WIO|_sło w kajaku
+2|WIO|przeciwne do prr
+2|WRE|krew _ w żyłach
+2|WRE|woda już _
+1|ZŁA|_ czarownica
+1|ZŁA|_ odpowiedź
+2|ABS|hamulce bez poślizgu
+3|ABS|koła się nie blokują
+3|ABS|_urd jak u Mrożka
+3|AFK|zaraz wracam (w grze)
+3|AGH|akademia w Krakowie
+3|AGH|studia na górnika
+3|AKR|angielska miara pola
+1|AKR|_obata w cyrku
+2|ALO|_ha z Hawajów
+2|AMD|rywal Intela
+3|AMD|Ryzen i Radeon
+3|ARG|Messi (kod kraju)
+3|AZS|klub studentów
+2|BEK|_hend tenisisty
+3|BEK|odgłos owcy
+3|BET|alfabet: alef, _
+1|BET|_on na budowie
+2|BLA|ględzenie w komiksie
+2|CIA|agencja szpiegów z USA
+4|CIA|Langley
+1|CIA|_sto drożdżowe
+2|CPU|mózg komputera
+3|CPU|Intel lub Ryzen
+1|DAG|10 gramów
+2|DAG|szynki 20 _
+2|DAG|100 to kilogram
+1|DEL|Ctrl + Alt + _
+3|DEL|_ Toro
+3|EAU|_ de Cologne
+3|EAU|woda paryżanina
+3|ECO|Umberto, pisarz
+3|ECO|oszczędny tryb auta
+4|ECO|Wahadło Foucaulta
+3|EEG|czepek z elektrodami
+4|EEG|wykres fal alfa
+2|ELO|młodzieżowe cześć
+2|ELO|_, ziom!
+3|ELO|siła szachisty
+2|ETC|itd. po łacinie
+3|GPU|karta do gier
+3|GPU|liczy grafikę (skrót)
+4|GPU|serce GeForce'a
+3|GRU|adoptował trzy córki
+3|GRU|rosyjski wywiad wojska
+4|IAN|_ Curtis
+1|ILU|_ masz braci?
+2|ILU|_zja optyczna
+3|IRA|zbrojna armia Irlandii
+2|IRA|_n, dawna Persja
+1|ISL|_andia, wyspa lodu
+3|ITA|Ferrari (kod kraju)
+1|ITP|obok itd.
+2|ITP|kończy wyliczankę (skr.)
+1|JEJ|to _ torebka
+1|JEJ|daj _ kwiaty
+1|JEJ|o _!
+2|JIN|przeciwieństwo jang
+1|KAP|kran cieknie: _, _
+1|KAP|_itan statku
+2|KAP|deszcz o parapet
+3|KIA|siostra Hyundaia
+4|KIA|auto z Żyliny
+3|KOR|Kuroń i Michnik
+3|KOR|obrońcy robotników
+1|KOR|_ona króla
+2|LAG|gra się tnie
+2|LAG|wróg gracza online
+3|LAG|jet _
+2|LTE|internet w komórce
+2|LTE|przed 5G
+3|MAO|czerwona książeczka
+3|MAO|chiński przewodniczący
+4|MAO|Wielki Marsz
+3|MLB|Yankees i Red Sox
+3|MLB|kij i rękawica (liga)
+1|MLN|1000 tys.
+2|MLN|sześć zer (skrót)
+3|MLN|Warszawa: 1,8 _ ludzi
+2|MMA|KSW i UFC
+2|MMA|klatka i nokaut
+2|MMA|Pudzian po strongmanach
+3|MMO|World of Warcraft
+3|MMO|tłum graczy naraz
+2|MMS|wysłane zdjęcie (skrót)
+3|MMS|droższy od SMS-a
+2|MOB|zombie w Minecrafcie
+2|MOB|_y Dick
+3|MOB|flash _
+3|MPK|tramwaje Krakowa
+3|MPK|tramwaj w Łodzi (skrót)
+2|NEL|zachorowała na febrę
+2|NEL|jechała na Kingu
+2|NEO|łyka czerwoną pigułkę
+2|NEO|Keanu Reeves w Matriksie
+2|NEO|_n w reklamie
+3|NES|Mario z 1985
+3|NES|Pegasus to jej podróbka
+3|NOR|Haaland (kod kraju)
+3|NOR|kret ma wiele _
+2|OBI|_-Wan Kenobi
+2|OBI|budowlany market
+1|OBI|_ad u babci
+1|OLE|okrzyk na stadionie
+1|ONE|jeden po angielsku
+1|ONE|my, wy, _
+2|OWA|_cja na stojąco
+1|PIF|strzał w komiksie
+2|PKT|mecz: 3 _ za wygraną
+2|PKT|zdobyte w teście (skrót)
+3|PNG|obrazek bez tła
+3|PNG|zrzut ekranu (format)
+3|POL|Lewandowski (kod kraju)
+1|POL|_ana w lesie
+3|POZ|przychodnia rodzinna
+3|POZ|kieruje do specjalisty
+2|PRL|kartki i kolejki
+2|PRL|czasy Barei
+2|PRL|Gierek i Gomułka
+3|PRL|od 1952 do 1989
+1|RMF|_ FM, żółte radio
+3|RMF|radio w Kopcu Kościuszki
+3|RNG|łut szczęścia w grze
+4|RNG|kości w komputerze
+2|ROM|CD-_
+2|ROM|_ans w biurze
+1|ROS|_a na trawie
+3|ROS|język Puszkina (skrót)
+3|SEO|wysoko w Google (skrót)
+3|SGH|warszawska ekonomia
+3|SIA|chowa twarz pod peruką
+3|SIA|Cheap Thrills
+2|SID|kumpel Mańka i Diega
+4|SID|_ Vicious
+2|SIM|wkładasz ją do komórki
+2|SIM|The _s
+3|SIM|plastik z PIN-em
+2|SIN|funkcja obok cos
+1|SIN|_iak pod okiem
+1|SIO|_! do kury
+1|SIO|_stra zakonna
+2|SSD|szybszy niż HDD
+1|SZT|jajka: 10 _
+2|SZT|opakowanie: 10 _
+2|TAJ|mieszkaniec Bangkoku
+2|TAJ|_emnica spowiedzi
+3|TEK|drewno na jachty
+1|TEK|_tura na pudełko
+4|TIM|_ Roth
+1|TYS|1000 (skrót)
+2|TYS|pensja: 6 _
+4|UFA|stolica Baszkirii
+2|UFA|_j, ale sprawdzaj
+2|UMA|Thurman z Kill Billa
+2|USD|waluta z Waszyngtonem
+2|USD|zielony banknot (kod)
+3|USD|cena ropy: 70 _
+2|USG|badanie z żelem
+1|WAS|kto z _ to zrobił?
+1|WAS|lubię _!
+4|WAT|jeden dżul na sekundę
+1|WAT|_a cukrowa
+1|ZZA|_ płotu
+2|ZZA|_ krat
+3|ZZA|_ lady
+2|ŁAM|_ się opłatkiem
+1|ŁAM|_igłówka dla mózgu
+2|ACZ|_kolwiek
+4|AIS|śledzi statki na mapie
+2|ANO|czeskie tak
+2|ANO|_nim z listu
+4|API|łączy programy
+2|ASP|studia malarza
+3|ASP|kuźnia rzeźbiarzy
+2|AUD|_i z Ingolstadt
+3|AUD|Sydney (kod waluty)
+3|AVI|stary format filmu
+2|AWF|studia wuefisty
+3|AWF|kuźnia trenerów
+1|BAĆ|nie ma się czego _
+1|BAĆ|_ się ciemności
+2|BAĆ|mieć stracha
+2|BBC|Sherlock i Top Gear
+2|BBC|londyńskie radio i TV
+3|BEM|bohater Polaków i Węgrów
+3|BEM|_ol w nutach
+4|BEM|generał z Siedmiogrodu
+3|BEN|_ 10, kreskówka
+3|BRA|Neymar (kod kraju)
+1|BRA|_t i siostra
+2|BUC|zarozumialec (pot.)
+3|BUC|cham w garniturze
+3|CAD|Toronto (kod waluty)
+4|CAD|program architekta
+3|CDG|de Gaulle jako lotnisko
+2|CIP|babcia woła kury
+3|CIT|PIT dla spółki
+2|CIT|_roen z szewronem
+2|CNN|całodobowe newsy z USA
+3|CNN|newsy z Atlanty
+3|COD|wojenna strzelanka
+2|COS|funkcja obok sin
+4|COS|przyległa przez c
+3|CYT|_, ktoś idzie
+1|CYT|_ryna do herbaty
+2|DEK|10 to sto gramów
+4|DIS|es inaczej (nuta)
+1|DIS|_ney od Myszki Miki
+3|DKK|duńska waluta (kod)
+3|DLC|Krew i Wino do Wiedźmina
+3|DOC|_ Martens
+2|DUO|para na scenie
+2|DUO|dwoje wykonawców
+1|DUO|zielona sowa _lingo
+3|DYG|dworski ukłon damy
+3|ESA|NASA ze Starego Świata
+3|ESA|wysłała Uznańskiego
+3|ETF|tani fundusz z giełdy
+2|EUR|w kantorze obok USD
+2|EUR|waluta Berlina (kod)
+3|EXE|uruchamia program
+3|EXE|końcówka pliku z grą
+3|EŁK|stolica Mazur
+1|FOX|lis po angielsku
+2|FOX|Megan _
+3|FOX|Michael J. _
+3|FOX|20th Century _
+2|FPS|Doom lub Call of Duty
+3|FRY|rozmrożony po 1000 lat
+3|FRY|Stephen _
+1|FRY|_tki z solą
+3|FUL|mocniejszy od koloru
+2|GAG|tort w twarz, np.
+1|GAG|_arin w kosmosie
+3|GER|Müller (kod kraju)
+4|GIS|as inaczej (nuta)
+4|GIS|mapy cyfrowe (skrót)
+3|GIS|_ele Bündchen
+3|GON|dziki _
+3|GSM|telefonia komórkowa
+2|GUY|facet po angielsku
+2|HAL|_ny w Zakopanem
+2|HAM|szynka po angielsku
+3|HAM|siedmiokrotny mistrz F1
+4|HAN|chińska dynastia
+4|HAN|większość Chińczyków
+2|HBO|Sopranos i Czarnobyl
+2|HBO|platforma _ Max
+2|HIP|_-_, hurra!
+2|HIP|_isi z Woodstock
+1|HOT|gorący po angielsku
+2|HOT|Red _ Chili Peppers
+3|HUB|wiele gniazd USB
+3|HUB|_al, ostatni ułan 1940
+4|HUB|węzeł komunikacyjny
+3|HUN|najeźdźca z V wieku
+3|HUN|Węgry (kod sportowy)
+2|HYC|_ przez płot!
+3|HYC|_el łapie psy
+3|IBM|twórca Deep Blue
+3|IBM|pierwsze pecety
+1|IDĘ|_ spać
+1|IDĘ|_ do kina
+4|IKE|Eisenhower
+3|IKE|lokata na starość (skr.)
+1|IKE|_a, szwedzkie meble
+4|INR|Bombaj (kod waluty)
+3|INŻ|Karwowski (skrót tytułu)
+3|IPO|pierwsza oferta akcji
+3|ISK|płacą nią w Reykjaviku
+1|ISK|_ra z ogniska
+2|ISS|dom astronautów
+2|ISS|kosmiczna stacja (skr.)
+3|ISS|okrąża Ziemię w 90 min
+1|ITD|obok itp.
+1|ITD|kończy wyliczanie
+3|IWA|wierzba z kotkami
+4|IWO|patron prawników: św. _
+2|JPG|zdjęcie na dysku
+3|JPN|Kraj Samurajów (kod)
+3|KAŁ|próbka do badania
+1|KAŁ|_uża po deszczu
+3|KEF|lądujesz tam na Islandii
+1|KEF|_ir na śniadanie
+4|KIP|Wientian (waluta)
+3|KPT|_. Żbik
+3|KPT|stopień przed majorem
+3|KRK|chorwacka wyspa z mostem
+3|KUB|polski kierowca F1 (kod)
+1|KUB|_ek z herbatą
+2|KUC|pony
+1|KUC|jeździ na nim dziecko
+1|KUC|_harz w białej czapce
+1|KWA|co mówi kaczka?
+2|KWA|_s w akumulatorze
+2|LAN|kabel zamiast wi-fi
+3|LAN|_ party graczy
+3|LEC|Stanisław Jerzy _
+4|LEC|mistrz aforyzmu
+2|LOB|piłka nad bramkarzem
+3|LOB|wysokie zagranie tenisa
+2|LPG|butla w bagażniku
+2|LPG|tańsze niż benzyna
+2|MAY|maj po angielsku
+2|MAY|_day, _day!
+3|MAY|Brian _ z Queen
+3|MAY|Theresa _
+3|MER|rządzi w Paryżu
+1|MER|_cedes z gwiazdą
+2|MGR|po licencjacie (skrót)
+3|MGR|przed dr.
+1|MLD|1000 mln
+2|MLD|dziewięć zer (skrót)
+2|MLD|ludzi na Ziemi: 8 _
+4|MOA|wytępili go Maorysi
+3|MSZ|ministerstwo ambasadorów
+1|MSZ|_a w niedzielę
+2|MTV|teledyski non stop
+3|MTV|Beavis i Butt-head
+4|NED|van Dijk (kod kraju)
+3|NFC|płacisz telefonem (skr.)
+3|NOK|Oslo (kod waluty)
+2|NOK|_aut w ringu
+2|NRD|za murem berlińskim
+3|NRD|trabant i Honecker
+4|OSM|cięższy od ołowiu
+2|PAF|strzał z palca
+3|PAK|lodowe pole Arktyki
+2|PDF|plik do druku
+2|PDF|otwiera go Acrobat
+2|PET|butelka do zgniatania
+3|PET|niedopałek
+1|PET|_arda w sylwestra
+2|PHO|wietnamski rosół
+3|PHO|zupa z Hanoi
+3|PVP|pojedynek w grze
+3|PVP|bijesz żywych graczy
+3|RAB|wyspa Chorwacji
+2|RAB|_arbar na kompot
+2|RAY|_-Ban, okulary
+1|REA|_l Madryt
+2|RWA|_ włosy z głowy
+3|RWA|ból od krzyża do stopy
+2|RYĆ|robi to kret
+3|SKM|kolejka w Trójmieście
+1|SNY|kolorowe _
+1|SNY|przychodzą w nocy
+4|SNY|_ o potędze
+3|SUK|targ w Marrakeszu
+1|SUK|_nia ślubna
+2|SUS|podejrzany w Among Us
+2|SUS|_eł w norze
+4|SUW|ruch w cylindrze
+2|SYF|bałagan (dosadnie)
+3|SYF|pryszcz (pot.)
+2|TEZ|_a w rozprawce
+3|TEZ|_eusz i Minotaur
+2|TRY|próbować po angielsku
+3|TRY|Stambuł (kod waluty)
+4|TUL|lantanowiec Tm
+1|TUL|_ić do snu
+2|TZW|jak to mówią (skrót)
+3|UAH|Kijów (kod waluty)
+3|UAM|Mickiewicz w Poznaniu
+4|ULM|klęska Austriaków, 1805
+3|UMK|Kopernik w Toruniu
+2|UNO|jeden po włosku
+2|UNO|krzyczysz przy ostatniej
+1|UNO|karty: +4 i stop
+2|WEK|ogórki na zimę
+3|WIG|warszawski indeks
+3|WIG|_wam na biwaku
+3|WII|Nintendo z 2006
+3|WII|tenis z pilotem w ręku
+1|WRO|_cław i krasnale
+3|WSK|motor listonosza z PRL
+3|WTA|tenis kobiet (skrót)
+1|WYD|_my na plaży
+3|ZAŚ|a ona _ nie
+3|ZAŚ|znowu (śl.)
+2|ZET|konkurent RMF
+2|ZHP|zuchy i druhowie (skr.)
+3|ZHP|krzyż i lilijka (skrót)
+2|ZOB|patrz (skrót)
+3|ŁAC|język Cezara (skrót)
+2|ŁKA|chlipie
+2|ŁKA|_ nad rozlanym mlekiem
+4|ŁUG|żrący roztwór
+4|ŁUG|mydło z tłuszczu i _u
+2|ŁUG|d_ w banku
+1|ŚPI|dziecko już _
+2|ŚPI|licho nie _
+2|ŚPI|_ na stojąco
+3|AXL|Rose z Guns N' Roses
+2|BAK|_ do pełna
+2|BAO|_bab z sawanny
+3|BEL|_ Ami
+4|BEL|_ canto
+3|BIK|sprawdza cię bank
+1|BIK|_ini na plażę
+2|BIM|dzwon: _-bam
+2|BMW|auta z Monachium
+2|BMW|marzenie Seby
+2|BMW|biało-niebieski znaczek
+2|BOM|_ba zegarowa
+2|BOX|pudełko po angielsku
+1|BOX|X_, konsola
+3|BOX|zjazd bolidu po opony
+3|BTS|Jungkook i Jimin
+3|BTS|ulubieńcy ARMY
+3|BUD|kolega Terence'a Hilla
+1|BUD|_zik na rano
+4|CER|krzesiwo w zapalniczce
+3|CER|_ować skarpety
+4|CEZ|wyznacza sekundę
+2|CEZ|_ar i Kleopatra
+3|CHE|twarz z koszulek
+3|CHE|kompan Fidela
+2|CHF|kredyt frankowicza
+1|CHI|_ny i mur
+4|CID|bohater Corneille'a
+3|CPH|kod Kopenhagi
+3|CRO|Modrić (kod kraju)
+3|CUG|wieje po nogach
+2|CYK|_, _! świerszcz
+3|CZK|Praga (kod waluty)
+4|DES|cis inaczej (nuta)
+1|DES|_er po obiedzie
+3|DIY|majsterkowanie (skrót)
+4|DYL|figlarz z Flandrii
+2|DĄĆ|robi to wiatr
+2|DĄĆ|_ w żagle
+2|DĄĆ|_ w trąbkę
+3|EBC|euro z Frankfurtu
+3|EVE|biały robot z WALL-E
+3|FAQ|pytania na stronie
+3|FAŁ|lina na żaglówce
+2|FAŁ|_sz w śpiewie
+3|FED|ustala stopy w USA
+4|FES|e inaczej (nuta)
+1|FES|_tiwal w Opolu
+3|FIA|kary w F1 daje _
+1|FIA|_t 126p
+3|FIU|_-bździu
+3|FIŚ|ktoś zakręcony
+3|FOK|żagiel przed masztem
+3|FRA|Mbappé (kod kraju)
+2|FRA|_k i muszka
+3|FSM|Fiat 126p stamtąd
+4|FSM|Bielsko i Tychy (auta)
+3|FSO|warszawski Żerań
+3|FSO|Syrena i Warszawa
+2|GAR|pełen bigosu
+2|GBP|Londyn (kod waluty)
+4|GES|fis inaczej (nuta)
+2|GES|_t dłonią
+2|GMO|zmodyfikowana soja
+3|GOA|imprezy i plaże Indii
+4|GOA|dawna kolonia Portugalii
+4|GPW|parkiet przy Książęcej
+2|GUS|podaje inflację
+2|GUS|liczy Polaków
+2|GZY|dręczą krowy i konie
+1|HAU|co mówi pies?
+1|HAU|_, _! na listonosza
+3|HDD|dysk, który stuka
+4|HIS|c inaczej (nuta)
+2|HIS|_teria tłumu
+2|JAW|wyszło na _
+3|JPY|Tokio (kod waluty)
+3|JUK|sakwa konna
+4|JĄĆ|_ się pracy
+2|KAJ|gdzie po śląsku
+1|KAJ|_ak na spływ
+2|KUL|grad _
+2|KUL|o _ach po wypadku
+3|KUL|wykładał tam Wojtyła
+1|KUM|żaba: _, _!
+3|LAX|lotnisko gwiazd filmu
+3|LEX|prawo po łacinie
+3|LEX|_ Luthor, wróg Supermana
+3|LHC|tam odkryto bozon Higgsa
+3|LHC|zderza protony
+3|LHR|Londyn (kod lotniska)
+3|LĘG|wiosną u ptaków
+1|MAX|najwięcej (skrót)
+2|MAX|na _a
+1|MEC|_z na stadionie
+2|MIL|_a morska
+3|MIL|sto _ do domu
+3|MJR|_. Hubal
+4|MOL|6,02·10²³ cząsteczek
+1|MOL|_o w Sopocie
+2|MON|_ Chéri
+3|MON|_ ami, mówi Poirot
+2|MVP|gwiazda meczu (skrót)
+1|ABY|_ do piątku
+1|ABY|_ nie zapeszyć
+2|AGD|zmywarka i odkurzacz
+2|AGD|sklep z lodówkami (skr.)
+1|ASY|cztery w talii
+3|ASY|mocna ręka w pokerze
+3|ATM|maszyna z kasą (ang.)
+2|AVE|rzymskie pozdrowienie
+1|BAT|_man z Gotham
+2|BEŻ|kolor piasku
+2|BEŻ|kolor rajstop
+2|BHP|kask i kamizelka (skrót)
+1|BIG|_ Mac
+1|BIG|duży po angielsku
+3|BOR|dawna ochrona rządu
+1|BRR|trzęsę się z zimna
+3|BUK|drewno na meble
+2|BUK|_macher od zakładów
+2|BUM|_ cyk cyk
+1|BUM|_! i po balonie
+1|BUS|auto_ miejski
+2|BUS|mini_
+2|BUS|jedzie nim ekipa
+1|BYĆ|może _
+1|BYĆ|_ czy mieć
+2|CAL|TV: 55 _i
+1|CAL|_ineczka z bajki
+3|CAP|broda jak u _a
+3|CAP|śmierdzi w zagrodzie
+2|CEO|szef korpo (skrót)
+3|CEO|Musk w Tesli
+3|CEP|głupek (dawniej)
+3|CEP|przodek kombajnu
+2|CÓŻ|_ począć?
+1|CÓŻ|no _, trudno
+2|DIP|czosnkowy do frytek
+1|DOG|pies po angielsku
+3|DOG|Scooby-Doo z rasy
+3|DUR|gama C-_
+2|DVD|po VHS, przed Netflixem
+2|DĄS|_y księżniczki
+2|ECH|_, ci mężczyźni
+3|ECH|westchnienie żalu
+2|EMO|czarna grzywka na oku
+2|EMO|_cje na meczu
+2|ENT|Drzewobrody
+3|EPO|doping kolarzy
+2|EPO|_ka kamienia
+3|ESP|Madryt (kod sportowy)
+4|ETA|baskijscy separatyści
+2|ETA|_p wyścigu
+1|FAN|ma plakat idola
+2|FBI|goni seryjnych morderców
+3|FBI|Clarice Starling
+3|FEN|alpejski halny
+2|FIN|wymyślił saunę
+3|FIN|Räikkönen z paszportu
+3|FIS|Puchar Świata w skokach
+4|FIS|ges inaczej (nuta)
+2|FON|mega_ na meczu
+2|FON|ksylo_ w szkole
+1|GAD|krokodyl lub żółw
+2|GAD|podły typ
+2|GAL|Asterix z pochodzenia
+2|GAL|_ Anonim, kronikarz
+2|GEM|15, 30, 40, _
+2|GIF|kotek w pętli
+2|GIT|wszystko _!
+1|GIT|_ara elektryczna
+1|GPS|zawróć, jeśli to możliwe
+2|GPS|w zegarku biegacza
+2|GTA|Vice City
+1|HEJ|_nał z wieży
+3|HEJ|_, Mazury, jakie cudne
+1|HOP|nie mów _, póki nie…
+2|HOP|_-siup!
+3|HUF|Budapeszt (kod waluty)
+1|ICH|lubię _
+3|ICH|_ liebe dich
+2|III|Jan _ Sobieski
+2|III|marzec w dacie (rzym.)
+3|III|najniższe podium (rzym.)
+2|IND|_ie i krowy
+2|IOS|konkurent Androida
+4|IOS|grecka wyspa imprez
+3|ISO|100, 400, 800 w aparacie
+3|ISO|certyfikat jakości
+1|JAR|_zyny na straganie
+3|JAŚ|i łodyga do nieba
+3|JFK|zamach w Dallas (film)
+3|JIM|_ Beam
+4|JIM|_ Hawkins
+3|JOE|G.I. _
+2|JON|_ Bon Jovi
+2|JON|_asz i wieloryb
+2|JĘK|ducha w zamku
+2|JĘK|zawodu na trybunach
+2|KEN|Ryan Gosling w Barbie
+3|KEN|Komisja Edukacji, 1773
+3|KIL|kręgosłup statku
+1|KIL|_o jabłek
+2|KIL|_er z Cezarym Pazurą
+2|KOK|włosy baletnicy
+3|KOK|gotuje na statku
+2|LAĆ|_ wosk w andrzejki
+2|LAĆ|deszcz zaczyna _
+2|LCD|płaski ekran (skrót)
+1|LEO|_nardo da Vinci
+3|LEO|_, why? For money!
+3|LIN|w śmietanie na talerzu
+1|LUB|kawa _ herbata
+2|LUB|_lin i cebularz
+3|LUK|_ bagażowy
+3|LUK|_a w prawie
+3|LUX|_torpeda do Zakopanego
+2|MAC|_Gyver i jego scyzoryk
+1|MAC|Big _
+1|MAC|_ocha Kopciuszka
+1|MAN|Iron _
+1|MAN|super_
+2|MAŹ|lepi się do butów
+1|MIA|Mamma _!
+2|MIG|w _: błyskawicznie
+3|MIG|_-29
+2|MIM|gra bez słów
+3|MIM|Marcel Marceau
+1|MIN|1 godz. = 60 _
+1|MIN|mecz trwa 90 _
+2|MÓJ|_ ci on!
+3|NAĆ|do rosołu
+2|NBA|Gortat tam grał
+2|NBA|Lakers i Bulls
+2|NBP|drukuje banknoty
+3|NBP|ustala stopy (skrót)
+2|NET|_to i brutto
+2|NFZ|skierowanie i kolejka
+2|NFZ|leczenie za darmo
+3|NIP|dziesięć cyfr firmy
+2|NIP|na fakturze (skrót)
+2|NIT|_ka dentystyczna
+3|NIT|ćwiek w kurtce
+1|NOE|po parze zwierząt
+1|NOE|przeżył potop
+2|NOE|gołąbek z gałązką
+2|NON|persona _ grata
+3|NON|_-fiction
+2|NÓW|noc bez Księżyca
+1|OBY|_ się udało!
+1|OCH|_, jak bosko!
+2|OHM|prawo _a
+4|OHM|omega to jego znak
+1|OHO|_, kłopoty!
+1|ONO|on, ona, _
+2|ONO|żona Lennona
+2|ORA|_ pole traktorem
+2|ORA|_nżada z PRL
+4|ORA|módl się po łacinie
+2|OŚĆ|zadra z karpia
+2|OŚĆ|k_ słoniowa
+1|OŚĆ|g_ w dom
+2|PER|być z kimś _ ty
+4|PER|_ saldo
+2|PKS|ze wsi do miasta (skrót)
+1|POD|kot _ szafą
+2|POD|_ znakiem zapytania
+1|POR|cztery _y roku
+2|POR|_. Borewicz
+2|POR|zielony kuzyn cebuli
+1|PSI|_ patrol
+3|PSI|_ obowiązek
+2|PUB|piwo i rzutki
+3|PUB|Guinness z kija
+2|PUF|_! i zniknął
+2|PUF|okrągły w salonie
+2|PYŁ|gwiezdny _
+2|PYŁ|_ki na wiosnę
+1|PYŁ|na meblach
+2|PĘD|owczy _
+3|PĘD|młody _ bambusa
+4|PĘD|masa razy prędkość
+3|QUO|quid pro _
+2|RAM|8 GB w laptopie
+1|RAM|_ka do zdjęcia
+3|REM|Losing My Religion
+3|REM|ruchy gałek we śnie
+1|REM|_ont łazienki
+2|RTV|telewizory i głośniki
+2|RYS|_y nad Morskim Okiem
+1|RYT|_m serca
+2|SAS|od _a do lasa
+3|SAS|August II Mocny
+3|SAS|linie ze Skandynawii
+1|SEK|minuta to 60 _
+3|SEK|Ikea (kod waluty)
+3|SIC|_ transit gloria mundi
+1|SIĘ|myję _
+1|SIĘ|śmiej _!
+1|SKA|_rb piratów
+2|SOR|wypadek i czekanie
+2|SOR|szpital w nocy (skrót)
+2|SYK|żmii lub opony
+2|SÓD|w soli kuchennej
+1|TAM|tu i _
+1|TAM|kto _?
+2|TAM|_ i z powrotem
+1|TEL|_ewizor w salonie
+3|TEL|ulotka: _. kontaktowy
+1|TEŻ|ja _!
+1|TEŻ|ja ciebie _
+2|TIR|osiemnaście kół
+2|TIR|postój przy autostradzie
+3|TOŃ|cicha _
+3|TOŃ|_ jeziora
+1|UFO|zielone ludziki
+1|UFO|latający spodek
+3|UFO|Roswell, 1947
+3|URL|https://…
+1|USA|50 gwiazdek na fladze
+1|USA|kraj Statuy Wolności
+1|USA|Hollywood i NASA
+1|USB|gniazdo w laptopie
+1|USB|ładujesz przez nie
+2|USB|przewód do drukarki
+2|VAT|doliczany do netto
+2|VAT|faktura _
+3|VAT|różnica brutto i netto
+1|VII|siedem u Rzymian
+2|VII|lipiec w dacie (rzym.)
+2|VIP|wchodzi bez kolejki
+2|VIP|loża z szampanem
+2|WAŁ|chroni przed powodzią
+2|WAŁ|_ęsa Lech
+3|WAŁ|zrobić kogoś na _
+2|WIĆ|_ się z bólu
+1|WOK|_ół domu
+2|WON|_, kundlu!
+3|WON|Seul (waluta)
+3|WON|Samsung tym płaci
+1|WOW|ale super!
+1|WWW|przed google.pl
+2|WWW|początek adresu strony
+1|WÓR|prezenty Mikołaja
+3|WÓR|_ pokutny
+2|XVI|złoty wiek Polski
+2|XVI|Benedykt _
+2|XVI|szesnaście u Rzymian
+2|ZAD|koński tył
+2|ZAD|kop w _
+2|ZUS|płaci emerytom
+3|ZUS|co miesiąc od firmy
+3|ŁOM|_ża nad Narwią
+3|ŁÓJ|krowi lub barani
+1|ŹLE|dobrze czy _?
+1|ŹLE|_ się czuję
+1|ŹLE|nie jest _
+2|ŻUR|w chlebie na Wielkanoc
+1|ŻUR|_ek z białą kiełbasą
+1|ALI|40 rozbójników
+1|ALI|_cja w Krainie Czarów
+1|ANA|_nas z puszki
+3|ATP|Hurkacz w rankingu
+2|BAN|wypad z forum!
+1|BAN|_an dla małpy
+2|BAS|trzęsie szybami w aucie
+3|BAS|gitara Stinga
+1|BIĆ|_ brawo
+2|BIĆ|_ rekord
+2|BIĆ|_ się z myślami
+2|BON|_ Jovi
+2|BON|prezent do sklepu
+3|BON|_ turystyczny
+4|BYT|_ i nicość
+2|BYT|_om na Śląsku
+1|BÓG|_ się rodzi
+1|BÓL|tabletka na _
+1|BÓL|_ zęba
+1|CAR|auto po angielsku
+2|CAR|_ Mikołaj II
+2|CAR|Piotr Wielki
+1|COŚ|_ ci powiem
+2|COŚ|masz _ w zębach
+2|COŚ|_ za _
+4|COŚ|horror Carpentera
+2|CUD|_, miód, orzeszki
+2|CŁO|za paczkę z Chin
+3|CŁO|_ i akcyza
+1|DAN|_ia, kraj Lego
+2|DAN|czarny pas, pierwszy _
+2|DAĆ|_ się nabrać
+2|DAĆ|_ czadu
+2|DAĆ|_ komuś szansę
+2|DNA|testy na ojcostwo
+2|DNA|ślad na miejscu zbrodni
+3|DNA|Watson i Crick
+3|DOK|suchy _
+1|DOK|_tor od gardła
+1|DWA|jeden plus jeden
+1|DWA|_ ognie
+2|DWA|_ w jednym
+2|DĄB|_rowa Górnicza
+3|DĄB|drewno na beczki
+3|EGO|napompowane u celebryty
+2|EGO|_ista myśli o sobie
+1|ELF|pomocnik Mikołaja
+1|ELF|ma szpiczaste uszy
+3|ELF|łucznik z Rivendell
+3|FEZ|garbarnie w Maroku
+3|FEZ|nakrycie głowy sułtana
+2|GDY|_by ryby miały głos
+2|GIL|z nosa (pot.)
+2|GIN|tonik bez niego smutny
+3|GNU|przez rzekę Mara
+1|GUZ|nabity na czole
+1|GUZ|_ik u koszuli
+1|HAK|kapitan z Piotrusia Pana
+1|HAK|zamiast dłoni pirata
+2|HIT|w kółko w radiu
+2|HIT|nie kit, a _
+2|HOL|auto na _u
+1|HOL|_andia, tulipany
+1|HUK|petardy
+2|HUK|roboty mam _
+1|IGA|mistrzyni Roland Garros
+1|INN|_y niż wszyscy
+2|JEN|za sushi w Tokio
+2|JOD|morskie powietrze
+2|JOD|_yna na kolano
+1|JUŻ|_ czas
+1|JUŻ|czy to _?
+2|KIM|_ Kardashian
+2|KIM|_ono gejszy
+1|KOP|_alnia w Wieliczce
+1|KUĆ|robi to kowal
+2|KUĆ|_ na blachę
+1|KĘS|_ kanapki
+1|LAK|_ier na paznokcie
+1|LAT|dziecko ma pięć _
+1|LAT|_arnia na ulicy
+2|LAT|przybyło mi _
+2|LED|światełka na choince
+2|LED|_ Zeppelin
+3|LEJ|Bukareszt (waluta)
+2|LEJ|_ek do oleju
+1|LEK|na receptę
+4|LEK|Tirana (waluta)
+2|LEN|letnie ubrania z _u
+2|LEP|_szy wróbel w garści
+1|LEŃ|kanapowy _
+2|LOK|kręcony na wałku
+2|LOK|_ata w banku
+2|LOL|beka w internecie
+3|LOL|_ita Nabokova
+2|LUD|_wik XIV
+1|LĘK|_ przed lataniem
+2|LĘK|fobia
+2|MOD|_a na sukces
+1|MOP|i wiadro
+2|MUS|jabłkowy na naleśniki
+1|MUS|czekoladowy deser
+1|MYĆ|_ okna
+2|MÓL|dziura w swetrze
+3|MÓL|boi się lawendy
+3|MĄŻ|_ stanu
+2|MĄŻ|od dziś z obrączką
+1|NIK|_t nie wie
+2|NIK|_ola Tesla
+3|NIK|kontroluje urzędy
+1|NUR|_ek z akwalungiem
+2|OBA|_lić mit
+2|OBA|_ma w Białym Domu
+1|OKA|w mgnieniu _
+1|OLA|_f ze śniegu
+2|ONA|_ tańczy dla mnie
+1|ONI|on, ona, _
+2|ONZ|niebieskie hełmy
+1|PAR|_king pod blokiem
+2|PAR|sto _ butów
+1|PIN|wpisujesz w bankomacie
+1|PIN|_gwin we fraku
+2|PIN|strzeż go przy karcie
+1|PIĆ|_ przez słomkę
+1|PIĆ|chce mi się _
+1|PKP|pociągi (skrót)
+2|POE|_zja i proza
+1|PSY|koty i _
+2|PSY|schodzić na _
+1|PUK|_, _! Kto tam?
+1|PĘK|balon _ł
+3|PĘK|szparagów
+1|RAP|Taco Hemingway
+2|RAP|_ort policjanta
+1|RAZ|jeszcze _!
+1|RAZ|za każdym _em
+2|RAZ|_ kozie śmierć
+1|RED|czerwony po angielsku
+2|RON|_do z fontanną
+1|RON|_aldo z Madery
+2|RTG|ręka w gips? najpierw _
+2|RTG|płuca na kliszy (skrót)
+2|RUN|_, Forrest, _!
+3|RUŃ|zielone pole zimą
+1|RYM|mak i rak, np.
+2|RYM|raper go szuka
+2|RYŚ|kot z Bieszczad
+3|RYŚ|prezes Ochódzki
+1|RÓD|na_ polski
+2|RÓJ|chmara komarów
+3|RÓJ|leci za królową
+2|SAK|_ura, kwiat wiśni
+2|SIR|przed Paulem McCartneyem
+3|SIR|pasowany przez króla
+1|SMS|piszesz go kciukiem
+2|SMS|z kodem z banku
+1|SĄD|młotek i toga
+2|SĄD|_ny dzień
+2|SĘK|twardy w desce
+2|TAG|guten _
+2|TAG|hasz_ na Instagramie
+3|TAG|graffiti z podpisem
+1|TAK|zgadzam się
+2|TED|wygadany miś
+1|TEN|dziesięć po angielsku
+1|TEN|_is na korcie
+1|TIK|_Tok
+2|TIK|drga powieka
+2|TOM|_ Sawyer
+2|TOM|jeden z encyklopedii
+2|TOP|krótka bluzka
+1|TUR|_ysta z plecakiem
+3|TUR|wytępiony z puszczy
+2|TUZ|_in jajek
+3|TŁO|zielone w studiu filmu
+1|TŁO|_k w tramwaju
+4|UDO|mięsień czworogłowy
+1|UPS|_, wylałem kawę
+2|UPS|paczki z USA
+2|VAN|Ludwig _ Beethoven
+2|WOŃ|lawendy lub szamba
+2|WYĆ|robi to syrena
+2|WYŻ|_sza szkoła
+2|WYŻ|bezchmurne niebo
+1|WÓZ|strażacki na sygnale
+1|WÓZ|_ek dziecięcy
+2|WÓZ|Drzymała w nim mieszkał
+2|WĄS|Wałęsa ma _a
+2|ZEN|ogród _
+1|ZOO|klatki i wybiegi
+1|ZOO|wycieczka do żyrafy
+1|ZŁO|dobro kontra _
+1|ZŁO|_ty medal
+1|ZŁY|wilk z bajki
+1|ZŁY|uwaga, _ pies!
+2|ŁAN|_ia i jej młode
+2|ŁEB|_ w _: równo na mecie
+2|ŁUP|_! spadł talerz
+2|ŁUP|_ież na ramionach
+1|ŁYK|_ herbaty
+1|ŁZA|kapie przy cebuli
+2|ŁZA|krokodyla
+2|ŻAK|juwenalia to jego święto
+1|ŻAL|_ mi cię
+2|ŻAL|_uzje w oknie
+2|ŻEL|na jeża
+1|ŻEL|_ki z torebki
+1|ŻYĆ|kot ma ich dziewięć
+2|ŻYĆ|jak _?
+2|ŻYĆ|_ jak pies z kotem
+1|ADA|_m i Ewa
+2|ADA|_pter do gniazdka
+1|ALA|_rm pożarowy
+1|ALA|_dyn i lampa
+1|BIT|_a śmietana
+1|BIT|_wa na śnieżki
+2|BOA|owija się wokół szyi
+2|BOK|patrzeć z _u
+1|BOK|kwadrat ma cztery _i
+2|BOT|fałszywe konto
+2|BOT|pisze, a nie człowiek
+2|BUG|zmora programisty
+2|BUG|_atti Veyron
+2|BĄK|zbijać _i
+2|BĄK|puścić _a
+4|CIS|des inaczej (nuta)
+1|CZY|herbata _ kawa?
+1|CZY|_sty pokój
+1|DAL|skok w _
+2|DAL|_tonista i kolory
+1|DLA|prezent _ mamy
+1|DLA|_czego? bo tak
+2|DLA|wszystko _ ludzi
+2|DON|_ Juan
+2|DON|_iczka z fikusem
+2|DYM|papież wybrany: biały _
+2|DYM|gryzie w oczy
+1|DÓŁ|góra i _
+1|DÓŁ|winda jedzie w _
+3|EKO|torba z bawełny
+2|EMU|pobratymiec strusia
+1|GOL|_f Volkswagena
+1|IŚĆ|_ spać
+1|IŚĆ|_ do szkoły
+2|IŚĆ|l_ klonu
+2|JAD|skorpiona w ogonie
+1|KAR|_ta kredytowa
+1|KAR|_aluch w kuchni
+1|KTO|_ to zjadł?
+1|KTO|_ś puka
+2|KTO|_ by pomyślał!
+2|KĄT|cztery _y
+2|LEM|_ur z Madagaskaru
+1|LEM|_oniada z cytryn
+2|LOG|_o na koszulce
+2|LOG|_opeda od wymowy
+2|LUZ|wrzuć na _
+2|LUZ|piątek po pracy
+1|LWI|_ątko w zoo
+1|LĄD|nie morze
+1|LĄD|_owanie na Księżycu
+2|MAG|Gandalf
+1|MAG|_nes na lodówce
+2|MIR|_aż na pustyni
+1|MOC|mam tę _!
+4|MUŁ|mutant z Fundacji
+1|NIC|_ się nie stało
+1|NIC|_ mi nie jest
+2|NIC|_olas Cage
+1|NIE|_ ma za co
+1|NIE|_dźwiedź w lesie
+1|NIŻ|lepiej późno _ wcale
+1|NIŻ|wolę to _ tamto
+2|ORK|_iestra i dyrygent
+1|OTO|_ co mam!
+1|PAW|_ian z czerwoną pupą
+2|PIK|czarne serduszko
+1|PIK|_achu z Pokémonów
+1|POP|_corn w kinie
+2|POP|Madonna i Britney
+1|PÓŁ|50 procent
+1|PÓŁ|_ka z książkami
+1|PÓŁ|_ litra
+2|REN|płynie przez Kolonię
+1|REN|_ifer Mikołaja
+2|REX|bułka z szynką dla _a
+1|RIO|Chrystus na górze
+2|RIO|Copacabana
+1|ROD|_zeństwo
+1|RYK|lwa lub motoru
+1|RÓW|_nik na globusie
+2|RÓW|wylądował w nim kierowca
+1|RÓŻ|sukienka Barbie
+1|RÓŻ|_a z kolcami
+3|SAD|wiśniowy u Czechowa
+2|SAD|_zonka pomidora
+1|SAN|_ki i górka
+1|SAN|_dały na plażę
+2|SAN|_ Francisco
+2|SET|wygrany 6:0
+2|SOL|Costa del _
+1|STO|10 x 10
+1|STO|_lica Polski
+2|STO|_nka na ziemniakach
+1|SYN|mama, tata i _
+2|SĘP|krąży nad trupem
+1|TOK|Tik_
+1|TOK|_io, stolica Japonii
+2|TON|5 _ węgla
+2|TON|_ący brzytwy się chwyta
+1|TYŁ|krok w _
+2|ULA|k_wy pies
+1|WAR|_szawa i Syrenka
+2|WAR|wojna po angielsku
+2|WAR|Star _s
+1|WUJ|przyjeżdża z ciocią
+2|WUJ|_ek z Ameryki
+2|WÓŁ|przy żłobie z osłem
+2|ŁOŚ|władca Biebrzy
+2|ŁOŚ|na szwedzkim znaku
+2|ALE|mały, _ wariat
+2|ALE|_ja gwiazd
+1|ANI|_ słowa więcej!
+1|ARA|papuga pirata
+1|AUT|_o na parkingu
+2|AUT|piłka nie w grze
+2|BIS|brawa i jeszcze jedna
+2|BOB|Kanciastoporty: Sponge_
+2|BOB|_sleje na torze
+1|CEL|_ny strzał
+2|CEL|snajper ma go na muszce
+2|DAR|_ Pomorza
+2|DNO|kiepski film to _
+1|EWA|stworzona z żebra
+2|EWA|_ Farna
+2|EWA|_kuacja budynku
+3|EWA|_ Braun
+3|GAJ|święty _ Słowian
+2|GEN|_ Z
+2|GĘŚ|pióro od niej do pisania
+1|HEL|_ikopter ratunkowy
+2|HEL|fokarium
+3|HEL|koniec mierzei
+1|ILE|_ masz lat?
+1|ILE|_ razy mam mówić?
+1|JAK|_ się masz?
+2|JAK|_ grom z jasnego nieba
+2|JAN|_ Chrzciciel
+2|JAN|_usz i Grażyna
+2|KAC|1 stycznia rano
+2|KAC|_ Vegas w Bangkoku
+1|KIJ|_ od szczotki
+1|KIJ|bejsbolowy
+1|KIT|_Kat, batonik
+3|KIT|w oknie pod szybą
+1|KOC|na piknik
+1|KOC|_ham cię
+1|KOD|programista go pisze
+1|KRA|_ków, smok i hejnał
+2|KRA|pingwin na niej dryfuje
+2|KUR|ferma _
+1|LIT|_r mleka
+2|LIT|_wo, ojczyzno moja!
+2|MIT|o Prometeuszu
+2|MIT|obala go nauka
+1|MUR|_ z cegły
+1|MUR|głową _u nie przebijesz
+2|NIL|krokodyl i delta
+2|NIL|Śmierć na _u
+2|ODA|hymn Unii: _ do radości
+1|OGR|zielony z bagna
+1|PAL|_ma na plaży
+1|PAT|_elnia i jajka
+2|PIT|_na woda
+2|PIT|urząd skarbowy go czeka
+1|PRO|_szę bardzo
+3|PRO|_ i kontra
+1|RAD|_io w aucie
+1|RAJ|Adam i Ewa tu byli
+2|RAJ|_stopy panny
+1|SAM|zrób to _
+1|SAM|_olot na pasie
+1|SAM|_sung z Korei
+2|SPA|weekend w szlafroku
+2|SUM|_ienie gryzie
+2|TYP|_owy poniedziałek
+2|WAL|śpiewa w oceanie
+2|WAL|_c wiedeński
+1|ĆMA|tłucze się o żarówkę
+2|ŁAD|_ne kwiatki!
+2|ŻUK|samochód z PRL
+1|BAR|kawa przy ladzie
+1|BAR|_an w stadzie
+2|BAR|_celona Gaudiego
+1|OKO|puścić _
+1|OKO|kółko z tęczówką
+2|OKO|_ za _, ząb za ząb
+3|LOT|bratanek Abrahama
+2|LOT|żuraw na ogonie
+3|SET|brat Ozyrysa
+1|TOR|_t urodzinowy
+2|SOK|wyciśnięty z pomarańczy
+1|BAL|Kopciuszek była na nim
+2|BAL|_kon z pelargoniami
+1|RAK|czerwony po ugotowaniu
+2|OSA|żądli i żyje dalej
+1|NOC|dobra _ do snu
+1|NOC|tysiąc i jedna _
+1|LAS|grzyby i jagody
+1|LAS|przez _ do babci
+1|SEN|osiem godzin na dobę
+1|KOS|_miczna rakieta
+1|MAT|_ka i ojciec
+2|ALT|niższy od sopranu
+3|KAT|w czarnym kapturze
+1|LÓD|hokeiści na nim grają
+1|NAD|most _ rzeką
+1|NÓŻ|do krojenia chleba
+2|PAD|_ Thai z krewetkami
+1|ROK|szczęśliwego nowego _u
+1|RYŻ|do sushi
+1|RÓG|jeden u jednorożca
+1|SOS|ketchup lub majonez
+2|SOS|rozbitek na plaży
+1|WIR|w wannie przy odpływie
+3|ZEW|_ krwi (London)
+2|AKT|pierwszy w teatrze
+1|DOM|_ek z kart
+1|DOM|dach, drzwi i okna
+1|JEŻ|nosi jabłka w bajkach
+1|MAJ|trzeci dzień to święto
+1|MAK|_aron z sosem
+2|MIŚ|_ na miarę epoki Barei
+1|POT|na czole po biegu
+2|RUM|cola do niego

@@ -159,3 +159,6 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   1–2-literowych (było ok. 1050), nowe odpowiedzi m.in. MŚ, PŚ, LM, TG, OR, IF, UP, AO, EO, OA. Uzupełnianki z kawałkiem słowa
   („_losze na deszcz”) tylko z jednoznacznym kontekstem: ok. 3,5 na planszę na średnim, 2 na trudnym.
   Wycofane przekręcone powiedzenia z części 2 (zgłoszone przez Filipa „tyk-tak” i 8 innych), poprawione w `36_wiecej3.txt`.
+- 2026-12-26 (4): `38_trzy3.txt`: 1676 haseł trzyliterowych, w tym ok. 230 nowych odpowiedzi (REJ, KSW, VHS, TVN, RYB, KÓZ, MYJ, BTW...) i po kilka
+  nowych haseł do odpowiedzi, które miały jedno albo dwa. Uzupełnianek z kawałkiem słowa jest teraz ok. 4,6 na planszę na średnim poziomie
+  i 2 na trudnym; więcej ich na łatwych poziomach nie dodawać.
