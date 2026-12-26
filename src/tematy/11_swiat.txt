@@ -92,7 +92,7 @@ OPOLE|miasto nad Odrą
 PEKIN|stolica Chin
 PORTO|miasto i wino
 PRAGA|stolica Czech
-RADOM|miasto na Mazowszu
+RADOM|miasto nad Mleczną
 RAMEN|japońska zupa
 SOFIA|stolica Bułgarii
 TUNIS|stolica Tunezji

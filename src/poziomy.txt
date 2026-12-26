@@ -10293,3 +10293,21 @@
 2|KRASNOLUDEK|mały w czapce
 2|RUSAŁKA|wodna nimfa słowiańska
 2|STRZYGA|słowiańska upiorzyca
+2|UFO|NOL
+3|ALE|piwo górnej fermentacji
+2|SUMO|japońskie zapasy
+4|KORD|krótki miecz
+3|RADOM|miasto nad Mleczną
+3|IZRAEL|Tel Awiw i Hajfa
+1|LICZBA|siedem albo sto
+2|OKRĄG|brzeg koła
+3|WIEPRZ|dopływ Wisły
+2|ŻYWICA|lepka krew sosny
+1|NALEŚNIK|cienki placek z patelni
+2|UPS|ojej, wpadka!
+2|DIETA|_ cud
+2|TRUFLA|drogi grzyb spod ziemi
+1|ŚMIAĆ|_ się do łez
+1|UCZYĆ|_ się pilnie
+2|SPIESZYĆ|_ się powoli
+2|KOŁEM|fortuna _ się toczy

@@ -42,10 +42,10 @@ powtórzone pary, obraźliwe treści.
 
 | Segment | Pliki |
 |---|---|
-| B1 | `01_krotkie` – `05_szesc` |
-| B2 | `06_siedem` – `10_smieszne` |
-| B3 | `11_podtekst` – `16_swiat` |
-| B4 | `17_sport_szkola` – `21_podtekst2` |
+| B1 ✓ | `01_krotkie` – `05_szesc` (zrobione 2026-12-26) |
+| B2 ✓ | `06_siedem` – `10_smieszne` (zrobione 2026-12-26) |
+| B3 ✓ | `11_podtekst` – `16_swiat` (zrobione 2026-12-26) |
+| B4 ✓ | `17_sport_szkola` – `21_podtekst2` (zrobione 2026-12-26) |
 | B5 | `22_poprawki` – `25_wiecej` |
 | B6 | `26_moto` i nowsze (nowe kategorie) |
 
@@ -144,3 +144,10 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 - 2026-12-11: tryby rozdzielone na Tempo (Turowe / Na żywo) i Grę (Razem / Przeciwko sobie). Nowe: na żywo przeciwko sobie (wyścig, format 16) i turowe razem (format 11, flaga 32). Status połączenia w nagłówku: „Połączono” zamiast „Na żywo”. Test `test/race_test.py`.
 - 2026-12-11 (2): połączenie bezpośrednie telefon–telefon (WebRTC) zamiast serwera dla ruchów: w teście 20–60 ms na ruch, po przeładowaniu łączy się ponownie w ok. 3 s. Serwer tylko przedstawia telefony i trzyma migawkę gry (co najwyżej raz na minutę i przy schowaniu strony). Brak serwera TURN: w części sieci komórkowych połączenie bezpośrednie się nie uda i gra wraca do serwera (paczki co 4 s). Test `test/rtc_test.py`.
 - 2026-12-11 (3): zeszyt offline `krzyzak-offline.html` (link „Pobierz wersję offline” w lobby): 50 krzyżówek od Małej do Olbrzymiej, 2029 haseł, odpowiedzi od 4 liter i hasła od 3 liter bez powtórzeń, 23 odpowiedzi 3-literowe wracają z innym hasłem, 30 różnych mott. Generator `tools/make_pack.js`, test `test/pack_test.py`. Przy okazji: `exMin` w generate.
+- 2026-12-26: przegląd banku B1–B4 (pliki 01–21, ok. 7500 par przeczytanych): 27 par wycofanych, 18 zamienników w `34_poprawki3.txt`.
+  Wycofane m.in. błędy faktów (UFO|NLO, WIEPRZ|knur, KORD|szabla, NALEŚNIK|plinc, TRUFLA|droga bulwa, ALE|jasne piwo),
+  nieścisłości (LICZBA|cyfra, OKRĄG|koło, SZYJA|kark, PLAC|skwer, ITP|itd.), sporne (IZRAEL|Jerozolima, RADOM|miasto na Mazowszu),
+  uzupełnianki bez `_` (ŚMIAĆ|się, UCZYĆ|się, DIETA|cud) i przekręcone powiedzenie (KOŁEM|życie toczy się _).
+  Zeszyt offline ma 3 z wycofanych par (ALE|piwo jasne, UCZYĆ|się, ITP|itd.): nowy zeszyt (`node tools/make_pack.js`) po B5 i B6.
+  Do decyzji Filipa przed pokazaniem gry publicznie: hasła z podtekstem (`11_podtekst`, `21_podtekst2`) mają poziom 3, więc trafiają do
+  zwykłej gry na poziomie trudnym i wyżej (np. CYCKI, NUDES, MISJONARZ|klasyczna pozycja); opcje: przełącznik w lobby albo poziom 5 (tylko kategoria).

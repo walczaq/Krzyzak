@@ -706,3 +706,30 @@ OŚ|koła
 XR|rzeczywistość mieszana
 AMUR|bożek miłości z łukiem
 KLAMKA|wywieszka na _
+UFO|NLO
+ALE|jasne piwo
+ALE|piwo jasne
+LIS|Mikita
+MOR|_ze
+PLAC|skwer
+SUMO|zapasy grubasów
+KORD|szabla
+SZYJA|kark
+RADOM|miasto na Mazowszu
+IZRAEL|Jerozolima
+LICZBA|cyfra
+OKRĄG|koło
+WIEPRZ|knur
+ŻYWICA|bursztyn
+NALEŚNIK|plinc
+UPS|gafa
+DIETA|cud
+ŁYŻECZKI|spanie na _
+TRUFLA|droga bulwa
+SPIESZYĆ|się
+UCZYĆ|się
+ŚMIAĆ|się
+WKRĘCIĆ|się
+KOŁO|okrąg
+ITP|itd.
+KOŁEM|życie toczy się _
