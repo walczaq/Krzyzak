@@ -10311,3 +10311,5361 @@
 1|UCZYĆ|_ się pilnie
 2|SPIESZYĆ|_ się powoli
 2|KOŁEM|fortuna _ się toczy
+1|O|_ mały włos
+2|O|kółko z gry w kółko
+2|N|północ na kompasie
+3|N|niuton (symbol)
+3|N|liczby naturalne
+2|H|szpital na znaku
+2|H|lądowisko śmigłowca
+3|H|henr (symbol)
+3|C|kulomb (symbol)
+3|C|prędkość światła (znak)
+2|S|południe na kompasie
+2|S|droga ekspresowa
+3|S|simens (symbol)
+3|S|entropia (symbol)
+2|K|tysiąc w slangu
+2|P|postój na skrzyni auta
+3|P|moc (symbol)
+2|B|prawo jazdy na osobówkę
+2|B|plan awaryjny
+3|B|bajt (symbol)
+2|F|szacunek w grach
+3|F|farad (symbol)
+1|I|sól _ pieprz
+1|I|Jaś _ Małgosia
+3|I|natężenie prądu
+1|U|_ siebie najlepiej
+1|U|_ babci na wsi
+1|W|Kot _ butach
+2|W|zachód na kompasie
+2|W|_ mgnieniu oka
+3|W|praca (symbol)
+2|V|gest zwycięstwa
+3|V|objętość (symbol)
+2|X|niewiadoma
+3|X|skarb na mapie piratów
+2|L|nauka jazdy
+2|D|jazda na skrzyni auta
+3|D|prawo jazdy na autobus
+3|M|szefowa Bonda
+3|T|temperatura (symbol)
+2|J|walet w talii
+3|J|agent Willa Smitha
+2|A|autostrada (skrót)
+2|A|as w talii
+3|A|przedimek angielski
+2|Z|ślad szpady Zorro
+3|Z|liczby całkowite
+2|E|wschód na kompasie
+2|E|pusty bak
+3|E|dodatek do żywności
+3|E|energia (symbol)
+4|E|2,718…
+2|R|wsteczny na skrzyni auta
+3|R|liczby rzeczywiste
+1|AŻ|od A _ do Z
+2|AŻ|_ strach się bać
+2|BO|_ to zła kobieta była
+3|BO|_ we mnie jest seks
+2|BY|jak _ nie było
+1|CO|_ kraj, to obyczaj
+1|CO|_ dwie głowy, to nie jedna
+2|CO|_ nagle, to po diable
+2|CO|_ w duszy gra (Pixar)
+1|DO|_ trzech razy sztuka
+2|IM|_ dalej w las, tym więcej drzew
+3|IM|_ Memoriam
+2|JA|niemieckie tak
+1|JE|_ aż mu się uszy trzęsą
+3|JE|francuskie ja
+1|KU|kukułka: ku_
+2|LA|_ Manche
+2|LA|_ Scala
+3|LA|_ Fontaine od bajek
+3|LA|_ Paz
+3|LA|_ Palma
+3|LE|_ Monde
+3|LE|Charles _clerc
+4|LE|_ Corbusier
+1|MA|nie _ za co
+2|MY|_, dzieci z dworca Zoo
+2|MY|_ Słowianie
+1|NA|_ dobre i _ złe
+2|NA|_ sygnale
+3|NA|_ Zachodzie bez zmian
+1|NI|_ z gruszki, _ z pietruszki
+2|NI|_ stąd, _ zowąd
+1|NO|_ nie mów!
+2|NO|_ comment
+3|NO|doktor, wróg Bonda
+1|OD|_ stóp do głów
+2|OD|_ zera do bohatera
+2|OD|_ ręki
+1|OJ|_ tam, _ tam
+2|ON|paliwo na stacji (skrót)
+2|ON|włączone (ang.)
+2|OT|_ i cała historia
+2|PO|_ nitce do kłębka
+2|PO|czerwony Teletubiś
+2|SI|hiszpańskie tak
+3|SU|rosyjski myśliwiec, _-27
+3|TU|rosyjski samolot, _-154
+2|TA|_ ostatnia niedziela
+3|TE|_ Deum
+2|TO|_ be or not _ be
+3|TO|powieść Kinga z klaunem
+1|TY|druga osoba
+2|TY|_, ja i on
+1|UL|brzęczy i ma miód
+3|UL|blok na 50 tys. pszczół
+4|UT|dawna nuta do
+1|WE|_ śnie i na jawie
+2|WE|_ dwoje raźniej
+3|WE|_ wtorek w schronisku
+1|ZA|_ siedmioma górami
+1|ZA|_ lasami
+2|ZA|_ kulisami
+1|ZE|_ mną na spacer
+2|ZE|_ świecą szukać
+2|ZE|_ skrajności w skrajność
+3|ID|popędy u Freuda
+2|ID|dowód (ang.)
+2|IQ|wynik testu Mensy
+2|DA|rosyjskie tak
+2|DA|Leonardo _ Vinci
+2|DA|nie _ rady
+4|FI|złota liczba
+3|FI|średnica na rysunku
+2|HU|_ ha! Zima zła
+2|AB|grupa krwi
+3|BB|Brigitte Bardot
+3|BA|mało tego!
+2|DE|Robert _ Niro
+2|DE|Louis _ Funès
+3|DE|Charles _ Gaulle
+2|DI|Leonardo _Caprio
+2|FB|serwis Zuckerberga
+2|IG|serwis ze zdjęciami
+2|YT|filmiki w sieci
+2|NK|Nasza Klasa (skrót)
+2|GG|żółte słoneczko w sieci
+2|KC|kocham cię (SMS)
+3|KC|kodeks cywilny
+3|KK|kodeks karny
+4|KP|kodeks pracy
+1|SP|szkoła podstawowa
+2|LO|liceum (skrót)
+2|OC|polisa kierowcy
+3|AC|autocasco
+3|SN|Sąd Najwyższy
+3|TK|Trybunał Konstytucyjny
+3|SA|spółka akcyjna
+3|AK|Armia Krajowa
+4|AL|Armia Ludowa
+2|BN|Boże Narodzenie (skrót)
+4|BN|Biblioteka Narodowa
+2|KO|nokaut
+3|BO|budżet obywatelski
+3|DK|dom kultury
+2|GP|Grand Prix
+3|WZ|warunki zabudowy
+4|RM|rezonans (skrót)
+1|NR|numer
+2|PL|plac (skrót)
+2|WG|według
+3|BR|bieżącego roku
+4|BM|bieżącego miesiąca
+3|LP|liczba porządkowa
+3|JW|jak wyżej
+2|CD|ciąg dalszy (nastąpi)
+3|NB|nota bene
+2|UX|wygoda aplikacji
+2|PS|konsola Sony
+2|EX|były partner
+2|VS|przeciwko (w meczu)
+2|NY|Nowy Jork (skrót)
+2|LA|Miasto Aniołów
+3|KI|energia w aikido
+2|KI|_ diabeł?
+4|QI|energia życia z Chin
+2|YO|powitanie rapera
+2|FU|ohyda!
+1|BE|co robi owca?
+2|ME|co robi koza?
+1|MU|co mówi krowa?
+2|HE|_, _! śmiech
+2|HO|_, _, _! Mikołaj
+2|HM|namysł
+2|EH|machnięcie ręką
+2|PM|po południu (ang.)
+3|AM|przed południem (ang.)
+3|AR|rozszerzona rzeczyw.
+3|VJ|puszcza teledyski
+3|HR|dział kadr
+2|TĘ|_ panią znam
+2|TĄ|_ drogą dojdziesz
+2|TE|_ i tamte
+2|CI|dobrze _ tak!
+2|JĄ|kocham _ nad życie
+3|AN|_-26, samolot Antonow
+3|RA|bóg słońca z Egiptu
+3|XX|wiek dwóch wojen
+3|XX|żeńskie chromosomy
+3|XY|męskie chromosomy
+2|XL|na większego
+3|XC|dziewięćdziesiąt (rzym.)
+3|XL|czterdzieści (rzym.)
+3|IX|dziewiąty (o królu)
+2|VI|nie cudzołóż
+2|VII|przykazanie: nie kradnij
+3|AG|srebrny medal (symbol)
+3|AU|medal mistrza (symb.)
+3|HG|w starym termometrze
+3|PT|obrączka z klasą (symb.)
+3|HE|w sterowcu (symbol)
+3|NE|w reklamie (symbol)
+3|AR|w szybach (symbol)
+3|SI|w procesorach (symbol)
+3|LI|w baterii telefonu
+3|AL|w puszce po coli (symb.)
+3|CU|w kablach (symbol)
+3|PB|na ciężarek wędkarza
+3|ZN|na ocynkowanym wiadrze
+4|TC|technet (symbol)
+4|CD|kadm (symbol)
+4|SM|samar (symbol)
+4|DY|dysproz (symbol)
+4|TM|tul (symbol)
+4|YB|iterb (symbol)
+4|HF|hafn (symbol)
+4|PM|promet (symbol)
+4|BK|berkel (symbol)
+4|CF|kaliforn (symbol)
+4|LR|lorens (symbol)
+4|CN|kopernik (symbol)
+4|CM|kiur (symbol)
+3|CZ|czeska domena
+3|SK|słowacka domena
+3|SE|szwedzka domena
+3|FI|fińska domena
+3|NO|norweska domena
+3|DK|duńska domena
+3|IS|islandzka domena
+3|IT|włoska domena
+3|NL|holenderska domena
+3|CH|szwajcarska domena
+3|HU|węgierska domena
+3|RO|rumuńska domena
+3|GR|grecka domena
+3|TR|turecka domena
+3|UA|ukraińska domena
+3|LT|litewska domena
+4|LV|łotewska domena
+4|EE|estońska domena
+3|IE|irlandzka domena
+3|JP|japońska domena
+4|RS|serbska domena
+4|TV|domena Tuvalu
+4|FM|domena Mikronezji
+3|ZA|domena RPA
+4|NZ|domena z krainy kiwi
+4|UT|stan mormonów (skrót)
+4|TX|Teksas (skrót)
+4|FL|Floryda (skrót)
+4|NV|Nevada (skrót)
+4|AK|Alaska (skrót)
+4|HI|Hawaje (skrót)
+3|KOT|Behemot
+3|KOT|Garfield
+2|KOT|ma dziewięć żywotów
+2|KOT|Filemon albo Bonifacy
+3|KOT|żołnierz pierwszoroczny
+2|LEW|Simba
+2|LEW|godło Czech
+3|LEW|Tołstoj
+3|LEW|Aslan z Narnii
+2|LIS|kołnierz po babci
+3|LIS|oswoił go Mały Książę
+2|JEŻ|Sonic
+2|JEŻ|fryzura na krótko
+1|JEŻ|zwija się w kulkę
+3|ŁOŚ|mąż klępy
+2|ŁOŚ|bagienny wielkolud
+2|KOŃ|darowanemu nie w zęby
+3|KOŃ|Bucefał
+3|KOŃ|Łysek z pokładu Idy
+4|KOŃ|Rosynant
+2|BYK|błąd w dyktandzie
+3|BYK|symbol hossy
+4|BYK|Zeus jako porywacz
+1|WÓŁ|harować jak _
+2|OSA|talię ma wąską
+2|ŻUK|dostawczak z Lublina
+3|ŻUK|skarabeusz
+3|SUM|największa ryba w rzece
+3|JAŹ|kuzyn płoci
+2|JAK|_ feniks z popiołów
+3|JAK|futrzak z Himalajów
+3|GNU|migrant z Serengeti
+4|EMU|wygrał wojnę w 1932
+2|EMU|australijski biegacz
+3|SĘP|czeka na padlinę
+4|SĘP|Szarzyński, poeta
+2|PAW|ogon z oczami
+2|BĄK|gaz po grochówce
+3|BĄK|buczy w trzcinach
+2|MAK|czerwony z Monte Cassino
+2|MAK|fast food w skrócie
+1|BEZ|_ pracy nie ma kołaczy
+2|BEZ|kwitnie na maturę
+2|DĄB|chłop jak _
+3|CIS|drewno na łuki
+4|CIS|najstarsze drzewo Polski
+2|SER|przynęta na mysz
+2|SER|fotograf każe powiedzieć
+3|SER|_ szopski
+2|SOK|z gumijagód
+3|SOK|brzoza oddaje go wiosną
+1|SÓL|z chlebem na powitanie
+3|SÓL|skarb świętej Kingi
+2|RYŻ|obrzucanie młodej pary
+3|RUM|baza mojito
+3|GIN|baza martini
+2|MUS|jak _, to _
+2|ŻUR|śląska zupa z jajkiem
+1|OKO|Morskie w Tatrach
+2|OKO|jedyne u cyklopa
+3|OKO|symbol Horusa
+3|OKO|gra do 21 punktów
+1|NOS|rośnie Pinokiowi
+3|NOS|atut Cyrana de Bergerac
+4|NOS|opowiadanie Gogola
+1|ZĄB|gubi go sześciolatek
+2|ZĄB|_ za _
+2|ZĄB|mądrości lub trzonowy
+3|ZĄB|wieś Kamila Stocha
+2|BOK|zrywać _i ze śmiechu
+1|PAS|czarny u karateki
+2|PAS|startowy lub cnoty
+3|DOM|_ Pérignon
+1|DOM|wszędzie dobrze, ale…
+2|NOC|Kupały albo Świętojańska
+2|ROK|orbita Ziemi
+1|MAJ|miesiąc matur i bzu
+3|NIL|generał Fieldorf
+2|NIL|płynie przez Kair
+3|PAD|rzeka Turynu
+2|PAD|w rękach gracza
+3|INN|rzeka z Tyrolu
+2|EWA|zerwała jabłko
+4|EWA|_ chce spać (film)
+2|IGA|rakieta z Raszyna
+2|ULA|brzydka z serialu
+3|IZA|panna Łęcka
+2|JAN|_ III Sobieski
+3|JAN|Himilsbach albo Nowicki
+3|PIĆ|_ z kimś bruderszaft
+2|BIĆ|_ na alarm
+2|BIĆ|_ pianę
+2|LAĆ|_ wodę w wypracowaniu
+2|MYĆ|_ ręce i zęby
+1|ŻYĆ|_, nie umierać!
+1|KUĆ|_ żelazo, póki gorące
+2|IŚĆ|_ po trupach
+1|BYĆ|_ albo nie _
+2|DAĆ|_ w kość
+3|ZŁY|powieść Tyrmanda
+3|GRA|_ w klasy
+1|GRA|szachy albo berek
+2|ZŁO|mniejsze _
+2|DAR|_ Młodzieży
+1|CUD|uzdrowienie w Lourdes
+2|BÓL|_ istnienia
+3|ŁUK|bitwa pancerna, _ Kurski
+2|ŁUK|na strzały
+2|PAL|_ sześć!
+1|KIJ|ma dwa końce
+2|KIJ|_ bilardzisty
+1|LÓD|hokeista po nim jeździ
+3|MIT|o Syzyfie lub Ikarze
+3|RYM|męski lub żeński
+2|TON|_ głosu
+2|ŁUP|dola złodzieja
+1|WÓZ|Wielki na niebie
+3|BAR|konfederacja z 1768
+2|BAR|mleczny lub sałatkowy
+4|KAT|mistrz małodobry
+3|PAN|bożek z fletnią
+2|PAN|Kleks lub Samochodzik
+2|SAD|jabłonie w rzędach
+2|ELF|Legolas
+2|OGR|Shrek albo Fiona
+3|TUR|ostatni padł w 1627
+2|ŻAR|w popiele ogniska
+3|KAC|po weselu
+2|BAL|_ sylwestrowy
+4|BAL|_ manekinów
+3|RAJ|podatkowy na Kajmanach
+2|GAJ|oliwny lub brzozowy
+2|MUŁ|na dnie jeziora
+2|PYŁ|po trąbie odkurzacza
+2|DYM|sygnał Indian
+3|GAZ|_ musztardowy
+2|LAK|pieczęć na liście
+3|KIR|czerń na sztandarze
+2|HIT|numer jeden listy
+2|SEN|_ zimowy misia
+4|SEN|_ nocy letniej
+2|WIR|wciąga kajakarza
+3|RÓG|złoty zgubił Jasiek
+2|RÓG|instrument myśliwego
+2|BÓG|Zeus albo Odyn
+1|STO|_ lat, _ lat!
+2|BÓJ|pod Grunwaldem
+2|KIT|_ z tym!
+3|KIT|wciskać komuś _
+3|KOD|_ Morse'a
+1|MOP|_ sprzątaczki
+2|TOR|kolejowy lub żużlowy
+2|WĄS|_ sumiasty
+2|ŻAL|_ za grzechy
+1|BUT|głupi jak _
+2|BUT|zgubił go Kopciuszek
+2|PIK|dama _
+2|PAT|kolega Mata z bajki
+3|PAT|król bez ruchu
+2|AUT|piłka za linią
+2|SET|gem, _, mecz
+1|TAK|_ czy nie?
+2|ILE|_ waży koń trojański?
+2|GDY|_ kota nie ma
+2|TUŻ|_ za rogiem
+1|JUŻ|_ za chwilę
+2|DLA|_ każdego coś miłego
+2|BAN|kara dla trolla
+2|LOS|bywa ślepy
+3|LOS|wygrywa w loterii
+2|ŁAD|po sprzątaniu
+4|MIR|respekt (dawniej)
+3|NUR|dać _a do wody
+1|RAK|chodzi tyłem
+3|RAK|idzie, jak uszczypnie…
+2|TOP|_ model
+2|ERA|lodowcowa lub wodna
+3|ERA|dawna sieć komórkowa
+2|LAS|nie widać go zza drzew
+2|RUŃ|zieleń na polu
+2|BÓB|zielony do piwa
+2|HUK|przy barierze dźwięku
+1|BUM|wybuch w komiksie
+2|BOA|szal gwiazdy kabaretu
+4|BOA|połknął słonia
+3|RYŚ|film Stanisława Tyma
+1|NÓŻ|para widelca
+2|NÓŻ|_ na gardle
+2|MAG|z różdżką
+3|BYT|określa świadomość
+2|SĄD|_ Ostateczny
+2|POT|krew, _ i łzy
+2|ŁAN|falujące zboże
+1|GĘŚ|na Marcina
+3|GĘŚ|uratowała Rzym
+2|KUR|czerwony _: pożar
+3|TOK|gra o samicę głuszca
+2|WYŻ|słońce w pogodzie
+2|NIŻ|deszcz w pogodzie
+2|RÓJ|_ pszczół
+2|MIŚ|na miarę możliwości
+3|MIŚ|film Barei
+2|WUJ|_ Sam
+3|WUJ|_ Tom i jego chata
+2|MAĆ|psia _!
+2|ŁYK|jeden _ wody
+1|DNO|na nim leży wrak
+2|DNO|_ i metr mułu
+2|BAS|cztery struny
+2|ALT|obok Ctrl
+2|AKT|nagość na płótnie
+2|CAL|miara telewizora
+2|DOK|naprawa statków
+2|GEN|dziedziczysz go
+2|GIL|z zimowej kartki
+2|GUZ|po uderzeniu w głowę
+2|HEL|zmienia głos na piskliwy
+2|KRA|płynie zimą Wisłą
+2|MUR|padł w Berlinie
+2|NOE|kapitan zoo
+2|UDO|kurze na talerzu
+2|KĄT|prosty lub rozwarty
+2|KĄT|kara dla przedszkolaka
+2|LĄD|okrzyk marynarza
+2|NÓW|brak Księżyca na niebie
+2|ŁZA|się w oku kręci
+2|LEŃ|śmierdzący _
+1|WĄŻ|kusił Ewę
+2|WĄŻ|_ strażacki
+3|WĄŻ|przy lasce Eskulapa
+1|MĄŻ|_ i żona
+2|RÓŻ|na policzki
+2|MEM|obrazek z Nosaczem
+3|MEM|termin Dawkinsa
+2|LUZ|bieg jałowy
+2|ĆMA|leci do lampy
+2|LEM|autor Solaris
+3|LEM|ojciec Pirxa
+2|RAP|muzyka Maty
+2|KOP|_ w tyłek
+2|HAK|na rybę lub na kogoś
+1|DWA|_ plus _ cztery
+2|ZEN|spokój mnicha
+2|SPA|masaże i błoto
+2|IDA|Oscar Pawlikowskiego
+2|RON|rudy kumpel Harry'ego
+2|VAN|_ Damme
+4|DUR|_ brzuszny
+3|IDY|_ marcowe Cezara
+3|PAX|_ Romana
+2|JAŚ|zgubił się z Małgosią
+2|RIO|karnawał w sambie
+2|DÓŁ|kopie go pod kimś
+2|CŁO|płacisz na granicy
+2|NIĆ|w igle
+2|OŚĆ|w gardle
+1|PÓŁ|_ na _
+2|RÓW|przy drodze
+2|TYŁ|bieg wsteczny
+2|TŁO|za plecami portretu
+2|WOŃ|_ perfum
+2|TYP|spod ciemnej gwiazdy
+3|TYP|_ bukmachera
+2|JAD|_ kobry
+2|JOD|na skaleczenie
+1|KTO|_ pierwszy, ten lepszy
+2|BIT|ósma część bajta
+3|BOR|pierwiastek przed węglem
+3|BOT|gra za człowieka
+1|COŚ|_ na ząb
+1|CZY|_ chcesz kawy?
+2|DAL|patrzeć w _
+3|DAL|siła skoczka
+2|DĄS|foch
+3|FEN|ciepły wiatr z Alp
+3|FEZ|turecka czapka
+3|HOL|lina dla auta
+3|KIM|_ Dzong Un
+2|LEJ|po bombie
+2|LIT|w akumulatorach
+3|MOD|przeróbka gry
+2|MÓJ|a nie twój
+2|NIT|na dżinsach
+2|OBA|jeden i drugi
+2|ORK|sługa Saurona
+2|OTO|_ on!
+2|POP|_-art
+3|PRO|_ publico bono
+2|PUF|do siedzenia bez oparcia
+3|PUK|figlarz z Szekspira
+2|PĘK|kluczy lub rzodkiewek
+2|RUN|_ na banki
+2|RYK|_ lwa
+2|SAK|worek podróżny
+2|SIR|_ Lancelot
+3|SĘK|skecz Kabaretu Dudek
+2|TAG|na profilu
+3|TAL|trucizna Agathy Christie
+3|TUZ|as inaczej
+2|WOK|do smażenia po chińsku
+2|WYĆ|_ do księżyca
+3|BOB|_ Dylan
+2|LEO|_ Messi
+2|SOR|kolejka z urazem
+3|MIA|_ Farrow
+2|TED|pluszak z kina
+2|MAC|komputer z jabłkiem
+2|REX|komisarz z Wiednia
+3|REX|Oedipus _
+2|TFU|_, na psa urok!
+2|ZIP|spakowany plik
+2|MIG|rosyjski myśliwiec
+2|MAN|spider_
+3|POE|Zagłada domu Usherów
+2|RED|_ Bull
+3|RED|_ Hot Chili Peppers
+2|BĘC|na kogo wypadnie, _!
+2|MIN|pole _
+2|TEL|numer (skrót)
+2|WOW|zachwyt
+2|HMM|namysł w dymku
+2|AUĆ|okrzyk po uderzeniu
+2|BRR|zimno!
+2|MÓC|potrafić
+2|BAĆ|_ się własnego cienia
+1|ŚPI|_ jak suseł
+2|IDĘ|_ o zakład
+2|NAM|_ strzelać nie kazano
+1|NAS|nie ma _ w domu
+2|WAS|wszystkich _ witam
+2|BLA|_, _, _!
+2|SYF|bajzel
+1|ILU|_ was jest?
+2|ZZA|wyłonił się _ rogu
+2|ODE|_ mnie dla ciebie
+4|MIL|jedna tysięczna cala
+3|SIN|funkcja na kalkulatorze
+3|COS|sin² + _² = 1
+3|AKR|ok. 0,4 hektara
+3|BEK|obrońca (daw.)
+2|BIM|_, bam, bom
+4|BOM|poziome drzewce żagla
+2|BUC|nadęty typ
+2|CIP|_, _! wołanie kur
+4|CNY|zacny (daw.)
+2|CUG|przeciąg
+2|CYK|no to _! (toast)
+2|DĄĆ|wiać
+2|DEK|dziesięć _ szynki
+3|DYL|_ Sowizdrzał
+4|FAŁ|podnosi żagiel
+2|FIU|_, _! gwizd podziwu
+2|FIŚ|bzik
+3|FUL|trójka i para w pokerze
+1|GAR|mieści zupę dla pułku
+2|GNA|pędzi
+3|GZY|kąśliwe muchy
+3|HUF|oddział rycerzy
+2|HYC|skok zająca
+2|HYŚ|szajba
+4|JĄĆ|zacząć (daw.)
+4|JUK|torba przy siodle
+1|KAP|_, _ z kranu
+1|KIC|skok królika
+3|KOR|opozycja z 1976
+1|KWA|_, _! kaczka
+3|LĘG|wysiadywanie jaj
+2|LEP|przysmak much
+2|ŁAM|kolumna w gazecie
+3|ŁĘK|część siodła
+2|ŁKA|płacze
+2|MĘT|podejrzany typ
+3|PAC|wart _ pałaca
+2|PAF|pif-_!
+2|PIF|_-paf!
+3|PAŹ|chłopiec na dworze
+1|PRA|_babcia
+2|PST|cicho!
+2|PSY|film z Lindą i Pazurą
+2|PYK|_ i gotowe
+4|RAB|niewolnik (daw.)
+2|RÓB|_ swoje!
+3|RWA|_ kulszowa
+2|RŻY|co robi koń?
+2|TKA|siedzi przy krośnie
+3|TLI|ledwo _ się ogień
+2|TNĄ|komary _
+4|TUL|pierwiastek od Thule
+1|TYK|_-tak
+2|UFA|wierzy komuś
+2|ULE|pszczele miasto
+4|WAB|wołanie na zwierzynę
+1|WEŹ|_ się w garść!
+2|WRE|praca _
+2|ZAŚ|natomiast
+2|ZŁA|_ macocha
+3|ŻĄĆ|kosić sierpem
+2|ŻUL|menel
+4|ŻYW|pókim _
+2|AMY|_ Winehouse
+3|AXL|_ Rose
+2|BIG|_ Ben
+2|BIG|_ Brother
+2|BUD|_ Spencer
+3|CID|rycerz Hiszpanii
+3|FRY|bohater Futuramy
+3|GUY|_ Fawkes
+3|HUN|wojownik Attyli
+3|IAN|_ Fleming od Bonda
+3|IRA|Nadzieja z Radomia
+2|JIM|_ Morrison
+3|JIM|lord u Conrada
+2|JOE|_ Cocker
+2|JOE|_ Biden
+3|LEX|dura _, sed _
+3|LOT|jego żona to słup soli
+2|RAY|_ Charles
+3|REA|Chris, Road to Hell
+3|ROD|_ Stewart
+2|SAM|druh Froda
+3|TED|_ Mosby (serial)
+2|TIM|_ Cook
+3|KAJ|przyjaciel Gerdy
+4|ABAK|dawne liczydło
+4|ADEN|port w Jemenie
+2|AFRO|bujna fryzura z lat 70.
+4|AGAR|żelatyna z glonów
+3|AGAT|kamień w paski
+4|AKME|szczyt rozkwitu
+2|ALEŻ|_ skąd!
+2|ALFA|samiec, który rządzi
+3|ALFA|_ Romeo
+3|ALGA|glon
+4|AMBA|_ fatima, było i ni ma
+1|AMEN|koniec pacierza
+3|AMOK|dziki szał
+2|AMOR|strzela z łuku do par
+2|ANDY|chłopiec z Toy Story
+2|ANDY|_ Warhol
+2|ANNA|_ Dymna
+2|ANNA|palindrom w metryce
+3|ANNA|_ Karenina
+3|ANNA|_ Jagiellonka
+2|ANTY|przeciw
+4|ARAK|anyżowy trunek Libanu
+3|AREK|Milik, napastnik
+2|ARKA|klub z Gdyni
+1|ATAK|_ serca
+1|ATAK|szarża
+3|ATOM|po grecku: niepodzielny
+2|ATUT|as w rękawie
+2|AVON|szminki z katalogu
+4|AVON|rzeka Szekspira
+3|AZJA|_ Tuhajbejowicz
+2|AZYL|schronienie uchodźcy
+1|BABA|_ Jaga
+2|BABA|_ z wozu, koniom lżej
+2|BANK|kredyty i lokaty
+3|BARD|Jacek Kaczmarski
+4|BARD|poeta Celtów
+2|BATY|cięgi
+2|BAZA|wojskowa lub kosmiczna
+3|BAZA|obóz pod Everestem
+3|BELA|zwinięty materiał
+3|BELA|słoma z prasy
+3|BELG|Herkules Poirot
+2|BEŁT|tanie wino (pot.)
+3|BEŁT|pocisk z kuszy
+2|BIDA|_ z nędzą
+2|BIEG|na przełaj
+2|BIEG|czwarty w skrzyni auta
+4|BIGA|rydwan na dwa konie
+3|BILA|kula na zielonym suknie
+3|BIOS|budzi komputer
+2|BITY|osiem robi bajt
+2|BLIK|kod na sześć cyfr
+2|BLIK|przelew na telefon
+2|BLOG|dziennik w sieci
+3|BLUR|rywale Oasis
+2|BONA|królowa z Włoch
+4|BONA|opiekunka dzieci (daw.)
+2|BONO|wokalista U2
+2|BOSS|szef na końcu poziomu
+2|BOSS|Hugo _
+2|BOSY|bez butów
+3|BOSY|jak Cejrowski
+2|BOŻE|_ Narodzenie
+2|BOŻE|mój _!
+3|BOŻE|_, coś Polskę
+3|BÓBR|rzeka Jeleniej Góry
+2|BRAĆ|_ nogi za pas
+2|BRAK|_ laku, dobry kit
+2|BRAT|za pan _
+2|BRAT|Kain dla Abla
+3|BRAM|_ Stoker
+2|BROŃ|_ palna
+2|BROŃ|pistolet lub łuk
+4|BROŃ|klub z Radomia
+3|BRYK|streszczenie lektury
+2|BRUD|za paznokciami
+1|BUDA|dom Reksia
+2|BUDA|szkoła (pot.)
+3|BUFY|napompowane rękawy
+2|BUNT|_ nastolatka
+3|BUNT|na okręcie Bounty
+3|BUSZ|australijskie pustkowie
+3|BUTA|zuchwała duma
+1|BUTY|sznurowane na nogach
+2|BUTY|_ siedmiomilowe
+2|BYŁO|_, minęło
+2|BZIK|fioł
+2|CACY|wszystko _
+1|CAŁY|_ i zdrowy
+2|CELA|pokój z kratą
+2|CELA|mnicha lub więźnia
+2|CERA|sucha lub tłusta
+3|CHAN|władca Tatarów
+2|CHIP|pod skórą psa
+3|CHÓW|hodowla
+3|CHÓR|_ Aleksandrowa
+2|CIĄĆ|robić to nożyczkami
+3|CIĄG|_ Fibonacciego
+3|CIĄG|_ pijacki
+1|CIEŃ|chodzi za tobą w słońcu
+3|CIEŃ|_ wiatru (Zafón)
+2|CIOS|_ poniżej pasa
+2|CIOS|prawy sierpowy
+2|CIUT|odrobinę
+4|CLOU|sedno programu
+2|CLUB|Fight _
+2|CUDA|_ na kiju
+2|CUDO|cacko
+3|CUMA|trzyma statek przy kei
+3|CWAŁ|najszybszy chód konia
+3|CYNK|poufna informacja (pot.)
+1|CZAS|_ to pieniądz
+3|CZEK|bez pokrycia
+2|CZUĆ|_ pismo nosem
+2|CZUĆ|_ do kogoś miętę
+1|CZYJ|do kogo należy?
+2|CZYN|chwalebny postępek
+2|ĆWOK|prostak
+2|DAMA|z łasiczką
+3|DAMA|_ kameliowa
+2|DANE|informacje w bazie
+3|DARK|niemiecki serial SF
+3|DECH|zapiera go widok
+3|DERA|koc na konia
+2|DNIE|Noce i _
+3|DODO|wymarł na Mauritiusie
+3|DOJO|sala karateków
+3|DONG|waluta Wietnamu
+3|DOZA|dawka
+2|DRES|strój na siłownię
+3|DRES|trzy paski i kucanie
+4|DROP|największy ptak stepów
+3|DRYG|smykałka
+3|DRYF|_ kontynentów
+3|DUBY|_ smalone
+2|DUCH|Kacper
+3|DUCH|_ w maszynie
+2|DUMA|_ i uprzedzenie
+3|DUMA|rosyjski parlament
+3|DYBY|zakuwano w nie skazańca
+3|DZIW|cud natury
+2|DŻEM|zespół Ryśka Riedla
+2|ECHO|woła to samo co ty
+3|EDEK|cham z Tanga Mrożka
+4|EFEB|młody Ateńczyk
+4|EFEZ|świątynia Artemidy
+3|EKRU|kolor niebielonego lnu
+2|ELKA|auto z kursantem
+1|ELSA|siostra Anny z Arendelle
+2|ELSA|Mam tę moc!
+2|EMMA|_ Watson
+3|EROS|_ Ramazzotti
+4|ERYK|_ Pomorski
+4|ETAN|węglowodór C₂H₆
+2|ETUI|futerał na telefon
+3|EWOK|miś z Gwiezdnych wojen
+2|FAJA|papieros (pot.)
+3|FAKS|wysyłał kopie telefonem
+3|FAKT|tabloid z sensacjami
+3|FANT|oddajesz go w grze
+2|FART|szczęście (pot.)
+3|FAUN|pół kozioł, pół człowiek
+3|FAUN|ma labirynt w filmie
+2|FAZA|_ Księżyca
+3|FAZA|REM u śpiącego
+3|FETA|huczne święto
+1|FIAT|126p
+2|FIAT|Panda lub Multipla
+2|FIFA|piłkarska władza świata
+2|FIGA|_ z makiem
+4|FIKA|kawa po szwedzku
+3|FILM|krótki _ o miłości
+4|FLEK|na obcasie
+3|FLET|zaczarowany u Mozarta
+3|FLOP|klapa (ang.)
+3|FLOP|trzy karty w pokerze
+4|FOCH|marszałek Francji
+3|FOLK|ludowa nuta
+2|FORD|Mustang lub Focus
+3|FORD|Harrison
+3|FORD|taśma produkcyjna
+3|FRED|bliźniak George'a
+3|FUGA|utwór Bacha
+3|FUKS|wygrana przypadkiem
+4|FUMY|stroić _
+3|FUNK|James Brown
+2|FURA|_, skóra i komóra
+2|GANG|_ Olsena
+2|GAPA|roztrzepana osoba
+2|GARB|_ wielbłąda
+3|GARB|_ Quasimoda
+3|GAŻA|honorarium aktora
+2|GAZA|do opatrunku
+2|GĘSI|Polacy nie _
+3|GĘSI|uratowały Rzym
+3|GIEZ|gryzie konie
+3|GLAN|but punka
+3|GLON|alga
+3|GNAT|kość dla psa
+3|GNAT|pistolet (slang)
+3|GNOM|brzydki karzełek
+3|GOLF|Volkswagen z dołkami
+2|GONG|koniec rundy
+3|GORE|krwawy gatunek horroru
+2|GÓRĄ|nasi _!
+3|GRAŃ|ostry grzbiet gór
+2|GREK|Zorba
+2|GREK|udawać _a
+3|GROG|rum z gorącą wodą
+2|GROM|polscy komandosi
+2|GRÓB|_ Nieznanego Żołnierza
+3|GRYF|szyjka gitary
+3|GRYF|herb Pomorza
+2|GRYZ|kęs
+2|GUMA|_ Turbo
+2|GUMA|złapana na drodze
+2|GUST|o nim się nie dyskutuje
+2|GWAR|hałas na targu
+2|HAFT|igłą na obrusie
+3|HAKA|taniec rugbystów
+3|HANS|_ Kloss
+3|HARC|popis na koniu
+3|HART|_ ducha
+2|HEJT|jad w komentarzach
+2|HERB|znak rodu
+3|HERB|Nałęcz lub Jastrzębiec
+2|HOLA|_, _! nie tak szybko
+2|HONG|_ Kong
+2|HUGO|Victor
+3|HUGO|gra telefoniczna w TV
+2|HULK|zielony z nerwów
+2|HUTA|Nowa w Krakowie
+2|HUTA|wytop stali
+3|IDEA|sieć przed Orange
+2|IKAR|skrzydła z wosku
+3|IMBA|afera w internecie
+2|IMIĘ|_ róży
+2|INDY|Jones w kapeluszu
+2|INFO|wiadomości (skrót)
+2|INKA|kawa zbożowa
+2|INNY|nie taki sam
+2|IRON|_ Man
+3|IRON|_ Maiden
+3|IRYS|cukierek ciągutka
+2|IWAN|_ Groźny
+2|IZBA|_ wytrzeźwień
+2|IZBA|_ przyjęć
+1|JAGA|Baba z chatki na nóżce
+1|JAJA|kurze w wytłaczance
+3|JARY|stary, ale _
+3|JAZZ|Stańko i Komeda
+3|JAŹŃ|własne ja
+2|JEEP|Wrangler
+2|JOJO|efekt po diecie
+2|JORK|piesek z kokardką
+3|JUTA|materiał na worki
+2|KAIN|brat Abla
+2|KADR|pojedyncze ujęcie
+3|KADŹ|w browarze
+2|KALI|ukraść krowę to dobrze
+4|KAMA|dopływ Wołgi
+3|KAPA|narzuta na łóżko
+4|KARB|nacięcie
+2|KARA|zbrodnia i _
+3|KARY|czarny koń
+2|KATE|_ Middleton
+3|KATE|_ Moss
+3|KĘPA|_ trawy
+3|KĘPA|Saska w Warszawie
+2|KICZ|jeleń na rykowisku
+3|KIEP|dureń (daw.)
+3|KIEP|papieros (pot.)
+1|KILO|tysiąc gramów
+2|KIŚĆ|_ winogron
+2|KITA|ogon wiewiórki
+2|KLAN|serial z Ryśkiem
+2|KLER|film Smarzowskiego
+2|KLIK|dźwięk myszki
+3|KLIN|wypity na kaca
+2|KLOC|_ drewna
+2|KLON|owca Dolly
+4|KLUB|_ Pickwicka
+2|KŁUĆ|_ w oczy
+2|KNOT|w świecy
+3|KNOT|kiepski film
+4|KNUT|bicz na poddanych cara
+3|KOBE|wołowina z Japonii
+3|KOBE|_ Bryant
+1|KOCI|_ łapki
+2|KOKO|_ Euro spoko
+2|KOŁO|_ ratunkowe
+2|KOŁO|_ podbiegunowe
+2|KORA|wokalistka Maanamu
+2|KOSA|narzędzie Śmierci
+2|KOSA|trafiła na kamień
+1|KREM|z filtrem na plażę
+1|KRÓL|_ Lew
+3|KRÓL|_ Midas
+3|KRUK|Nigdy już! (Poe)
+2|KRYM|półwysep z Jałtą
+2|KUBA|Wojewódzki
+2|KUKU|na muniu
+3|KUMA|chrzestna matka (daw.)
+2|KUPA|_ śmiechu
+2|KUSY|artysta z Rancza
+3|KWIT|_ na węgiel
+2|LADA|w sklepie
+3|LADA|radziecki samochód
+2|LADY|_ Gaga
+2|LADY|_ Pank
+3|LADY|_ Makbet
+2|LAIK|nie ma o tym pojęcia
+3|LANA|_ Del Rey
+3|LARA|miłość Żywago
+4|LARI|waluta Gruzji
+3|LARP|odgrywanie ról na żywo
+2|LECH|klub z Poznania
+2|LECH|_ Wałęsa
+2|LEJE|pada mocno
+4|LENA|rzeka Syberii
+2|LEON|zawodowiec z kwiatkiem
+2|LEWY|Robert na boisku
+4|LICO|twarz (daw.)
+2|LIFT|winda (ang.)
+3|LILA|jasny fiolet
+2|LIST|_ w butelce
+2|LOCH|_ Ness
+2|LONT|_ dynamitu
+4|LORA|wagon platforma
+2|LORD|_ Vader
+3|LORD|_ Byron
+2|LOTY|narciarskie w Planicy
+2|LOŻA|_ szyderców
+3|LOŻA|_ masonów
+2|LUFA|jedynka w dzienniku
+2|LUFA|_ czołgu
+3|LUFT|do _u
+3|LUIS|_ Figo
+2|LUKA|szpara
+2|LUKA|w pamięci
+3|LUMP|menel
+2|LWÓW|miasto Orląt
+3|ŁACH|szmata
+1|ŁAPA|noga misia
+2|ŁATA|na spodniach
+2|ŁATA|brat _
+2|ŁAWA|stół przed kanapą
+3|ŁAWA|_ przysięgłych
+3|ŁASY|_ na pochlebstwa
+2|ŁKAĆ|szlochać
+3|ŁONO|_ natury
+3|ŁUNA|blask pożaru
+2|ŁUPY|_ piratów
+4|ŁYKO|włókno z kory lipy
+1|ŁYSY|jak kolano
+3|ŁYSY|Księżyc (pot.)
+3|MACH|jeden to prędkość głosu
+3|MAJA|naga u Goi
+3|MANA|paliwo maga w grze
+3|MARA|sen _, Bóg wiara
+3|MARK|_ Twain
+2|MARK|_ Zuckerberg
+2|MARS|batonik z kosmosu
+2|MATT|_ Damon
+3|MGŁA|gubi się w niej jeżyk
+4|MIAŁ|_ węglowy
+1|MIAU|mówi kot
+1|MIKI|mysz Disneya
+2|MILE|_ widziany
+2|MISS|najpiękniejsza z szarfą
+3|MLEĆ|robić kawę w młynku
+2|MODA|wybieg i trendy
+1|MONA|_ Lisa
+2|MOPS|zmarszczony piesek
+3|MORD|zbrodnia
+3|MORO|wzór na mundurze
+2|MORS|kąpie się w przeręblu
+2|MOŻE|_ tak, _ nie
+1|MOTO|_cykl
+2|MOWA|_-trawa
+2|MYŚL|złota lub czarna
+4|MYTO|dawna opłata za przejazd
+4|NANA|kurtyzana u Zoli
+2|NASA|loty na Księżyc
+1|NASZ|mój i twój
+1|NEMO|gdzie jest _?
+2|NEWS|gorąca wiadomość
+2|NICK|imię w sieci
+2|NIKE|łyżwa na butach
+3|NIKE|nagroda literacka
+1|NIKT|żadna osoba
+3|NINA|_ Simone
+2|NOGA|piłka nożna (pot.)
+4|NORA|bohaterka Ibsena
+2|NOTA|od sędziego skoków
+1|NOWY|_ Rok
+3|NUDA|nic się nie dzieje, _
+2|OBAJ|jeden i drugi pan
+2|OBIE|jedna i druga
+4|OGAR|motorower z Bydgoszczy
+3|OGÓŁ|wszyscy razem
+3|OJOM|oddział dla ciężkich
+3|OKOP|żołnierski rów
+3|OLAF|_ Lubaszenko
+2|OLEJ|mieć _ w głowie
+3|OMAL|prawie
+3|OPAK|na _: odwrotnie
+3|OPAR|mgiełka nad bagnem
+3|OPAT|szef klasztoru
+2|OPÓR|stawiać _
+3|OPUS|magnum _
+2|ORAĆ|pracować pługiem
+2|ORAZ|i jeszcze
+3|ORDA|Złota _ Tatarów
+3|ORLI|_ nos
+3|OSAD|na dnie wina
+3|OTTO|_ von Bismarck
+3|OTÓŻ|_ to!
+2|OWAD|sześć nóg
+2|OZON|dziura nad Antarktydą
+3|OZÓR|wołowy w galarecie
+2|ÓSMY|_ pasażer Nostromo
+1|PADA|deszcz _
+1|PASY|zapnij _!
+3|PASY|przydomek Cracovii
+2|PAUL|_ McCartney
+3|PAUL|ośmiornica od typów
+1|PIĘĆ|_ palców dłoni
+2|PIŁA|horror z łamigłówkami
+3|PIŁA|miasto Staszica
+2|PINK|_ Floyd
+2|PIPI|siusiu
+2|PISK|myszy lub opon
+2|PITT|Brad
+3|PIUS|papież, _ XII
+2|PLIK|_ banknotów
+2|PLUS|sieć komórkowa
+3|PŁAT|mózgu lub mięsa
+2|PŁEĆ|piękna lub brzydka
+2|PŁUG|hamowanie na nartach
+2|PŁUG|orze pole
+2|POLE|_ minowe
+2|POLE|powierzchnia figury
+2|POLO|disco _
+2|POLO|mały Volkswagen
+3|POLO|sport na koniach
+2|PORA|najwyższa _
+2|PORA|roku lub obiadu
+2|POST|wpis na Facebooku
+2|PÓKI|_ co
+1|PRAĆ|_ brudy publicznie
+3|PRĘT|_ zbrojeniowy
+3|PRÓG|na gryfie gitary
+3|PRYM|wieść _
+1|PTAK|ma pióra i dziób
+2|PUCH|w kołdrze
+2|PULA|_ nagród
+2|PULS|lekarz mierzy na ręce
+2|PUMA|buty z kotem
+2|RAJD|_ Monte Carlo
+4|RAKI|turecka anyżówka
+3|RANT|krawędź naczynia
+2|RATY|zakup na _
+3|RAUT|eleganckie przyjęcie
+2|RDZA|zżera karoserię
+4|REDA|postój przed portem
+2|REJS|film z Himilsbachem
+2|RETY|o _!
+1|RĘCE|_ do góry!
+2|RĘCE|wszystkie _ na pokład
+3|RICK|barman z Casablanki
+2|ROGI|_ diabła
+3|ROMA|klub Tottiego
+2|ROSS|_ z Przyjaciół
+3|ROTA|Nie rzucim ziemi
+3|ROTA|tekst przysięgi
+2|RUCH|_ to zdrowie
+3|RUCH|kiosk z PRL
+2|RUDA|_ Śląska
+3|RUDA|_ żelaza
+1|RUDY|jak wiewiórka
+3|RUNO|złote _ Jazona
+3|RUNO|leśne z grzybami
+2|RURA|_ hydraulika
+4|RUTA|zioło na wianek
+2|RWAĆ|zęby lub kwiaty
+1|RYBA|milczeć jak _
+2|RYBA|psuje się od głowy
+1|RYBY|i dzieci głosu nie mają
+2|RYBY|luty-marzec w zodiaku
+2|RYDZ|lepszy _ niż nic
+3|RYMY|_ częstochowskie
+2|RYSA|na szkle
+3|RYZA|500 kartek papieru
+1|RZĄD|krzeseł w kinie
+2|RZĄD|premier i ministrowie
+2|RZEP|zapięcie w bucie
+2|RZEP|_ psiego ogona
+3|RZEŹ|masakra
+3|RZEC|powiedzieć
+3|RŻEĆ|śmiać się jak koń
+2|SAGA|_ o Wiedźminie
+3|SARA|żona Abrahama
+2|SAWA|ukochana Warsa
+2|SEAN|_ Connery
+3|SEAN|_ Penn
+2|SEJF|kasiarz go otwiera
+2|SEKS|_misja
+2|SENS|_ życia
+3|SERB|Novak Djoković
+3|SERW|zagrywka w tenisie
+2|SHOW|_ must go on
+2|SIAĆ|robi to rolnik wiosną
+4|SIEŃ|przedpokój w chacie
+2|SINY|kolor podbitego oka
+3|SKIN|łysy w glanach
+2|SKOK|na bank
+3|SLOW|_ motion
+2|SŁUP|_ wysokiego napięcia
+3|SŁUP|podstawiony właściciel
+3|SMOK|Smaug
+2|SMYK|malec
+2|SMYK|sklep z zabawkami
+3|SNOP|_ światła
+4|SOBA|gryczany makaron z Azji
+2|SODA|oczyszczona na zgagę
+2|SOLO|Han
+4|SONG|piosenka u Brechta
+2|SONY|PlayStation
+2|SPAĆ|_ jak zabity
+2|SPEC|fachura
+2|SPIS|_ treści
+2|SPIS|_ powszechny
+3|STAL|_ Mielec
+2|STAN|_ wojenny
+2|STAR|_ Wars
+3|STAR|_ Trek
+2|STAŻ|początek w firmie
+2|STEK|_ bzdur
+4|STEN|powstańczy pistolet
+3|STEP|Fred Astaire na scenie
+2|STOP|znak z ośmioma bokami
+3|STOP|żelaza z węglem
+2|STOS|dla czarownicy
+2|STOS|_ talerzy
+2|STÓJ|_, bo strzelam!
+2|STUK|do drzwi
+2|STYL|_ motylkowy
+3|STYK|na _
+1|SUKA|samica psa
+3|SUKA|policyjna (pot.)
+3|SUSZ|na kompot
+3|SWAT|komandosi w USA
+3|SWĄD|zapach spalenizny
+2|SZAŁ|_ zakupów
+3|SZAŁ|obraz Podkowińskiego
+2|SZEW|po operacji
+4|SZOT|lina do żagla
+2|SZUM|_ morza
+3|SZYB|winda w nim jeździ
+3|SZYB|_ naftowy
+1|ŚLAD|stopy w śniegu
+2|ŚLUZ|_ ślimaka
+2|ŚNIĆ|_ na jawie
+2|TABU|temat nie do ruszenia
+3|TABU|gra w zakazane słowa
+2|TACA|ksiądz zbiera na nią
+3|TANK|czołg
+4|TARA|dom Scarlett O'Hary
+1|TATA|_ Muminka
+3|TCHU|bez _
+2|TEZA|w rozprawce
+3|TEZA|do udowodnienia
+2|TINA|_ Turner
+3|TITO|marszałek Jugosławii
+2|TKAĆ|robić na krosnach
+2|TŁOK|w autobusie w szczycie
+3|TŁOK|w cylindrze silnika
+2|TŁUM|na koncercie
+2|TONI|idzie na dno
+2|TRIK|sztuczka magika
+2|TROP|wpaść na _
+3|TRUD|mozół
+2|TRUP|w szafie
+2|TRUP|_ ściele się gęsto
+2|TRYB|_ samolotowy
+3|TRYB|_ rozkazujący
+4|TRYL|ozdobnik w muzyce
+1|TRZY|tyle było świnek
+2|TUSZ|do rzęs
+3|TUSZ|fanfara
+1|TWÓJ|nie mój
+1|TYLE|_ mam do powiedzenia
+2|UBAW|kupa śmiechu
+3|UBÓJ|w rzeźni
+2|UFAĆ|wierzyć komuś
+3|UFNY|łatwowierny
+3|UJMA|plama na honorze
+3|UKOS|patrzeć z _a
+4|UMÓR|pić na _
+1|UMYĆ|_ ręce
+2|UNIA|lubelska z 1569
+2|UNIK|_ boksera
+2|UPIĆ|_ się na smutno
+2|URAZ|_ głowy
+2|UROK|rzucić _
+3|UZDA|w pysku konia
+3|VIVA|_ Las Vegas
+2|WALL|_ Street
+4|WARG|wilk z Tolkiena
+2|WARS|schabowy w pociągu
+1|WATA|_ cukrowa
+2|WAWA|stolica w skrócie
+2|WENA|natchnienie artysty
+3|WETO|liberum _
+3|WETO|_ prezydenta
+3|WIĄZ|drzewo liściaste
+3|WIEC|zgromadzenie Słowian
+3|WIJE|_ się jak piskorz
+4|WIKT|_ i opierunek
+2|WINA|moja _, moja _
+2|WINO|_, kobiety i śpiew
+4|WIST|gra karciana Anglików
+3|WLEC|ciągnąć po ziemi
+3|WŁOS|dzielić na czworo
+4|WOAL|zasłona przy kapeluszu
+2|WOLA|ostatnia _
+3|WOLA|dzielnica Warszawy
+4|WOLE|powiększona tarczyca
+2|WOSK|leje się w andrzejki
+2|WPIS|do pamiętnika
+2|WRAK|Titanic na dnie
+2|WUEF|lekcja w dresie
+3|WYGA|stary _
+2|WZÓR|E = mc²
+2|WZÓR|do naśladowania
+2|YORK|New _
+3|ZBIR|oprych
+3|ZBÓJ|Janosik
+3|ZDUN|stawia piece
+4|ZEBU|wół z garbem
+3|ZERO|_ absolutne
+3|ZGON|śmierć w papierach
+2|ZIOM|kumpel rapera
+2|ZŁOM|skup metalu
+2|ZNAĆ|_ na pamięć
+2|ZNÓW|jeszcze raz
+3|ZRYW|nagły wysiłek
+2|ZUCH|mały harcerz
+3|ZWIS|_ męski
+3|ZWÓJ|_ papirusu
+3|ŻBIK|leśny kuzyn kota
+3|ŻBIK|kapitan z komiksu
+2|ŻUBR|piwo z puszczą
+4|ŻUPA|kopalnia soli (daw.)
+2|OKUP|żądanie porywacza
+2|RACA|dymi na trybunach
+2|TYNK|odpada ze ściany
+4|UKAZ|rozkaz cara
+2|ZIĄB|przenikliwe zimno
+2|ZLOT|_ gwiaździsty motocykli
+2|ŻWIR|w akwarium i betonie
+4|ŻYRO|podpis na wekslu
+2|SKUP|butelek lub złomu
+2|WZÓR|_ chemiczny
+2|ZWÓJ|_ drutu
+2|ZŁÓŻ|_ podpis tutaj
+2|UGÓR|leży odłogiem
+3|KUTY|_ na cztery nogi
+2|SŁÓJ|na ogórki
+2|SŁÓJ|w pniu drzewa
+2|TĘDY|którędy? _
+2|KĘPY|trawy na łące
+2|WNYK|pułapka kłusownika
+2|ŁZAWY|_ melodramat
+3|AFISZ|_ na słupie
+3|AGAWA|roślina na tequilę
+2|AGENT|_ 007
+2|AGENT|_ nieruchomości
+3|AGORA|rynek Aten
+3|AGORA|wydawca Wyborczej
+3|AKWEN|jezioro lub zatoka
+2|ALARM|budzi strażaków
+2|ALARM|w telefonie na rano
+2|ALIBI|podejrzany musi je mieć
+3|AMANT|filmowy pożeracz serc
+3|AMEBA|jednokomórkowiec
+3|ANIOŁ|dozorca z Alternatywy 4
+4|ANION|ujemny jon
+3|AORTA|główna tętnica
+2|APACZ|Winnetou
+3|APACZ|śmigłowiec bojowy
+4|ARRAS|dywan na ścianie Wawelu
+3|ASTMA|z inhalatorem w kieszeni
+2|ASTRA|Opel
+2|ADRES|ulica i numer
+2|ADRES|www
+2|AFERA|_ Rywina
+2|AFERA|skandal
+3|AKORD|praca na sztuki
+2|AKTOR|Oscar mu się marzy
+3|ALOHA|hawajskie cześć
+3|ANTYK|epoka Homera
+3|ANTYK|stara komoda
+2|APORT|pies przynosi patyk
+3|AREAŁ|powierzchnia pól
+3|ATENY|pierwsza olimpiada, 1896
+2|AUDYT|kontrola w firmie
+2|AUDIO|dźwięk bez wideo
+3|AZTEK|ofiara Corteza
+3|BABEL|wieża do nieba
+2|BAŃKA|_ mydlana
+2|BAŃKA|milion (pot.)
+3|BANAŁ|oklepana prawda
+2|BANDA|_ zbójów
+2|BANDA|otacza lodowisko
+3|BANJO|gitara z country
+2|BARKA|ulubiona pieśń papieża
+3|BARKA|dom na Tamizie
+3|BARON|tytuł Münchhausena
+1|BARWA|czerwona lub zielona
+4|BATIK|wzór na tkaninie z wosku
+2|BATON|Mars lub Snickers
+2|BAWIĆ|_ się w chowanego
+2|BĄBEL|po oparzeniu
+2|BELKA|_ stropowa
+3|BELKA|premier i podatek
+3|BERNO|stolica z niedźwiedziami
+3|BERŁO|w ręku króla
+3|BERYL|zielony to szmaragd
+3|BIADA|_ mi!
+2|BICIE|_ serca
+2|BICIE|_ rekordu
+2|BIDET|obok sedesu
+2|BIEDA|_ aż piszczy
+2|BITWA|_ pod Grunwaldem
+3|BITWA|_ o Anglię
+2|BIWAK|noc pod namiotem
+2|BLADY|_ jak ściana
+2|BLASK|_ księżyca
+4|BLINY|rosyjskie placki
+2|BLOND|kolor włosów Barbie
+3|BLUES|_ z Delty Missisipi
+2|BOLEK|brat Lolka
+3|BONGO|bębenki kubańskie
+2|BONUS|premia
+3|BOREM|_, lasem (dawniej)
+3|BORYS|_ Szyc
+3|BORYS|_ Jelcyn
+3|BOSAK|hak strażaka
+2|BOSKI|_ Diego Maradona
+2|BÓJKA|na szkolnym boisku
+3|BRAWA|dla tej pani!
+3|BREJA|roztopiony śnieg
+2|BRUDY|prać je we własnym domu
+4|BRYJA|rozgotowana papka
+2|BRYŁA|sześcian lub kula
+3|BRYZA|wiatr od morza
+2|BRZEG|rzeki lub szklanki
+3|BUBEL|wadliwy towar
+2|BUDKA|_ telefoniczna
+2|BUDKA|dla szpaków
+2|BUFET|szwedzki stół
+3|BUFON|nadęty pyszałek
+2|BUJAĆ|_ w obłokach
+2|BUJDA|_ na resorach
+3|BULLA|pismo papieża
+3|BURDA|awantura w barze
+4|BURSA|internat
+4|BURSA|miasto w Turcji
+4|BUŁAT|krzywa szabla
+2|BUTLA|z tlenem dla nurka
+1|BUZIA|dziecięca twarz
+2|BYDŁO|krowy i byki
+2|BYWAĆ|_ w teatrze
+2|CACKO|_ filigranowe
+3|CAŁUN|_ turyński
+2|CELNY|strzał w dziesiątkę
+2|CENNY|bardzo drogi
+2|CHAOS|kompletny bałagan
+2|CHAŁA|marny film
+3|CHART|najszybszy pies
+2|CHLEW|dom świń
+2|CHŁOP|z kosą na wsi
+2|CHŁÓD|z piwnicy
+3|CHROM|metal na zderzaku
+2|CHUDY|jak patyk
+2|CHWAT|odważny zuch
+2|CHWYT|_ judoki
+2|CHORY|leży z gorączką
+2|CIECZ|woda lub rtęć
+3|CIERŃ|w koronie Chrystusa
+3|CIAPA|niezdara
+2|CORAZ|_ bliżej święta
+2|CUDNY|prześliczny
+2|CWANY|jak lis
+2|CYTAT|w cudzysłowie
+2|CYWIL|nie żołnierz
+2|CZAPA|futrzana na mróz
+3|CZARA|_ ognia (Potter)
+4|CZARA|_ goryczy
+2|CZARY|_-mary
+2|CZART|bies z piekła
+2|CZASY|dawne lub gramatyczne
+2|CZCIĆ|_ pamięć bohaterów
+2|CZERŃ|kolor węgla
+2|CZOŁG|Rudy 102
+3|CZTERY|_ pory roku Vivaldiego
+2|ĆWIEK|zabić komuś _a
+3|DACZA|dom letni Rosjan
+2|DANIE|_ dnia
+2|DARMO|za nic
+2|DAWCA|_ krwi
+2|DAWID|pokonał Goliata
+3|DAWID|marmur Michała Anioła
+2|DAWKA|_ leku
+2|DAWNO|_, _ temu…
+2|DAWNY|były
+2|DATEK|grosz do puszki
+3|DEBET|minus na koncie
+2|DERBY|Wisła - Cracovia
+3|DERKA|gruby koc
+3|DESEŃ|wzór na tkaninie
+2|DIABLO|gra z piekła
+3|DIODA|świeci w pilocie
+3|DIUNA|powieść o Arrakis
+2|DŁUGI|_ i krótki
+2|DOBRO|_ zwycięża zło
+2|DODAĆ|_ dwa do dwóch
+2|DOLNY|_ Śląsk
+2|DONOS|anonim na sąsiada
+3|DRAKA|awantura (pot.)
+2|DRAMA|kłótnia w sieci
+2|DROGA|_ Mleczna
+2|DRUGI|srebrny medalista
+3|DUBEL|scena powtórzona
+3|DUKAT|złota moneta
+2|DUMNY|jak paw
+2|DUPEK|walet (pot.)
+2|DUREŃ|głupiec
+2|DUSIĆ|_ mięso z cebulą
+2|DUSZA|_ nieśmiertelna
+2|DUSZA|w żelazku
+2|DYCHA|dziesięć złotych
+3|DYKTA|cienka sklejka
+2|DYMKA|cebula na wiosnę
+3|DYSZA|_ silnika rakiety
+3|DZBAN|do czasu wodę nosi
+2|DZIAŁ|w sklepie lub gazecie
+3|DZIDA|broń Zulusa
+2|DZICZ|hałaśliwa hołota
+2|DZIEŃ|_ Matki
+2|DZIKI|_ Zachód
+2|DZIWO|o _!
+2|EBOLA|groźny wirus z Afryki
+3|EDYKT|_ mediolański
+2|EFEKT|_ motyla
+2|EFEKT|_ cieplarniany
+4|EGIDA|tarcza Ateny
+2|EKIPA|_ remontowa
+4|ELEKT|wybrany, nieurzędujący
+2|ELITA|śmietanka
+2|ELTON|_ John
+4|EMAUS|odpust w Krakowie
+4|ERATO|muza poezji miłosnej
+4|ESTER|pachnący związek
+2|FACET|gość (pot.)
+2|FAJKA|_ Sherlocka Holmesa
+2|FAJNY|spoko
+3|FAŁDA|_ na brzuchu
+2|FAŁSZ|na karaoke
+2|FANKA|piszczy pod sceną
+2|FARBA|do ścian lub włosów
+2|FARMA|_ wiatrowa
+2|FARMA|z krowami w USA
+3|FAUNA|flora i _
+3|FENIG|setna marki
+3|FERMA|_ kurza
+4|FIBRA|włókno
+2|FIKUS|w doniczce u babci
+3|FILAR|podpiera strop
+4|FILARY|_ Ziemi (Follett)
+2|FILET|ryba bez ości
+2|FILIP|wyskoczył z konopi
+2|FIZYK|Einstein lub Hawking
+3|FLESZ|błysk aparatu
+2|FLORA|roślinność
+2|FLORA|bogini kwiatów
+2|FLOTA|okręty wojenne
+2|FLOTA|kasa (pot.)
+3|FORUM|_ Romanum
+2|FORUM|dyskusje w sieci
+2|FRONT|_ atmosferyczny
+2|FRONT|_ wschodni
+4|FRYGA|wirujący bąk
+2|FUCHA|robota na boku
+2|FURIA|szał gniewu
+2|FURIA|Szczerbatek: Nocna _
+2|GADAĆ|_ jak najęty
+2|GADKA|_ szmatka
+3|GALON|miara w USA
+2|GALOP|szybki bieg konia
+2|GAŁKA|_ lodów
+2|GAŁKA|_ muszkatołowa
+2|GAŁĄŹ|na niej wrona
+2|GANEK|przed drzwiami dworku
+2|GAPIĆ|_ się w sufit
+2|GARDA|_ bokserska
+3|GARDA|największe jezioro Włoch
+2|GARŚĆ|_ orzechów
+2|GATKI|majtki
+3|GAWRA|zimowy dom misia
+2|GENOM|całe DNA organizmu
+2|GETTO|powstanie z 1943
+2|GINĄĆ|umierać
+2|GLEBA|ziemia rolnika
+3|GLEBA|upadek (pot.)
+2|GŁĄB|_ kapuściany
+2|GMINA|wójt nią rządzi
+2|GNIDA|jajko wszy
+2|GOGLE|na nosie narciarza
+2|GOLIĆ|_ brodę
+3|GOLEM|gliniak z Pragi
+2|GONIĆ|_ króliczka
+3|GOTYK|ostre łuki i witraże
+2|GRACZ|komputerowy lub giełdowy
+3|GRANT|pieniądze na badania
+2|GROŹNY|car Iwan _
+2|GRONO|_ pedagogiczne
+2|GROZA|dreszcz w horrorze
+3|GRUDA|zmarznięta ziemia
+2|GRUPA|_ krwi
+2|GRUPA|_ wycieczkowa
+2|GRYŹĆ|_ paznokcie
+4|GUANO|nawóz ptasi
+4|GUAWA|owoc tropikalny
+3|GUŁAG|obozy u Sołżenicyna
+3|GUSŁA|dawne czary
+4|GWASZ|farba lub obraz
+2|GWINT|na śrubie
+2|GWINT|gra z Wiedźmina
+3|GZYMS|gołąb na nim siada
+2|HAITI|sąsiad Dominikany
+2|HAŁAS|_ w stołówce
+3|HAŁDA|góra na Śląsku
+2|HAŃBA|wielki wstyd
+2|HAPPY|_ end
+3|HARDY|dumny i nieugięty
+2|HAREM|żony sułtana
+2|HASAĆ|_ po łące
+3|HEBAN|czarne drewno
+3|HEBEL|struga deski
+2|HEJKA|cześć!
+3|HENNA|do brwi
+2|HEROS|Herkules
+3|HINDI|język w New Delhi
+3|HIPIS|dziecko kwiat
+2|HOJNY|nie żałuje grosza
+2|HORDA|_ Tatarów
+4|HUMUS|próchnica w glebie
+2|HYDRA|odrastały jej głowy
+4|HYDRA|_ z Lerny
+2|IDEAŁ|_ sięgnął bruku
+2|IGRAĆ|_ z losem
+2|ILOŚĆ|ile sztuk?
+2|INTER|_ Mediolan
+2|ISKRA|_ z ogniska
+3|ISKRA|samolot szkolny
+3|ISLAM|religia Mahometa
+3|ISTNY|_ cud
+4|IZYDA|żona Ozyrysa
+2|JADAĆ|_ w barze mlecznym
+3|JAKUB|_ i jego drabina
+3|JAŁTA|Wielka Trójka, 1945
+2|JASNA|_ Góra
+2|JASNE|_, że tak!
+2|JASNO|jest w dzień
+4|JASYR|niewola tatarska
+4|JATKA|sklep mięsny
+4|JATKA|rzeź
+2|JAWNY|nieukryty
+2|JAZDA|_ bez trzymanki
+2|JĄDRO|_ atomu
+2|JĄDRO|_ Ziemi
+1|JEDEN|_ za wszystkich
+2|JĘDZA|zła baba
+3|JĘZOR|_ lodowca
+3|JOKER|zastąpi każdą kartę
+4|JOULE|James od energii
+3|JUMBO|_ Jet
+3|JURTA|dom Mongoła
+1|JUTRO|dzień po dziś
+4|KACYK|lokalny władca
+2|KADET|uczeń szkoły wojskowej
+4|KAFAR|wbija pale
+3|KAFEL|na ścianie łazienki
+3|KAFKA|autor Procesu
+3|KALKA|kopiuje pismo
+4|KAMEA|płaskorzeźba w broszce
+2|KAMYK|w bucie
+3|KANOE|łódka Indian
+4|KANON|śpiew na głosy
+4|KANON|_ lektur
+2|KAPEĆ|na nodze w domu
+2|KARMA|dla psa
+3|KARMA|_ wraca
+2|KAROL|_ Wojtyła
+3|KAROL|_ Marks
+3|KASTA|bramini
+2|KAZAĆ|dać polecenie
+2|KĄCIK|_ czytelniczy
+2|KĄPAĆ|myć w wannie
+3|KĄSEK|smaczny _
+3|KIBEL|toaleta (pot.)
+3|KIEŁB|mieć _ie we łbie
+4|KIRKA|czarodziejka z Odysei
+3|KLAPA|fiasko
+3|KLAPA|_ marynarki
+3|KLATA|pierś kulturysty
+4|KLIKA|sitwa
+3|KLOSZ|na lampie
+2|KLOPS|kłopot (pot.)
+2|KŁAKI|kocie na swetrze
+2|KŁODA|ścięty pień drzewa
+3|KŁUS|między stępem a galopem
+4|KMIEĆ|bogaty chłop
+4|KNYSZA|wrocławski kebab
+2|KOCUR|gruby Garfield
+2|KOCYK|na piknik
+4|KOBZA|instrument Kozaka
+2|KOKON|dom gąsienicy
+4|KOLIA|diamenty na szyi
+3|KOLKA|kłuje w boku
+2|KOLEŚ|kumpel
+2|KOMIK|rozśmiesza ze sceny
+3|KONEW|duże naczynie na wodę
+3|KONGO|rzeka i dwa państwa
+4|KONGA|bęben i taniec
+2|KONNO|jedzie kowboj
+2|KOPIA|z ksero
+2|KOPIA|broń husarza
+2|KORBA|do silnika
+2|KORBA|szajba
+2|KOREK|od szampana
+2|KOREK|na autostradzie
+2|KOSIĆ|_ trawę
+2|KOŚCI|_ zostały rzucone
+2|KÓŁKO|_ i krzyżyk
+2|KRAŚĆ|zabierać cudze
+4|KRASA|uroda (daw.)
+3|KREDO|wyznanie wiary
+4|KREPA|marszczona bibułka
+2|KRĘGI|w zbożu
+2|KROKI|_ milowe
+4|KRUPY|kasza z jęczmienia
+4|KRYPA|stara łódź
+4|KRYZA|kołnierz Szekspira
+2|KSERO|odbitka
+2|KSYWA|pseudonim
+2|KUDŁY|niesforne włosy
+2|KUJON|prymus wkuwający
+2|KULIG|sanie z pochodniami
+2|KULKA|_ mocy
+2|KULKA|_ łożyska
+3|KUFER|na posag
+2|KUPIĆ|_ kota w worku
+2|KUPNO|sprzedaż i _
+2|KUPON|_ rabatowy
+3|KURAŻ|odwaga
+2|KURSY|_ walut
+2|KUSIĆ|namawiać do grzechu
+4|KUTIA|pszenica z makiem
+3|KWITA|i _!
+2|KWOKA|siedzi na jajach
+2|KWOTA|_ do zapłaty
+2|LARWA|gąsienica
+2|LASKA|_ dziadka
+3|LASKA|_ marszałka Sejmu
+2|LASSO|_ kowboja
+2|LATEM|jedzie się nad morze
+4|LEGAT|wysłannik papieża
+2|LEGIA|_ Warszawa
+3|LEGIA|_ Cudzoziemska
+2|LEDWO|prawie nie
+4|LENNO|ziemia od seniora
+2|LETNI|_ obóz
+3|LICHO|nie śpi
+3|LICHY|marny
+4|LIMBA|sosna z Tatr
+4|LISZT|Franciszek, pianista
+2|LIZAĆ|_ znaczek
+3|LOBBY|grupa nacisku
+2|LOKAJ|otwiera drzwi hrabiemu
+2|LOKAL|bar lub mieszkanie
+2|LOLEK|brat Bolka
+2|LOTTO|szóstka z kuponu
+2|LUBIĆ|dać lajka
+4|LUMEN|jednostka światła
+3|LUPIN|włamywacz Arsène
+3|LUPIN|wilkołak z Hogwartu
+2|LUZIK|spoko, _
+2|LUŹNY|nieobcisły
+2|LUNCH|posiłek w korpo
+2|ŁAPAĆ|_ stopa
+3|ŁAJBA|stara łódka
+3|ŁAJZA|włóczęga
+2|ŁAPKA|_ na myszy
+2|ŁAPKA|_ w górę
+2|ŁASKA|wielka mi _!
+2|ŁATEK|pies w czarne plamy
+2|ŁĄCZE|_ internetowe
+2|ŁOMOT|spuścić komuś _
+2|ŁOWCA|_ androidów
+2|ŁOWCA|_ nagród
+2|ŁOWIĆ|_ ryby
+2|ŁÓDKA|_ wiosłowa
+3|ŁUPIĆ|_ orzechy
+2|ŁYKAĆ|_ tabletki
+4|ŁYSKA|czarny ptak wodny
+3|MACHO|twardziel z torsem
+3|MACKI|_ ośmiornicy
+4|MADEJ|jego łoże to tortury
+2|MAFIA|Ojciec chrzestny
+3|MAGMA|lawa przed erupcją
+4|MAGOT|małpa z Gibraltaru
+2|MAJOR|między kapitanem a ppłk.
+2|MAJTY|gacie
+2|MALEC|brzdąc
+4|MALWA|wysoki kwiat przy chacie
+3|MAMBO|_ No. 5
+3|MAMIĆ|zwodzić
+2|MAMUT|Maniek, kumpel leniwca
+3|MANNA|z nieba dla Izraelitów
+2|MARKA|dawna waluta Niemiec
+2|MARNY|kiepski
+2|MARSZ|_ Mendelssohna
+2|MARSZ|_ do łóżka!
+2|MARTA|_ i Maria z Betanii
+2|MARIA|_ Curie
+3|MASAJ|pasterz z Kenii
+2|MASON|członek loży
+2|MATKA|_ Polka
+2|MATKA|_ chrzestna
+3|MATKA|_ Teresa
+2|MATMA|lekcja z równaniami
+2|MATOŁ|głupek (pot.)
+2|MAZDA|auto z Hiroszimy
+3|MEDIA|prasa, radio, TV
+3|MEDYK|lekarz
+2|MEKKA|cel pielgrzymki
+4|MELBA|lody z brzoskwinią
+3|MENEL|spod sklepu
+2|MESSI|Leo z Argentyny
+3|METAN|gaz kopalniany
+2|METAL|żelazo lub złoto
+2|METAL|głośny rock
+2|METKA|z ceną na ubraniu
+2|MIANO|imię
+4|MIECH|dmucha w kuźni
+2|MIĘSO|weganin go nie je
+4|MIKST|debel mieszany
+2|MIKRO|przeciwieństwo makro
+2|MILAN|AC z San Siro
+2|MINĄĆ|przejść obok
+2|MINUS|jeden do temperatury
+2|MISJA|_ Apollo 11
+2|MISJA|zadanie agenta
+3|MIRRA|dar Trzech Króli
+4|MISTRAL|wiatr z Prowansji
+2|MIŁOŚĆ|_ ci wszystko wybaczy
+2|MŁODA|panna w welonie
+3|MNIAM|smaczne!
+3|MNOGI|bardzo liczny
+2|MOCNY|jak Pudzian
+3|MODEM|piszczał przy internecie
+2|MODEL|na wybiegu
+2|MODNY|na czasie
+3|MODRY|niebieski
+3|MONET|malarz lilii wodnych
+2|MORAŁ|na końcu bajki
+2|MORDA|pysk
+3|MOTAĆ|plątać
+3|MOTEK|_ wełny
+2|MOTYW|_ zbrodni
+3|MUGOL|bez magii u Pottera
+2|MUMINEK|troll Tove Jansson
+4|MUTRA|nakrętka
+2|MYCIE|_ zębów
+3|MYCKA|na głowie rabina
+2|MYLIĆ|_ krok
+4|NABAB|hinduski bogacz
+2|NABÓJ|w magazynku
+3|NAGAR|na świecy
+2|NAGŁY|_ zwrot akcji
+3|NAJEM|_ mieszkania
+2|NAKAZ|skrętu w prawo
+2|NALOT|_ policji
+2|NALOT|na języku
+2|NAPAD|_ na bank
+2|NAPAD|_ śmiechu
+3|NAPAR|z rumianku
+2|NAPIS|na koszulce
+2|NAPÓJ|cola lub sok
+2|NARÓD|obywatele kraju
+2|NAUKA|w szkole
+2|NIECO|trochę
+3|NIEUK|leń z jedynkami
+2|NIEMY|_ film
+2|NINJA|żółw z mieczem
+2|NISKO|przy ziemi
+3|NISZA|wnęka
+3|NISZA|_ rynkowa
+2|NIŻEJ|piętro pod nami
+4|NOGAT|rzeka Malborka
+2|NOKIA|3310
+3|NOMADA|koczownik
+2|NOSEK|_ jak guziczek
+2|NOSIĆ|_ plecak
+2|NOSZE|_ ratowników
+2|NOTKA|krótki zapisek
+2|NUDNO|gdy nie ma co robić
+2|NUDNY|_ wykład
+2|NUREK|z butlą na plecach
+3|NYLON|na rajstopy
+3|OASIS|bracia Gallagher
+2|OBAMA|Barack
+3|OBIEG|_ krwi
+2|OBJAW|gorączka lub katar
+2|OBŁĘD|szaleństwo
+2|OBOJE|on i ona
+2|OBRĘB|_ ewidencyjny
+2|OBRÓT|_ baletnicy
+3|OBWÓD|koła lub drukowany
+4|OCHRA|żółty barwnik
+2|OCENA|szóstka
+3|OCZKO|w głowie tatusia
+2|ODBYĆ|_ karę
+2|ODDAĆ|_ książkę do biblioteki
+2|ODLOT|_ bocianów
+2|ODLOT|super zabawa
+3|ODLEW|z gipsu
+2|ODPAD|w koszu
+3|ODWET|zemsta
+2|ODWYK|od nałogu
+3|ODZEW|hasło i _
+3|OGNIK|_ błędny
+2|OGROM|wielka ilość
+3|OHYDA|wstrętne!
+2|OKOŁO|mniej więcej
+2|OKRĘG|_ wyborczy
+4|OKLEP|na _: bez siodła
+2|OLIWA|skropi nią sałatkę Grek
+3|OLSZA|drzewo nad wodą
+3|OPIUM|z maku
+3|OPIUM|_ w rosole
+3|OPIUM|dla mas
+4|OPIAT|morfina
+3|OPAŁY|tarapaty
+4|OPOKA|_, na której zbuduję
+2|OPCJA|do wyboru
+2|ORGAN|serce lub wątroba
+3|ORŁOŚ|prezenter Maciej
+3|ORION|gwiazdozbiór z pasem
+2|ORLIK|boisko przy szkole
+3|OSAKA|miasto w Japonii
+2|OSIEM|_ nóg pająka
+4|OSIKA|drży jak liść
+2|OSKAR|_ Kolberg
+4|OSKAR|dobosz u Grassa
+4|OSTĘP|_ leśny
+2|OSTRY|_ nóż
+2|OTWÓR|dziura
+3|OWSIK|pasożyt u dzieci
+2|PACHA|pod nią termometr
+4|PADOK|wybieg dla koni
+2|PAJAC|błazen
+2|PAJDA|gruba kromka
+2|PALCE|_ lizać!
+2|PALIĆ|_ gumę
+2|PAŁKA|_ policyjna
+2|PANEL|_ słoneczny
+2|PANNA|znak zodiaku
+2|PAPUĆ|ciepły kapeć
+2|PARKA|kurtka z kapturem
+4|PARKA|przędła nić życia
+2|PARNO|jak przed burzą
+3|PARÓW|wąwóz
+3|PASAT|stały wiatr
+2|PASEK|czerwony na świadectwie
+2|PASJA|_ według Gibsona
+2|PASJA|hobby
+2|PASMO|_ górskie
+4|PATIO|dziedziniec w Hiszpanii
+3|PATOS|podniosły ton
+2|PATYK|do ogniska
+2|PAUZA|między piosenkami
+2|PAZUR|_ kota
+2|PCHAĆ|_ wózek
+2|PEŁEN|_ wrażeń
+3|PELET|opał z trocin
+2|PEPSI|rywalka Coli
+3|PESEL|numer z datą urodzenia
+3|PESTO|zielony sos z bazylii
+4|PETIT|drobny druk
+3|PETRA|różowe miasto Jordanii
+2|PĘCAK|kasza na krupnik
+3|PĘTAK|smarkacz
+2|PIACH|w bucie po plaży
+2|PIANA|bita z białek
+2|PIĄTEK|trzynastego: pech
+2|PIĄTEK|kompan Robinsona
+2|PICIE|w bidonie
+3|PIJAK|Mały Książę go spotkał
+4|PIKLE|ogórki w occie
+4|PINIA|sosna z Włoch
+2|PISAK|_ kolorowy
+2|PISMO|_ obrazkowe
+2|PISAĆ|_ na Berdyczów
+2|PIWKO|po pracy
+2|PLAGA|_ szarańczy
+2|PLEŚŃ|na starym chlebie
+4|PLISA|na spódnicy
+2|PLOTY|u fryzjera
+3|PLUSZ|futerko misia
+2|PLUSK|skok do wody
+2|PŁACA|_ minimalna
+3|PŁOZA|_ sań
+2|PŁUCO|lewe lub prawe
+3|PNIAK|zostaje po drwalu
+3|POBÓR|do wojska
+2|POBYT|w sanatorium
+2|PODŁY|nikczemny
+2|POGOŃ|_ Szczecin
+3|POGOŃ|herb Litwy
+2|POJĄĆ|zrozumieć
+2|POKAZ|_ mody
+2|POKAZ|_ lotniczy
+2|POLAK|_ potrafi
+2|POMPA|w piwnicy po powodzi
+3|PONCZ|z owocami na przyjęciu
+2|POPIS|_ umiejętności
+3|POPĘD|_ płciowy
+3|POSAG|wnosi go panna młoda
+2|POSĄG|_ Dawida
+2|POSEŁ|w sejmie głosuje
+2|POTEM|nie teraz
+4|POWAB|czar kobiety
+2|POWÓD|pozywa w sądzie
+4|POWÓJ|pnący chwast
+3|POWÓZ|kareta
+3|POZEW|o rozwód
+2|POŻAR|gaszą go strażacy
+2|PÓJŚĆ|_ na całość
+2|PÓŹNY|_ wieczór
+2|PRACE|_ domowe
+2|PRAWO|_ Archimedesa
+2|PRAWY|przeciwny do lewego
+3|PRIMA|_ aprilis
+3|PRIMA|_balerina
+2|PROCH|_ strzelniczy
+3|PROZA|_ życia
+2|PRÓBA|_ generalna
+2|PRÓBA|_ czasu
+2|PRZEĆ|_ na szkło
+2|PRZED|_ i po
+2|PRZÓD|nie tył
+3|PSALM|_ Dawida
+2|PSIAK|mały kundelek
+2|PTASI|_e radio (Tuwim)
+2|PUDER|na nos
+2|PUDŁO|_ kartonowe
+2|PUKAĆ|_ w niemalowane drewno
+3|PULPA|_ pomidorowa
+4|PUŁAP|sufit
+2|PUPIL|ulubieniec pani
+2|PUSTY|_ śmiech
+2|PYTAĆ|_ o godzinę
+4|PYTIA|wróżka z Delf
+2|QUEEN|zespół Mercury'ego
+4|RABAN|harmider
+2|RABUŚ|okrada bank
+2|RACJA|_ stanu
+3|RADCA|_ prawny
+2|RADNY|zasiada w gminie
+3|RADON|gaz z piwnic
+2|RANGA|stopień
+2|RANIĆ|zadawać ból
+2|RANNY|_ ptaszek
+2|RAZEM|wspólnie
+4|RĄCZY|_ rumak
+2|RDZEŃ|_ kręgowy
+2|RDZEŃ|_ reaktora
+4|REIKI|japońska terapia dłońmi
+3|REJON|lekarski lub okręg
+3|REMIK|gra w karty
+3|RENTA|dla niezdolnych do pracy
+4|RETOR|Cyceron
+2|RETRO|w stylu lat 60.
+4|REWIA|_ na lodzie
+4|REWIR|teren kelnera
+3|REŻIM|_ dyktatora
+2|ROBAK|w jabłku
+3|ROBAK|ksiądz z Soplicowa
+2|ROBIĆ|_ swoje
+2|ROBIN|_ Hood
+3|ROBIN|partner Batmana
+2|ROLKA|_ papieru
+2|ROLKI|buty na kółkach
+2|ROSŁY|wysoki i barczysty
+2|RÓWNO|nie mieć _ pod sufitem
+2|RÓWNY|_ gość
+2|RÓŻNY|inny
+3|RÓZGA|dla niegrzecznych
+2|RUINA|_ zamku
+2|RULON|zwinięty plakat
+3|RUMAK|koń rycerza
+3|RUMUN|_ z Bukaresztu
+2|RUNDA|_ bokserska
+2|RURKA|z kremem
+2|RYBKA|złota od życzeń
+2|RYNEK|_ w Krakowie
+2|RYWAL|konkurent
+2|RZECZ|_pospolita Polska
+2|RZĘSA|na powiece
+3|RZĘSA|zielona na stawie
+3|SABAT|_ czarownic
+4|SABOT|drewniany but Holendra
+2|SADŁO|obrasta nim leń
+3|SADZA|w kominie
+3|SALDO|stan konta
+3|SALWA|_ honorowa
+4|SAMBO|rosyjska walka
+4|SATYR|kosmaty kompan Dionizosa
+2|SCENA|_ balkonowa w Weronie
+2|SEANS|_ filmowy
+2|SEDNO|_ sprawy
+2|SEKTA|z guru
+3|SEPIA|kolor starych zdjęć
+2|SEREK|_ homogenizowany
+2|SERIA|_ z automatu
+2|SERIO|na poważnie
+4|SETER|irlandzki pies
+2|SEZON|serialu lub ogórkowy
+3|SFERA|_ budżetowa
+4|SFORA|_ psów gończych
+4|SIDŁA|na zwierzynę
+2|SIKAĆ|robić siusiu
+3|SILOS|zbiornik na zboże
+3|SINUS|w trygonometrii
+2|SKALA|_ Richtera
+3|SKALP|trofeum Indianina
+3|SKAUT|zagraniczny harcerz
+3|SKAZA|na diamencie
+2|SKECZ|_ kabaretowy
+2|SKĄPY|jak Harpagon
+2|SKŁAD|_ drużyny
+2|SKŁAD|_ węgla
+2|SKORO|jeżeli już
+3|SKORY|_ do bójki
+2|SKRAJ|_ lasu
+2|SKRĘT|papieros zwijany
+2|SKRÓT|przez park
+3|SKWER|zieleń w mieście
+3|SLANG|mowa młodzieży
+2|SŁOTA|jesienny deszcz
+2|SŁONO|zapłacić _
+3|SŁUGA|dwóch panów (Goldoni)
+2|SŁUCH|zmysł muzyka
+2|SMOŁA|w piekielnym kotle
+4|SMREK|świerk u górali
+2|SMRÓD|_ skunksa
+2|SMUGA|za odrzutowcem
+4|SMUTA|czas Samozwańca
+4|SOBÓR|_ watykański
+4|SOCHA|drewniany pług
+2|SONDA|_ uliczna
+2|SONDA|Voyager
+3|SONAR|uszy okrętu podwodnego
+2|SOPEL|zwisa zimą z dachu
+2|SPORY|dość duży
+2|SPUST|naciska go snajper
+2|SPAŚĆ|_ z krzesła
+2|SROGI|surowy
+2|STAĆ|_ jak słup soli
+2|STAŁY|_ klient
+2|STARE|_, dobre czasy
+2|START|do biegu, gotowi, _!
+4|STORY|zasłony
+3|STRAŻ|_ Graniczna
+2|STRUP|na kolanie
+3|STRYJ|_ek zamienił siekierkę
+2|STWÓR|z bagien
+4|STYKS|rzeka umarłych
+4|SUKNO|zielone na stole do gry
+2|SUCHY|jak pieprz
+2|SUPEŁ|na sznurówce
+2|SUPER|_ Mario
+4|SURMA|trąbka wojenna
+3|SUROWY|_ befsztyk
+2|SWOJE|robić _
+2|SYFON|pod zlewem
+2|SYFON|na wodę sodową
+4|SYJON|wzgórze Jerozolimy
+2|SYNEK|_ mamusi
+4|SYNOD|zjazd biskupów
+2|SYPAĆ|_ żartami z rękawa
+3|SYPAĆ|zdradzać kumpli
+3|SYZYF|ciągle pcha głaz
+3|SZAJS|tandeta
+3|SZEJK|bogacz z ropą
+2|SZEŚĆ|oczek na kostce
+3|SZLAM|maź na dnie
+4|SZLEM|wielki w tenisie
+4|SZLIF|_ brylantowy
+3|SZMAL|forsa
+3|SZMER|_ nad sercem
+2|SZNUR|_ samochodów
+2|SZOPA|na narzędzia
+3|SZPIC|ostry czubek
+3|SZPIC|puszysty pies
+2|SZPIK|w kości
+2|SZPON|_ orła
+2|SZTAB|_ kryzysowy
+2|SZWED|Zlatan
+2|SZYBA|w oknie
+2|SZYFR|do sejfu
+2|SZYLD|nad sklepem
+4|SZYNK|karczma
+2|ŚCIEG|_ krzyżykowy
+2|ŚCIEK|w rurze
+2|ŚCISK|w autobusie
+2|ŚLEPY|_ zaułek
+2|ŚLINA|_ psa Pawłowa
+3|ŚLUZA|na kanale
+2|ŚMIEĆ|papierek na chodniku
+2|ŚRODA|po wtorku
+2|ŚRODEK|_ tarczy
+2|ŚPIĄCA|_ królewna
+3|ŚWIĄD|chęć drapania
+3|ŚWIST|_ bata
+4|TABOR|obóz husytów z wozów
+4|TABUN|_ dzikich koni
+3|TAJNY|_ agent
+4|TALAR|dawna moneta
+3|TALIB|bojownik z Afganistanu
+3|TALON|na paliwo
+3|TALON|_ na balon
+2|TANIO|w promocji
+4|TAPER|grał do niemego kina
+2|TARGI|_ książki
+3|TAROT|karty wróżki
+2|TATUŚ|kochany ojciec
+2|TEKST|_ piosenki
+2|TEMPO|allegro lub szybkie
+2|TEREN|_ budowy
+3|TERMY|rzymskie łaźnie
+2|TERAZ|_ albo nigdy
+2|TĘTNO|liczone na szyi
+3|TIARA|przydziału w Hogwarcie
+2|TŁUC|_ kotlety
+4|TOKAJ|wino z Węgier
+3|TOMIK|_ wierszy
+3|TOFFI|klei się do zębów
+3|TOPAZ|kamień szlachetny
+3|TOTEM|słup Indian
+2|TOWAR|na półce
+2|TRASA|_ koncertowa
+2|TRĄBA|_ słonia
+3|TREMA|przed występem
+2|TREŚĆ|_ książki
+2|TREND|nowa moda
+2|TROJE|_ dzieci
+2|TRUPA|_ cyrkowa
+2|TRZEĆ|_ marchewkę
+2|TRZEJ|_ muszkieterowie
+2|TULIĆ|_ dziecko
+4|TUMAN|_ kurzu
+2|TUPET|mieć czelność
+2|TUREK|mieszkaniec Ankary
+2|TURBO|doładowanie
+2|TUŁÓW|między głową a nogami
+2|TWARDY|orzech do zgryzienia
+3|TWIST|taniec z Pulp Fiction
+2|TYDZIEŃ|od środy do środy
+3|TYFUS|brzuszny lub plamisty
+4|TYKWA|bukłak z dyni
+2|TYŁEM|chodzi _ jak rak
+2|TYPEK|podejrzany _
+2|TYRAN|okrutny władca
+2|TYTUŁ|_ filmu
+2|UBIÓR|strój
+3|UBOGI|biedny
+2|UBRAĆ|_ choinkę
+2|UCIEC|_ z więzienia
+2|UCISK|_ klatki piersiowej
+2|UDANY|_ wieczór
+2|UGODA|zamiast procesu
+2|UKŁON|aktora po spektaklu
+2|UKŁAD|_ słoneczny
+3|UKRYĆ|schować
+4|UŁUDA|złudzenie
+3|UMIAR|zachować _
+2|UMOWA|z podpisami
+2|UMYSŁ|_ ścisły
+3|UPIÓR|_ w operze
+3|UPUST|rabat
+3|UPUST|_ krwi
+2|URODA|Miss Polonii
+4|URSUS|traktor
+4|URSUS|siłacz Ligii
+3|URWIS|łobuziak
+2|URWAĆ|_ guzik
+2|USIĄŚĆ|zająć krzesło
+2|USNĄĆ|zapaść w sen
+4|USTĘP|toaleta (daw.)
+3|USTKA|port na Pomorzu
+2|UŚPIĆ|_ czujność
+2|UTWÓR|_ muzyczny
+2|UWAGA|_, zły pies!
+2|VOLVO|szwedzkie auto
+3|VENOM|wróg Spider-Mana
+4|VERDI|autor Aidy
+3|VIPER|Dodge lub żmija
+2|WABIK|przynęta
+2|WAHAĆ|_ się
+4|WALOR|zaleta
+2|WAPNO|bielenie drzew
+4|WASAL|lennik
+2|WAŻKA|śmigłowiec nad stawem
+2|WAŻNY|istotny
+2|WAŻYĆ|_ sto kilo
+2|WĄTEK|_ główny serialu
+2|WĄTŁY|chuderlawy
+2|WBREW|_ rozsądkowi
+2|WCALE|ani trochę
+2|WDECH|_ i wydech
+2|WEJŚĆ|_ do środka
+4|WELUR|miękka tkanina kanapy
+4|WERWA|energia, zapał
+4|WEZYR|minister sułtana
+2|WĘDKA|na ryby
+2|WIARA|_ czyni cuda
+2|WIDEO|kasety VHS
+3|WIDMO|_ światła
+4|WIEKO|_ trumny
+2|WIEŚĆ|_ gminna niesie
+3|WIGOR|energia
+2|WINNY|oskarżony jest _
+2|WITAĆ|_ gości
+3|WIWAT|niech żyje!
+2|WIZJA|_ proroka
+2|WJAZD|do garażu
+3|WKRĘT|śruba do drewna
+2|WŁAZY|na studzienkach
+3|WODZE|_ fantazji
+2|WODNY|_ świat
+2|WOKÓŁ|dookoła
+2|WOLNO|_ jak żółw
+2|WOLNY|_ jak ptak
+2|WOŁAĆ|_ o pomoc
+2|WOREK|_ ziemniaków
+2|WOREK|_ treningowy
+2|WOŹNY|dzwonił w szkole
+2|WPAŚĆ|_ w poślizg
+2|WPŁYW|Księżyca na morze
+2|WRÓCIĆ|_ do domu
+2|WROTA|_ stodoły
+2|WRZÓD|_ żołądka
+3|WSPAK|od tyłu
+2|WSTAĆ|_ lewą nogą
+2|WSTĘP|_ wzbroniony
+2|WTEDY|nie teraz
+2|WYCIE|_ syreny
+2|WYDAĆ|_ resztę
+2|WYJŚĆ|_ na spacer
+3|WYJEC|list od pani Weasley
+3|WYKOP|dół pod fundament
+2|WYKAZ|lista
+2|WYLEW|_ rzeki
+2|WYLOT|z lotniska
+2|WYNOS|kawa na _
+2|WYPAD|_ za miasto
+2|WYPIĆ|_ do dna
+2|WYRAZ|słowo
+2|WYROK|_ sądu
+3|WYRWA|w murze
+3|WYSYP|_ grzybów
+2|WYŻEJ|szybciej, _, mocniej
+2|WZIĄĆ|_ byka za rogi
+2|WZORY|z fizyki
+3|WZLOT|_ i upadek
+2|WZROK|sokoli _
+2|WZWYŻ|skok _
+3|ZABÓR|pruski lub rosyjski
+3|ZADRA|w palcu
+2|ZAKAZ|_ parkowania
+3|ZAKON|_ templariuszy
+2|ZAKUP|_y w markecie
+2|ZALAĆ|_ sąsiada
+2|ZALEW|_ Szczeciński
+3|ZAMĘT|zamieszanie
+3|ZAMSZ|skóra na buty
+2|ZANIK|_ pamięci
+2|ZAPAS|_ paliwa
+2|ZAPIS|_ gry
+2|ZARYS|kontur
+3|ZASPA|_ śniegu
+3|ZATOR|korek na rzece
+2|ZAWAŁ|_ serca
+2|ZAWÓD|lekarz lub kucharz
+2|ZAWÓR|w rurze
+2|ZBIEG|_ okoliczności
+2|ZBIÓR|_ pusty
+2|ZDJĄĆ|_ buty
+3|ZDRÓJ|uzdrowisko
+2|ZDRÓW|_ jak ryba
+3|ZEFIR|ciepły wiatr
+3|ZENIT|nad głową
+3|ZENIT|_ sławy
+2|ZGAGA|pali w przełyku
+2|ZGODA|_ buduje
+2|ZGRAĆ|_ zdjęcia
+2|ZIMNY|_ jak lód
+2|ZJAWA|film z DiCaprio
+2|ZJEŚĆ|_ konia z kopytami
+4|ZŁUDA|miraż
+2|ZŁOTE|_ myśli
+2|ZMIEŃ|_ kanał
+3|ZMORA|nocna męka
+3|ZMOWA|_ milczenia
+2|ZMROK|po zachodzie słońca
+3|ZNICZ|_ olimpijski
+2|ZNANY|sławny
+3|ZOŁZA|wredna baba
+2|ZOMBI|żywy trup
+4|ZWADA|sprzeczka
+2|ZWIAD|patrol
+2|ZWROT|_ podatku
+2|ZWYKŁY|normalny
+4|ŻABOT|koronka pod szyją
+4|ŻARNA|mełły zboże
+2|ŻARTY|_ na bok
+2|ŻĄDŁO|_ pszczoły
+3|ŻĄDNY|_ krwi
+3|ŻĄDZA|_ pieniądza
+4|ŻERDŹ|długi drąg
+2|ŻETON|w kasynie
+2|ŻNIWA|w sierpniu
+2|ŻYCIE|_ jest piękne
+3|ŻYLAK|na łydce
+3|ŻYWOT|_ Briana
+2|ŻYWIĆ|karmić
+2|ŻWAWY|pełen energii
+2|BŁĄD|_ ortograficzny
+2|WŁAZ|do kanału
+3|BRYDŻ|karty dla czwórki
+2|BUREK|kundel z podwórka
+3|CYNIK|Diogenes
+3|CYNIK|kpi ze świętości
+3|COKÓŁ|podstawa pomnika
+2|DOWÓD|_ osobisty
+2|DRWAL|topór i krata
+2|DEMON|egzorcysta go wypędza
+2|FILTR|do kawy lub do zdjęć
+3|FREUD|kozetka i sny
+2|FOTKA|zdjęcie z telefonu
+3|GAZDA|gospodarz na Podhalu
+2|GERDA|szukała Kaja
+2|GMACH|duży budynek
+2|GWIZD|sędziego lub kibiców
+3|IMPAS|sytuacja bez wyjścia
+2|KOLBA|_ kukurydzy
+3|KOLBA|_ karabinu
+2|KRZYŻ|na Giewoncie
+3|KUKŁA|Marzanna
+3|LANCA|broń ułana
+2|ŁAZIĆ|włóczyć się
+3|MIRAŻ|złudzenie na pustyni
+3|MLECZ|przed dmuchawcem
+3|NASYP|_ kolejowy
+3|NETTO|na rękę
+3|BRUTTO|z podatkiem
+4|NUGAT|słodycz z Montélimar
+3|OPTYK|dobierze ci szkła
+3|ORNAT|ubrał się diabeł w _
+3|PALTO|dawny płaszcz
+3|SAPER|myli się tylko raz
+4|SITWA|klika
+2|SPRYT|_ lisa
+3|STYPA|po pogrzebie
+2|SZOSA|droga asfaltowa
+4|WATRA|ognisko harcerzy
+4|WIRAŻ|ostry zakręt
+3|ZGRYZ|aparat go prostuje
+3|RUSZT|na grillu
+3|URAZA|żal, który się chowa
+2|LUBIN|klub Zagłębie
+3|KONIN|węgiel i Warta
+4|KUTNO|bitwa nad Bzurą
+3|SANOK|autobusy Autosan
+3|TCZEW|most na Wiśle z 1857
+2|TYCHY|piwo i Fiat
+3|ŁOMŻA|nad Narwią
+3|GENUA|miasto Kolumba
+3|TURYN|Juventus
+4|SIENA|wyścig konny Palio
+3|SPLIT|pałac Dioklecjana
+2|VEGAS|Las _
+4|GABON|Libreville
+4|NIGER|Niamey
+3|NADIR|przeciwny do zenitu
+2|CZUŁY|_ na punkcie urody
+3|CZATY|wyglądanie wroga
+2|BŁAHY|mało ważny
+4|BUTNY|zuchwały
+2|BUŁKA|_ z masłem: łatwizna
+3|BŁONA|_ śluzowa
+4|MAZUT|gęsty olej opałowy
+2|KĘDZIOR|pukiel włosów
+2|ABSURD|bezsens
+3|ABSURD|Monty Python
+2|AFRYKA|Kilimandżaro
+3|AGENDA|terminarz
+2|ALBERT|_ Einstein
+4|ALFONS|_ Mucha, malarz
+4|ALEPPO|zburzone miasto Syrii
+2|AMATOR|nie zawodowiec
+4|AMONIT|skamieniały głowonóg
+3|AMPUŁA|lek w szkle
+2|AMULET|przynosi szczęście
+2|ANONIM|list bez podpisu
+3|ANTONI|święty od zgub
+3|APLAUZ|burza braw
+3|ARESZT|_ domowy
+4|ARKADA|łuk na kolumnach
+3|ARKUSZ|_ papieru
+3|ARKUSZ|w Excelu
+3|ARMATA|za duża na wróbla
+2|AROMAT|_ waniliowy
+4|ARTYZM|kunszt
+4|ASCEZA|życie pustelnika
+2|ASFALT|na jezdni
+3|ASPEKT|strona sprawy
+3|ATRAPA|udawany produkt
+3|AUKCJA|kto da więcej?
+3|AURORA|_ borealis
+2|AWARIA|_ prądu
+2|AWATAR|zdjęcie w profilu
+2|BABSKI|_ wieczór
+4|BACHUS|rzymski bóg wina
+2|BACHOR|niegrzeczne dziecko
+2|BAGNET|nóż na karabinie
+2|BAJZEL|bałagan
+2|BALAST|wyrzucany z balonu
+3|BALSAM|_ do ciała
+2|BAŁWAN|z marchewką
+2|BANNER|reklama na stronie
+2|BARDZO|_ dziękuję
+2|BARTEK|najsłynniejszy dąb
+2|BECZKA|_ śmiechu
+2|BECZKA|_ kiszonej kapusty
+2|BEŁKOT|niezrozumiała mowa
+4|BENITO|_ Mussolini
+2|BĘDZIE|jakoś to _
+4|BĘDZIN|zamek w Zagłębiu
+3|BĘKART|nieślubny syn króla
+4|BHUTAN|smok na fladze
+3|BIAŁKO|w diecie sportowca
+2|BIAŁKO|bita piana z jajka
+2|BIEDAK|bez grosza
+4|BIELMO|na oku
+2|BIEGAĆ|_ w maratonie
+3|BILANS|aktywa i pasywa
+4|BILBAO|Muzeum Guggenheima
+3|BIMBER|z domowej aparatury
+3|BISTRO|mała knajpka
+2|BIZNES|dobry interes
+2|BLISKI|_ Wschód
+3|BŁAGAĆ|_ na kolanach
+3|BŁĘDNY|_ rycerz
+3|BŁĘDNY|_ ognik
+2|BŁĘKIT|kolor nieba
+2|BOCIAN|na kominie
+2|BOGACZ|milioner
+2|BOGINI|Atena lub Wenus
+3|BOJLER|grzeje wodę
+3|BOJOWY|gaz lub okrzyk
+3|BOSMAN|z gwizdkiem na statku
+3|BÓSTWO|np. Swarożyc
+2|BRACIA|_ Grimm
+3|BRACIA|_ Karamazow
+3|BRANŻA|_ filmowa
+2|BRONIĆ|_ karnego
+4|BRUNEI|sułtanat na Borneo
+3|BRUTAL|bezwzględny typ
+3|BUDŻET|domowy lub państwa
+2|BUDOWA|koparki i dźwigi
+2|BUDZIĆ|_ podejrzenia
+2|BUKIET|_ kwiatów
+3|BURBON|whiskey z Kentucky
+2|BYDLAK|podły typ
+4|BYLINA|roślina wieloletnia
+2|BYSTRY|jak woda w Popradzie
+2|BZDURA|totalna głupota
+2|CAŁOŚĆ|pójść na _
+3|CASTRO|Fidel
+3|CEDZAK|do makaronu
+3|CELNIK|zagląda do bagażnika
+3|CENNIK|w salonie fryzjerskim
+3|CEZARY|_ Baryka
+4|CHASYD|pielgrzym w Leżajsku
+2|CHATKA|z piernika
+2|CHCIWY|jak Sknerus
+2|CHĘTNY|ochotnik
+3|CHODAK|drewniany but
+3|CHORAŁ|_ gregoriański
+2|CHOWAĆ|_ głowę w piasek
+3|CHRZEST|_ Polski, 966
+2|CHWAŁA|_ bohaterom!
+2|CHWILA|moment
+4|CHUTOR|kozacka osada
+2|CHYTRY|_ dwa razy traci
+3|CIASNO|_, ale własno
+2|CIASTO|_ drożdżowe
+3|CIASNY|za mały but
+2|CIENKI|_ Bolek
+3|CIOŁEK|młody byk
+2|CISZEJ|nie krzycz, _!
+2|CMOKAĆ|całować głośno
+4|CNOTKA|skromnisia
+2|COFNĄĆ|_ się w czasie
+3|CUDZE|_ chwalicie, swego…
+2|CUKIER|_ krzepi
+4|CWIBAK|keks z bakaliami
+3|CYGARO|kubańskie do dymu
+3|CYKADA|gra latem w Grecji
+3|CYKLON|wielki wir powietrza
+4|CYKUTA|wypił ją Sokrates
+2|CYTRUS|pomarańcza lub limonka
+2|CZAPKA|_ niewidka
+2|CZASEM|nie zawsze, ale bywa
+3|CZEPEK|pływaczki na głowie
+2|CZĘSTO|nierzadko
+3|CZUJKA|_ dymu
+2|CZUJNY|_ jak ważka
+3|CZUWAĆ|_ przy chorym
+2|CZYNSZ|płacisz za mieszkanie
+2|CZYSTO|_ i schludnie
+2|CZYTAĆ|_ między wierszami
+2|DALEKI|_ Wschód
+2|DALEKO|_ od szosy
+3|DALLAS|J.R. Ewing
+2|DAMSKI|fryzjer lub rower
+4|DANDYS|Oscar Wilde
+3|DEALER|sprzedaje auta w salonie
+3|DEBATA|_ prezydencka
+3|DEBIUT|pierwszy występ
+3|DEFEKT|wada fabryczna
+3|DEKRET|akt cara lub prezydenta
+3|DENVER|miasto na wysokości mili
+3|DESANT|lądowanie w Normandii
+3|DEWIZA|motto
+3|DEWIZA|obca waluta
+4|DĘBICA|opony
+4|DĘBLIN|Szkoła Orląt
+3|DIADEM|na głowie księżniczki
+2|DIALOG|rozmowa
+3|DŁUBAĆ|_ w nosie
+2|DŁUŻEJ|_ klasztora niż przeora
+3|DOBOSZ|gra na bębnie
+2|DOBROĆ|_ serca
+2|DOBRZE|_, że jesteś
+4|DOCENT|przed profesorem
+3|DOGMAT|wiary nie podważysz
+2|DOJAZD|_ do pracy
+2|DOKTOR|_ Dolittle
+2|DOKTOR|_ House
+3|DOKTOR|_ Żywago
+3|DOKTOR|_ Strange
+2|DOKĄDŚ|w jakieś miejsce
+3|DOMENA|adres strony
+3|DONALD|_ Trump
+3|DONICA|wielka na palmę
+3|DOROTA|w krainie Oz
+2|DOSTAĆ|_ prezent
+2|DOSTĘP|_ do internetu
+2|DRAPAĆ|_ się po głowie
+2|DRĄŻEK|do podciągania
+2|DROBNE|na bułki
+2|DROBNY|_ druk
+4|DROMON|okręt Bizancjum
+3|DRUHNA|obok panny młodej
+3|DRWINA|szyderstwo
+2|DUDNIĆ|jak pociąg na moście
+2|DWÓJKA|dawna najgorsza ocena
+2|DZIĘKI|_ za pomoc
+2|DZIKUS|z buszu
+2|DZIURA|_ budżetowa
+2|DZIURA|w serze
+2|DZIWAK|chodzi swoimi drogami
+2|DZIWIĆ|_ się światu
+2|DZIWNY|_ jest ten świat
+3|DŹWIĘK|_ i światło
+3|DŻOKEJ|na wyścigach konnych
+2|EDWARD|wampir ze Zmierzchu
+3|EDYCJA|_ limitowana
+3|EGOIZM|ja, ja i ja
+3|ELIPSA|spłaszczone koło
+3|ENIGMA|złamał ją Rejewski
+3|EPILOG|na końcu książki
+3|EPIZOD|_ serialu
+4|ERRATA|spis błędów w druku
+2|EUROPA|kontynent z Paryżem
+3|EUROPA|porwał ją Zeus
+3|FANTOM|do nauki reanimacji
+3|FARMER|_ z Teksasu
+3|FASADA|front budynku
+3|FENIKS|odradza się z popiołów
+2|FERRARI|czerwone z koniem
+2|FESTYN|wata cukrowa i kapela
+4|FETYSZ|obiekt kultu
+2|FIGURA|w szachach
+2|FILMIK|z kotkiem w sieci
+3|FIKCJA|zmyślone zdarzenia
+3|FIOLKA|_ laboratoryjna
+4|FLISAK|tratwą po Dunajcu
+3|FLORET|lekka broń szermierza
+3|FONDUE|ser i widelczyki
+4|FORTEL|wojenny podstęp
+2|FRAJDA|radocha
+2|FRAJER|naiwniak
+4|FRAZES|pusty slogan
+3|FUKSJA|kwiat i kolor
+3|FURGON|auto dostawcze
+2|GABLOTA|w muzeum lub auto
+3|GADŻET|Bonda od Q
+3|GALERA|okręt z niewolnikami
+4|GAŁGAN|szmata lub łobuz
+4|GAMBIA|wąski kraj w Afryce
+3|GANDHI|marsz solny
+3|GARBUS|samochód jak chrząszcz
+3|GDERAĆ|zrzędzić
+3|GEJSZA|japońska dama
+2|GIERKA|na telefonie
+2|GIGANT|pojechać na _
+3|GILDIA|cech kupców
+2|GŁADKI|jak pupa niemowlęcia
+3|GŁĘBIA|_ ostrości
+3|GŁOGÓW|obrona z 1109
+2|GŁODNY|zły, bo _
+3|GŁOSIĆ|_ kazanie
+3|GŁOSKA|mniejsza od sylaby
+2|GŁOŚNO|zbyt _, ścisz!
+2|GŁÓWKA|_ kapusty
+2|GŁÓWKA|_ pracuje
+2|GŁÓWNY|_ bohater
+2|GŁUCHY|jak pień
+4|GOETHE|autor Fausta
+2|GORSZY|nie lepszy
+3|GORYCZ|_ porażki
+2|GORZKO|_! na weselu
+2|GOTOWY|zwarty i _
+2|GOŚCIĆ|przyjmować u siebie
+3|GRABARZ|Undertaker po polsku
+3|GRAWER|napis na obrączce
+2|GROSIK|na szczęście
+2|GROŹBA|_ karalna
+2|GROŹNY|_ pies
+2|GRUBAS|przed dietą
+3|GRUDKA|_ ziemi
+2|GRYMAS|skrzywiona mina
+3|GRYZOŃ|chomik lub bóbr
+3|GRZĄDKA|z marchewką
+2|GRZECH|_ pychy
+2|GRZECH|_ ciężki
+3|GRZYWA|lwa lub fali
+4|GUJANA|kosmodrom w Kourou
+4|GULDEN|dawna waluta Holandii
+4|GUSTAW|przemienił się w Konrada
+4|GWINEA|Konakry
+2|HACZYK|z robakiem
+2|HACZYK|ukryty w umowie
+3|HAFTKA|zapięcie stanika
+2|HANDEL|kupno i sprzedaż
+3|HARACZ|płaci go restauracja
+3|HARPUN|broń kapitana Ahaba
+3|HAZARD|ruletka i automaty
+3|HELENA|piękność z Troi
+3|HERETYK|na stos z nim!
+2|HISTORIA|_ lubi się powtarzać
+3|HOBBIT|ma włochate stopy
+3|HONORY|oddaje je żołnierz
+3|HORROR|film z krzykiem
+3|HOSTIA|opłatek w kościele
+2|HRABIA|_ Monte Christo
+4|IBERIA|Hiszpania i Portugalia
+2|IDIOTA|głupek
+3|IDIOTA|powieść Dostojewskiego
+4|IDYLLA|sielanka
+4|IGLICA|_ Pałacu Kultury
+2|ILUZJA|_ magika
+3|IMPORT|z Chin
+3|IMPULS|_ elektryczny
+3|INTRUZ|nieproszony gość
+3|IRONIA|_ losu
+2|ISTOTA|_ rozumna
+3|ITALIA|Rzym i Mediolan
+2|JAKOŚĆ|nie ilość
+2|JANUSZ|skarpety i sandały
+2|JASIEK|poduszeczka
+2|JEDYNY|_ w swoim rodzaju
+2|JEANSY|spodnie z Levi'sa
+3|JORDAN|koszykarz Michael
+3|JORDAN|rzeka chrztu
+3|JUDASZ|30 srebrników
+3|JULIAN|_ Tuwim
+2|JUNIOR|młodszy sportowiec
+2|KABINA|_ kierowcy tira
+2|KACPER|duszek
+3|KADŁUB|statku lub samolotu
+3|KAFTAN|_ bezpieczeństwa
+2|KAJTEK|_ i Koko
+3|KALEKA|inwalida (daw.)
+4|KALISZ|najstarsze miasto Polski
+2|KAŁUŻA|skacze w nią Peppa
+4|KAMBUZ|kuchnia na statku
+3|KAMPUS|akademiki i wykłady
+2|KANTOR|wymiana walut
+3|KANSAS|dom Dorotki
+3|KAPŁAN|w świątyni
+3|KAPRYS|zachcianka
+3|KARBID|strzelanie z puszki
+3|KARCZMA|_ Rzym
+3|KARNET|na siłownię lub narty
+2|KARMIĆ|_ gołębie
+3|KARTEL|z Medellín
+3|KARZEŁ|biały w kosmosie
+2|KASETA|zwijana ołówkiem
+2|KASJER|skanuje twoje zakupy
+3|KASTET|na kostkach zbira
+3|KAUCJA|butelka zwrotna
+2|KĄPIEL|_ w wannie
+4|KEPLER|trzy prawa planet
+3|KIELICH|z winem mszalnym
+3|KIERAT|praca w kółko
+3|KLASER|ze znaczkami
+3|KLASYK|_ literatury
+2|KLĄTWA|_ faraona
+3|KLĘCZEĆ|_ w konfesjonale
+2|KLĘSKA|Napoleona pod Waterloo
+2|KLIENT|nasz pan
+3|KLIMAT|_ tropikalny
+4|KLISZA|dawny film do aparatu
+3|KLUCHA|_ w gardle
+3|KŁAMAĆ|_ jak z nut
+2|KŁAMCA|Pinokio
+2|KŁĘBEK|_ nerwów
+2|KŁĘBEK|_ wełny
+2|KŁOPOT|problem
+2|KNAJPA|bar
+2|KNEBEL|w ustach porwanego
+2|KOCHAŚ|absztyfikant
+2|KOCIAK|mały mruczek
+3|KODEKS|_ drogowy
+3|KOŁTUN|splątany włos
+3|KOMORA|_ serca
+2|KOMPAN|od kieliszka
+3|KOMUNA|_ paryska
+2|KONIEC|_ świata
+3|KONSUL|urzędnik za granicą
+2|KONTUR|zarys
+3|KONWÓJ|_ ciężarówek
+3|KOPNĄĆ|_ piłkę
+3|KOPUŁA|_ bazyliki św. Piotra
+3|KOPYTO|konia lub kozy
+3|KORPUS|_ kadetów
+4|KOSOWO|Prisztina
+3|KOTARA|gruba zasłona
+2|KOWBOJ|kapelusz i lasso
+2|KOŻUCH|na mleku
+2|KOŻUCH|na mróz
+3|KRAKSA|zderzenie
+2|KRATKA|w zeszycie do matmy
+2|KREDYT|_ hipoteczny
+2|KRESKA|linia
+3|KRETYN|dureń
+3|KREWNY|kuzyn lub stryj
+2|KRĘCIĆ|_ film
+2|KROMKA|_ chleba
+3|KROSNO|szkło i tkactwo
+2|KROPLE|do nosa
+2|KRUCHY|jak herbatnik
+4|KRUSZEC|złoto lub srebro
+2|KRWAWY|_ befsztyk
+3|KRWIAK|siniak
+3|KRYPTA|pod Wawelem
+3|KRYTYK|recenzent
+3|KRZYWA|_ wieża w Pizie
+3|KSIĘGA|_ Rodzaju
+2|KSYWKA|pseudonim
+4|KUBIZM|Picasso
+4|KUBRAK|kurtka marynarza
+2|KULAWY|_ kaczor
+2|KUNDEL|pies bez rodowodu
+4|KUPIEC|wenecki u Szekspira
+3|KURANT|melodia zegara
+2|KURCZĘ|_ pieczone!
+3|KURHAN|kopiec grobowy
+2|KURIER|z paczką
+3|KURORT|Krynica lub Sopot
+2|LAKIER|do paznokci
+2|LAMENT|głośny płacz
+3|LAWETA|wiezie zepsute auto
+2|LECZYĆ|robić to jak doktor
+3|LEKTOR|czyta w filmie
+2|LENNON|John w okularach
+2|LEPIEJ|_ późno niż wcale
+4|LESZEK|_ Biały
+4|LESZEK|_ Miller
+3|LESZNO|żużlowe Byki
+4|LĘBORK|miasto przed Łebą
+2|LICEUM|przed maturą
+3|LICHWA|pożyczka na 500%
+3|LIKIER|_ jajeczny
+4|LIMERYK|żart w pięciu wersach
+3|LIRYKA|obok epiki i dramatu
+2|LISTEK|_ figowy
+3|LISTWA|_ przypodłogowa
+3|LIŚCIK|miłosny na lekcji
+3|LOGIKA|_ Sherlocka
+2|LUDZIE|_ listy piszą
+2|LUDZKI|_ odruch
+3|LUDWIK|płyn do naczyń
+3|LUDWIK|_ XIV
+3|LUKIER|na pączku
+2|LUKSUS|pięć gwiazdek
+4|LUTNIA|instrument trubadura
+4|LUTNIK|Stradivarius
+3|ŁACHA|piasek pośrodku rzeki
+3|ŁACINA|martwy język
+4|ŁAGIER|obóz na Syberii
+2|ŁAJDAK|podlec
+3|ŁAWICA|_ śledzi
+3|ŁAŹNIA|_ turecka
+2|ŁĄCZYĆ|_ kropki
+4|ŁOPIAN|rzepy na psie
+3|ŁOSKOT|huk
+3|ŁOWICZ|wycinanki i pasiaki
+2|ŁUPINA|_ orzecha
+3|ŁUPIEŻ|białe na ramionach
+2|ŁYSINA|kolano na głowie
+4|MADERA|wyspa Cristiano Ronaldo
+4|MAGNAT|Radziwiłł
+4|MAGNAT|_ prasowy
+3|MAGNEZ|na skurcze
+4|MAJDAN|_ w Kijowie
+4|MAKATA|haftowana na ścianę
+3|MAKLER|na giełdzie
+4|MALAWI|jezioro i kraj
+2|MANEWR|_ wyprzedzania
+2|MANIAK|fanatyk
+3|MARIAN|_ Dziędziel
+3|MARINA|port jachtowy
+2|MARKER|do tablicy
+3|MARKET|Biedronka lub Lidl
+3|MARLEY|Bob z dredami
+4|MARKIZ|_ de Sade
+2|MARTWY|_ punkt
+3|MASOWY|na wielką skalę
+4|MATNIA|pułapka
+3|MAZGAJ|niezdarna oferma
+2|MĄDRALA|wie wszystko lepiej
+3|MEDIUM|rozmawia z duchami
+3|MEDYNA|święte miasto po Mekce
+3|MELINA|kryjówka meneli
+4|MENHIR|nosi go Obelix
+3|MENTOL|w miętówkach
+3|MENTOR|mistrz i doradca
+2|MĘCZYĆ|_ bułę
+3|MĘSTWO|odwaga żołnierza
+3|MIARKA|do mleka w proszku
+3|MIEDZA|spór Kargula i Pawlaka
+3|MIEDZA|granica pól
+3|MIELEC|Stal i lotnictwo
+4|MIENIE|majątek
+3|MIKADO|dawny cesarz Japonii
+3|MIMIKA|gra twarzą
+4|MIMOZA|roślina wstydliwa
+2|MISIEK|pluszak
+4|MŁOKOS|żółtodziób
+3|MŁYNEK|do kawy lub pieprzu
+3|MOCARZ|siłacz
+2|MODLIĆ|_ się pod figurą
+4|MOLOCH|żarłoczne bóstwo
+2|MOMENT|chwilka
+2|MONETA|orzeł i reszka
+3|MONTAŻ|po nakręceniu filmu
+2|MORGAN|_ Freeman
+2|MORSKI|wilk _
+3|MOSKIT|komar tropików
+3|MUMBAJ|Bollywood
+2|MUSIEĆ|nie mieć wyboru
+4|MUŚLIN|cienka tkanina
+3|MUSZLA|_ klozetowa
+3|MUSZLA|na plaży
+3|MUTANT|Wolverine
+2|NACISK|presja
+2|NADĘTY|jak balon
+3|NADZÓR|_ bankowy
+2|NAGRAĆ|_ płytę
+2|NAIWNY|wierzy we wszystko
+3|NAJAZD|_ Hunów
+3|NAKŁAD|liczba egzemplarzy
+3|NARADA|_ wojenna
+2|NARADZIĆ|_ się wspólnie
+2|NATURA|ciągnie wilka do lasu
+2|NAWIAS|kwadratowy lub okrągły
+3|NAWRÓT|_ choroby
+2|NAZWAĆ|_ rzecz po imieniu
+4|NEGLIŻ|skąpy strój nocny
+2|NELSON|_ Mandela
+2|NELSON|admirał spod Trafalgaru
+3|NESTOR|najstarszy w rodzie
+2|NEVADA|stan z Las Vegas
+3|NĘDZNY|ubogi i marny
+3|NICOŚĆ|pustka
+3|NICPOŃ|łobuz
+4|NIECKA|zagłębienie terenu
+4|NIEDOLA|nieszczęście
+3|NIEŁAD|_ artystyczny
+2|NIERAZ|wielokrotnie
+3|NIEWOLA|_ egipska
+2|NIEZŁE|całkiem _ ziółko
+3|NIZINA|_ Mazowiecka
+3|NOCNIK|tron malucha
+3|NOKAUT|sędzia liczy do 10
+3|NORWID|Cyprian Kamil
+2|NOWINA|Dobra _
+2|NOWOŚĆ|prosto z fabryki
+2|NOŻYCE|odezwą się, uderz w stół
+2|NUDZIĆ|_ się jak mops
+3|OBELGA|obraźliwe słowo
+2|OBELIX|wpadł do kotła
+4|OBERŻA|karczma
+2|OBIEKT|_ westchnień
+2|OBIEKT|_ zamknięty
+2|OBJAZD|gdy droga zamknięta
+2|OBLICZ|_ pole koła
+2|OBRONA|_ Częstochowy
+3|OBRĘCZ|kosza lub hula-hoop
+2|OBRZĘK|opuchlizna
+3|OBSADA|aktorzy w filmie
+2|OBSZAR|teren
+2|OBUWIE|na nogi
+3|OCHOTA|dzielnica Warszawy
+2|OCHOTA|chęć
+2|OCENIĆ|wystawić stopień
+3|OCHŁAP|kość z resztką mięsa
+3|ODCIEŃ|jasny lub ciemny
+2|ODCISK|_ palca
+3|ODCZYT|_ licznika
+2|ODDECH|wstrzymuje go nurek
+2|ODEJŚĆ|_ na emeryturę
+4|ODESSA|schody Eisensteina
+3|ODEZWA|do narodu
+2|ODGŁOS|_ kroków
+2|ODKRYĆ|_ Amerykę
+3|ODMOWA|nie
+3|ODNOGA|_ rzeki
+3|ODRZUT|po wystrzale
+3|ODZIEŻ|_ używana
+4|OFELIA|utonęła z miłości
+2|OFERTA|_ nie do odrzucenia
+2|OFIARA|_ losu
+3|OFICER|_ prowadzący
+2|OGONEK|w Ą i Ę
+2|OGÓREK|sezon na bzdury
+2|OHYDNY|wstrętny
+2|OJCIEC|_ chrzestny
+2|OJCZYM|nowy mąż mamy
+2|OKRUCH|_ chleba
+2|OKRZYK|hurra!
+2|OŁTARZ|przed nim ślub
+3|OŁTARZ|_ Wita Stwosza
+2|OMACKU|szukać po _
+3|OPIEKA|_ nad dzieckiem
+2|OPINIA|zdanie
+2|OPISAĆ|_ obraz
+2|OPŁATA|_ parkingowa
+3|OPRAWA|twarda _ książki
+3|OPRYCH|zbir
+4|ORACJA|uroczysta mowa
+4|ORKISZ|dawna pszenica
+4|OSKARD|_ górnika
+2|OSŁONA|tarcza
+3|OSOCZE|płyn we krwi
+2|OSTATNI|_ będą pierwszymi
+2|OSTRZE|_ noża
+2|OSZUST|metoda na wnuczka
+3|OTRĘBY|na trawienie
+3|OTUCHA|dodaje sił
+4|OTWOCK|sosny pod Warszawą
+3|OWACJA|na stojąco
+3|OWSIAK|róbta, co chceta
+2|OZDOBA|bombka lub broszka
+2|OZNAKA|_ szeryfa
+3|PAGODA|świątynia Azji
+2|PAKIET|_ wakacyjny
+4|PAKUŁY|konopie hydraulika
+3|PALACZ|dokłada do pieca
+2|PANIKA|_ na Titanicu
+3|PANICZ|syn dziedzica
+2|PAPLAĆ|gadać bez sensu
+2|PARADA|_ wojskowa
+3|PARDON|_, przepraszam
+4|PARDWA|ptak śnieżny
+4|PARIAS|poza kastą
+3|PARKAN|płot
+4|PARNAS|góra poetów
+3|PARTIA|_ szachów
+3|PASTEL|miękka kredka
+3|PASTOR|żonaty duchowny
+3|PATENT|chroni wynalazek
+3|PATROL|_ drogówki
+2|PATRON|_ szkoły
+4|PATYNA|zielony nalot na miedzi
+3|PERKAL|bawełna na fartuchy
+2|PERUKA|sztuczne włosy
+2|PESTKA|_ śliwki
+2|PESTKA|łatwizna
+2|PĘDZIĆ|gnać
+2|PĘKNĄĆ|_ ze śmiechu
+3|PIANKA|_ do golenia
+2|PIERÓG|ruski z patelni
+2|PIERZE|w poduszce
+3|PIĘTNO|znak na bydle
+2|PIĘKNO|w oczach patrzącego
+2|PIÓRKO|do wypchania poduszki
+3|PIWOSZ|gość na Oktoberfest
+2|PLAKAT|_ filmowy
+3|PLENER|malarze pod chmurką
+3|PLOMBA|u dentysty
+2|PŁASKI|jak naleśnik
+4|PŁOŃSK|miasto Ben Guriona
+2|PŁACIĆ|_ i płakać
+3|PŁOMYK|_ świecy
+2|PŁONĄĆ|_ jak pochodnia
+2|PŁÓTNO|_ malarza
+2|PŁYNNY|jak rtęć
+2|PŁYTKA|_ chodnikowa
+3|POBORCA|_ podatkowy
+2|POBIEC|_ po medal
+3|POCHÓD|_ pierwszomajowy
+4|POCZET|_ królów Matejki
+2|PODBIĆ|_ czyjeś serce
+3|PODBÓJ|_ kosmosu
+3|PODEST|pod mównicą
+3|PODPIS|autograf
+2|PODRÓŻ|_ dookoła świata
+3|PODWÓJ|_ stawkę
+3|PODZIW|zachwyt
+3|POEZJA|wiersze
+2|POGODA|dla bogaczy
+2|POGLĄD|własne zdanie
+3|POGROM|sromotna klęska
+2|POJAZD|na kołach
+3|POKARM|dla rybek
+3|POKUTA|po spowiedzi
+3|POLISA|ubezpieczenie
+2|POMAŁU|bez pośpiechu
+3|POMADA|do włosów
+2|POMOST|na jeziorze
+2|PONURY|_ żniwiarz
+3|PORADA|_ prawna
+3|PORCJA|na talerzu
+3|POROŻE|gubi je jeleń
+3|PORTAL|drzwi do innego świata
+4|PORTYK|kolumny przed wejściem
+2|PORTKI|spodnie
+2|POSADA|ciepła w urzędzie
+3|POSMAK|zostaje w ustach
+2|POSTAĆ|bohater
+2|POSTĘP|rozwój
+2|POSTÓJ|_ taksówek
+2|POŚCIG|filmowy na autostradzie
+2|POWAGA|brak jej klaunowi
+3|POWIAT|starosta nim rządzi
+2|POWIEW|_ wiatru
+2|POZIOM|_ morza
+2|POZNAĆ|_ nowych ludzi
+2|POŻREĆ|zjeść jak smok
+3|PRANIE|_ brudnych pieniędzy
+2|PREMIA|na święta w pracy
+3|PRESJA|nacisk
+2|PROCES|_ sądowy
+3|PROCES|spotkał Józefa K.
+4|PROFAN|nie zna się na sztuce
+3|PROLOG|na początku książki
+3|PROROK|Jeremiasz
+2|PROSIĆ|_ o rękę
+2|PROSTA|_ sprawa
+2|PROSTA|ostatnia na bieżni
+2|PROSTO|_ z mostu
+2|PRÓBKA|_ perfum
+3|PRÓŻNY|narcystyczny
+3|PRUSAK|mały karaluch
+2|PRYMUS|najlepszy uczeń
+4|PRYMAS|Wyszyński
+3|PRZEŁYK|z gardła do żołądka
+2|PSIKUS|cukierek albo _!
+3|PSTRYK|dźwięk włącznika
+3|PULPIT|ikonki na ekranie
+4|PUŁAWY|świątynia Sybilli
+3|PUSTAK|budowlany blok
+2|PUSTKA|_ w portfelu
+2|PUSTKI|w lodówce
+2|PUŚCIĆ|_ oko
+2|PYSZNY|smakowity
+4|RABATA|kwiaty przy alejce
+2|RADZIĆ|_ sobie
+4|RAMZES|faraon, _ II
+4|RAPTUS|w gorącej wodzie kąpany
+3|RASIZM|walczył z nim Mandela
+3|RATLER|mały piesek
+3|RAZOWY|ciemny chleb
+3|REALNY|prawdziwy
+4|REGENT|rządzi za małego króla
+3|REGATY|wyścig żaglówek
+3|REGION|Podlasie
+2|REGUŁA|wyjątek ją potwierdza
+3|REKRUT|świeży żołnierz
+4|RELIKT|pozostałość epoki
+3|REMIZA|dom straży pożarnej
+3|REMONT|farba i folia
+3|RESZKA|orzeł czy _?
+2|RESZTA|do wydania
+4|REWERS|moneta: nie awers
+3|REWANŻ|druga szansa po porażce
+2|RĘCZNY|_ hamulec
+2|ROCZNY|bilans lub urlop
+3|ROCKY|Balboa
+2|RODZIC|na wywiadówce
+2|RODZIĆ|_ na porodówce
+3|ROGACZ|zdradzany mąż
+3|ROLLER|kulka do pisania
+3|ROZEJM|przerwa w wojnie
+2|ROZDAĆ|_ karty
+3|ROZBÓJ|_ w biały dzień
+2|ROZKAZ|_ generała
+3|ROZLEW|_ krwi
+3|ROZPAD|_ atomu
+3|ROZWÓJ|_ osobisty
+3|RUBENS|malował pulchne damy
+3|RUDERA|dom do rozbiórki
+2|RUPIEĆ|stary grat
+2|RUSZYĆ|_ z kopyta
+2|RUTYNA|_ dnia codziennego
+3|RYBNIK|żużel i węgiel
+4|RYCINA|obrazek w książce
+3|RYKSZA|taksówka z Azji
+4|RYMARZ|robi siodła
+2|RZADKI|_ gatunek
+2|RZEPKA|zasadził ją dziadek
+2|RZUCIĆ|_ palenie
+2|RZUTKI|dart
+4|SADYBA|część Mokotowa
+2|SAFARI|_ w Kenii
+3|SALOWA|sprząta w szpitalu
+3|SAMARA|dziewczynka z Ringu
+2|SAMICA|lwica
+2|SAMIEC|kogut lub byk
+2|SANDAŁ|letni but
+3|SATYRA|wyśmiewa wady
+4|SCHEDA|spadek po ojcu
+2|SCHRON|na czas bomb
+3|SEKCJA|_ zwłok
+2|SEKRET|zdradzony przyjaciółce
+3|SEKTOR|_ gości
+3|SERWIS|_ kawowy
+3|SERWIS|piłka w grze
+3|SERWUS|cześć!
+2|SĄDZIĆ|_ po pozorach
+2|SIADAĆ|_ do stołu
+2|SIEDEM|_ dni tygodnia
+2|SIERŚĆ|zrzuca ją pies
+4|SIEWCA|obraz van Gogha
+2|SIUSIU|do nocnika
+2|SKANER|bagażu na lotnisku
+2|SKARGA|zażalenie
+4|SKARGA|kaznodzieja Piotr
+4|SKIBA|odwracana pługiem
+3|SKLEROZA|nie boli
+4|SKOBEL|zamknięcie szopy
+3|SKOWYT|wycie psa
+4|SKRYBA|przepisywał księgi
+2|SKRZYP|na włosy i paznokcie
+2|SKÓRKA|_ od banana
+3|SKRYPT|notatki studenta
+3|SKRZEP|w żyle
+3|SKURCZ|łydki w nocy
+2|SKUTEK|przyczyna i _
+3|SLOGAN|_ reklamowy
+2|SŁOŃCE|najbliższa gwiazda
+3|SŁUPSK|miasto na Pomorzu
+2|SŁÓWKO|z angielskiego
+2|SŁUŻBA|_ nie drużba
+2|SŁYNNY|sławny
+2|SMUCIĆ|robić przykrość
+2|SMUTNO|płakać się chce
+2|SMYCZEK|_ skrzypka
+2|SMOCZY|_ oddech
+2|SOBOTA|po piątku
+3|SOJUSZ|_ północnoatlantycki
+2|SPACER|po parku
+2|SPADEK|po bogatej cioci
+2|SPANIE|na sianie
+4|SPIKER|marszałek w Anglii
+2|SPISEK|teoria o płaskiej Ziemi
+2|SPLUWA|pistolet (pot.)
+2|SPOSÓB|_ na Alcybiadesa
+3|SPÓŁKA|z o.o.
+2|SPRAWA|_ dla reportera
+2|SPRZĘT|_ sportowy
+2|SPYTAĆ|_ o drogę
+2|STACJA|_ kosmiczna
+3|STALIN|Józef z Gruzji
+2|STARAĆ|_ się o pracę
+2|STATUA|_ Wolności
+2|STEREO|dźwięk z dwóch głośników
+3|STERTA|_ prania
+2|STOJAK|na rowery
+3|STOLEC|tron (daw.)
+3|STONKA|kartoflana w paski
+3|STRAJK|_ generalny
+2|STRATA|_ czasu
+4|STRAWA|jedzenie (daw.)
+2|STREFA|_ zero
+2|STREFA|_ kibica
+2|STROIĆ|_ gitarę
+3|STRZEC|_ jak oka w głowie
+3|STRZĘP|_ materiału
+2|STRZAŁ|_ w dziesiątkę
+2|STUDIO|_ nagrań
+4|STUPOR|osłupienie
+3|SUBARU|plejady na masce
+3|SUFLET|wyrósł w piekarniku
+3|SUFLER|podpowiada aktorom
+3|SUŁTAN|ma harem
+3|SUROWY|_ sędzia
+3|SUROWY|niegotowany
+3|SYGNET|pierścień z herbem
+3|SYLABA|ma-ma
+2|SYGNAŁ|_ karetki
+2|SYMBOL|serce to _ miłości
+4|SZABAS|święto od piątku wieczór
+2|SZAJBA|_ mu odbiła
+2|SZALEĆ|_ na parkiecie
+3|SZAMBO|pod domem na wsi
+3|SZARFA|miss lub wieńca
+3|SZARŻA|_ husarii
+2|SZATAN|diabeł
+3|SZCZAW|_ i mirabelki
+2|SZELKI|trzymają spodnie
+3|SZERPA|przewodnik na Everest
+3|SZEREG|_, kolejno odlicz!
+2|SZERYF|z gwiazdą
+3|SZKAPA|chuda kobyła
+2|SZKODA|_ gadać
+2|SZKRAB|maluch
+2|SZMATA|do podłogi
+3|SZMELC|złom
+3|SZNAPS|niemiecka wódka
+2|SZOFER|kierowca z PRL
+2|SZPARA|między zębami
+3|SZPULA|_ kabla
+4|SZPUNT|zatyka beczkę
+3|SZRAMA|na twarzy pirata
+3|SZUFLA|do węgla
+3|SZWANK|narazić na _
+3|SZYCHA|ważna osoba
+3|SZYDŁO|wyszło z worka
+4|SZYFON|zwiewna tkanina
+4|SZYPER|kapitan kutra
+2|SZYBKO|jak błyskawica
+2|ŚCIEMA|kłamstwo (slang)
+2|ŚCIGAĆ|_ się z czasem
+3|ŚLIPIA|oczy wilka
+2|ŚLISKI|jak węgorz
+3|ŚLUBNY|_ welon
+2|ŚMIERĆ|z kosą
+3|ŚMIGUS|_-dyngus
+3|ŚMIGŁO|_ helikoptera
+2|ŚPIOCH|wstaje w południe
+2|ŚPIWÓR|do namiotu
+2|ŚREDNI|między małym a dużym
+3|ŚWIDER|do otworów
+2|ŚWIEŻY|_ jak bułeczka
+2|ŚWIĘTO|dzień wolny
+2|ŚWIĘTY|_ Mikołaj
+2|ŚWINKA|_ Peppa
+3|ŚWINKA|morska lub choroba
+3|TABAKA|ciemny jak _ w rogu
+2|TAJFUN|azjatycki huragan
+2|TALENT|Mam _
+3|TAMPON|w torebce
+2|TAMTEN|nie ten
+3|TANDEM|rower dla dwojga
+3|TARTAK|deski z pni
+2|TECZKA|na dokumenty
+4|TELEKS|przed faksem
+4|TERCET|trio
+2|TERMOS|gorąca herbata w góry
+2|TERROR|strach
+3|TETRYK|zrzęda
+4|TĘTENT|_ koni
+2|TKANKA|_ tłuszczowa
+3|TLENEK|_ węgla
+3|TŁUMIK|na lufie
+3|TŁUMIK|w wydechu
+3|TOCZEK|kask dżokeja
+2|TOCZYĆ|_ pianę z pyska
+2|TOMASZ|niewierny _
+4|TORERO|z płachtą na byka
+2|TRAFIĆ|_ w dziesiątkę
+2|TRAWKA|zioło Marleya
+2|TRENDY|w modzie
+3|TRIUMF|wielkie zwycięstwo
+3|TROPIK|dach namiotu
+3|TROSKA|_ o zdrowie
+3|TRÓJKA|_ klasowa
+3|TRÓJKA|_ radiowa
+3|TRUCHT|wolny bieg
+2|TRUDNO|_, co zrobić
+2|TRUNEK|alkohol
+3|TRUTEŃ|leniwy pan z ula
+2|TRUTKA|na szczury
+2|TRWAŁA|_ ondulacja
+3|TRWOGA|jak _, to do Boga
+4|TRYTON|pół człowiek, pół ryba
+2|TRZASK|_ drzwiami
+3|TRZĄŚĆ|_ się jak galareta
+4|TULUZA|Airbus
+3|TUNIKA|strój Rzymianki
+3|TURBAN|na głowie Sikha
+4|TURNIA|skała w Tatrach
+4|TUVALU|tonący kraj wysp
+2|TWÓRCA|artysta
+2|TYPOWY|_ Seba
+3|UBOŻEĆ|tracić majątek
+2|UCHWYT|_ do telefonu
+2|UCZONY|naukowiec
+2|UDAWAĆ|_ Greka
+3|UDRĘKA|męczarnia
+2|UDUSIĆ|_ mięso w sosie
+2|UGRYŹĆ|_ się w język
+3|UJEMNY|poniżej zera
+2|UKRAŚĆ|przywłaszczyć
+2|ULOTKA|w skrzynce
+2|ULOTKA|przy leku
+2|UMARŁY|nieboszczyk
+2|UMRZEĆ|_ ze śmiechu
+3|UNIKAT|jedyny egzemplarz
+2|UPADEK|_ z roweru
+2|UPRZĄŻ|wspinacza lub konia
+2|UROCZY|pełen wdzięku
+3|USŁUGA|fryzjer lub hydraulik
+3|USTAWA|uchwala ją Sejm
+3|USTRÓJ|demokracja
+2|UŚCISK|_ dłoni
+3|UTOPIA|idealny świat
+2|UTOPIĆ|_ Marzannę
+2|UTRATA|_ prawa jazdy
+2|UŻYTEK|robić _ z rozumu
+3|VOODOO|laleczka i szpilki
+3|WAGNER|skomponował Walkirię
+2|WALUTA|euro lub jen
+2|WAMPIR|boi się czosnku
+3|WANDAL|niszczy przystanki
+4|WARHOL|zupa Campbell
+4|WARTKI|_ nurt
+3|WATAHA|_ wilków
+2|WĄSACZ|Piłsudski lub Wałęsa
+2|WĄCHAĆ|_ kwiatki od spodu
+4|WELWET|aksamit
+3|WERONA|miasto Romea i Julii
+3|WĘSZYĆ|_ spisek
+3|WIADRO|Ice Bucket Challenge
+3|WIĄZAĆ|_ koniec z końcem
+3|WIĄZKA|_ światła
+3|WICHER|silny wiatr
+2|WIEDZA|to potęga
+2|WIELKI|_ Zderzacz Hadronów
+3|WIERCH|Kasprowy _
+2|WIERNY|_ jak pies
+2|WIEŚCI|dobre lub złe
+2|WIKTOR|statuetka telewizyjna
+2|WILGOĆ|_ w piwnicy
+3|WIOSNA|_ Ludów
+3|WIOSKA|_ Smerfów
+2|WISIEĆ|_ na włosku
+3|WISIOR|na łańcuszku
+2|WITRAŻ|kolorowe szkło kościoła
+2|WIZYTA|u lekarza
+2|WŁADZA|_ deprawuje
+2|WŁOSKI|_ orzech
+3|WŁÓKNO|_ szklane
+2|WOJSKO|armia
+4|WOKODER|robot w piosence
+2|WOLNOŚĆ|_ słowa
+2|WRZASK|głośny krzyk
+3|WRZAWA|zgiełk
+2|WRÓŻBA|_ z fusów
+3|WSTĘGA|przecina ją burmistrz
+3|WSTRĘT|obrzydzenie
+2|WSTECZ|do tyłu
+2|WYBIEG|_ modelki
+2|WYBIEG|w zoo
+2|WYBOJE|na złej drodze
+2|WYBORY|_ parlamentarne
+2|WYBRAĆ|_ mniejsze zło
+3|WYBRYK|natury lub chuligana
+2|WYBUCH|_ wulkanu
+2|WYCIEK|ropy do morza
+3|WYCISK|dać komuś _
+2|WYCZYN|_ kaskadera
+2|WYDRUK|z drukarki
+2|WYGLĄD|powierzchowność
+2|WYJAZD|_ integracyjny
+2|WYMIAR|_ sprawiedliwości
+3|WYMYSŁ|bujna fantazja
+3|WYSKOK|_ młodzieńczy
+2|WYSOKO|_ w górach
+2|WYSŁAĆ|_ paczkę
+2|WYSPAĆ|_ się do południa
+2|WYSTĘP|_ na scenie
+2|WYŚCIG|_ szczurów
+3|WYWIAD|z gwiazdą
+2|WYWIAD|szpiedzy państwa
+3|WYŻYNA|_ Lubelska
+2|WZROST|na miarce w futrynie
+3|YAKUZA|japońska mafia
+2|ZABAWA|w chowanego
+2|ZABIEG|_ kosmetyczny
+3|ZABRZE|Górnik na Śląsku
+2|ZACHÓD|_ słońca
+2|ZADBAĆ|_ o siebie
+3|ZADYMA|bójka kiboli
+2|ZAGRAĆ|_ w kości
+2|ZAJAZD|_ na Litwie
+2|ZAJĘTY|_ numer telefonu
+2|ZAKOLE|_ rzeki
+2|ZAKOLE|łysina po bokach
+2|ZAKRĘT|_ serpentyny
+3|ZAKRES|_ obowiązków
+3|ZAMACH|_ stanu
+2|ZAMIAR|plan
+3|ZAMYSŁ|pomysł
+3|ZAPAŚĆ|nagłe osłabienie
+3|ZAPŁON|mieć opóźniony _
+3|ZAPORA|na rzece w Solinie
+3|ZARAZA|dżuma
+3|ZARZUT|_ prokuratora
+3|ZARZĄD|_ firmy
+2|ZASADA|_ ograniczonego zaufania
+2|ZASIĘG|kreski w telefonie
+2|ZASNĄĆ|liczyć barany, by _
+3|ZATARG|spór
+2|ZAWODY|_ pływackie
+2|ZBADAĆ|_ grunt
+2|ZBRODNIA|_ doskonała
+2|ZDOLNY|_, ale leniwy
+2|ZDROWY|_ jak rydz
+2|ZDOBYĆ|_ szczyt
+2|ZEPSUĆ|_ zabawkę
+3|ZESPÓŁ|_ muzyczny
+2|ZESTAW|_ obiadowy
+3|ZGIERZ|obok Łodzi
+3|ZGRAJA|_ łobuzów
+2|ZGUBIĆ|_ klucze
+3|ZIELSKO|chwasty
+2|ZIÓŁKO|niezłe z ciebie _
+2|ZIMOWY|_ płaszcz
+2|ZŁAMAĆ|_ nogę
+2|ZNIKAĆ|jak kamfora
+3|ZWIERZ|gruby dla myśliwego
+2|ZWŁOKI|w kostnicy
+2|ZWINNY|jak małpa
+3|ŻAKIET|damska marynarka
+2|ŻAŁOBA|czarny strój
+2|ŻARGON|_ prawników
+2|ŻARŁOK|Obelix
+2|ŻARCIK|drobny dowcip
+3|ŻEBRAĆ|_ pod kościołem
+2|ŻEBRAK|z kubkiem na drobne
+2|ŻEGNAJ|do widzenia na zawsze
+2|ŻENADA|wstyd oglądać
+2|ŻONATY|z obrączką
+3|ŻONKIL|żółty kwiat wiosny
+2|ŻÓŁWIK|powitanie pięściami
+3|ŻUCHWA|dolna szczęka
+3|ŻURNAL|pismo o modzie
+2|ŻYCZYĆ|_ sto lat
+3|ŻYWIEC|piwo z tańczącą parą
+2|ŻYWIOŁ|ogień lub woda
+3|SEZAM|otwórz się!
+3|OKAPI|kuzyn żyrafy w paski
+3|DRUID|Panoramix
+3|DRAGON|dawny kawalerzysta
+2|CESARZ|Napoleon lub Neron
+3|BUNGEE|skok na gumie
+3|BULDOG|pies Churchilla
+3|BURŻUJ|bogacz z hasła rewolucji
+3|BOJKOT|odmowa zakupów
+4|ŁUKASZ|ewangelista z wołem
+2|DWOREK|_ w Żelazowej Woli
+4|GALEON|statek na złoto Azteków
+4|HORACY|carpe diem
+4|HULTAJ|łobuz
+4|KUNSZT|mistrzostwo rzemieślnika
+2|KAPSEL|na butelce
+4|KORTEZ|zdobywca Meksyku
+4|GALANT|elegancki kawaler
+3|OSIŁEK|mięśniak
+3|SZARAK|zając
+2|SŁOWIK|śpiewa nocą w maju
+3|WAKAT|wolny etat
+2|ADMIRAŁ|dowódca floty
+3|ADMIRAŁ|motyl i stopień
+3|ADOPCJA|nowi rodzice dziecka
+2|AGENCJA|_ nieruchomości
+2|AGENTKA|Mata Hari
+2|AGRESJA|warczenie i zęby
+3|ALIANCI|Normandia 1944
+2|ALKOHOL|wzbroniony kierowcy
+2|AMBICJA|chęć bycia lepszym
+2|AMBITNY|mierzy wysoko
+3|ANALIZA|_ danych
+2|ANKIETA|pytania od studenta
+3|ANTRAKT|przerwa w teatrze
+3|APOSTOŁ|Piotr lub Paweł
+4|AREOPAG|sąd starożytnych Aten
+3|ARSENAŁ|skład broni
+3|ARTERIA|główna ulica
+2|ARTYKUŁ|w gazecie
+2|ARTYSTA|maluje lub śpiewa
+2|ASTERIX|_ i Obelix
+4|AUGIASZ|miał brudne stajnie
+2|AUTOMAT|_ z kawą
+2|BADANIE|_ wzroku
+3|BALEJAŻ|pasemka u fryzjera
+2|BALONIK|unosi go hel
+2|BAŁAGAN|w pokoju nastolatka
+2|BAMBOSZ|ciepły kapeć
+3|BANDERA|_ na maszcie
+2|BANDYTA|napada na bank
+3|BANKIET|przyjęcie z szampanem
+2|BANKNOT|z Sobieskim
+2|BANKOWY|_ przelew
+2|BARANEK|_ wielkanocny
+3|BARIERA|_ dźwięku
+2|BARWNIK|do jajek
+3|BARYŁKA|_ ropy
+2|BATONIK|słodki kioskowy zakup
+3|BEDUIN|z wielbłądem na pustyni
+2|BEZSENS|absurd
+3|BIOPSJA|pobranie wycinka
+3|BLOKADA|_ kontynentalna
+2|BLONDYN|jasnowłosy
+2|BOLESNY|_ upadek
+4|BONANZA|western z ranczem
+3|BRACTWO|_ kurkowe
+3|BRATOWA|szwagierka inaczej
+4|BROCZYĆ|_ krwią
+3|BRYCZKA|konny powóz
+3|BRYGADA|_ RR
+3|BRYGADA|_ remontowa
+2|BRYLANT|w pierścionku
+2|BRZMIEĆ|jak dzwon
+2|BUDYNEK|blok lub wieżowiec
+2|BUMERANG|wraca do rzucającego
+3|BUNKIER|_ Hitlera w Gierłoży
+2|BURRITO|meksykański zawijaniec
+3|CASTING|kolejka do roli
+2|CENTRUM|_ handlowe
+3|CENZURA|skreślała na Mysiej
+3|CHAŁUPY|_ welcome to
+3|CHANDRA|jesienny smutek
+4|CHEŁMNO|miasto zakochanych
+4|CHIMERA|lew, koza i wąż
+2|CHIŃSKI|_ mur
+3|CHŁODNY|_ wieczór
+3|CHŁOSTA|kara batem
+2|CHŁOPAK|_ z gitarą
+2|CHOCIAŻ|_ raz w życiu
+2|CHODZIĆ|_ na wagary
+2|CHOLERA|_ jasna!
+2|CHOLERA|Miłość w czasach zarazy
+4|CHOLEWA|górna część buta
+2|CHOROBA|_ morska
+4|CHORĄŻY|_ Kmicic
+3|CHRAPKA|ochota na cudze
+3|CHROBOT|myszy za ścianą
+3|CHRYPKA|po koncercie w gardle
+2|CHRONIĆ|_ przyrodę
+2|CHWALIĆ|_ dzień przed zachodem
+2|CHWILKA|momencik
+2|CHWYTAĆ|łapać
+2|CIEKAWY|_ świata
+3|CIENIAS|słaby zawodnik (pot.)
+2|CIESZYĆ|_ się jak dziecko
+3|CIESZYN|z drugiej strony Czechy
+3|COUNTRY|Johnny Cash
+2|CUDOWNY|_ lek
+2|CYFROWY|_ aparat
+3|CYJANEK|pachnie migdałami
+3|CYTOWAĆ|przytaczać słowa
+2|CYWILNY|_ ślub
+3|CZĄSTKA|_ elementarna
+3|CZERPAĆ|_ garściami
+3|CZERPAK|_ koparki
+2|CZŁONEK|_ klubu
+3|CZUŁOŚĆ|_ kochanka
+2|CZWARTA|po trzeciej
+2|CZWÓRKA|dobra ocena
+3|CZYNNIK|_ ludzki
+3|CZYŚCIEC|między niebem a piekłem
+2|CZYŚCIĆ|szorować
+2|DARMOWY|gratisowy
+2|DAROWAĆ|_ komuś życie
+2|DECYZJA|być czy nie być
+4|DEMAGOG|gra na emocjach tłumu
+3|DEPESZA|telegram
+2|DEPOZYT|w skrytce bankowej
+4|DESPOTA|Iwan Groźny
+3|DIAGRAM|wykres
+4|DIASPORA|Polonia
+3|DIETETYK|układa jadłospis
+2|DMUCHAĆ|_ na zimne
+2|DMUCHAĆ|_ w balonik
+2|DOBYTEK|cały majątek
+2|DOCENIĆ|zauważyć zalety
+2|DOCHODY|w zeznaniu PIT
+2|DODATEK|_ mieszkaniowy
+2|DODAWAĆ|robić plus
+2|DOGADAĆ|_ się z sąsiadem
+2|DOGONIĆ|_ króliczka
+2|DOJRZEĆ|jak wino lub ser
+2|DOKONAĆ|_ wyboru
+3|DOMATOR|woli kanapę od imprez
+3|DONIKĄD|most _
+2|DOOKOŁA|_ świata w 80 dni
+2|DOPIERO|_ co wstał
+2|DORADCA|_ finansowy
+3|DOROBEK|_ życia
+2|DOROŻKA|konna w Krakowie
+2|DOSTAWA|_ pizzy
+2|DOTRZEĆ|_ na szczyt
+2|DOTYKAĆ|_ eksponatów nie wolno
+2|DOWÓDCA|generał
+3|DOZORCA|cieć (pot.)
+2|DRAPACZ|_ chmur
+2|DRESZCZ|po plecach
+3|DRĘCZYĆ|robi to wyrzut sumienia
+3|DRYBLAS|wysoki chudy facet
+2|DRZAZGA|w palcu z deski
+2|DRZEWKO|_ bonsai
+3|DYLEMAT|_ więźnia
+3|DYMISJA|minister odchodzi
+3|DYNAMIT|_ Nobla
+4|DYSPUTA|uczona dyskusja
+3|DYSTANS|_ społeczny z pandemii
+4|DYWIZJA|_ generała Maczka
+3|DYWIZJON|303
+3|DZIEKAN|szef wydziału
+2|DZIAŁAĆ|_ komuś na nerwy
+2|DZIELNA|osiem w 8 : 2
+2|DŹWIGAĆ|nosić ciężary
+4|EKLIPSA|zaćmienie
+2|EKOLOG|przykuty do drzewa
+2|EKSPERT|zna się na rzeczy
+3|EKSPORT|sprzedaż za granicę
+2|EKSPRES|do kawy
+3|EKSPRES|_ polarny
+3|ELEGANT|_ z Mosiny
+2|ELEMENT|_ układanki
+2|ELIKSIR|_ młodości
+4|EPITET|_ w wierszu
+4|EPOLET|na ramieniu generała
+3|ESENCJA|_ z herbaty
+3|ESKADRA|_ samolotów
+3|ESKORTA|_ policji
+2|ESTRADA|scena koncertowa
+2|FABRYKA|_ snów
+2|FAKTURA|na firmę
+3|FANFARA|na cześć zwycięzcy
+2|FANTASY|smoki i elfy
+2|FASOLKA|_ po bretońsku
+4|FASTRYGA|luźny ścieg na próbę
+3|FAWORYT|ma najniższy kurs
+3|FEELING|wyczucie muzyka
+3|FENOMEN|niezwykłe zjawisko
+3|FIGURKA|z porcelany
+2|FILMOWY|_ zwiastun
+3|FILOZOF|Sokrates
+2|FINANSE|pieniądze firmy
+4|FIRCYK|_ w zalotach
+4|FLEGMA|_ angielska
+4|FOLWARK|_ zwierzęcy
+3|FORTECA|warownia
+2|FORTUNA|kołem się toczy
+3|FREGATA|okręt wojenny
+2|FRYZURA|irokez lub kok
+2|FUNKCJA|f(x)
+3|FUTERAŁ|na okulary
+3|GABINET|_ luster
+4|GALICJA|zabór austriacki
+3|GARSTKA|mała ilość ludzi
+2|GAŚNICA|czerwona w aucie
+2|GATUNEK|_ zagrożony
+3|GAWĘDA|opowieść przy ognisku
+3|GENEZA|pochodzenie
+2|GENIUSZ|_ z IQ 160
+3|GEOLOG|zbiera kamienie zawodowo
+3|GĘSTOŚĆ|masa przez objętość
+3|GLAZURA|płytki w łazience
+3|GŁODÓWKA|_ protestacyjna
+3|GŁOWICA|_ atomowa
+2|GŁUPIEC|osioł
+2|GŁUPOTA|nie boli
+4|GOBELIN|tkany obraz na ścianie
+3|GODNOŚĆ|_ osobista
+3|GONITWA|pościg
+4|GORLICE|Łukasiewicz i nafta
+2|GOTÓWKA|nie karta
+3|GRABIEŻ|rabunek
+2|GRANICA|z paszportem lub bez
+3|GROMADA|_ zuchów
+3|GROSZEK|zielony w sałatce
+2|GRUPOWY|_ bilet
+3|GRZBIET|_ książki
+3|GRZYWNA|kara w sądzie
+3|GUSTLIK|pancerny ze Śląska
+3|GWARDIA|_ szwajcarska
+2|GWIZDAĆ|na palcach
+2|HAMOWAĆ|_ na czerwonym
+3|HARMIDER|zgiełk
+4|HARPAGON|skąpiec Moliera
+4|HEGEMON|dominuje nad innymi
+4|HELLADA|starożytna Grecja
+4|HERBARZ|księga rodów
+2|HIGIENA|mycie rąk
+3|HIPNOZA|patrz na wahadełko
+3|HIPOTEZA|przypuszczenie
+2|HODOWAĆ|_ rybki
+3|HOJNOŚĆ|_ serca
+3|HOŁOTA|hałaśliwy motłoch
+4|HOMONIM|zamek i zamek
+4|HRABINA|_ Cosel
+4|HULANKA|zabawa do rana
+3|HUSARIA|skrzydła i kopie
+3|HYBRYDA|auto na benzynę i prąd
+2|IDEALNY|bez wad
+4|IKEBANA|sztuka układania kwiatów
+3|IMPLANT|_ zęba
+3|INICJAŁ|pierwsza litera imienia
+3|INTRYGA|spisek dworski
+2|INTERES|_ życia
+3|INWAZJA|_ kosmitów
+2|ISTOTNY|ważny
+3|JARMARK|_ dominikański
+3|JASEŁKA|przedstawienie o szopce
+3|JASKIER|bard Geralta
+3|JASNOŚĆ|_ ekranu
+3|JEDNOŚĆ|w niej siła
+3|JEDYNAK|nie ma rodzeństwa
+3|JEMIOŁA|całus pod nią w święta
+4|JEZUITA|zakonnik Bergoglio
+3|JUBILAT|świętuje pięćdziesiątkę
+4|JUPITER|reflektor na planie
+4|KABAŁA|wróżba z kart
+3|KADENCJA|_ prezydenta
+4|KAGANEK|_ oświaty
+2|KAJDANY|_ więźnia
+3|KALIBER|dziewięć milimetrów
+4|KAMRAT|towarzysz broni
+3|KANIBAL|Hannibal Lecter
+4|KANTATA|utwór Bacha na głosy
+3|KAPELAN|ksiądz w wojsku
+4|KAPITEL|głowica kolumny
+3|KAPSUŁA|_ czasu
+3|KARABIN|_ maszynowy
+3|KARAFKA|na wodę lub wino
+3|KARAWAN|ostatni pojazd
+2|KARIERA|_ od zera do milionera
+2|KARMNIK|dom sikorek zimą
+4|KASKADA|wodospad stopniami
+3|KASZMIR|wełna kozy z Himalajów
+3|KATORGA|ciężkie roboty cara
+3|KAZANIE|_ na Górze
+2|KAWAŁEK|_ tortu
+4|KIBITKA|wóz na Sybir
+2|KIESZEŃ|w spodniach
+2|KLAKSON|trąbi w korku
+3|KLASYKA|_ kina
+3|KLEJNOT|_ rodzinny
+3|KLINIKA|szpital z profesorem
+2|KLUCZYK|do pamiętnika
+2|KOCHANY|drogi
+2|KOKARDA|na prezencie
+3|KOLEBKA|_ demokracji
+2|KOLEJNY|następny
+3|KOLIZJA|stłuczka
+3|KOŁATKA|stuka w drzwi dworu
+4|KOŁCZAN|na strzały
+2|KOŁYSKA|bujane łóżeczko
+2|KOBIETA|_ zmienną jest
+2|KOBIETA|_ pracująca
+3|KOMENDA|_ policji
+3|KOMFORT|_ psychiczny
+2|KOMISJA|_ śledcza
+3|KOMITET|_ rodzicielski
+2|KOMÓRKA|_ nerwowa
+2|KOMÓRKA|telefon
+2|KOMPLET|_ na sali
+2|KOMPRES|_ na czoło
+2|KOMUNIA|zegarek i rower
+3|KONCERN|wielka grupa firm
+3|KONGRES|_ wiedeński
+2|KONKURS|_ Chopinowski
+2|KOPNIAK|na szczęście
+2|KOREKTA|poprawki w tekście
+3|KORONER|bada zwłoki w serialu
+4|KOROWÓD|taneczny pochód
+3|KORSARZ|pirat z patentem króla
+2|KORZYŚĆ|zysk
+3|KOSIARZ|ścina trawę na siano
+3|KOSZARY|dom żołnierzy
+4|KOSZYCE|drugie miasto Słowacji
+3|KOTWICA|_ Polski Walczącej
+3|KOWADŁO|kucie i ucho
+3|KRAWĘDŹ|_ stołu
+3|KREDENS|szafka na porcelanę
+4|KRUCHTA|przedsionek kościoła
+3|KRWOTOK|_ z nosa
+2|KRZYŻYK|w grze z kółkiem
+2|KSIĘŻYC|Srebrny Glob
+3|KSIĘŻNA|_ Diana
+2|KSZTAŁT|okrągły lub kwadratowy
+4|KUGLARZ|sztuki na jarmarku
+2|KULTURA|_ osobista
+2|KUPOWAĆ|_ oczami
+3|KURACJA|_ odchudzająca
+3|KURATOR|pilnuje skazanego
+3|KUSTOSZ|opiekun muzeum
+3|KWARTAŁ|trzy miesiące
+3|KWATERA|_ główna
+2|KWESTIA|_ smaku
+2|KWIATEK|_ do kożucha
+2|LATANIE|_ na paralotni
+2|LAMPION|puszczany w niebo
+3|LAUREAT|zdobywca nagrody
+2|LĄDOWAĆ|_ na Księżycu
+2|LEKARKA|kobieta w kitlu
+2|LEKTURA|_ obowiązkowa
+3|LEŻANKA|kozetka
+3|LICZNIK|nad kreską ułamka
+3|LITERAT|pisarz
+3|LOMBARD|zastaw za gotówkę
+3|LOJALNY|wierny przyjaciel
+3|LOKALNY|_ patriota
+3|LOKATOR|płaci czynsz
+4|LUBCZYK|zioło miłości
+2|LUBIANY|ma wielu przyjaciół
+3|LUCYFER|upadły anioł
+3|LUDNOŚĆ|mieszkańcy kraju
+3|LUNATYK|chodzi przez sen
+3|ŁACHMAN|ubranie żebraka
+2|ŁADOWAĆ|_ telefon
+2|ŁADUNEK|_ ciężarówki
+3|ŁAGODNY|jak baranek
+2|ŁAŃCUCH|_ pokarmowy
+3|ŁASKAWY|_ los
+3|ŁĄCZNIK|nosi meldunki
+3|ŁOŻYSKO|kulkowe w rolkach
+3|ŁUCZNIK|zodiakalny Strzelec
+3|MACHINA|_ wojenna
+2|MACOCHA|_ Kopciuszka
+2|MADONNA|Like a Prayer
+3|MADONNA|_ Częstochowska
+3|MAESTRO|mistrz batuty
+2|MAGAZYN|hala z paletami
+2|MAJĄTEK|_ ziemski
+3|MAKIETA|kolejki lub osiedla
+3|MALARIA|roznosi ją komar
+2|MALUTKI|bardzo mały
+2|MAMUSIA|przytula przed snem
+4|MANDRYL|kolorowy pysk małpy
+2|MANEKIN|na wystawie sklepu
+2|MANIERY|_ przy stole
+3|MANKIET|_ koszuli
+4|MARABUT|afrykański bocian
+2|MARTWIĆ|_ się na zapas
+3|MASAKRA|totalna porażka (pot.)
+2|MASZYNA|_ do szycia
+3|MATADOR|na arenie w Madrycie
+3|MATERIA|ożywiona lub ciemna
+4|MATRONA|poważna starsza dama
+3|MECENAS|sponsor artysty
+4|MELOMAN|bywa w filharmonii
+3|MENAŻKA|harcerski garnek
+3|MĘDRZEC|Salomon
+2|MĘŻATKA|już nie panna
+2|MIERZYĆ|_ siły na zamiary
+3|MIERNIK|_ prądu
+2|MIESZAĆ|_ w głowie
+2|MIEJSCE|_ parkingowe
+2|MIEJSKI|_ autobus
+3|MIĘCZAK|ślimak lub słabeusz
+3|MIGRANT|szuka domu w innym kraju
+2|MILCZEĆ|_ jak grób
+2|MILIARD|dziewięć zer
+3|MILICJA|MO
+3|MINIMUM|_ egzystencji
+2|MIŁOSNY|_ trójkąt
+4|MITENKI|rękawiczki bez palców
+3|MITOMAN|kłamie nałogowo
+2|MLECZNY|_ ząb
+2|MŁODOŚĆ|musi się wyszumieć
+2|MŁODSZY|_ brat
+2|MŁYNARZ|miele mąkę
+2|MNÓSTWO|bardzo dużo
+2|MODELKA|Anja Rubik
+3|MONOLOG|_ Hamleta
+3|MORALNY|_ kręgosłup
+3|MORFINA|silny lek z maku
+4|MOSIĄDZ|stop miedzi z cynkiem
+3|MOZAIKA|_ z kafelków
+3|MÓWNICA|_ sejmowa
+3|MROCZNY|_ Rycerz
+2|MRUCZEK|kot
+2|MUSTANG|Ford lub dziki koń
+3|MUTACJA|_ genu
+3|MYŚLNIK|pauza w tekście
+2|NABYTEK|nowa rzecz w domu
+2|NADMIAR|za dużo
+3|NAGONKA|_ na wilka
+2|NAPISAĆ|_ list
+2|NAPIWEK|dla kelnera
+2|NAPRAWA|_ roweru
+2|NAPRZÓD|_ marsz!
+3|NARKOZA|sen na operacji
+3|NATRĘT|nie daje spokoju
+3|NAUCZKA|lekcja na przyszłość
+2|NAUCZYĆ|_ się na błędach
+3|NAUKOWY|_ dowód
+4|NENUFAR|lilia wodna
+3|NERWICA|_ natręctw
+2|NERWOWY|obgryza paznokcie
+3|NIETAKT|gafa
+2|NIGDZIE|_ się nie spieszę
+3|NIRWANA|stan szczęścia buddysty
+3|NOCOWAĆ|_ u babci
+2|NONSENS|brednia
+2|NOTATKA|_ służbowa
+2|NUMEREK|w szatni
+3|OBELISK|z hieroglifami w Paryżu
+3|OBIBOK|leń
+2|OBIECAĆ|_ gruszki na wierzbie
+4|OBŁAWA|_ Kaczmarskiego
+3|OBROŃCA|z numerem 4 w piłce
+2|OBRONIĆ|_ rzut karny
+3|OBSESJA|chora fascynacja
+3|OBSTAWA|ochrona prezydenta
+2|OBUDZIĆ|_ się w środku nocy
+2|OCHRONA|przy wejściu do klubu
+2|ODBIJAĆ|_ piłkę
+3|ODCHODY|kupa zwierzęcia
+2|ODEBRAĆ|_ paczkę
+3|ODŁAMEK|_ szkła
+2|ODŁOŻYĆ|_ na później
+3|ODLUDEK|unika ludzi
+3|ODNOWIĆ|_ mieszkanie
+3|ODPALIĆ|_ fajerwerki
+3|ODPORNY|_ na wiedzę
+3|ODPRAWA|na lotnisku
+3|ODSETEK|procent całości
+4|ODYNIEC|samiec dzika
+3|ODZNAKA|_ sportowa
+3|OGNISTY|_ ptak
+3|OGÓLNIK|mało konkretna wypowiedź
+2|OGROMNY|gigantyczny
+2|OGLĄDAĆ|_ telewizję
+4|OKARYNA|gliniany flet
+2|OKIENKO|na poczcie
+2|OKŁADKA|_ płyty
+2|OKROPNY|straszny
+3|OKRUTNY|bez litości
+3|OKUPANT|najeźdźca w kraju
+2|OLBRZYM|Guliwer wśród Liliputów
+3|OLIMPIA|kolebka igrzysk
+3|OPARCIE|_ krzesła
+2|OPIEKUN|_ kolonii
+2|OPUŚCIĆ|_ gardę
+4|ORDYNAT|_ Michorowski
+3|ORGANKI|harmonijka ustna
+3|OSADNIK|gracz z Catanu
+2|OSIEDLE|bloki i trzepak
+3|OSOBNIK|podejrzany _
+2|OSTATNI|_ Mohikanin
+3|OSTROGA|na bucie jeźdźca
+3|OSTROŚĆ|_ noża
+2|OSZUKAĆ|_ przeznaczenie
+2|OSZALEĆ|_ na punkcie kota
+3|OŚRODEK|_ wypoczynkowy
+3|OTCHŁAŃ|bezdenna głębia
+2|OTWARTY|_ umysł
+2|PACIERZ|wieczorna modlitwa
+2|PACJENT|w poczekalni
+2|PAKOWAĆ|_ walizki
+4|PAMFLET|złośliwy utwór
+2|PANCERZ|_ żółwia
+3|PANOWAĆ|_ nad sobą
+3|PANTEON|rzymska świątynia bogów
+3|PAPIRUS|zwój z Egiptu
+2|PARAGON|z kasy
+3|PAROWÓZ|lokomotywa na węgiel
+3|PARTACZ|psuje każdą robotę
+2|PARTNER|_ w tańcu
+2|PASAŻER|_ na gapę
+3|PASKUDA|brzydal
+3|PASOŻYT|kleszcz lub tasiemiec
+2|PASZCZA|_ krokodyla
+3|PAWILON|_ handlowy
+3|PAZERNY|chciwy
+3|PĘCHERZ|na pięcie po wędrówce
+4|PERGOLA|podpora dla róż
+3|PERSONA|_ non grata
+3|PIECUCH|siedzi przy kominku
+3|PIECZEŃ|_ rzymska
+3|PIECZĘĆ|_ na liście
+3|PIEŚCIĆ|czule głaskać
+3|PIĘKNIŚ|laluś
+3|PIGUŁKA|gorzka do przełknięcia
+4|PIKADOR|konny na korridzie
+3|PIKIETA|protest pod biurem
+3|PIONIER|przeciera szlaki
+2|PISARKA|Tokarczuk lub Rowling
+3|PLACEBO|lek bez leku
+3|PLAGIAT|kradzież tekstu
+3|PLASTUŚ|mieszkał w piórniku Tosi
+4|PLISZKA|swój ogonek chwali
+3|PŁOMIEŃ|_ zapałki
+3|PŁATNIK|_ podatku
+3|POBOCZE|obok jezdni
+2|POBUDKA|_, wstać!
+2|PODANIE|_ o pracę
+2|PODCZAS|w trakcie
+3|PODDANY|_ króla
+3|PODGLĄD|_ wydruku
+3|PODJAZD|_ dla wózków
+3|PODKŁAD|pod puder
+2|PODKOWA|na szczęście
+2|PODMUCH|_ wiatru
+2|PODOBNY|jak dwie krople wody
+3|PODRÓBKA|fałszywy Adidas
+2|PODSTĘP|koń trojański
+2|POGADAĆ|_ przy piwie
+3|POGANIN|przed chrztem
+2|POGRZEB|_ i stypa
+2|POKAZAĆ|_ rogi
+2|POKONAĆ|_ smoka
+3|POKORNY|_ cielę dwie matki ssie
+3|POKRYWA|_ śnieżna
+2|POLICJA|997
+2|POLITYK|obiecuje przed wyborami
+2|POLOWAĆ|_ na promocje
+2|POMAGAĆ|_ staruszce
+2|POMOCNY|_ sąsiad
+2|POMYŁKA|_, zły numer
+4|POMROKA|ciemność dziejów
+2|PORANEK|_ przy kawie
+2|PORAŻKA|przegrana
+3|PORTIER|w hotelu przy wejściu
+3|PORYWAĆ|_ się z motyką na słońce
+2|POSIŁEK|obiad lub kolacja
+3|POSTAWA|_ zasadnicza
+2|POSTĘPY|robi je pilny uczeń
+3|POSTURA|budowa ciała
+3|POŚLIZG|na oblodzonej drodze
+2|POTĘŻNY|bardzo silny
+3|POTOMEK|wnuk lub prawnuk
+2|POTRAWA|danie
+2|POWAŻNY|_ jak trumna
+3|POWITAĆ|_ chlebem i solą
+2|POWOLNY|jak ślimak
+4|PREFEKT|Percy w Hogwarcie
+2|PREMIER|szef rządu
+3|PRESTIŻ|film Nolana o magikach
+2|PROBLEM|_ z głowy
+2|PRODUKT|na półce sklepowej
+2|PROJEKT|_ domu
+2|PROSTAK|gbur bez manier
+2|PROSZEK|_ do prania
+2|PROTEST|marsz z transparentami
+3|PROTEZA|sztuczna noga
+3|PRYZMAT|rozszczepia światło
+2|PRZECIW|_ komuś
+3|PRZEJAW|_ dobrej woli
+2|PRZEJŚĆ|_ na zielonym
+3|PRZEKAZ|_ pocztowy
+2|PRZELEW|_ bankowy
+2|PRZELOT|_ samolotem
+3|PRZEŁOM|_ Dunajca
+2|PRZEMOC|bicie i groźby
+3|PRZEMYT|kontrabanda
+2|PRZEPIS|na ciasto
+3|PRZESĄD|czarny kot i pech
+3|PRZEWÓD|kabel
+2|PRZEŻYĆ|_ na bezludnej wyspie
+3|PRZĄDKA|przy kołowrotku
+2|PRZODEK|pradziadek
+4|PRZODEK|miejsce pracy górnika
+2|PRZYJŚĆ|_ na świat
+3|PRZYKRY|_ zapach
+3|PRZYLOT|_ bocianów
+2|PRZYMUS|musisz i koniec
+3|PSOTNIK|figlarz
+2|PTASZEK|_ w klatce
+2|PTASZEK|_ w tabelce
+3|PUBLIKA|widownia
+4|PUCYBUT|przyszły milioner
+2|PUŁAPKA|_ na myszy
+3|PURPURA|kolor kardynała
+2|PYTANIE|na nie odpowiedź
+3|RABUNEK|_ w biały dzień
+3|RADIOWY|_ spiker
+2|RADOSNY|wesoły
+4|RADYKAŁ|skrajny w poglądach
+3|RARYTAS|rzadki przysmak
+2|RATOWAĆ|_ świat
+2|RATUNEK|pomoc
+2|REAKCJA|_ łańcuchowa
+3|REAKTOR|w Czarnobylu
+3|REBELIA|bunt
+3|RECITAL|solowy koncert
+3|REFERAT|_ na lekcję
+3|REFLEKS|szybki u kierowcy
+3|REFORMA|_ edukacji
+2|REJESTR|spis
+2|REKLAMA|przerywa film w TV
+2|RELACJA|_ na żywo
+2|RELAKS|na hamaku
+3|RELIGIA|buddyzm lub islam
+3|RENTGEN|zdjęcie kości
+3|REPLIKA|kopia
+3|RESPEKT|szacunek
+3|REZERWA|ławka w drużynie
+2|ROCZNIK|_ wina
+3|RODOWÓD|_ psa rasowego
+3|ROŚLINA|_ doniczkowa
+3|ROZGŁOS|sława w mediach
+3|ROZKŁAD|_ jazdy
+2|ROZMIAR|_ buta
+2|ROZMOWA|_ kwalifikacyjna
+3|ROZPACZ|czarna _
+3|ROZTWÓR|sól w wodzie
+2|RÓWNIEŻ|też
+2|RÓŻDŻKA|kij czarodzieja
+4|RUBIKON|przekroczył go Cezar
+3|RUBRYKA|_ w formularzu
+3|RYSOPIS|_ poszukiwanego
+2|RYSUNEK|_ ołówkiem
+3|RZĄDOWY|_ samolot
+2|RZĄDZIĆ|_ krajem
+3|RZEMIEŃ|skórzany pasek
+4|RZEŹNIA|Vonneguta: _ numer pięć
+3|SABOTAŻ|celowe psucie
+2|SAMOTNY|jak palec
+4|SAMURAJ|Tom Cruise był ostatni
+3|SARKAZM|Doktor House
+4|SARMATA|żupan i wąsy
+4|SATRAPA|namiestnik w Persji
+3|SCHEMAT|_ blokowy
+2|SCHOWAĆ|_ do kieszeni
+3|SCHOWEK|w aucie na rękawiczki
+3|SEMESTR|pół roku studenta
+3|SERYJNY|_ morderca
+4|SIECZKA|słoma dla konia
+3|SIEKACZ|przedni ząb
+4|SIENNIK|worek ze słomą do spania
+2|SINGIEL|nie ma pary
+2|SKANDAL|wielka afera
+3|SKALPEL|nóż chirurga
+3|SKANSEN|stare chaty w Sanoku
+2|SKŁADKA|na prezent dla pani
+2|SKLEPIK|z drożdżówkami w szkole
+2|SKOCZYĆ|_ na bungee
+3|SKORUPA|_ ślimaka
+3|SKRZELA|oddycha nimi ryba
+2|SKRĘCIĆ|_ kostkę
+3|SKROMNY|jak fiołek
+3|SKRYTKA|_ pocztowa
+2|SŁABOŚĆ|mieć _ do słodyczy
+3|SŁODYCZ|_ zemsty
+2|SŁODZIK|zamiast cukru
+2|SŁOWNIK|_ polsko-angielski
+2|SŁYCHAĆ|co _?
+2|SŁYSZEĆ|_ trawę rosnącą
+2|SMACZNY|pyszny
+2|SMOCZEK|w buzi niemowlaka
+3|SNAJPER|strzela z ukrycia
+3|SNOBIZM|metki na pokaz
+4|SOFISTA|Protagoras
+4|SOLFEŻ|śpiewanie nut na lekcji
+3|SOLIDNY|_ fachowiec
+2|SOLISTA|śpiewa bez chóru
+3|SPANIEL|pies z długimi uszami
+3|SPAWACZ|maska i iskry
+3|SPIRALA|kształt muszli ślimaka
+2|SPŁACIĆ|_ dług
+3|SPŁAWIK|unosi się, gdy bierze
+3|SPÓJNIK|i, oraz, lub
+2|SPONSOR|logo na koszulce
+2|SPRAWCA|_ wypadku
+2|SPRAWNY|w dobrej formie
+2|SPRYTNY|jak lis
+3|STADIUM|etap choroby
+3|STANCJA|pokój studenta
+2|STARSZY|_ brat
+2|STAROŚĆ|nie radość
+3|STARTER|_ Pokémona
+3|STARZEC|siwy dziadek
+2|STEWARD|podaje kawę w samolocie
+2|STODOŁA|na siano
+2|STOISKO|na targu
+2|STOPIEŃ|_ Celsjusza
+2|STRAGAN|stoisko z warzywami
+2|STRACIĆ|_ głowę
+2|STRUMYK|mały potok
+4|STUDIUM|_ w szkarłacie
+3|SUTANNA|strój księdza
+3|SWAWOLA|psoty i figle
+3|SYNONIM|wyraz bliskoznaczny
+4|SYNTEZA|_ jądrowa
+2|SZALONY|_ kapelusznik
+3|SZANTAŻ|zapłać, albo powiem
+2|SZARPAĆ|_ nerwy
+2|SZATNIA|numerek na kurtkę
+2|SZCZĘKA|dolna lub górna
+2|SZCZERY|_ do bólu
+2|SZEFOWA|kobieta na czele
+3|SZELEST|_ liści
+2|SZKOLNY|_ dzwonek
+3|SZKOPUŁ|sęk w sprawie
+2|SZLABAN|kara dla nastolatka
+3|SZLABAN|na przejeździe kolejowym
+3|SZPAGAT|rozkrok gimnastyczki
+3|SZPERACZ|reflektor na wieży
+4|SZTYGAR|przełożony górników
+3|SZTYLET|krótka broń skrytobójcy
+2|SZTYWNY|_ jak kij
+2|ŚLEDZIĆ|chodzić za kimś
+4|ŚLEPIEC|Homer
+2|ŚLICZNY|bardzo ładny
+3|ŚNIEŻNY|_ bałwan
+2|ŚREDNIA|_ na świadectwie
+2|ŚWIADEK|_ na ślubie
+2|ŚWIECIĆ|_ przykładem
+2|ŚWIETNY|znakomity
+2|ŚCIEŻKA|_ rowerowa
+2|ŚCISNĄĆ|_ pasa
+3|TABUNY|_ turystów
+3|TAJNIAK|policjant po cywilnemu
+3|TAKTYKA|plan trenera
+2|TANCERZ|na scenie Opery
+3|TANDETA|kiepska jakość
+3|TECHNIK|_ dentystyczny
+4|TEMPERA|farba na jajku
+3|TEQUILA|z solą i limonką
+2|TERAPIA|_ szokowa
+2|TĘSKNIĆ|_ za domem
+3|TĘTNIAK|groźne poszerzenie żyły
+3|TĘTNICA|_ szyjna
+3|TKANINA|jedwab lub len
+3|TŁUMACZ|_ przysięgły
+3|TŁUSZCZ|smalec lub masło
+3|TOKARKA|obrabia metal
+3|TOKSYNA|trucizna
+3|TORPEDA|broń okrętu podwodnego
+3|TORTURA|_ w lochach
+3|TRAGARZ|nosi bagaże na dworcu
+3|TRAKTAT|_ wersalski
+2|TRAWNIK|przed domem
+4|TREFNIŚ|błazen
+3|TRĘBACZ|gra hejnał
+3|TROFEUM|poroże na ścianie
+3|TROPIKI|gorące kraje
+3|TRÓJZĄB|broń Posejdona
+3|TRUJĄCY|_ bluszcz
+4|TRYPTYK|_ rzymski
+2|TRZEPAK|boisko dzieci PRL
+3|TRZEŹWY|zero promili
+2|TRZYMAĆ|_ kciuki
+3|TUBYLEC|miejscowy
+3|TUPOLEW|samolot 154M
+3|TURBINA|_ wiatrowa
+2|TWORZYĆ|być artystą
+2|UBIERAĆ|_ choinkę
+2|UBRANIE|w szafie
+3|UCHWAŁA|_ rady gminy
+2|UCIEKAĆ|brać nogi za pas
+2|UCZCIWY|_ znalazca
+3|UCZYNEK|dobry _
+2|UDERZYĆ|_ pięścią w stół
+2|UKRYWAĆ|_ prawdę
+2|ULICZKA|ślepa _
+2|ULICZNY|_ grajek
+2|UMIERAĆ|_ z nudów
+3|UNIFORM|mundur
+2|UPIORNY|_ dworek
+3|URODZAJ|obfite plony
+3|URWISKO|stroma ściana
+2|USTALIĆ|_ termin
+2|USTERKA|drobna awaria
+3|UŁATWIĆ|_ życie
+2|UWOLNIĆ|_ orkę
+2|WAHADŁO|w zegarze dziadka
+2|WALCZYĆ|_ do końca
+3|WARIANT|jedna z wersji
+3|WARSTWA|_ ozonowa
+2|WARTOŚĆ|_ odżywcza
+3|WARUNEK|na studiach: poprawka
+2|WARZYWO|marchew lub burak
+4|WAWRZYN|laur
+2|WAŻNIAK|zarozumialec
+3|WEHIKUŁ|_ czasu
+3|WERANDA|oszklony ganek
+3|WERDYKT|_ jury
+3|WETERAN|_ wojenny
+3|WĘDZONY|_ łosoś
+2|WIADOMO|_, o co chodzi
+3|WIANKI|puszczane na Wiśle
+4|WIARUS|stary żołnierz
+2|WIATRAK|z nim walczył Don Kichot
+2|WIECZNY|_ student
+3|WIEDŹMA|na miotle
+3|WIENIEC|na pogrzeb lub dożynki
+3|WIERCIĆ|_ się na krześle
+3|WIERZCH|_ dłoni
+2|WIERZYĆ|_ w duchy
+2|WIĘKSZY|nie mniejszy
+4|WINDSOR|zamek królów Anglii
+3|WINNICA|krzewy na wzgórzach
+4|WIRTUOZ|Paganini
+3|WIZERUNEK|_ gwiazdy
+2|WŁAŚNIE|_ tak!
+3|WŁÓCZYĆ|_ się bez celu
+2|WNIOSEK|_ o urlop
+2|WOJENNY|_ łup
+3|WOŁOMIN|bitwa pancerna, 1944
+2|WRZĄTEK|woda na herbatę
+2|WSZYSCY|_ kochają Raymonda
+3|WSTRZĄS|_ mózgu
+2|WYDANIE|_ kieszonkowe
+3|WYDAWCA|drukuje książki
+3|WYDATEK|koszt
+2|WYGODNY|_ fotel
+2|WYGRANA|w lotto
+2|WYJĄTEK|potwierdza regułę
+2|WYKOPAĆ|_ topór wojenny
+3|WYKOPKI|zbieranie ziemniaków
+3|WYMIANA|_ uczniów
+2|WYNAJĄĆ|_ mieszkanie
+2|WYNAJEM|_ mieszkania
+2|WYPADEK|_ przy pracy
+3|WYPŁATA|dziesiątego na koncie
+3|WYPRAWA|_ krzyżowa
+2|WYSIŁEK|_ fizyczny
+3|WYSTAWA|_ obrazów
+3|WYSTRÓJ|_ wnętrza
+2|WYSYPKA|przy ospie
+2|WYTRYCH|klucz włamywacza
+3|WZGÓRZE|_ wawelskie
+2|WZORZEC|_ metra w Sèvres
+2|ZABAWNY|śmieszny
+3|ZABOBON|wiara w czarnego kota
+2|ZABÓJCA|_ smoków
+2|ZABYTEK|stary zamek
+2|ZACHWYT|wow!
+3|ZAGŁADA|_ dinozaurów
+3|ZAGRODA|_ dla owiec
+3|ZAKALEC|w nieudanym cieście
+3|ZAKĄSKA|śledzik do wódki
+3|ZAKĄTEK|uroczy _
+2|ZAKOPAĆ|_ topór wojenny
+2|ZAMIANA|_ miejsc
+2|ZAMKNĄĆ|_ drzwi na klucz
+2|ZAPALIĆ|_ świeczkę
+2|ZAPISAĆ|_ plik
+3|ZAPŁATA|za pracę
+2|ZAPUKAĆ|_ do drzwi
+3|ZARADNY|zawsze da sobie radę
+2|ZARAZIĆ|_ śmiechem
+3|ZAROBEK|pieniądze za pracę
+3|ZASIŁEK|_ dla bezrobotnych
+3|ZASŁUGA|_ dla ojczyzny
+2|ZASTAWA|_ stołowa
+3|ZAWISZA|_ Czarny
+3|ZAWIEŚĆ|_ oczekiwania
+2|ZBIÓRKA|na szczytny cel
+3|ZBURZYĆ|_ mur
+2|ZBUDZIĆ|_ się ze snu
+3|ZDERZAK|_ auta
+2|ZDOBYCZ|łup drapieżnika
+3|ZDRAJCA|Judasz lub Brutus
+2|ZDRAPKA|loteria z monetą
+3|ZEMDLEĆ|stracić przytomność
+3|ZGADNĄĆ|trafić w odpowiedź
+2|ZIELONY|_ jak ogórek
+2|ZIELONE|gramy w _
+3|ZIEMSKI|_ padół
+2|ZŁOŚNIK|łatwo wybucha
+2|ZMIENIĆ|_ zdanie
+2|ZNIKNĄĆ|_ bez śladu
+3|ZNACHOR|Wilczur
+3|ZŁOŻONY|wyraz z dwóch
+2|ZWIERZĘ|kot lub krowa
+2|ZWIĄZEK|_ małżeński
+2|ZWIĄZEK|_ frazeologiczny
+2|ZWOLNIĆ|_ na zakręcie
+3|ZWYCZAJ|_ wigilijny
+2|ŻEGLARZ|kapitan jachtu
+2|ŻELAZKO|prasuje koszule
+3|ŻELAZNY|_ Tron
+3|ŻĄDANIE|_ okupu
+2|ŻAŁOSNY|godny litości
+2|ŻARTEM|pół _, pół serio
+2|ŻONGLER|piłeczki w powietrzu
+3|ŻYWNOŚĆ|jedzenie
+2|AKADEMIK|dom studenta
+3|ALCHEMIK|szuka kamienia filozofów
+2|AKTUALNY|na dziś
+3|ALLELUJA|_ i do przodu
+3|AMBASADA|placówka dyplomatów
+2|AMBULANS|karetka
+3|AMUNICJA|naboje
+3|ANALITYK|bada dane
+3|ANARCHIA|życie bez władzy
+2|APTECZKA|plastry i bandaż w aucie
+3|ARCHIWUM|_ X
+3|ARGUMENT|w dyskusji
+3|ARTEFAKT|łup Indiany Jonesa
+2|ASPIRYNA|na ból głowy
+2|ASYSTENT|_ sędziego
+3|ATRAMENT|do pióra
+2|ATRAKCJA|_ turystyczna
+3|AUTOGRAF|podpis gwiazdy
+3|AUTOPSJA|sekcja zwłok
+2|AWANTURA|kłótnia na cały blok
+4|AWANTURA|_ o Basię
+2|BANKOMAT|wypluwa gotówkę
+3|BARBAKAN|obronny w Krakowie
+3|BATALION|_ Zośka
+2|BEZCENNY|wart fortunę
+2|BEZDOMNY|bez dachu nad głową
+2|BEZRADNY|nie wie, co robić
+3|BIESIADA|śpiewy przy długim stole
+3|BIOGRAFIA|życie na papierze
+2|BISZKOPT|na tort
+2|BŁĘKITNY|_ jak niebo
+2|BOGACTWO|majątek
+2|BOKSERKI|męskie gatki
+2|BRATANEK|mówi do ciebie stryjku
+2|BRUTALNY|okrutny
+2|BRZDĘKAĆ|_ na gitarze
+2|CENTRALA|siedziba główna firmy
+2|CHOROWAĆ|leżeć z gorączką
+2|CHORĄGIEW|flaga na wieży
+2|CHUDNĄĆ|tracić kilogramy
+3|CIEKAWIE|robi się _
+2|CIEMNOŚĆ|widzę _
+2|CIERPIEĆ|_ za miliony
+2|CUKRZYCA|insulina i dieta
+2|CYLINDER|kapelusz magika
+2|CZAPECZKA|z daszkiem
+2|CZAROWAĆ|robić to jak wróżka
+2|CZASOWNIK|robić lub biec
+2|CZEKANIE|_ na autobus
+3|CZELUŚĆ|bezdenna otchłań
+2|CZERWONO|_-czarni
+3|CZOŁÓWKA|napisy na początku filmu
+2|CZYSTOŚĆ|pół zdrowia
+2|CZYTANIE|nauka z elementarza
+3|CZUPRYNA|bujne włosy
+3|DEFILADA|wojsko maszeruje
+3|DEMENCJA|zanik pamięci
+3|DEPRESJA|chandra lub Żuławy
+3|DESPERAT|gotów na wszystko
+3|DIAGNOZA|co powie lekarz
+2|DINOZAUR|gad z Parku Jurajskiego
+2|DOBROBYT|życie w luksusie
+2|DOCENIAĆ|_ małe rzeczy
+2|DOJECHAĆ|_ na czas
+2|DOKŁADKA|drugi talerz zupy
+2|DOKŁADNY|precyzyjny
+2|DOKUMENT|dowód lub paszport
+2|DOLEGLIWOŚĆ|ból pleców
+2|DOMYŚLIĆ|_ się prawdy
+2|DOROSNĄĆ|_ do roli ojca
+2|DOSTAWCA|_ pizzy
+2|DRABINKA|_ turniejowa
+2|DROBIAZG|mała rzecz
+2|DRUKOWAĆ|_ w kolorze
+3|DRYBLING|popis Messiego
+3|DUCHOWNY|ksiądz lub pastor
+3|DWUGŁOWY|jak orzeł Rosji
+3|DYKTATOR|Franco lub Kaddafi
+3|DYLIŻANS|na Dzikim Zachodzie
+3|DYNASTIA|Piastowie
+3|DYSKUSJA|wymiana poglądów
+4|DYWERSJA|akcja Cichociemnych
+2|DZIECIAK|smyk
+3|DZIEDZIC|przejmie dwór
+3|EDUKACJA|szkoła i nauka
+4|EKONOMIA|Adam Smith
+3|EKSMISJA|wyrzucenie z mieszkania
+2|EKSPONAT|w muzeum
+2|EKSTRAKT|_ z wanilii
+4|ELOKWENCJA|sztuka mówienia
+3|EMIGRANT|opuścił ojczyznę
+3|EMULSJA|farba lub kosmetyk
+4|EPIDEMIA|dżuma w Oranie
+4|EUFEMIZM|łagodniejsze słowo
+2|FAŁSZYWY|_ banknot
+2|FANTAZJA|_ ułańska
+3|FERALNY|pechowy
+3|FEMINIZM|prawa kobiet
+3|FILATELIA|zbieranie znaczków
+2|FLECISTA|z Hamelnu
+4|FORMACJA|_ Nieżywych Schabuff
+3|FORTECZNY|_ mur
+2|FRAGMENT|część całości
+3|FUNDACJA|_ Asimova
+3|GABARYTY|rozmiary
+2|GANGSTER|Al Capone
+2|GAZECIARZ|sprzedaje prasę na ulicy
+3|GEJOWSKI|_ klub
+2|GENIALNY|_ pomysł
+3|GILOTYNA|ścięła Ludwika XVI
+2|GLINIARZ|policjant (pot.)
+2|GŁUPSTWO|błahostka
+3|GNIEWNY|jeden z dwunastu ludzi
+2|GNIEŹDZIĆ|_ się w ciasnym pokoju
+2|GOFROWNICA|robi wafle w kratkę
+2|GOSPOSIA|sprząta na plebanii
+2|GOTOWOŚĆ|stan alarmowy
+3|GRANATNIK|broń piechoty
+4|GROTESKA|Gombrowicz
+2|GUMOWCE|kalosze
+2|GWIAZDOR|przystojniak z ekranu
+3|GWIEZDNY|_ pył
+2|HANDLARZ|_ dywanów
+2|HANDLOWY|przedstawiciel _
+3|HARMONIA|zgoda lub instrument
+2|HARCERZ|czuwaj!
+2|HELIKOPTER|śmigła i lądowisko
+3|HISTERIA|napad krzyku i płaczu
+3|HONOROWY|_ obywatel
+2|HOROSKOP|gwiazdy ci powiedzą
+2|HOTELOWY|_ pokój
+4|HRABSTWO|Hazzard lub Yorkshire
+3|HULTAJSKI|_ bigos
+3|IDIOTYZM|totalna głupota
+2|INCYDENT|drobne zajście
+2|INDIANIN|Winnetou
+3|INFEKCJA|zakażenie
+3|INSTYTUT|_ Pamięci Narodowej
+3|INTELEKT|rozum
+3|INWESTOR|kupuje akcje
+3|IZOLACJA|taśma na kablu
+2|JADALNIA|pokój z dużym stołem
+2|JADŁOSPIS|menu
+3|JAŁMUŻNA|datek dla żebraka
+3|JAŁOWIEC|owoce do bigosu
+2|JAPOŃSKI|_ ogród
+3|JARMUŻ|liście na chipsy
+2|JASKINIA|_ Raj
+2|JEDZENIE|obiad
+3|JODEŁKA|wzór na parkiecie
+4|JUTRZENKA|gwiazda poranna
+4|KALUMNIA|oszczerstwo
+2|KAMIENNY|_ krąg
+3|KAMPANIA|_ wyborcza
+3|KAMUFLAŻ|ubranie moro
+3|KANCLERZ|szef rządu Niemiec
+3|KANDYDAT|_ na prezydenta
+2|KANISTER|na benzynę
+3|KAPISZON|z pistoletu na odpuście
+2|KAPRYŚNY|jak kwietniowa pogoda
+2|KARALUCH|szkodnik w kuchni
+3|KARAWANA|psy szczekają, _ jedzie
+2|KARDYNAŁ|głosuje na konklawe
+3|KASKADER|skacze za aktora
+4|KATARZYNA|caryca Rosji
+2|KELNERKA|z tacą
+2|KIERUNEK|_ studiów
+2|KILOMETR|tysiąc metrów
+2|KINOWY|_ hit
+4|KLEPISKO|podłoga w chacie
+3|KLĘCZNIK|w kościele do modlitwy
+2|KLONOWY|_ syrop
+3|KŁUSOWNIK|poluje nielegalnie
+3|KOALICJA|rząd dwóch partii
+3|KOCHAJĄCY|_ mąż
+3|KOKLUSZ|choroba z kaszlem
+3|KOKIETKA|puszcza oczko
+4|KOLCZUGA|zbroja z kółek
+2|KOLEKCJA|_ znaczków
+3|KOLEJOWY|_ tor
+4|KOLEGIUM|_ kardynalskie
+2|KOLOROWO|jak w tęczy
+2|KOMANDOR|stopień w marynarce
+2|KOMBAJN|zboże mu niestraszne
+2|KOMISARZ|_ Rex
+3|KOMUNIZM|sierp i młot
+2|KONDUKTOR|bilety do kontroli!
+2|KONFETTI|papierki na weselu
+3|KONSULAT|wyda ci paszport
+3|KONTEKST|wyrwane z _u
+3|KONTENER|w porcie na statku
+2|KONTRAKT|umowa piłkarza
+3|KONTRAST|czerń i biel
+2|KONTUZJA|_ kolana piłkarza
+3|KOPALNIA|_ soli
+2|KORALOWY|_ sznur
+3|KORUPCJA|łapówki
+3|KOSTNICA|zimny dom zwłok
+2|KOŚCIUCH|chuderlak
+3|KRAKOWIAK|taniec z pawim piórem
+2|KRADZIEŻ|_ samochodu
+3|KREATURA|potwór lub łajdak
+2|KRÓLEWNA|_ na ziarnku grochu
+3|KRUSZYNA|mała istotka
+2|KRYJÓWKA|tu nikt cię nie znajdzie
+4|KRYNOLINA|suknia na obręczach
+3|KRYPTONIM|_ akcji
+3|KRZYKACZ|donośny awanturnik
+2|KRZYKNĄĆ|_ ze strachu
+2|KUCHARKA|na stołówce z chochlą
+3|KUCHENNY|_ zlew
+2|KULINARNY|_ program
+2|KUZYNKA|córka wujka
+4|KWADRANT|ćwiartka
+3|LABIRYNT|Tezeusz i nić
+2|LABRADOR|pies przewodnik
+2|LANDRYNKA|twardy cukierek
+2|LAPONIA|dom Mikołaja
+2|LASEROWY|_ wskaźnik
+2|LECZENIE|_ kanałowe
+3|LEGOWISKO|kosz psa
+4|LETARG|głęboki sen
+2|LICENCJA|_ na zabijanie
+3|LICYTACJA|po raz trzeci sprzedane
+2|LIMUZYNA|długie auto gwiazd
+4|LINGWISTA|bada języki
+2|LODOWISKO|na nim łyżwy
+3|LOGICZNY|sensowny
+2|LODÓWKA|magnesy na niej
+2|LOTNICZY|_ szlak
+2|LOTNISKO|Okęcie lub Balice
+2|LUDOŻERCA|kanibal
+2|LUDZKOŚĆ|mieszkańcy całej Ziemi
+3|LUKRECJA|czarne żelki
+2|LUNAPARK|karuzela i strzelnica
+2|ŁADOWNIA|_ statku
+3|ŁAKOCIE|słodycze
+2|ŁASKOTKI|śmiech od dotyku
+4|ŁYKOWATY|jak twarde mięso
+2|MAGICZNY|_ kwadrat
+2|MAGISTER|po obronie pracy
+2|MAKARENA|taniec z lat 90.
+3|MAKSIMUM|najwyższa wartość
+2|MAŁŻONEK|ślubny
+2|MAŁŻONKA|ślubna
+2|MAMROTAĆ|mówić pod nosem
+3|MARGINES|_ w zeszycie
+3|MARKOTNY|smutny
+2|MARSJANIN|zielony ludzik
+3|MARZYĆ|_ o niebieskich migdałach
+2|MASKOTKA|pluszowa na szczęście
+3|MEDYCYNA|studia lekarza
+3|MELDUNEK|raport żołnierza
+2|METEORYT|kamień z kosmosu
+3|MIKSTURA|lek do wypicia
+2|MIŁOŚNIK|amator czegoś
+2|MŁODZIEŻ|nastolatki
+2|MNIEJSZY|nie większy
+3|MODERATOR|usuwa hejt z forum
+2|MOKRADŁO|bagno
+3|MONARCHA|król lub cesarz
+4|MONOGRAM|inicjały na chustce
+2|MONSTRUM|potwór
+2|MORDERCA|zabójca
+3|MOTYWACJA|zapał do działania
+3|MOŹDZIERZ|tłuczek i zioła
+3|MUSZTRA|baczność, spocznij!
+3|MUZYCZNY|_ słuch
+3|MŚCICIEL|Zorro
+2|NABIERAĆ|robić kogoś w konia
+2|NABRZEŻE|cumują przy nim statki
+2|NACISKAĆ|_ guzik
+3|NACIĘCIE|na drewnie
+2|NADAJNIK|wysyła fale
+2|NADĄSANY|obrażony
+3|NADWAGA|za dużo kilogramów
+2|NADZIANY|bogaty (pot.)
+2|NAGRANIE|_ z monitoringu
+2|NAGROBEK|na cmentarzu
+2|NAIWNOŚĆ|wiara w bajki
+3|NAJEMNIK|żołnierz za pieniądze
+2|NAJEŹDŹCA|Szwed w Potopie
+2|NAKARMIĆ|_ kota
+2|NAKLEJKA|na zeszycie
+2|NAKRĘTKA|na śrubie
+2|NALEŚNIKI|_ suzette
+2|NAMIĘTNY|_ pocałunek
+2|NAMAWIAĆ|kusić
+2|NAPARSTEK|na palcu krawcowej
+2|NAPRAWIĆ|_ rower
+3|NAPOLEON|na białym koniu
+2|NARZEKAĆ|marudzić
+2|NARZĘDZIE|młotek
+2|NASIENIE|_ słonecznika
+2|NASTĘPNY|_, proszę!
+2|NASTĘPCA|_ tronu
+3|NATCHNIENIE|muza daje je poecie
+3|NAWAŁNICA|gwałtowna burza
+3|NEKROLOG|czarna ramka w gazecie
+4|NEOFITA|świeżo nawrócony
+2|NIEDOBÓR|_ witamin
+2|NIEDAWNO|przed chwilą
+3|NIEDUŻY|mały
+2|NIEKIEDY|czasami
+2|NIELETNI|nie kupi piwa
+2|NIESTETY|przykro mi, ale _
+2|NIEWIELE|mało
+2|NIEWINNY|_ jak dziecko
+2|NIEZNANY|_ sprawca
+2|NORMALNY|zwyczajny
+3|NOWICJUSZ|początkujący mnich
+2|NUDZIARZ|przynudza na imprezie
+2|NURKOWAĆ|_ z rurką
+2|OBCHODZIĆ|_ urodziny
+2|OBECNOŚĆ|_ obowiązkowa
+2|OBIECANKI|_ cacanki
+2|OBIEKTYW|_ aparatu
+2|OBIERACZKA|do ziemniaków
+2|OBLICZYĆ|_ wynik
+2|OBOJĘTNY|wszystko mu jedno
+3|OBRAŹLIWY|_ gest
+2|OBSERWOWAĆ|_ ptaki
+2|OBŻARTUCH|je za trzech
+2|OBYWATEL|_ Kane
+2|OCHOTNIK|zgłasza się sam
+3|OCHRONNY|_ kask
+2|ODBIERAĆ|_ telefon
+3|ODCHUDZANIE|dieta i siłownia
+2|ODGADNĄĆ|_ zagadkę
+2|ODKRYCIE|_ Ameryki
+2|ODKRYWAĆ|_ nowe lądy
+2|ODKURZAĆ|_ dywan
+2|ODLECIEĆ|_ do ciepłych krajów
+2|ODLEGŁY|daleki
+2|ODPISAĆ|_ na maila
+2|ODPOCZĄĆ|po pracy trzeba _
+2|ODPOWIEDŹ|_ A, B, C lub D
+2|ODPOCZYNEK|zasłużony na urlopie
+3|ODPUST|_ parafialny
+2|ODROBINA|_ szczęścia
+3|ODSETKI|rosną na lokacie
+2|ODSZUKAĆ|_ zgubę
+2|ODWAŻNIK|na wadze szalkowej
+2|ODWRÓCIĆ|_ się plecami
+2|ODWROTNY|_ skutek
+4|ODŹWIERNY|otwiera drzwi hotelu
+3|OGLĘDZINY|_ miejsca zbrodni
+2|OGÓREK|_ małosolny
+3|OGRODZIĆ|_ działkę
+3|OKRĘTOWY|_ dziennik
+2|OLBRZYMI|ogromny
+2|OPAKOWAĆ|_ prezent
+2|OPANOWAĆ|_ strach
+2|OPARZENIE|od wrzątku
+3|OPERATOR|_ koparki
+2|OPOWIEŚĆ|_ wigilijna
+2|OPTYMIZM|szklanka do połowy pełna
+2|OPTYMISTA|widzi świat na różowo
+2|ORYGINAŁ|nie kopia
+3|OSADNICY|_ z Catanu
+2|OSOBISTY|_ trener
+2|OSTROŻNY|chucha na zimne
+2|OSTRZEC|_ przed burzą
+2|OSZUSTWO|przekręt
+2|OŚWIECIĆ|_ kogoś
+2|OTWORZYĆ|_ okno
+2|OTWIERAĆ|_ puszkę Pandory
+2|PACHNIEĆ|_ różami
+2|PACZKOMAT|odbierzesz w nim zakupy
+3|PALINDROM|zaraz lub sedes
+4|PALISADA|ogrodzenie grodu
+2|PAMIĘTAĆ|_ o urodzinach
+2|PANIENKA|_ z okienka
+4|PARADOKS|_ kłamcy
+2|PARAGRAF|_ 22
+2|PARALOTNIA|skrzydło do latania
+3|PARANOJA|mania prześladowcza
+2|PARASOLKA|Mary Poppins
+2|PARKOWAĆ|_ równolegle
+2|PARTNERKA|_ w tańcu
+2|PARSZYWY|_ nastrój
+3|PARTYZANT|walczy w lesie
+4|PASTORAŁ|laska biskupa
+2|PASTUSZEK|przy szopce
+3|PATRIOTA|kocha ojczyznę
+2|PATRZEĆ|_ przez palce
+2|PĘKNIĘTY|_ wazon
+3|PIELGRZYM|idzie do Częstochowy
+3|PIERZYNA|z gęsich piór
+2|PIĄTKOWY|_ wieczór
+2|PIEKARNIK|temperatura 180°
+2|PIEKIELNY|_ upał
+2|PIENIĄDZ|nie śmierdzi
+4|PIENIACZ|lubi się sądzić
+3|PIERWOTNY|_ człowiek
+2|PIĘCIORO|_ dzieci
+2|PIĘKNOŚĆ|_ dnia (Buñuel)
+2|PINGPONG|tenis stołowy
+2|PISTOLET|_ na wodę
+4|PLACÓWKA|powieść Prusa
+3|PLAGIATOR|kradnie teksty
+2|PLANOWAĆ|_ urlop
+2|PLASTYKA|lekcja z farbami
+3|PŁASZCZYK|pod _iem nocy
+2|PŁETWONUREK|z butlą pod wodą
+2|POCHOPNY|_ wniosek
+3|POCHWAŁA|_ dyrektora
+3|POCHODNIA|ogień w ręku
+2|POCIESZAĆ|_ przyjaciółkę
+2|POCZEKAĆ|_ w kolejce
+2|PODJECHAĆ|_ pod dom
+2|PODKOLANÓWKI|długie skarpety
+2|PODMIEJSKI|_ pociąg
+2|PODPISAĆ|_ umowę
+2|PODRYWAĆ|flirtować
+3|PODSTAWA|_ programowa
+2|PODSŁUCH|pluskwa w biurze
+2|PODSUFITKA|w aucie nad głową
+2|PODWODNY|_ okręt
+3|PODWOZIE|_ samochodu
+2|PODWÓJNY|_ agent
+3|PODWÓRKO|trzepak i piaskownica
+3|POGROMCA|_ mitów
+3|POJEDNANIE|zgoda po kłótni
+2|POJEMNIK|na lunch
+2|POJUTRZE|za dwa dni
+2|POLECIEĆ|_ na wakacje
+2|POLECONY|_ list
+2|POLEROWAĆ|_ na błysk
+2|POŁĄCZYĆ|_ kropki
+4|POŁUDNICA|demon pól w skwarze
+2|POMOCNIK|_ Świętego Mikołaja
+2|POMYSŁOWY|_ Dobromir
+2|POMYŚLEĆ|_ dwa razy
+2|POPISOWY|_ numer
+2|POPRAWIĆ|_ ocenę
+3|POPRAWNY|bez błędów
+4|PORADNIK|_ małego skauta
+2|PORÓWNAĆ|_ ceny
+2|PORWANIE|_ dla okupu
+2|PORYWACZ|żąda okupu
+2|PORZĄDEK|ład po sprzątaniu
+2|PORZĄDKI|_ wiosenne
+2|PORZĄDNY|solidny
+2|POSADZKA|_ marmurowa
+2|POSADZIĆ|_ drzewo
+3|POSTRZAŁ|rana od kuli
+3|POSŁANIE|materac na podłodze
+2|POSZUKAĆ|_ igły w stogu siana
+3|POŚPIECH|wskazany przy pchłach
+4|POTRZASK|pułapka
+3|POTRZEBA|_ matką wynalazków
+3|POTYCZKA|mała bitwa
+2|POWIEŚĆ|_ kryminalna
+2|POWIĘKSZYĆ|_ zdjęcie
+2|POWRÓCIĆ|_ do domu
+2|POWTÓRKA|_ z rozrywki
+2|POZDRAWIAĆ|_ z wakacji
+2|POZWOLIĆ|_ sobie na luz
+2|POŻEGNAĆ|_ się z kolegą
+2|POŻYCZKA|_ pod zastaw
+3|PÓŁKSIĘŻYC|na fladze Turcji
+3|PRACOWNIA|_ krawiecka
+3|PRAWNICZY|_ język
+4|PRECEDENS|pierwszy taki wyrok
+2|PRĘDKOŚĆ|_ światła
+4|PRELEGENT|ma wykład na konferencji
+3|PREMIERA|_ filmu
+3|PRETEKST|dobra wymówka
+3|PROFESJA|zawód
+2|PROGNOZA|_ pogody
+2|PROGRAM|_ telewizyjny
+2|PROMOCJA|dwa w cenie jednego
+3|PROTOKÓŁ|_ z zebrania
+2|PROSTOTA|siła bez ozdób
+3|PROTOTYP|pierwszy egzemplarz
+3|PROWIANT|jedzenie na drogę
+2|PRÓBOWAĆ|_ do skutku
+2|PRYWATNY|_ detektyw
+3|PRZEBIEG|_ auta w kilometrach
+2|PRZECIĄG|okno i drzwi otwarte
+2|PRZECIEK|_ do prasy
+2|PRZEKĄSKA|coś na ząb
+2|PRZEKRĘT|oszustwo (pot.)
+3|PRZEKUPKA|z targu, głośna
+2|PRZEŁYKAĆ|_ ślinę
+3|PRZEMYSŁ|_ ciężki
+3|PRZEPAŚĆ|skok w _
+3|PRZEPŁYW|_ gotówki
+3|PRZERÓBKA|_ krawiecka
+2|PRZESADA|_ szkodzi
+2|PRZESTAĆ|_ palić
+3|PRZEWAGA|_ liczebna
+4|PRZEWRÓT|_ majowy
+3|PRZEZORNY|zawsze ubezpieczony
+2|PRZODKOWIE|na drzewie rodu
+3|PRZYBYSZ|gość z daleka
+2|PRZYCISK|_ windy
+3|PRZYJAZD|_ na dworzec
+2|PRZYJAŹŃ|Frodo i Sam
+2|PRZYKŁAD|na _
+3|PRZYLĄDEK|_ Horn
+2|PRZYMIERZAĆ|_ buty
+3|PRZYNĘTA|robak na haczyku
+3|PRZYROST|_ naturalny
+2|PRZYRODA|dzika natura
+3|PRZYRZĄD|_ pomiarowy
+3|PRZYSIĘGA|_ małżeńska
+2|PRZYSMAK|_ świętokrzyski
+3|PRZYSTAŃ|dla jachtów
+2|PRZYTULIĆ|_ misia
+2|PRZYZNAĆ|_ się do winy
+2|PSZENNY|_ chleb
+3|PULOWER|sweter bez guzików
+4|PURYTANIN|surowy protestant
+3|PUSTELNIK|mieszka w samotni
+2|PYSZAŁEK|zadziera nosa
+2|RACHUNKI|płacone co miesiąc
+2|RATUNKOWY|_ telefon
+3|REALISTA|twardo stąpa po ziemi
+2|RECEPCJA|w hotelu po klucz
+4|RECYDYWA|powrót do przestępstw
+3|RECENZJA|_ filmu
+3|REDAKCJA|zespół gazety
+2|REDUKCJA|_ biegu
+2|REDUTA|_ Ordona
+3|REFLEKTOR|świeci na scenę
+2|REKLAMÓWKA|foliówka
+2|REKORDZISTA|w Księdze Guinnessa
+3|RELIGIJNY|_ obrazek
+3|RENESANS|epoka da Vinci
+3|REPORTAŻ|gatunek Kapuścińskiego
+3|REPORTER|z mikrofonem na miejscu
+3|REPERTUAR|_ teatru
+3|REWOLWER|broń kowboja
+2|REZULTAT|wynik
+4|REZYDENT|szef siatki szpiegów
+2|ROBOTNIK|pracuje w fabryce
+2|ROCZNICA|_ ślubu
+2|RODZINNY|_ obiad
+2|ROMANTYK|kolacja przy świecach
+2|ROWERZYSTA|_ na ścieżce
+2|ROZBITEK|Robinson
+2|ROZBIÓR|_ zdania
+3|ROZDROŻE|na nim skręcisz
+2|ROZDANIE|_ kart
+2|ROZEBRAĆ|_ choinkę
+2|ROZGRZAĆ|_ silnik
+2|ROZPACZAĆ|_ po stracie
+2|ROZPOREK|zamek w spodniach
+2|ROZPRAWA|_ sądowa
+2|ROZRYWKA|kino lub gra
+2|ROZSĄDEK|zdrowy _
+3|ROZSTRÓJ|_ żołądka
+2|ROZUMIEĆ|_ się bez słów
+2|ROZWAŻNA|_ i romantyczna
+3|ROZWÓDKA|już nie żona
+3|RÓŻANIEC|paciorki i zdrowaśki
+2|RYCERSKI|_ turniej
+4|RYCZAŁT|podatek bez kosztów
+3|RYNSZTOK|ściek przy ulicy
+3|RZADKOŚĆ|biały kruk
+2|RZECZNIK|_ prasowy
+3|RZEMIOSŁO|cech i warsztat
+2|RZYMIANIN|nosił togę
+2|SAŁATKA|_ jarzynowa
+2|SAMOGŁOSKA|a, e lub o
+2|SAMOTNIK|żyje sam jak wilk
+3|SANITARKA|wojskowa karetka
+3|SCENOGRAF|projektuje dekoracje
+2|SCENARIUSZ|przed kręceniem filmu
+2|SEKRETNY|_ dziennik
+3|SEKUNDNIK|najszybsza wskazówka
+2|SENSACJA|gorący news
+3|SERENADA|śpiew pod balkonem
+2|SERPENTYNA|kręta droga w górach
+2|SKAKANKA|trening boksera
+2|SKARBIEC|w podziemiach banku
+2|SKARBONKA|świnka na monety
+2|SKLEROZA|gdzie moje okulary?
+2|SKŁADNIK|_ ciasta
+3|SKOROSZYT|teczka lub plik Excela
+3|SKORUPIAK|krab lub rak
+3|SKRAJNY|ekstremalny
+2|SKRZYNIA|na skarb pirata
+2|SŁODZIAK|uroczy szczeniak
+3|SŁOWIANIN|Polak lub Czech
+3|SŁOWNICTWO|zasób wyrazów
+2|SŁUCHACZ|_ radia
+3|SMAKOSZ|zna się na jedzeniu
+2|SMARKACZ|gówniarz
+2|SMAROWAĆ|_ chleb
+2|SOBOWTÓR|wygląda jak ktoś inny
+2|SOLARIUM|sztuczna opalenizna
+2|SPADOCHRON|po wyskoku z samolotu
+2|SPARING|walka na treningu
+2|SPARTAKUS|przywódca niewolników
+2|SPEŁNIAĆ|_ życzenia
+2|SPEKTAKL|przedstawienie
+2|SPODENKI|_ piłkarza
+2|SPODZIEWAĆ|_ się dziecka
+2|SPOKOJNY|_ jak mnich
+2|SPOTKANIE|_ po latach
+2|SPOWIEDŹ|w konfesjonale
+2|SPOŻYCIE|_ cukru
+2|SPRZECIW|_, Wysoki Sądzie!
+2|SPRZEDAŻ|_ detaliczna
+2|SPRZĄTACZKA|mop i ścierka
+2|SPRZĄTANIE|_ świata
+2|STANDARD|przyjęta norma
+3|STANOWCZY|nieugięty
+3|STAROPOLSKI|_ bigos
+3|STATYSTA|przechodzi w tle filmu
+2|STOLICZKU|_, nakryj się!
+3|STRASZAK|pistolet na ślepaki
+2|STRASZNY|_ dwór
+2|STRASZYĆ|robi to duch
+2|STRATEGIA|plan wojenny
+2|STRZELAĆ|_ z łuku
+2|STRZELEC|_ wyborowy
+2|STRZELNICA|tarcze i pistolety
+3|SUBTELNY|delikatny
+2|SUCHARKI|_ dla chorego
+2|SUMIENIE|gryzie po grzechu
+3|SUPLEMENT|_ diety
+2|SYLWETKA|figura
+3|SYMPATIA|dziewczyna ze szkoły
+3|SYMULANT|udaje chorobę
+3|SYMFONIA|dziewiąta _ Beethovena
+3|SYNDROM|_ sztokholmski
+2|SYPIALNY|_ wagon
+2|SYRENKA|_ Ariel
+3|SZACHISTA|Magnus Carlsen
+2|SZALENIE|_ zakochany
+2|SZALET|_ miejski
+3|SZARLATAN|oszust udający lekarza
+2|SZCZEGÓŁ|diabeł w nim tkwi
+2|SZCZEKAĆ|robi to pies
+3|SZCZEBEL|_ drabiny
+2|SZCZYPCE|_ kraba
+3|SZERMIERZ|_ z floretem
+3|SZEROKO|oczy _ zamknięte
+3|SZKATUŁKA|na biżuterię
+3|SZKODNIK|stonka lub kornik
+3|SZTACHETA|deska z płotu
+3|SZTANDAR|_ pułku
+2|SZTUCZKA|_ karciana
+2|SZTUCZNY|_ kwiat
+4|SZUBRAWIEC|łajdak (daw.)
+4|SZWADRON|oddział kawalerii
+2|SZWEDZKI|_ stół
+3|SZYDERCA|kpi ze wszystkich
+2|SZYDEŁKO|babcia robi nim serwetki
+2|SZYBKOŚĆ|_ geparda
+2|SZYKOWAĆ|_ się do wyjścia
+2|ŚCIEMNIAĆ|kłamać (pot.)
+2|ŚMIAŁOŚĆ|odwaga
+2|ŚMIETNIK|kontenery pod blokiem
+2|ŚPIEWNIK|pieśni z chwytami
+2|ŚPIOSZKI|ubranko niemowlaka
+2|ŚWIADKOWIE|_ Jehowy
+3|ŚWIATŁOWÓD|szybki internet
+2|ŚWIŃSTWO|podły czyn
+2|ŚWISTAK|zawija w sreberka
+2|TABLICZKA|_ mnożenia
+2|TAJEMNY|_ kod
+2|TANECZNY|_ krok
+3|TANCERKA|na obrazie Degasa
+3|TELEGRAM|dawna krótka wiadomość
+2|TELEDYSK|klip na MTV
+3|TELEPATIA|czytanie w myślach
+2|TERMINAL|_ na lotnisku
+2|TERRORYSTA|podkłada bombę
+3|TOALETKA|lustro i kosmetyki
+3|TOLERANCJA|akceptacja inności
+2|TOREBKA|_ damska
+2|TRADYCJA|co kraj, to obyczaj
+3|TRANSFER|_ piłkarza
+4|TROGLODYTA|jaskiniowiec
+4|TRUBADUR|śpiewał damom o miłości
+2|TRUCIZNA|arszenik
+2|TRUDNOŚĆ|poziom w grze
+4|TRUPOSZ|film z Johnnym Deppem
+3|TRYBUNAŁ|sąd na wysokim szczeblu
+2|TRZĘSIENIE|_ ziemi
+2|TWARDZIEL|Rambo
+2|TYGRYSEK|ma ogon jak sprężyna
+2|UBIKACJA|WC
+4|UCIECZKA|_ z kina Wolność
+2|UCZCIWOŚĆ|_ popłaca
+2|UCZULONY|_ na orzechy
+2|UDERZENIE|cios
+2|UKOCHANY|najdroższy
+2|ULUBIONY|_ kolor
+2|UNIKALNY|jedyny taki
+2|UNIWEREK|studiuje się na nim
+2|UPARCIUCH|osioł w ludzkiej skórze
+2|URATOWAĆ|_ życie
+2|URODZONY|_ 4 lipca
+2|UROCZYSTY|_ apel
+2|URZĄDZIĆ|_ mieszkanie
+2|USŁYSZEĆ|_ echo
+2|UTRZYMAĆ|_ równowagę
+2|UWIELBIAĆ|bardzo lubić
+3|WACHLARZ|dama się nim chłodzi
+4|WALENTYNA|Tierieszkowa
+3|WANDALIZM|graffiti na zabytku
+4|WARIATKA|_ tańczy
+2|WARKOCZE|Pippi
+2|WARSZTAT|_ samochodowy
+2|WCZEŚNIE|_ rano
+2|WĘDRÓWKA|_ ludów
+4|WERTEPY|dziury w polnej drodze
+2|WESELNY|_ tort
+2|WIDOCZNY|_ gołym okiem
+2|WIECZNOŚĆ|czekać całą _
+2|WIDOKÓWKA|kartka z wakacji
+2|WIEŚNIAK|chłop
+2|WIERNOŚĆ|_ małżeńska
+2|WIEWIÓRKA|orzeszki i dziupla
+2|WIOSENNY|_ kwiat
+2|WIOSŁOWAĆ|_ w kajaku
+2|WIĘZIENIE|kratki i cela
+3|WIŚNIÓWKA|domowa nalewka
+2|WITRYNA|_ sklepowa
+2|WKRĘCAĆ|_ żarówkę
+2|WŁAMANIE|robota rabusia
+2|WŁAMYWACZ|wytrych i latarka
+2|WŁASNOŚĆ|_ prywatna
+2|WŁOCHATY|_ pająk
+3|WŁÓCZNIA|broń Spartan
+3|WŁÓCZĘGA|bez domu i celu
+2|WOJOWNIK|Conan
+3|WOLONTARIUSZ|pomaga za darmo
+2|WRAŻLIWY|_ na piękno
+2|WRAŻENIE|zrobić dobre _
+2|WSCHODNI|_ front
+3|WSPÓLNIK|_ w zbrodni
+3|WSPINACZ|na ściance z liną
+2|WYBIERAĆ|_ mniejsze zło
+2|WYBRZEŻE|_ Bałtyku
+2|WYBACZYĆ|darować winę
+2|WYCIĄGAĆ|_ wnioski
+3|WYDRĄŻYĆ|_ dynię
+3|WYGNANIE|kara dla Adama i Ewy
+2|WYGRYWAĆ|_ w pokera
+2|WYJAŚNIĆ|_ zagadkę
+2|WYJECHAĆ|_ w Bieszczady
+2|WYKRZYKNIK|!
+2|WYMYŚLIĆ|_ hasło
+3|WYNALAZCA|Pomysłowy Dobromir
+2|WYOBRAZIĆ|_ sobie
+2|WYPEŁNIĆ|_ ankietę
+2|WYPOCZĄĆ|_ nad morzem
+2|WYPUŚCIĆ|_ z rąk
+2|WYRZUCIĆ|_ śmieci
+2|WYROSTEK|_ robaczkowy
+2|WYRÓWNAĆ|_ rachunki
+2|WYSOKOŚĆ|mierzy ją altimetr
+2|WYSTAWIĆ|_ do wiatru
+3|WYSŁANNIK|poseł króla
+2|WYSTRZAŁ|_ z armaty
+2|WYZWANIE|_ TikToka
+2|ZABIERAĆ|_ zabawki
+2|ZABÓJCZY|_ uśmiech
+2|ZABŁĄDZIĆ|_ w lesie
+2|ZACHCIANKA|kaprys
+2|ZACHODNI|_ wiatr
+2|ZACHOWAĆ|_ spokój
+3|ZADZIORNY|skory do kłótni
+2|ZAGINĄĆ|_ bez wieści
+3|ZAIMEK|on, ona, ono
+2|ZAKŁADNIK|w rękach terrorysty
+2|ZAKLĘCIE|hokus-pokus
+2|ZAKONNIK|w habicie
+2|ZAKRĘCIĆ|_ kran
+2|ZALICZKA|część zapłaty z góry
+2|ZALICZYĆ|_ egzamin
+2|ZAMIENIĆ|_ siekierkę na kijek
+2|ZAMIATAĆ|_ podłogę
+2|ZAMROZIĆ|_ mięso
+3|ZAPALNIK|_ bomby
+2|ZAPALENIE|_ płuc
+2|ZAPASOWY|_ klucz
+2|ZAPROSIĆ|_ na urodziny
+2|ZAPŁACIĆ|_ kartą
+2|ZAPIEKANKA|bułka z pieczarkami
+2|ZARĘCZYNY|pierścionek i klęczenie
+2|ZAROBIĆ|_ na chleb
+4|ZARODNIK|_ grzyba
+3|ZASADZKA|napad z ukrycia
+2|ZASTĘPCA|_ dyrektora
+2|ZASZCZYT|honor
+2|ZASŁUŻONY|_ odpoczynek
+2|ZATRUCIE|_ pokarmowe
+2|ZATRZYMAĆ|_ czas
+2|ZAUWAŻYĆ|dostrzec
+2|ZAWIESIĆ|_ buty na kołku
+2|ZAWODOWY|_ żołnierz
+2|ZAZDROSNY|_ mąż
+2|ZAĆMIENIE|_ Słońca
+3|ZBAWICIEL|Jezus
+2|ZBUDOWAĆ|_ zamek z piasku
+2|ZDARZENIE|_ drogowe
+2|ZDOLNOŚĆ|_ kredytowa
+2|ZDOBYWCA|_ Everestu
+2|ZDRADZIĆ|_ sekret
+2|ZDZIWIĆ|_ się
+2|ZEZNANIE|_ podatkowe
+2|ZJEŻDŻAĆ|_ na nartach
+2|ZJAWISKO|_ paranormalne
+2|ZŁAMANIE|_ nogi
+2|ZMĘCZONY|po maratonie
+2|ZMIERZYĆ|_ temperaturę
+3|ZNIEWAGA|obraza
+2|ZNIŻKA|_ studencka
+3|ZOOLOGIA|nauka o zwierzętach
+2|ZWIASTUN|zapowiedź filmu
+2|ZWIEDZIĆ|_ muzeum
+2|ZWIERZAK|pupil
+2|ZWYCIĘZCA|na podium najwyżej
+3|ŻAGLOWIEC|Dar Pomorza
+2|ŻARTOWNIŚ|robi psikusy
+2|ŻEGLOWAĆ|_ po Mazurach
+2|ŻOŁNIERZYK|_ ołowiany
+2|ŻYCIORYS|CV
+2|ŻYCZENIE|spełni je złota rybka
+2|ŻYCZLIWY|dobry dla ludzi
+3|ŻYWOPŁOT|zielone ogrodzenie

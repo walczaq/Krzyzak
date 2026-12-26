@@ -1,0 +1,5359 @@
+# Więcej haseł, część 2 (dopisane 2026-12-26)
+O|_ mały włos
+O|kółko z gry w kółko
+N|północ na kompasie
+N|niuton (symbol)
+N|liczby naturalne
+H|szpital na znaku
+H|lądowisko śmigłowca
+H|henr (symbol)
+C|kulomb (symbol)
+C|prędkość światła (znak)
+S|południe na kompasie
+S|droga ekspresowa
+S|simens (symbol)
+S|entropia (symbol)
+K|tysiąc w slangu
+P|postój na skrzyni auta
+P|moc (symbol)
+B|prawo jazdy na osobówkę
+B|plan awaryjny
+B|bajt (symbol)
+F|szacunek w grach
+F|farad (symbol)
+I|sól _ pieprz
+I|Jaś _ Małgosia
+I|natężenie prądu
+U|_ siebie najlepiej
+U|_ babci na wsi
+W|Kot _ butach
+W|zachód na kompasie
+W|_ mgnieniu oka
+W|praca (symbol)
+V|gest zwycięstwa
+V|objętość (symbol)
+X|niewiadoma
+X|skarb na mapie piratów
+L|nauka jazdy
+D|jazda na skrzyni auta
+D|prawo jazdy na autobus
+M|szefowa Bonda
+T|temperatura (symbol)
+J|walet w talii
+J|agent Willa Smitha
+A|autostrada (skrót)
+A|as w talii
+A|przedimek angielski
+Z|ślad szpady Zorro
+Z|liczby całkowite
+E|wschód na kompasie
+E|pusty bak
+E|dodatek do żywności
+E|energia (symbol)
+E|2,718…
+R|wsteczny na skrzyni auta
+R|liczby rzeczywiste
+AŻ|od A _ do Z
+AŻ|_ strach się bać
+BO|_ to zła kobieta była
+BO|_ we mnie jest seks
+BY|jak _ nie było
+CO|_ kraj, to obyczaj
+CO|_ dwie głowy, to nie jedna
+CO|_ nagle, to po diable
+CO|_ w duszy gra (Pixar)
+DO|_ trzech razy sztuka
+IM|_ dalej w las, tym więcej drzew
+IM|_ Memoriam
+JA|niemieckie tak
+JE|_ aż mu się uszy trzęsą
+JE|francuskie ja
+KU|kukułka: ku_
+LA|_ Manche
+LA|_ Scala
+LA|_ Fontaine od bajek
+LA|_ Paz
+LA|_ Palma
+LE|_ Monde
+LE|Charles _clerc
+LE|_ Corbusier
+MA|nie _ za co
+MY|_, dzieci z dworca Zoo
+MY|_ Słowianie
+NA|_ dobre i _ złe
+NA|_ sygnale
+NA|_ Zachodzie bez zmian
+NI|_ z gruszki, _ z pietruszki
+NI|_ stąd, _ zowąd
+NO|_ nie mów!
+NO|_ comment
+NO|doktor, wróg Bonda
+OD|_ stóp do głów
+OD|_ zera do bohatera
+OD|_ ręki
+OJ|_ tam, _ tam
+ON|paliwo na stacji (skrót)
+ON|włączone (ang.)
+OT|_ i cała historia
+PO|_ nitce do kłębka
+PO|czerwony Teletubiś
+SI|hiszpańskie tak
+SU|rosyjski myśliwiec, _-27
+TU|rosyjski samolot, _-154
+TA|_ ostatnia niedziela
+TE|_ Deum
+TO|_ be or not _ be
+TO|powieść Kinga z klaunem
+TY|druga osoba
+TY|_, ja i on
+UL|brzęczy i ma miód
+UL|blok na 50 tys. pszczół
+UT|dawna nuta do
+WE|_ śnie i na jawie
+WE|_ dwoje raźniej
+WE|_ wtorek w schronisku
+ZA|_ siedmioma górami
+ZA|_ lasami
+ZA|_ kulisami
+ZE|_ mną na spacer
+ZE|_ świecą szukać
+ZE|_ skrajności w skrajność
+ID|popędy u Freuda
+ID|dowód (ang.)
+IQ|wynik testu Mensy
+DA|rosyjskie tak
+DA|Leonardo _ Vinci
+DA|nie _ rady
+FI|złota liczba
+FI|średnica na rysunku
+HU|_ ha! Zima zła
+AB|grupa krwi
+BB|Brigitte Bardot
+BA|mało tego!
+DE|Robert _ Niro
+DE|Louis _ Funès
+DE|Charles _ Gaulle
+DI|Leonardo _Caprio
+FB|serwis Zuckerberga
+IG|serwis ze zdjęciami
+YT|filmiki w sieci
+NK|Nasza Klasa (skrót)
+GG|żółte słoneczko w sieci
+KC|kocham cię (SMS)
+KC|kodeks cywilny
+KK|kodeks karny
+KP|kodeks pracy
+SP|szkoła podstawowa
+LO|liceum (skrót)
+OC|polisa kierowcy
+AC|autocasco
+SN|Sąd Najwyższy
+TK|Trybunał Konstytucyjny
+SA|spółka akcyjna
+AK|Armia Krajowa
+AL|Armia Ludowa
+BN|Boże Narodzenie (skrót)
+BN|Biblioteka Narodowa
+KO|nokaut
+BO|budżet obywatelski
+DK|dom kultury
+GP|Grand Prix
+WZ|warunki zabudowy
+RM|rezonans (skrót)
+NR|numer
+PL|plac (skrót)
+WG|według
+BR|bieżącego roku
+BM|bieżącego miesiąca
+LP|liczba porządkowa
+JW|jak wyżej
+CD|ciąg dalszy (nastąpi)
+NB|nota bene
+UX|wygoda aplikacji
+PS|konsola Sony
+EX|były partner
+VS|przeciwko (w meczu)
+NY|Nowy Jork (skrót)
+LA|Miasto Aniołów
+KI|energia w aikido
+KI|_ diabeł?
+QI|energia życia z Chin
+YO|powitanie rapera
+FU|ohyda!
+BE|co robi owca?
+ME|co robi koza?
+MU|co mówi krowa?
+HE|_, _! śmiech
+HO|_, _, _! Mikołaj
+HM|namysł
+EH|machnięcie ręką
+PM|po południu (ang.)
+AM|przed południem (ang.)
+AR|rozszerzona rzeczyw.
+VJ|puszcza teledyski
+HR|dział kadr
+TĘ|_ panią znam
+TĄ|_ drogą dojdziesz
+TE|_ i tamte
+CI|dobrze _ tak!
+JĄ|kocham _ nad życie
+AN|_-26, samolot Antonow
+RA|bóg słońca z Egiptu
+XX|wiek dwóch wojen
+XX|żeńskie chromosomy
+XY|męskie chromosomy
+XL|na większego
+XC|dziewięćdziesiąt (rzym.)
+XL|czterdzieści (rzym.)
+IX|dziewiąty (o królu)
+VI|nie cudzołóż
+VII|przykazanie: nie kradnij
+AG|srebrny medal (symbol)
+AU|medal mistrza (symb.)
+HG|w starym termometrze
+PT|obrączka z klasą (symb.)
+HE|w sterowcu (symbol)
+NE|w reklamie (symbol)
+AR|w szybach (symbol)
+SI|w procesorach (symbol)
+LI|w baterii telefonu
+AL|w puszce po coli (symb.)
+CU|w kablach (symbol)
+PB|na ciężarek wędkarza
+ZN|na ocynkowanym wiadrze
+TC|technet (symbol)
+CD|kadm (symbol)
+SM|samar (symbol)
+DY|dysproz (symbol)
+TM|tul (symbol)
+YB|iterb (symbol)
+HF|hafn (symbol)
+PM|promet (symbol)
+BK|berkel (symbol)
+CF|kaliforn (symbol)
+LR|lorens (symbol)
+CN|kopernik (symbol)
+CM|kiur (symbol)
+CZ|czeska domena
+SK|słowacka domena
+SE|szwedzka domena
+FI|fińska domena
+NO|norweska domena
+DK|duńska domena
+IS|islandzka domena
+IT|włoska domena
+NL|holenderska domena
+CH|szwajcarska domena
+HU|węgierska domena
+RO|rumuńska domena
+GR|grecka domena
+TR|turecka domena
+UA|ukraińska domena
+LT|litewska domena
+LV|łotewska domena
+EE|estońska domena
+IE|irlandzka domena
+JP|japońska domena
+RS|serbska domena
+TV|domena Tuvalu
+FM|domena Mikronezji
+ZA|domena RPA
+NZ|domena z krainy kiwi
+UT|stan mormonów (skrót)
+TX|Teksas (skrót)
+FL|Floryda (skrót)
+NV|Nevada (skrót)
+AK|Alaska (skrót)
+HI|Hawaje (skrót)
+KOT|Behemot
+KOT|Garfield
+KOT|ma dziewięć żywotów
+KOT|Filemon albo Bonifacy
+KOT|żołnierz pierwszoroczny
+LEW|Simba
+LEW|godło Czech
+LEW|Tołstoj
+LEW|Aslan z Narnii
+LIS|kołnierz po babci
+LIS|oswoił go Mały Książę
+JEŻ|Sonic
+JEŻ|fryzura na krótko
+JEŻ|zwija się w kulkę
+ŁOŚ|mąż klępy
+ŁOŚ|bagienny wielkolud
+KOŃ|darowanemu nie w zęby
+KOŃ|Bucefał
+KOŃ|Łysek z pokładu Idy
+KOŃ|Rosynant
+BYK|błąd w dyktandzie
+BYK|symbol hossy
+BYK|Zeus jako porywacz
+WÓŁ|harować jak _
+OSA|talię ma wąską
+ŻUK|dostawczak z Lublina
+ŻUK|skarabeusz
+SUM|największa ryba w rzece
+JAŹ|kuzyn płoci
+JAK|_ feniks z popiołów
+JAK|futrzak z Himalajów
+GNU|migrant z Serengeti
+EMU|wygrał wojnę w 1932
+EMU|australijski biegacz
+SĘP|czeka na padlinę
+SĘP|Szarzyński, poeta
+PAW|ogon z oczami
+BĄK|gaz po grochówce
+BĄK|buczy w trzcinach
+MAK|czerwony z Monte Cassino
+MAK|fast food w skrócie
+BEZ|_ pracy nie ma kołaczy
+BEZ|kwitnie na maturę
+DĄB|chłop jak _
+CIS|drewno na łuki
+CIS|najstarsze drzewo Polski
+SER|przynęta na mysz
+SER|fotograf każe powiedzieć
+SER|_ szopski
+SOK|z gumijagód
+SOK|brzoza oddaje go wiosną
+SÓL|z chlebem na powitanie
+SÓL|skarb świętej Kingi
+RYŻ|obrzucanie młodej pary
+RUM|baza mojito
+GIN|baza martini
+MUS|jak _, to _
+ŻUR|śląska zupa z jajkiem
+OKO|Morskie w Tatrach
+OKO|jedyne u cyklopa
+OKO|symbol Horusa
+OKO|gra do 21 punktów
+NOS|rośnie Pinokiowi
+NOS|atut Cyrana de Bergerac
+NOS|opowiadanie Gogola
+ZĄB|gubi go sześciolatek
+ZĄB|_ za _
+ZĄB|mądrości lub trzonowy
+ZĄB|wieś Kamila Stocha
+BOK|zrywać _i ze śmiechu
+PAS|czarny u karateki
+PAS|startowy lub cnoty
+DOM|_ Pérignon
+DOM|wszędzie dobrze, ale…
+NOC|Kupały albo Świętojańska
+ROK|orbita Ziemi
+MAJ|miesiąc matur i bzu
+NIL|generał Fieldorf
+NIL|płynie przez Kair
+PAD|rzeka Turynu
+PAD|w rękach gracza
+INN|rzeka z Tyrolu
+EWA|zerwała jabłko
+EWA|_ chce spać (film)
+IGA|rakieta z Raszyna
+ULA|brzydka z serialu
+IZA|panna Łęcka
+JAN|_ III Sobieski
+JAN|Himilsbach albo Nowicki
+PIĆ|_ z kimś bruderszaft
+BIĆ|_ na alarm
+BIĆ|_ pianę
+LAĆ|_ wodę w wypracowaniu
+MYĆ|_ ręce i zęby
+ŻYĆ|_, nie umierać!
+KUĆ|_ żelazo, póki gorące
+IŚĆ|_ po trupach
+BYĆ|_ albo nie _
+DAĆ|_ w kość
+ZŁY|powieść Tyrmanda
+GRA|_ w klasy
+GRA|szachy albo berek
+ZŁO|mniejsze _
+DAR|_ Młodzieży
+CUD|uzdrowienie w Lourdes
+BÓL|_ istnienia
+ŁUK|bitwa pancerna, _ Kurski
+ŁUK|na strzały
+PAL|_ sześć!
+KIJ|ma dwa końce
+KIJ|_ bilardzisty
+LÓD|hokeista po nim jeździ
+MIT|o Syzyfie lub Ikarze
+RYM|męski lub żeński
+TON|_ głosu
+ŁUP|dola złodzieja
+WÓZ|Wielki na niebie
+BAR|konfederacja z 1768
+BAR|mleczny lub sałatkowy
+KAT|mistrz małodobry
+PAN|bożek z fletnią
+PAN|Kleks lub Samochodzik
+SAD|jabłonie w rzędach
+ELF|Legolas
+OGR|Shrek albo Fiona
+TUR|ostatni padł w 1627
+ŻAR|w popiele ogniska
+KAC|po weselu
+BAL|_ sylwestrowy
+BAL|_ manekinów
+RAJ|podatkowy na Kajmanach
+GAJ|oliwny lub brzozowy
+MUŁ|na dnie jeziora
+PYŁ|po trąbie odkurzacza
+DYM|sygnał Indian
+GAZ|_ musztardowy
+LAK|pieczęć na liście
+KIR|czerń na sztandarze
+HIT|numer jeden listy
+SEN|_ zimowy misia
+SEN|_ nocy letniej
+WIR|wciąga kajakarza
+RÓG|złoty zgubił Jasiek
+RÓG|instrument myśliwego
+BÓG|Zeus albo Odyn
+STO|_ lat, _ lat!
+BÓJ|pod Grunwaldem
+KIT|_ z tym!
+KIT|wciskać komuś _
+KOD|_ Morse'a
+MOP|_ sprzątaczki
+TOR|kolejowy lub żużlowy
+WĄS|_ sumiasty
+ŻAL|_ za grzechy
+BUT|głupi jak _
+BUT|zgubił go Kopciuszek
+PIK|dama _
+PAT|kolega Mata z bajki
+PAT|król bez ruchu
+AUT|piłka za linią
+SET|gem, _, mecz
+TAK|_ czy nie?
+ILE|_ waży koń trojański?
+GDY|_ kota nie ma
+TUŻ|_ za rogiem
+JUŻ|_ za chwilę
+DLA|_ każdego coś miłego
+BAN|kara dla trolla
+LOS|bywa ślepy
+LOS|wygrywa w loterii
+ŁAD|po sprzątaniu
+MIR|respekt (dawniej)
+NUR|dać _a do wody
+RAK|chodzi tyłem
+RAK|idzie, jak uszczypnie…
+TOP|_ model
+ERA|lodowcowa lub wodna
+ERA|dawna sieć komórkowa
+LAS|nie widać go zza drzew
+RUŃ|zieleń na polu
+BÓB|zielony do piwa
+HUK|przy barierze dźwięku
+BUM|wybuch w komiksie
+BOA|szal gwiazdy kabaretu
+BOA|połknął słonia
+RYŚ|film Stanisława Tyma
+NÓŻ|para widelca
+NÓŻ|_ na gardle
+MAG|z różdżką
+BYT|określa świadomość
+SĄD|_ Ostateczny
+POT|krew, _ i łzy
+ŁAN|falujące zboże
+GĘŚ|na Marcina
+GĘŚ|uratowała Rzym
+KUR|czerwony _: pożar
+TOK|gra o samicę głuszca
+WYŻ|słońce w pogodzie
+NIŻ|deszcz w pogodzie
+RÓJ|_ pszczół
+MIŚ|na miarę możliwości
+MIŚ|film Barei
+WUJ|_ Sam
+WUJ|_ Tom i jego chata
+MAĆ|psia _!
+ŁYK|jeden _ wody
+DNO|na nim leży wrak
+DNO|_ i metr mułu
+BAS|cztery struny
+ALT|obok Ctrl
+AKT|nagość na płótnie
+CAL|miara telewizora
+DOK|naprawa statków
+GEN|dziedziczysz go
+GIL|z zimowej kartki
+GUZ|po uderzeniu w głowę
+HEL|zmienia głos na piskliwy
+KRA|płynie zimą Wisłą
+MUR|padł w Berlinie
+NOE|kapitan zoo
+UDO|kurze na talerzu
+KĄT|prosty lub rozwarty
+KĄT|kara dla przedszkolaka
+LĄD|okrzyk marynarza
+NÓW|brak Księżyca na niebie
+ŁZA|się w oku kręci
+LEŃ|śmierdzący _
+WĄŻ|kusił Ewę
+WĄŻ|_ strażacki
+WĄŻ|przy lasce Eskulapa
+MĄŻ|_ i żona
+RÓŻ|na policzki
+MEM|obrazek z Nosaczem
+MEM|termin Dawkinsa
+LUZ|bieg jałowy
+ĆMA|leci do lampy
+LEM|autor Solaris
+LEM|ojciec Pirxa
+RAP|muzyka Maty
+KOP|_ w tyłek
+HAK|na rybę lub na kogoś
+DWA|_ plus _ cztery
+ZEN|spokój mnicha
+SPA|masaże i błoto
+IDA|Oscar Pawlikowskiego
+RON|rudy kumpel Harry'ego
+VAN|_ Damme
+DUR|_ brzuszny
+IDY|_ marcowe Cezara
+PAX|_ Romana
+JAŚ|zgubił się z Małgosią
+RIO|karnawał w sambie
+DÓŁ|kopie go pod kimś
+CŁO|płacisz na granicy
+NIĆ|w igle
+OŚĆ|w gardle
+PÓŁ|_ na _
+RÓW|przy drodze
+TYŁ|bieg wsteczny
+TŁO|za plecami portretu
+WOŃ|_ perfum
+TYP|spod ciemnej gwiazdy
+TYP|_ bukmachera
+JAD|_ kobry
+JOD|na skaleczenie
+KTO|_ pierwszy, ten lepszy
+BIT|ósma część bajta
+BOR|pierwiastek przed węglem
+BOT|gra za człowieka
+COŚ|_ na ząb
+CZY|_ chcesz kawy?
+DAL|patrzeć w _
+DAL|siła skoczka
+DĄS|foch
+FEN|ciepły wiatr z Alp
+FEZ|turecka czapka
+HOL|lina dla auta
+KIM|_ Dzong Un
+LEJ|po bombie
+LIT|w akumulatorach
+MOD|przeróbka gry
+MÓJ|a nie twój
+NIT|na dżinsach
+OBA|jeden i drugi
+ORK|sługa Saurona
+OTO|_ on!
+POP|_-art
+PRO|_ publico bono
+PUF|do siedzenia bez oparcia
+PUK|figlarz z Szekspira
+PĘK|kluczy lub rzodkiewek
+RUN|_ na banki
+RYK|_ lwa
+SAK|worek podróżny
+SIR|_ Lancelot
+SĘK|skecz Kabaretu Dudek
+TAG|na profilu
+TAL|trucizna Agathy Christie
+TUZ|as inaczej
+WOK|do smażenia po chińsku
+WYĆ|_ do księżyca
+BOB|_ Dylan
+LEO|_ Messi
+SOR|kolejka z urazem
+MIA|_ Farrow
+TED|pluszak z kina
+MAC|komputer z jabłkiem
+REX|komisarz z Wiednia
+REX|Oedipus _
+TFU|_, na psa urok!
+ZIP|spakowany plik
+MIG|rosyjski myśliwiec
+MAN|spider_
+POE|Zagłada domu Usherów
+RED|_ Bull
+RED|_ Hot Chili Peppers
+BĘC|na kogo wypadnie, _!
+MIN|pole _
+TEL|numer (skrót)
+WOW|zachwyt
+HMM|namysł w dymku
+AUĆ|okrzyk po uderzeniu
+BRR|zimno!
+MÓC|potrafić
+BAĆ|_ się własnego cienia
+ŚPI|_ jak suseł
+IDĘ|_ o zakład
+NAM|_ strzelać nie kazano
+NAS|nie ma _ w domu
+WAS|wszystkich _ witam
+BLA|_, _, _!
+SYF|bajzel
+ILU|_ was jest?
+ZZA|wyłonił się _ rogu
+ODE|_ mnie dla ciebie
+MIL|jedna tysięczna cala
+SIN|funkcja na kalkulatorze
+COS|sin² + _² = 1
+AKR|ok. 0,4 hektara
+BEK|obrońca (daw.)
+BIM|_, bam, bom
+BOM|poziome drzewce żagla
+BUC|nadęty typ
+CIP|_, _! wołanie kur
+CNY|zacny (daw.)
+CUG|przeciąg
+CYK|no to _! (toast)
+DĄĆ|wiać
+DEK|dziesięć _ szynki
+DYL|_ Sowizdrzał
+FAŁ|podnosi żagiel
+FIU|_, _! gwizd podziwu
+FIŚ|bzik
+FUL|trójka i para w pokerze
+GAR|mieści zupę dla pułku
+GNA|pędzi
+GZY|kąśliwe muchy
+HUF|oddział rycerzy
+HYC|skok zająca
+HYŚ|szajba
+JĄĆ|zacząć (daw.)
+JUK|torba przy siodle
+KAP|_, _ z kranu
+KIC|skok królika
+KOR|opozycja z 1976
+KWA|_, _! kaczka
+LĘG|wysiadywanie jaj
+LEP|przysmak much
+ŁAM|kolumna w gazecie
+ŁĘK|część siodła
+ŁKA|płacze
+MĘT|podejrzany typ
+PAC|wart _ pałaca
+PAF|pif-_!
+PIF|_-paf!
+PAŹ|chłopiec na dworze
+PRA|_babcia
+PST|cicho!
+PSY|film z Lindą i Pazurą
+PYK|_ i gotowe
+RAB|niewolnik (daw.)
+RÓB|_ swoje!
+RWA|_ kulszowa
+RŻY|co robi koń?
+TKA|siedzi przy krośnie
+TLI|ledwo _ się ogień
+TNĄ|komary _
+TUL|pierwiastek od Thule
+TYK|_-tak
+UFA|wierzy komuś
+ULE|pszczele miasto
+WAB|wołanie na zwierzynę
+WEŹ|_ się w garść!
+WRE|praca _
+ZAŚ|natomiast
+ZŁA|_ macocha
+ŻĄĆ|kosić sierpem
+ŻUL|menel
+ŻYW|pókim _
+AMY|_ Winehouse
+AXL|_ Rose
+BIG|_ Ben
+BIG|_ Brother
+BUD|_ Spencer
+CID|rycerz Hiszpanii
+FRY|bohater Futuramy
+GUY|_ Fawkes
+HUN|wojownik Attyli
+IAN|_ Fleming od Bonda
+IRA|Nadzieja z Radomia
+JIM|_ Morrison
+JIM|lord u Conrada
+JOE|_ Cocker
+JOE|_ Biden
+LEX|dura _, sed _
+LOT|jego żona to słup soli
+RAY|_ Charles
+REA|Chris, Road to Hell
+ROD|_ Stewart
+SAM|druh Froda
+TED|_ Mosby (serial)
+TIM|_ Cook
+KAJ|przyjaciel Gerdy
+ABAK|dawne liczydło
+ADEN|port w Jemenie
+AFRO|bujna fryzura z lat 70.
+AGAR|żelatyna z glonów
+AGAT|kamień w paski
+AKME|szczyt rozkwitu
+ALEŻ|_ skąd!
+ALFA|samiec, który rządzi
+ALFA|_ Romeo
+ALGA|glon
+AMBA|_ fatima, było i ni ma
+AMEN|koniec pacierza
+AMOK|dziki szał
+AMOR|strzela z łuku do par
+ANDY|chłopiec z Toy Story
+ANDY|_ Warhol
+ANNA|_ Dymna
+ANNA|palindrom w metryce
+ANNA|_ Karenina
+ANNA|_ Jagiellonka
+ANTY|przeciw
+ARAK|anyżowy trunek Libanu
+AREK|Milik, napastnik
+ARKA|klub z Gdyni
+ATAK|_ serca
+ATAK|szarża
+ATOM|po grecku: niepodzielny
+ATUT|as w rękawie
+AVON|szminki z katalogu
+AVON|rzeka Szekspira
+AZJA|_ Tuhajbejowicz
+AZYL|schronienie uchodźcy
+BABA|_ Jaga
+BABA|_ z wozu, koniom lżej
+BANK|kredyty i lokaty
+BARD|Jacek Kaczmarski
+BARD|poeta Celtów
+BATY|cięgi
+BAZA|wojskowa lub kosmiczna
+BAZA|obóz pod Everestem
+BELA|zwinięty materiał
+BELA|słoma z prasy
+BELG|Herkules Poirot
+BEŁT|tanie wino (pot.)
+BEŁT|pocisk z kuszy
+BIDA|_ z nędzą
+BIEG|na przełaj
+BIEG|czwarty w skrzyni auta
+BIGA|rydwan na dwa konie
+BILA|kula na zielonym suknie
+BIOS|budzi komputer
+BITY|osiem robi bajt
+BLIK|kod na sześć cyfr
+BLIK|przelew na telefon
+BLOG|dziennik w sieci
+BLUR|rywale Oasis
+BONA|królowa z Włoch
+BONA|opiekunka dzieci (daw.)
+BONO|wokalista U2
+BOSS|szef na końcu poziomu
+BOSS|Hugo _
+BOSY|bez butów
+BOSY|jak Cejrowski
+BOŻE|_ Narodzenie
+BOŻE|mój _!
+BOŻE|_, coś Polskę
+BÓBR|rzeka Jeleniej Góry
+BRAĆ|_ nogi za pas
+BRAK|_ laku, dobry kit
+BRAT|za pan _
+BRAT|Kain dla Abla
+BRAM|_ Stoker
+BROŃ|_ palna
+BROŃ|pistolet lub łuk
+BROŃ|klub z Radomia
+BRYK|streszczenie lektury
+BRUD|za paznokciami
+BUDA|dom Reksia
+BUDA|szkoła (pot.)
+BUFY|napompowane rękawy
+BUNT|_ nastolatka
+BUNT|na okręcie Bounty
+BUSZ|australijskie pustkowie
+BUTA|zuchwała duma
+BUTY|sznurowane na nogach
+BUTY|_ siedmiomilowe
+BYŁO|_, minęło
+BZIK|fioł
+CACY|wszystko _
+CAŁY|_ i zdrowy
+CELA|pokój z kratą
+CELA|mnicha lub więźnia
+CERA|sucha lub tłusta
+CHAN|władca Tatarów
+CHIP|pod skórą psa
+CHÓW|hodowla
+CHÓR|_ Aleksandrowa
+CIĄĆ|robić to nożyczkami
+CIĄG|_ Fibonacciego
+CIĄG|_ pijacki
+CIEŃ|chodzi za tobą w słońcu
+CIEŃ|_ wiatru (Zafón)
+CIOS|_ poniżej pasa
+CIOS|prawy sierpowy
+CIUT|odrobinę
+CLOU|sedno programu
+CLUB|Fight _
+CUDA|_ na kiju
+CUDO|cacko
+CUMA|trzyma statek przy kei
+CWAŁ|najszybszy chód konia
+CYNK|poufna informacja (pot.)
+CZAS|_ to pieniądz
+CZEK|bez pokrycia
+CZUĆ|_ pismo nosem
+CZUĆ|_ do kogoś miętę
+CZYJ|do kogo należy?
+CZYN|chwalebny postępek
+ĆWOK|prostak
+DAMA|z łasiczką
+DAMA|_ kameliowa
+DANE|informacje w bazie
+DARK|niemiecki serial SF
+DECH|zapiera go widok
+DERA|koc na konia
+DNIE|Noce i _
+DODO|wymarł na Mauritiusie
+DOJO|sala karateków
+DONG|waluta Wietnamu
+DOZA|dawka
+DRES|strój na siłownię
+DRES|trzy paski i kucanie
+DROP|największy ptak stepów
+DRYG|smykałka
+DRYF|_ kontynentów
+DUBY|_ smalone
+DUCH|Kacper
+DUCH|_ w maszynie
+DUMA|_ i uprzedzenie
+DUMA|rosyjski parlament
+DYBY|zakuwano w nie skazańca
+DZIW|cud natury
+DŻEM|zespół Ryśka Riedla
+ECHO|woła to samo co ty
+EDEK|cham z Tanga Mrożka
+EFEB|młody Ateńczyk
+EFEZ|świątynia Artemidy
+EKRU|kolor niebielonego lnu
+ELKA|auto z kursantem
+ELSA|siostra Anny z Arendelle
+ELSA|Mam tę moc!
+EMMA|_ Watson
+EROS|_ Ramazzotti
+ERYK|_ Pomorski
+ETAN|węglowodór C₂H₆
+ETUI|futerał na telefon
+EWOK|miś z Gwiezdnych wojen
+FAJA|papieros (pot.)
+FAKS|wysyłał kopie telefonem
+FAKT|tabloid z sensacjami
+FANT|oddajesz go w grze
+FART|szczęście (pot.)
+FAUN|pół kozioł, pół człowiek
+FAUN|ma labirynt w filmie
+FAZA|_ Księżyca
+FAZA|REM u śpiącego
+FETA|huczne święto
+FIAT|126p
+FIAT|Panda lub Multipla
+FIFA|piłkarska władza świata
+FIGA|_ z makiem
+FIKA|kawa po szwedzku
+FILM|krótki _ o miłości
+FLEK|na obcasie
+FLET|zaczarowany u Mozarta
+FLOP|klapa (ang.)
+FLOP|trzy karty w pokerze
+FOCH|marszałek Francji
+FOLK|ludowa nuta
+FORD|Mustang lub Focus
+FORD|Harrison
+FORD|taśma produkcyjna
+FRED|bliźniak George'a
+FUGA|utwór Bacha
+FUKS|wygrana przypadkiem
+FUMY|stroić _
+FUNK|James Brown
+FURA|_, skóra i komóra
+GANG|_ Olsena
+GAPA|roztrzepana osoba
+GARB|_ wielbłąda
+GARB|_ Quasimoda
+GAŻA|honorarium aktora
+GAZA|do opatrunku
+GĘSI|Polacy nie _
+GĘSI|uratowały Rzym
+GIEZ|gryzie konie
+GLAN|but punka
+GLON|alga
+GNAT|kość dla psa
+GNAT|pistolet (slang)
+GNOM|brzydki karzełek
+GOLF|Volkswagen z dołkami
+GONG|koniec rundy
+GORE|krwawy gatunek horroru
+GÓRĄ|nasi _!
+GRAŃ|ostry grzbiet gór
+GREK|Zorba
+GREK|udawać _a
+GROG|rum z gorącą wodą
+GROM|polscy komandosi
+GRÓB|_ Nieznanego Żołnierza
+GRYF|szyjka gitary
+GRYF|herb Pomorza
+GRYZ|kęs
+GUMA|_ Turbo
+GUMA|złapana na drodze
+GUST|o nim się nie dyskutuje
+GWAR|hałas na targu
+HAFT|igłą na obrusie
+HAKA|taniec rugbystów
+HANS|_ Kloss
+HARC|popis na koniu
+HART|_ ducha
+HEJT|jad w komentarzach
+HERB|znak rodu
+HERB|Nałęcz lub Jastrzębiec
+HOLA|_, _! nie tak szybko
+HONG|_ Kong
+HUGO|Victor
+HUGO|gra telefoniczna w TV
+HULK|zielony z nerwów
+HUTA|Nowa w Krakowie
+HUTA|wytop stali
+IDEA|sieć przed Orange
+IKAR|skrzydła z wosku
+IMBA|afera w internecie
+IMIĘ|_ róży
+INDY|Jones w kapeluszu
+INFO|wiadomości (skrót)
+INKA|kawa zbożowa
+INNY|nie taki sam
+IRON|_ Man
+IRON|_ Maiden
+IRYS|cukierek ciągutka
+IWAN|_ Groźny
+IZBA|_ wytrzeźwień
+IZBA|_ przyjęć
+JAGA|Baba z chatki na nóżce
+JAJA|kurze w wytłaczance
+JARY|stary, ale _
+JAZZ|Stańko i Komeda
+JAŹŃ|własne ja
+JEEP|Wrangler
+JOJO|efekt po diecie
+JORK|piesek z kokardką
+JUTA|materiał na worki
+KAIN|brat Abla
+KADR|pojedyncze ujęcie
+KADŹ|w browarze
+KALI|ukraść krowę to dobrze
+KAMA|dopływ Wołgi
+KAPA|narzuta na łóżko
+KARB|nacięcie
+KARA|zbrodnia i _
+KARY|czarny koń
+KATE|_ Middleton
+KATE|_ Moss
+KĘPA|_ trawy
+KĘPA|Saska w Warszawie
+KICZ|jeleń na rykowisku
+KIEP|dureń (daw.)
+KIEP|papieros (pot.)
+KILO|tysiąc gramów
+KIŚĆ|_ winogron
+KITA|ogon wiewiórki
+KLAN|serial z Ryśkiem
+KLER|film Smarzowskiego
+KLIK|dźwięk myszki
+KLIN|wypity na kaca
+KLOC|_ drewna
+KLON|owca Dolly
+KLUB|_ Pickwicka
+KŁUĆ|_ w oczy
+KNOT|w świecy
+KNOT|kiepski film
+KNUT|bicz na poddanych cara
+KOBE|wołowina z Japonii
+KOBE|_ Bryant
+KOCI|_ łapki
+KOKO|_ Euro spoko
+KOŁO|_ ratunkowe
+KOŁO|_ podbiegunowe
+KORA|wokalistka Maanamu
+KOSA|narzędzie Śmierci
+KOSA|trafiła na kamień
+KREM|z filtrem na plażę
+KRÓL|_ Lew
+KRÓL|_ Midas
+KRUK|Nigdy już! (Poe)
+KRYM|półwysep z Jałtą
+KUBA|Wojewódzki
+KUKU|na muniu
+KUMA|chrzestna matka (daw.)
+KUPA|_ śmiechu
+KUSY|artysta z Rancza
+KWIT|_ na węgiel
+LADA|w sklepie
+LADA|radziecki samochód
+LADY|_ Gaga
+LADY|_ Pank
+LADY|_ Makbet
+LAIK|nie ma o tym pojęcia
+LANA|_ Del Rey
+LARA|miłość Żywago
+LARI|waluta Gruzji
+LARP|odgrywanie ról na żywo
+LECH|klub z Poznania
+LECH|_ Wałęsa
+LEJE|pada mocno
+LENA|rzeka Syberii
+LEON|zawodowiec z kwiatkiem
+LEWY|Robert na boisku
+LICO|twarz (daw.)
+LIFT|winda (ang.)
+LILA|jasny fiolet
+LIST|_ w butelce
+LOCH|_ Ness
+LONT|_ dynamitu
+LORA|wagon platforma
+LORD|_ Vader
+LORD|_ Byron
+LOTY|narciarskie w Planicy
+LOŻA|_ szyderców
+LOŻA|_ masonów
+LUFA|jedynka w dzienniku
+LUFA|_ czołgu
+LUFT|do _u
+LUIS|_ Figo
+LUKA|szpara
+LUKA|w pamięci
+LUMP|menel
+LWÓW|miasto Orląt
+ŁACH|szmata
+ŁAPA|noga misia
+ŁATA|na spodniach
+ŁATA|brat _
+ŁAWA|stół przed kanapą
+ŁAWA|_ przysięgłych
+ŁASY|_ na pochlebstwa
+ŁKAĆ|szlochać
+ŁONO|_ natury
+ŁUNA|blask pożaru
+ŁUPY|_ piratów
+ŁYKO|włókno z kory lipy
+ŁYSY|jak kolano
+ŁYSY|Księżyc (pot.)
+MACH|jeden to prędkość głosu
+MAJA|naga u Goi
+MANA|paliwo maga w grze
+MARA|sen _, Bóg wiara
+MARK|_ Twain
+MARK|_ Zuckerberg
+MARS|batonik z kosmosu
+MATT|_ Damon
+MGŁA|gubi się w niej jeżyk
+MIAŁ|_ węglowy
+MIAU|mówi kot
+MIKI|mysz Disneya
+MILE|_ widziany
+MISS|najpiękniejsza z szarfą
+MLEĆ|robić kawę w młynku
+MODA|wybieg i trendy
+MONA|_ Lisa
+MOPS|zmarszczony piesek
+MORD|zbrodnia
+MORO|wzór na mundurze
+MORS|kąpie się w przeręblu
+MOŻE|_ tak, _ nie
+MOTO|_cykl
+MOWA|_-trawa
+MYŚL|złota lub czarna
+MYTO|dawna opłata za przejazd
+NANA|kurtyzana u Zoli
+NASA|loty na Księżyc
+NASZ|mój i twój
+NEMO|gdzie jest _?
+NEWS|gorąca wiadomość
+NICK|imię w sieci
+NIKE|łyżwa na butach
+NIKE|nagroda literacka
+NIKT|żadna osoba
+NINA|_ Simone
+NOGA|piłka nożna (pot.)
+NORA|bohaterka Ibsena
+NOTA|od sędziego skoków
+NOWY|_ Rok
+NUDA|nic się nie dzieje, _
+OBAJ|jeden i drugi pan
+OBIE|jedna i druga
+OGAR|motorower z Bydgoszczy
+OGÓŁ|wszyscy razem
+OJOM|oddział dla ciężkich
+OKOP|żołnierski rów
+OLAF|_ Lubaszenko
+OLEJ|mieć _ w głowie
+OMAL|prawie
+OPAK|na _: odwrotnie
+OPAR|mgiełka nad bagnem
+OPAT|szef klasztoru
+OPÓR|stawiać _
+OPUS|magnum _
+ORAĆ|pracować pługiem
+ORAZ|i jeszcze
+ORDA|Złota _ Tatarów
+ORLI|_ nos
+OSAD|na dnie wina
+OTTO|_ von Bismarck
+OTÓŻ|_ to!
+OWAD|sześć nóg
+OZON|dziura nad Antarktydą
+OZÓR|wołowy w galarecie
+ÓSMY|_ pasażer Nostromo
+PADA|deszcz _
+PASY|zapnij _!
+PASY|przydomek Cracovii
+PAUL|_ McCartney
+PAUL|ośmiornica od typów
+PIĘĆ|_ palców dłoni
+PIŁA|horror z łamigłówkami
+PIŁA|miasto Staszica
+PINK|_ Floyd
+PIPI|siusiu
+PISK|myszy lub opon
+PITT|Brad
+PIUS|papież, _ XII
+PLIK|_ banknotów
+PLUS|sieć komórkowa
+PŁAT|mózgu lub mięsa
+PŁEĆ|piękna lub brzydka
+PŁUG|hamowanie na nartach
+PŁUG|orze pole
+POLE|_ minowe
+POLE|powierzchnia figury
+POLO|disco _
+POLO|mały Volkswagen
+POLO|sport na koniach
+PORA|najwyższa _
+PORA|roku lub obiadu
+POST|wpis na Facebooku
+PÓKI|_ co
+PRAĆ|_ brudy publicznie
+PRĘT|_ zbrojeniowy
+PRÓG|na gryfie gitary
+PRYM|wieść _
+PTAK|ma pióra i dziób
+PUCH|w kołdrze
+PULA|_ nagród
+PULS|lekarz mierzy na ręce
+PUMA|buty z kotem
+RAJD|_ Monte Carlo
+RAKI|turecka anyżówka
+RANT|krawędź naczynia
+RATY|zakup na _
+RAUT|eleganckie przyjęcie
+RDZA|zżera karoserię
+REDA|postój przed portem
+REJS|film z Himilsbachem
+RETY|o _!
+RĘCE|_ do góry!
+RĘCE|wszystkie _ na pokład
+RICK|barman z Casablanki
+ROGI|_ diabła
+ROMA|klub Tottiego
+ROSS|_ z Przyjaciół
+ROTA|Nie rzucim ziemi
+ROTA|tekst przysięgi
+RUCH|_ to zdrowie
+RUCH|kiosk z PRL
+RUDA|_ Śląska
+RUDA|_ żelaza
+RUDY|jak wiewiórka
+RUNO|złote _ Jazona
+RUNO|leśne z grzybami
+RURA|_ hydraulika
+RUTA|zioło na wianek
+RWAĆ|zęby lub kwiaty
+RYBA|milczeć jak _
+RYBA|psuje się od głowy
+RYBY|i dzieci głosu nie mają
+RYBY|luty-marzec w zodiaku
+RYDZ|lepszy _ niż nic
+RYMY|_ częstochowskie
+RYSA|na szkle
+RYZA|500 kartek papieru
+RZĄD|krzeseł w kinie
+RZĄD|premier i ministrowie
+RZEP|zapięcie w bucie
+RZEP|_ psiego ogona
+RZEŹ|masakra
+RZEC|powiedzieć
+RŻEĆ|śmiać się jak koń
+SAGA|_ o Wiedźminie
+SARA|żona Abrahama
+SAWA|ukochana Warsa
+SEAN|_ Connery
+SEAN|_ Penn
+SEJF|kasiarz go otwiera
+SEKS|_misja
+SENS|_ życia
+SERB|Novak Djoković
+SERW|zagrywka w tenisie
+SHOW|_ must go on
+SIAĆ|robi to rolnik wiosną
+SIEŃ|przedpokój w chacie
+SINY|kolor podbitego oka
+SKIN|łysy w glanach
+SKOK|na bank
+SLOW|_ motion
+SŁUP|_ wysokiego napięcia
+SŁUP|podstawiony właściciel
+SMOK|Smaug
+SMYK|malec
+SMYK|sklep z zabawkami
+SNOP|_ światła
+SOBA|gryczany makaron z Azji
+SODA|oczyszczona na zgagę
+SOLO|Han
+SONG|piosenka u Brechta
+SONY|PlayStation
+SPAĆ|_ jak zabity
+SPEC|fachura
+SPIS|_ treści
+SPIS|_ powszechny
+STAL|_ Mielec
+STAN|_ wojenny
+STAR|_ Wars
+STAR|_ Trek
+STAŻ|początek w firmie
+STEK|_ bzdur
+STEN|powstańczy pistolet
+STEP|Fred Astaire na scenie
+STOP|znak z ośmioma bokami
+STOP|żelaza z węglem
+STOS|dla czarownicy
+STOS|_ talerzy
+STÓJ|_, bo strzelam!
+STUK|do drzwi
+STYL|_ motylkowy
+STYK|na _
+SUKA|samica psa
+SUKA|policyjna (pot.)
+SUSZ|na kompot
+SWAT|komandosi w USA
+SWĄD|zapach spalenizny
+SZAŁ|_ zakupów
+SZAŁ|obraz Podkowińskiego
+SZEW|po operacji
+SZOT|lina do żagla
+SZUM|_ morza
+SZYB|winda w nim jeździ
+SZYB|_ naftowy
+ŚLAD|stopy w śniegu
+ŚLUZ|_ ślimaka
+ŚNIĆ|_ na jawie
+TABU|temat nie do ruszenia
+TABU|gra w zakazane słowa
+TACA|ksiądz zbiera na nią
+TANK|czołg
+TARA|dom Scarlett O'Hary
+TATA|_ Muminka
+TCHU|bez _
+TEZA|w rozprawce
+TEZA|do udowodnienia
+TINA|_ Turner
+TITO|marszałek Jugosławii
+TKAĆ|robić na krosnach
+TŁOK|w autobusie w szczycie
+TŁOK|w cylindrze silnika
+TŁUM|na koncercie
+TONI|idzie na dno
+TRIK|sztuczka magika
+TROP|wpaść na _
+TRUD|mozół
+TRUP|w szafie
+TRUP|_ ściele się gęsto
+TRYB|_ samolotowy
+TRYB|_ rozkazujący
+TRYL|ozdobnik w muzyce
+TRZY|tyle było świnek
+TUSZ|do rzęs
+TUSZ|fanfara
+TWÓJ|nie mój
+TYLE|_ mam do powiedzenia
+UBAW|kupa śmiechu
+UBÓJ|w rzeźni
+UFAĆ|wierzyć komuś
+UFNY|łatwowierny
+UJMA|plama na honorze
+UKOS|patrzeć z _a
+UMÓR|pić na _
+UMYĆ|_ ręce
+UNIA|lubelska z 1569
+UNIK|_ boksera
+UPIĆ|_ się na smutno
+URAZ|_ głowy
+UROK|rzucić _
+UZDA|w pysku konia
+VIVA|_ Las Vegas
+WALL|_ Street
+WARG|wilk z Tolkiena
+WARS|schabowy w pociągu
+WATA|_ cukrowa
+WAWA|stolica w skrócie
+WENA|natchnienie artysty
+WETO|liberum _
+WETO|_ prezydenta
+WIĄZ|drzewo liściaste
+WIEC|zgromadzenie Słowian
+WIJE|_ się jak piskorz
+WIKT|_ i opierunek
+WINA|moja _, moja _
+WINO|_, kobiety i śpiew
+WIST|gra karciana Anglików
+WLEC|ciągnąć po ziemi
+WŁOS|dzielić na czworo
+WOAL|zasłona przy kapeluszu
+WOLA|ostatnia _
+WOLA|dzielnica Warszawy
+WOLE|powiększona tarczyca
+WOSK|leje się w andrzejki
+WPIS|do pamiętnika
+WRAK|Titanic na dnie
+WUEF|lekcja w dresie
+WYGA|stary _
+WZÓR|E = mc²
+WZÓR|do naśladowania
+YORK|New _
+ZBIR|oprych
+ZBÓJ|Janosik
+ZDUN|stawia piece
+ZEBU|wół z garbem
+ZERO|_ absolutne
+ZGON|śmierć w papierach
+ZIOM|kumpel rapera
+ZŁOM|skup metalu
+ZNAĆ|_ na pamięć
+ZNÓW|jeszcze raz
+ZRYW|nagły wysiłek
+ZUCH|mały harcerz
+ZWIS|_ męski
+ZWÓJ|_ papirusu
+ŻBIK|leśny kuzyn kota
+ŻBIK|kapitan z komiksu
+ŻUBR|piwo z puszczą
+ŻUPA|kopalnia soli (daw.)
+OKUP|żądanie porywacza
+RACA|dymi na trybunach
+TYNK|odpada ze ściany
+UKAZ|rozkaz cara
+ZIĄB|przenikliwe zimno
+ZLOT|_ gwiaździsty motocykli
+ŻWIR|w akwarium i betonie
+ŻYRO|podpis na wekslu
+SKUP|butelek lub złomu
+WZÓR|_ chemiczny
+ZWÓJ|_ drutu
+ZŁÓŻ|_ podpis tutaj
+UGÓR|leży odłogiem
+KUTY|_ na cztery nogi
+SŁÓJ|na ogórki
+SŁÓJ|w pniu drzewa
+TĘDY|którędy? _
+KĘPY|trawy na łące
+WNYK|pułapka kłusownika
+ŁZAWY|_ melodramat
+AFISZ|_ na słupie
+AGAWA|roślina na tequilę
+AGENT|_ 007
+AGENT|_ nieruchomości
+AGORA|rynek Aten
+AGORA|wydawca Wyborczej
+AKWEN|jezioro lub zatoka
+ALARM|budzi strażaków
+ALARM|w telefonie na rano
+ALIBI|podejrzany musi je mieć
+AMANT|filmowy pożeracz serc
+AMEBA|jednokomórkowiec
+ANIOŁ|dozorca z Alternatywy 4
+ANION|ujemny jon
+AORTA|główna tętnica
+APACZ|Winnetou
+APACZ|śmigłowiec bojowy
+ARRAS|dywan na ścianie Wawelu
+ASTMA|z inhalatorem w kieszeni
+ASTRA|Opel
+ADRES|ulica i numer
+ADRES|www
+AFERA|_ Rywina
+AFERA|skandal
+AKORD|praca na sztuki
+AKTOR|Oscar mu się marzy
+ALOHA|hawajskie cześć
+ANTYK|epoka Homera
+ANTYK|stara komoda
+APORT|pies przynosi patyk
+AREAŁ|powierzchnia pól
+ATENY|pierwsza olimpiada, 1896
+AUDYT|kontrola w firmie
+AUDIO|dźwięk bez wideo
+AZTEK|ofiara Corteza
+BABEL|wieża do nieba
+BAŃKA|_ mydlana
+BAŃKA|milion (pot.)
+BANAŁ|oklepana prawda
+BANDA|_ zbójów
+BANDA|otacza lodowisko
+BANJO|gitara z country
+BARKA|ulubiona pieśń papieża
+BARKA|dom na Tamizie
+BARON|tytuł Münchhausena
+BARWA|czerwona lub zielona
+BATIK|wzór na tkaninie z wosku
+BATON|Mars lub Snickers
+BAWIĆ|_ się w chowanego
+BĄBEL|po oparzeniu
+BELKA|_ stropowa
+BELKA|premier i podatek
+BERNO|stolica z niedźwiedziami
+BERŁO|w ręku króla
+BERYL|zielony to szmaragd
+BIADA|_ mi!
+BICIE|_ serca
+BICIE|_ rekordu
+BIDET|obok sedesu
+BIEDA|_ aż piszczy
+BITWA|_ pod Grunwaldem
+BITWA|_ o Anglię
+BIWAK|noc pod namiotem
+BLADY|_ jak ściana
+BLASK|_ księżyca
+BLINY|rosyjskie placki
+BLOND|kolor włosów Barbie
+BLUES|_ z Delty Missisipi
+BOLEK|brat Lolka
+BONGO|bębenki kubańskie
+BONUS|premia
+BOREM|_, lasem (dawniej)
+BORYS|_ Szyc
+BORYS|_ Jelcyn
+BOSAK|hak strażaka
+BOSKI|_ Diego Maradona
+BÓJKA|na szkolnym boisku
+BRAWA|dla tej pani!
+BREJA|roztopiony śnieg
+BRUDY|prać je we własnym domu
+BRYJA|rozgotowana papka
+BRYŁA|sześcian lub kula
+BRYZA|wiatr od morza
+BRZEG|rzeki lub szklanki
+BUBEL|wadliwy towar
+BUDKA|_ telefoniczna
+BUDKA|dla szpaków
+BUFET|szwedzki stół
+BUFON|nadęty pyszałek
+BUJAĆ|_ w obłokach
+BUJDA|_ na resorach
+BULLA|pismo papieża
+BURDA|awantura w barze
+BURSA|internat
+BURSA|miasto w Turcji
+BUŁAT|krzywa szabla
+BUTLA|z tlenem dla nurka
+BUZIA|dziecięca twarz
+BYDŁO|krowy i byki
+BYWAĆ|_ w teatrze
+CACKO|_ filigranowe
+CAŁUN|_ turyński
+CELNY|strzał w dziesiątkę
+CENNY|bardzo drogi
+CHAOS|kompletny bałagan
+CHAŁA|marny film
+CHART|najszybszy pies
+CHLEW|dom świń
+CHŁOP|z kosą na wsi
+CHŁÓD|z piwnicy
+CHROM|metal na zderzaku
+CHUDY|jak patyk
+CHWAT|odważny zuch
+CHWYT|_ judoki
+CHORY|leży z gorączką
+CIECZ|woda lub rtęć
+CIERŃ|w koronie Chrystusa
+CIAPA|niezdara
+CORAZ|_ bliżej święta
+CUDNY|prześliczny
+CWANY|jak lis
+CYTAT|w cudzysłowie
+CYWIL|nie żołnierz
+CZAPA|futrzana na mróz
+CZARA|_ ognia (Potter)
+CZARA|_ goryczy
+CZARY|_-mary
+CZART|bies z piekła
+CZASY|dawne lub gramatyczne
+CZCIĆ|_ pamięć bohaterów
+CZERŃ|kolor węgla
+CZOŁG|Rudy 102
+CZTERY|_ pory roku Vivaldiego
+ĆWIEK|zabić komuś _a
+DACZA|dom letni Rosjan
+DANIE|_ dnia
+DARMO|za nic
+DAWCA|_ krwi
+DAWID|pokonał Goliata
+DAWID|marmur Michała Anioła
+DAWKA|_ leku
+DAWNO|_, _ temu…
+DAWNY|były
+DATEK|grosz do puszki
+DEBET|minus na koncie
+DERBY|Wisła - Cracovia
+DERKA|gruby koc
+DESEŃ|wzór na tkaninie
+DIABLO|gra z piekła
+DIODA|świeci w pilocie
+DIUNA|powieść o Arrakis
+DŁUGI|_ i krótki
+DOBRO|_ zwycięża zło
+DODAĆ|_ dwa do dwóch
+DOLNY|_ Śląsk
+DONOS|anonim na sąsiada
+DRAKA|awantura (pot.)
+DRAMA|kłótnia w sieci
+DROGA|_ Mleczna
+DRUGI|srebrny medalista
+DUBEL|scena powtórzona
+DUKAT|złota moneta
+DUMNY|jak paw
+DUPEK|walet (pot.)
+DUREŃ|głupiec
+DUSIĆ|_ mięso z cebulą
+DUSZA|_ nieśmiertelna
+DUSZA|w żelazku
+DYCHA|dziesięć złotych
+DYKTA|cienka sklejka
+DYMKA|cebula na wiosnę
+DYSZA|_ silnika rakiety
+DZBAN|do czasu wodę nosi
+DZIAŁ|w sklepie lub gazecie
+DZIDA|broń Zulusa
+DZICZ|hałaśliwa hołota
+DZIEŃ|_ Matki
+DZIKI|_ Zachód
+DZIWO|o _!
+EBOLA|groźny wirus z Afryki
+EDYKT|_ mediolański
+EFEKT|_ motyla
+EFEKT|_ cieplarniany
+EGIDA|tarcza Ateny
+EKIPA|_ remontowa
+ELEKT|wybrany, nieurzędujący
+ELITA|śmietanka
+ELTON|_ John
+EMAUS|odpust w Krakowie
+ERATO|muza poezji miłosnej
+ESTER|pachnący związek
+FACET|gość (pot.)
+FAJKA|_ Sherlocka Holmesa
+FAJNY|spoko
+FAŁDA|_ na brzuchu
+FAŁSZ|na karaoke
+FANKA|piszczy pod sceną
+FARBA|do ścian lub włosów
+FARMA|_ wiatrowa
+FARMA|z krowami w USA
+FAUNA|flora i _
+FENIG|setna marki
+FERMA|_ kurza
+FIBRA|włókno
+FIKUS|w doniczce u babci
+FILAR|podpiera strop
+FILARY|_ Ziemi (Follett)
+FILET|ryba bez ości
+FILIP|wyskoczył z konopi
+FIZYK|Einstein lub Hawking
+FLESZ|błysk aparatu
+FLORA|roślinność
+FLORA|bogini kwiatów
+FLOTA|okręty wojenne
+FLOTA|kasa (pot.)
+FORUM|_ Romanum
+FORUM|dyskusje w sieci
+FRONT|_ atmosferyczny
+FRONT|_ wschodni
+FRYGA|wirujący bąk
+FUCHA|robota na boku
+FURIA|szał gniewu
+FURIA|Szczerbatek: Nocna _
+GADAĆ|_ jak najęty
+GADKA|_ szmatka
+GALON|miara w USA
+GALOP|szybki bieg konia
+GAŁKA|_ lodów
+GAŁKA|_ muszkatołowa
+GAŁĄŹ|na niej wrona
+GANEK|przed drzwiami dworku
+GAPIĆ|_ się w sufit
+GARDA|_ bokserska
+GARDA|największe jezioro Włoch
+GARŚĆ|_ orzechów
+GATKI|majtki
+GAWRA|zimowy dom misia
+GENOM|całe DNA organizmu
+GETTO|powstanie z 1943
+GINĄĆ|umierać
+GLEBA|ziemia rolnika
+GLEBA|upadek (pot.)
+GŁĄB|_ kapuściany
+GMINA|wójt nią rządzi
+GNIDA|jajko wszy
+GOGLE|na nosie narciarza
+GOLIĆ|_ brodę
+GOLEM|gliniak z Pragi
+GONIĆ|_ króliczka
+GOTYK|ostre łuki i witraże
+GRACZ|komputerowy lub giełdowy
+GRANT|pieniądze na badania
+GROŹNY|car Iwan _
+GRONO|_ pedagogiczne
+GROZA|dreszcz w horrorze
+GRUDA|zmarznięta ziemia
+GRUPA|_ krwi
+GRUPA|_ wycieczkowa
+GRYŹĆ|_ paznokcie
+GUANO|nawóz ptasi
+GUAWA|owoc tropikalny
+GUŁAG|obozy u Sołżenicyna
+GUSŁA|dawne czary
+GWASZ|farba lub obraz
+GWINT|na śrubie
+GWINT|gra z Wiedźmina
+GZYMS|gołąb na nim siada
+HAITI|sąsiad Dominikany
+HAŁAS|_ w stołówce
+HAŁDA|góra na Śląsku
+HAŃBA|wielki wstyd
+HAPPY|_ end
+HARDY|dumny i nieugięty
+HAREM|żony sułtana
+HASAĆ|_ po łące
+HEBAN|czarne drewno
+HEBEL|struga deski
+HEJKA|cześć!
+HENNA|do brwi
+HEROS|Herkules
+HINDI|język w New Delhi
+HIPIS|dziecko kwiat
+HOJNY|nie żałuje grosza
+HORDA|_ Tatarów
+HUMUS|próchnica w glebie
+HYDRA|odrastały jej głowy
+HYDRA|_ z Lerny
+IDEAŁ|_ sięgnął bruku
+IGRAĆ|_ z losem
+ILOŚĆ|ile sztuk?
+INTER|_ Mediolan
+ISKRA|_ z ogniska
+ISKRA|samolot szkolny
+ISLAM|religia Mahometa
+ISTNY|_ cud
+IZYDA|żona Ozyrysa
+JADAĆ|_ w barze mlecznym
+JAKUB|_ i jego drabina
+JAŁTA|Wielka Trójka, 1945
+JASNA|_ Góra
+JASNE|_, że tak!
+JASNO|jest w dzień
+JASYR|niewola tatarska
+JATKA|sklep mięsny
+JATKA|rzeź
+JAWNY|nieukryty
+JAZDA|_ bez trzymanki
+JĄDRO|_ atomu
+JĄDRO|_ Ziemi
+JEDEN|_ za wszystkich
+JĘDZA|zła baba
+JĘZOR|_ lodowca
+JOKER|zastąpi każdą kartę
+JOULE|James od energii
+JUMBO|_ Jet
+JURTA|dom Mongoła
+JUTRO|dzień po dziś
+KACYK|lokalny władca
+KADET|uczeń szkoły wojskowej
+KAFAR|wbija pale
+KAFEL|na ścianie łazienki
+KAFKA|autor Procesu
+KALKA|kopiuje pismo
+KAMEA|płaskorzeźba w broszce
+KAMYK|w bucie
+KANOE|łódka Indian
+KANON|śpiew na głosy
+KANON|_ lektur
+KAPEĆ|na nodze w domu
+KARMA|dla psa
+KARMA|_ wraca
+KAROL|_ Wojtyła
+KAROL|_ Marks
+KASTA|bramini
+KAZAĆ|dać polecenie
+KĄCIK|_ czytelniczy
+KĄPAĆ|myć w wannie
+KĄSEK|smaczny _
+KIBEL|toaleta (pot.)
+KIEŁB|mieć _ie we łbie
+KIRKA|czarodziejka z Odysei
+KLAPA|fiasko
+KLAPA|_ marynarki
+KLATA|pierś kulturysty
+KLIKA|sitwa
+KLOSZ|na lampie
+KLOPS|kłopot (pot.)
+KŁAKI|kocie na swetrze
+KŁODA|ścięty pień drzewa
+KŁUS|między stępem a galopem
+KMIEĆ|bogaty chłop
+KNYSZA|wrocławski kebab
+KOCUR|gruby Garfield
+KOCYK|na piknik
+KOBZA|instrument Kozaka
+KOKON|dom gąsienicy
+KOLIA|diamenty na szyi
+KOLKA|kłuje w boku
+KOLEŚ|kumpel
+KOMIK|rozśmiesza ze sceny
+KONEW|duże naczynie na wodę
+KONGO|rzeka i dwa państwa
+KONGA|bęben i taniec
+KONNO|jedzie kowboj
+KOPIA|z ksero
+KOPIA|broń husarza
+KORBA|do silnika
+KORBA|szajba
+KOREK|od szampana
+KOREK|na autostradzie
+KOSIĆ|_ trawę
+KOŚCI|_ zostały rzucone
+KÓŁKO|_ i krzyżyk
+KRAŚĆ|zabierać cudze
+KRASA|uroda (daw.)
+KREDO|wyznanie wiary
+KREPA|marszczona bibułka
+KRĘGI|w zbożu
+KROKI|_ milowe
+KRUPY|kasza z jęczmienia
+KRYPA|stara łódź
+KRYZA|kołnierz Szekspira
+KSERO|odbitka
+KSYWA|pseudonim
+KUDŁY|niesforne włosy
+KUJON|prymus wkuwający
+KULIG|sanie z pochodniami
+KULKA|_ mocy
+KULKA|_ łożyska
+KUFER|na posag
+KUPIĆ|_ kota w worku
+KUPNO|sprzedaż i _
+KUPON|_ rabatowy
+KURAŻ|odwaga
+KURSY|_ walut
+KUSIĆ|namawiać do grzechu
+KUTIA|pszenica z makiem
+KWITA|i _!
+KWOKA|siedzi na jajach
+KWOTA|_ do zapłaty
+LARWA|gąsienica
+LASKA|_ dziadka
+LASKA|_ marszałka Sejmu
+LASSO|_ kowboja
+LATEM|jedzie się nad morze
+LEGAT|wysłannik papieża
+LEGIA|_ Warszawa
+LEGIA|_ Cudzoziemska
+LEDWO|prawie nie
+LENNO|ziemia od seniora
+LETNI|_ obóz
+LICHO|nie śpi
+LICHY|marny
+LIMBA|sosna z Tatr
+LISZT|Franciszek, pianista
+LIZAĆ|_ znaczek
+LOBBY|grupa nacisku
+LOKAJ|otwiera drzwi hrabiemu
+LOKAL|bar lub mieszkanie
+LOLEK|brat Bolka
+LOTTO|szóstka z kuponu
+LUBIĆ|dać lajka
+LUMEN|jednostka światła
+LUPIN|włamywacz Arsène
+LUPIN|wilkołak z Hogwartu
+LUZIK|spoko, _
+LUŹNY|nieobcisły
+LUNCH|posiłek w korpo
+ŁAPAĆ|_ stopa
+ŁAJBA|stara łódka
+ŁAJZA|włóczęga
+ŁAPKA|_ na myszy
+ŁAPKA|_ w górę
+ŁASKA|wielka mi _!
+ŁATEK|pies w czarne plamy
+ŁĄCZE|_ internetowe
+ŁOMOT|spuścić komuś _
+ŁOWCA|_ androidów
+ŁOWCA|_ nagród
+ŁOWIĆ|_ ryby
+ŁÓDKA|_ wiosłowa
+ŁUPIĆ|_ orzechy
+ŁYKAĆ|_ tabletki
+ŁYSKA|czarny ptak wodny
+MACHO|twardziel z torsem
+MACKI|_ ośmiornicy
+MADEJ|jego łoże to tortury
+MAFIA|Ojciec chrzestny
+MAGMA|lawa przed erupcją
+MAGOT|małpa z Gibraltaru
+MAJOR|między kapitanem a ppłk.
+MAJTY|gacie
+MALEC|brzdąc
+MALWA|wysoki kwiat przy chacie
+MAMBO|_ No. 5
+MAMIĆ|zwodzić
+MAMUT|Maniek, kumpel leniwca
+MANNA|z nieba dla Izraelitów
+MARKA|dawna waluta Niemiec
+MARNY|kiepski
+MARSZ|_ Mendelssohna
+MARSZ|_ do łóżka!
+MARTA|_ i Maria z Betanii
+MARIA|_ Curie
+MASAJ|pasterz z Kenii
+MASON|członek loży
+MATKA|_ Polka
+MATKA|_ chrzestna
+MATKA|_ Teresa
+MATMA|lekcja z równaniami
+MATOŁ|głupek (pot.)
+MAZDA|auto z Hiroszimy
+MEDIA|prasa, radio, TV
+MEDYK|lekarz
+MEKKA|cel pielgrzymki
+MELBA|lody z brzoskwinią
+MENEL|spod sklepu
+MESSI|Leo z Argentyny
+METAN|gaz kopalniany
+METAL|żelazo lub złoto
+METAL|głośny rock
+METKA|z ceną na ubraniu
+MIANO|imię
+MIECH|dmucha w kuźni
+MIĘSO|weganin go nie je
+MIKST|debel mieszany
+MIKRO|przeciwieństwo makro
+MILAN|AC z San Siro
+MINĄĆ|przejść obok
+MINUS|jeden do temperatury
+MISJA|_ Apollo 11
+MISJA|zadanie agenta
+MIRRA|dar Trzech Króli
+MISTRAL|wiatr z Prowansji
+MIŁOŚĆ|_ ci wszystko wybaczy
+MŁODA|panna w welonie
+MNIAM|smaczne!
+MNOGI|bardzo liczny
+MOCNY|jak Pudzian
+MODEM|piszczał przy internecie
+MODEL|na wybiegu
+MODNY|na czasie
+MODRY|niebieski
+MONET|malarz lilii wodnych
+MORAŁ|na końcu bajki
+MORDA|pysk
+MOTAĆ|plątać
+MOTEK|_ wełny
+MOTYW|_ zbrodni
+MUGOL|bez magii u Pottera
+MUMINEK|troll Tove Jansson
+MUTRA|nakrętka
+MYCIE|_ zębów
+MYCKA|na głowie rabina
+MYLIĆ|_ krok
+NABAB|hinduski bogacz
+NABÓJ|w magazynku
+NAGAR|na świecy
+NAGŁY|_ zwrot akcji
+NAJEM|_ mieszkania
+NAKAZ|skrętu w prawo
+NALOT|_ policji
+NALOT|na języku
+NAPAD|_ na bank
+NAPAD|_ śmiechu
+NAPAR|z rumianku
+NAPIS|na koszulce
+NAPÓJ|cola lub sok
+NARÓD|obywatele kraju
+NAUKA|w szkole
+NIECO|trochę
+NIEUK|leń z jedynkami
+NIEMY|_ film
+NINJA|żółw z mieczem
+NISKO|przy ziemi
+NISZA|wnęka
+NISZA|_ rynkowa
+NIŻEJ|piętro pod nami
+NOGAT|rzeka Malborka
+NOKIA|3310
+NOMADA|koczownik
+NOSEK|_ jak guziczek
+NOSIĆ|_ plecak
+NOSZE|_ ratowników
+NOTKA|krótki zapisek
+NUDNO|gdy nie ma co robić
+NUDNY|_ wykład
+NUREK|z butlą na plecach
+NYLON|na rajstopy
+OASIS|bracia Gallagher
+OBAMA|Barack
+OBIEG|_ krwi
+OBJAW|gorączka lub katar
+OBŁĘD|szaleństwo
+OBOJE|on i ona
+OBRĘB|_ ewidencyjny
+OBRÓT|_ baletnicy
+OBWÓD|koła lub drukowany
+OCHRA|żółty barwnik
+OCENA|szóstka
+OCZKO|w głowie tatusia
+ODBYĆ|_ karę
+ODDAĆ|_ książkę do biblioteki
+ODLOT|_ bocianów
+ODLOT|super zabawa
+ODLEW|z gipsu
+ODPAD|w koszu
+ODWET|zemsta
+ODWYK|od nałogu
+ODZEW|hasło i _
+OGNIK|_ błędny
+OGROM|wielka ilość
+OHYDA|wstrętne!
+OKOŁO|mniej więcej
+OKRĘG|_ wyborczy
+OKLEP|na _: bez siodła
+OLIWA|skropi nią sałatkę Grek
+OLSZA|drzewo nad wodą
+OPIUM|z maku
+OPIUM|_ w rosole
+OPIUM|dla mas
+OPIAT|morfina
+OPAŁY|tarapaty
+OPOKA|_, na której zbuduję
+OPCJA|do wyboru
+ORGAN|serce lub wątroba
+ORŁOŚ|prezenter Maciej
+ORION|gwiazdozbiór z pasem
+ORLIK|boisko przy szkole
+OSAKA|miasto w Japonii
+OSIEM|_ nóg pająka
+OSIKA|drży jak liść
+OSKAR|_ Kolberg
+OSKAR|dobosz u Grassa
+OSTĘP|_ leśny
+OSTRY|_ nóż
+OTWÓR|dziura
+OWSIK|pasożyt u dzieci
+PACHA|pod nią termometr
+PADOK|wybieg dla koni
+PAJAC|błazen
+PAJDA|gruba kromka
+PALCE|_ lizać!
+PALIĆ|_ gumę
+PAŁKA|_ policyjna
+PANEL|_ słoneczny
+PANNA|znak zodiaku
+PAPUĆ|ciepły kapeć
+PARKA|kurtka z kapturem
+PARKA|przędła nić życia
+PARNO|jak przed burzą
+PARÓW|wąwóz
+PASAT|stały wiatr
+PASEK|czerwony na świadectwie
+PASJA|_ według Gibsona
+PASJA|hobby
+PASMO|_ górskie
+PATIO|dziedziniec w Hiszpanii
+PATOS|podniosły ton
+PATYK|do ogniska
+PAUZA|między piosenkami
+PAZUR|_ kota
+PCHAĆ|_ wózek
+PEŁEN|_ wrażeń
+PELET|opał z trocin
+PEPSI|rywalka Coli
+PESEL|numer z datą urodzenia
+PESTO|zielony sos z bazylii
+PETIT|drobny druk
+PETRA|różowe miasto Jordanii
+PĘCAK|kasza na krupnik
+PĘTAK|smarkacz
+PIACH|w bucie po plaży
+PIANA|bita z białek
+PIĄTEK|trzynastego: pech
+PIĄTEK|kompan Robinsona
+PICIE|w bidonie
+PIJAK|Mały Książę go spotkał
+PIKLE|ogórki w occie
+PINIA|sosna z Włoch
+PISAK|_ kolorowy
+PISMO|_ obrazkowe
+PISAĆ|_ na Berdyczów
+PIWKO|po pracy
+PLAGA|_ szarańczy
+PLEŚŃ|na starym chlebie
+PLISA|na spódnicy
+PLOTY|u fryzjera
+PLUSZ|futerko misia
+PLUSK|skok do wody
+PŁACA|_ minimalna
+PŁOZA|_ sań
+PŁUCO|lewe lub prawe
+PNIAK|zostaje po drwalu
+POBÓR|do wojska
+POBYT|w sanatorium
+PODŁY|nikczemny
+POGOŃ|_ Szczecin
+POGOŃ|herb Litwy
+POJĄĆ|zrozumieć
+POKAZ|_ mody
+POKAZ|_ lotniczy
+POLAK|_ potrafi
+POMPA|w piwnicy po powodzi
+PONCZ|z owocami na przyjęciu
+POPIS|_ umiejętności
+POPĘD|_ płciowy
+POSAG|wnosi go panna młoda
+POSĄG|_ Dawida
+POSEŁ|w sejmie głosuje
+POTEM|nie teraz
+POWAB|czar kobiety
+POWÓD|pozywa w sądzie
+POWÓJ|pnący chwast
+POWÓZ|kareta
+POZEW|o rozwód
+POŻAR|gaszą go strażacy
+PÓJŚĆ|_ na całość
+PÓŹNY|_ wieczór
+PRACE|_ domowe
+PRAWO|_ Archimedesa
+PRAWY|przeciwny do lewego
+PRIMA|_ aprilis
+PRIMA|_balerina
+PROCH|_ strzelniczy
+PROZA|_ życia
+PRÓBA|_ generalna
+PRÓBA|_ czasu
+PRZEĆ|_ na szkło
+PRZED|_ i po
+PRZÓD|nie tył
+PSALM|_ Dawida
+PSIAK|mały kundelek
+PTASI|_e radio (Tuwim)
+PUDER|na nos
+PUDŁO|_ kartonowe
+PUKAĆ|_ w niemalowane drewno
+PULPA|_ pomidorowa
+PUŁAP|sufit
+PUPIL|ulubieniec pani
+PUSTY|_ śmiech
+PYTAĆ|_ o godzinę
+PYTIA|wróżka z Delf
+QUEEN|zespół Mercury'ego
+RABAN|harmider
+RABUŚ|okrada bank
+RACJA|_ stanu
+RADCA|_ prawny
+RADNY|zasiada w gminie
+RADON|gaz z piwnic
+RANGA|stopień
+RANIĆ|zadawać ból
+RANNY|_ ptaszek
+RAZEM|wspólnie
+RĄCZY|_ rumak
+RDZEŃ|_ kręgowy
+RDZEŃ|_ reaktora
+REIKI|japońska terapia dłońmi
+REJON|lekarski lub okręg
+REMIK|gra w karty
+RENTA|dla niezdolnych do pracy
+RETOR|Cyceron
+RETRO|w stylu lat 60.
+REWIA|_ na lodzie
+REWIR|teren kelnera
+REŻIM|_ dyktatora
+ROBAK|w jabłku
+ROBAK|ksiądz z Soplicowa
+ROBIĆ|_ swoje
+ROBIN|_ Hood
+ROBIN|partner Batmana
+ROLKA|_ papieru
+ROLKI|buty na kółkach
+ROSŁY|wysoki i barczysty
+RÓWNO|nie mieć _ pod sufitem
+RÓWNY|_ gość
+RÓŻNY|inny
+RÓZGA|dla niegrzecznych
+RUINA|_ zamku
+RULON|zwinięty plakat
+RUMAK|koń rycerza
+RUMUN|_ z Bukaresztu
+RUNDA|_ bokserska
+RURKA|z kremem
+RYBKA|złota od życzeń
+RYNEK|_ w Krakowie
+RYWAL|konkurent
+RZECZ|_pospolita Polska
+RZĘSA|na powiece
+RZĘSA|zielona na stawie
+SABAT|_ czarownic
+SABOT|drewniany but Holendra
+SADŁO|obrasta nim leń
+SADZA|w kominie
+SALDO|stan konta
+SALWA|_ honorowa
+SAMBO|rosyjska walka
+SATYR|kosmaty kompan Dionizosa
+SCENA|_ balkonowa w Weronie
+SEANS|_ filmowy
+SEDNO|_ sprawy
+SEKTA|z guru
+SEPIA|kolor starych zdjęć
+SEREK|_ homogenizowany
+SERIA|_ z automatu
+SERIO|na poważnie
+SETER|irlandzki pies
+SEZON|serialu lub ogórkowy
+SFERA|_ budżetowa
+SFORA|_ psów gończych
+SIDŁA|na zwierzynę
+SIKAĆ|robić siusiu
+SILOS|zbiornik na zboże
+SINUS|w trygonometrii
+SKALA|_ Richtera
+SKALP|trofeum Indianina
+SKAUT|zagraniczny harcerz
+SKAZA|na diamencie
+SKECZ|_ kabaretowy
+SKĄPY|jak Harpagon
+SKŁAD|_ drużyny
+SKŁAD|_ węgla
+SKORO|jeżeli już
+SKORY|_ do bójki
+SKRAJ|_ lasu
+SKRĘT|papieros zwijany
+SKRÓT|przez park
+SKWER|zieleń w mieście
+SLANG|mowa młodzieży
+SŁOTA|jesienny deszcz
+SŁONO|zapłacić _
+SŁUGA|dwóch panów (Goldoni)
+SŁUCH|zmysł muzyka
+SMOŁA|w piekielnym kotle
+SMREK|świerk u górali
+SMRÓD|_ skunksa
+SMUGA|za odrzutowcem
+SMUTA|czas Samozwańca
+SOBÓR|_ watykański
+SOCHA|drewniany pług
+SONDA|_ uliczna
+SONDA|Voyager
+SONAR|uszy okrętu podwodnego
+SOPEL|zwisa zimą z dachu
+SPORY|dość duży
+SPUST|naciska go snajper
+SPAŚĆ|_ z krzesła
+SROGI|surowy
+STAĆ|_ jak słup soli
+STAŁY|_ klient
+STARE|_, dobre czasy
+START|do biegu, gotowi, _!
+STORY|zasłony
+STRAŻ|_ Graniczna
+STRUP|na kolanie
+STRYJ|_ek zamienił siekierkę
+STWÓR|z bagien
+STYKS|rzeka umarłych
+SUKNO|zielone na stole do gry
+SUCHY|jak pieprz
+SUPEŁ|na sznurówce
+SUPER|_ Mario
+SURMA|trąbka wojenna
+SUROWY|_ befsztyk
+SWOJE|robić _
+SYFON|pod zlewem
+SYFON|na wodę sodową
+SYJON|wzgórze Jerozolimy
+SYNEK|_ mamusi
+SYNOD|zjazd biskupów
+SYPAĆ|_ żartami z rękawa
+SYPAĆ|zdradzać kumpli
+SYZYF|ciągle pcha głaz
+SZAJS|tandeta
+SZEJK|bogacz z ropą
+SZEŚĆ|oczek na kostce
+SZLAM|maź na dnie
+SZLEM|wielki w tenisie
+SZLIF|_ brylantowy
+SZMAL|forsa
+SZMER|_ nad sercem
+SZNUR|_ samochodów
+SZOPA|na narzędzia
+SZPIC|ostry czubek
+SZPIC|puszysty pies
+SZPIK|w kości
+SZPON|_ orła
+SZTAB|_ kryzysowy
+SZWED|Zlatan
+SZYBA|w oknie
+SZYFR|do sejfu
+SZYLD|nad sklepem
+SZYNK|karczma
+ŚCIEG|_ krzyżykowy
+ŚCIEK|w rurze
+ŚCISK|w autobusie
+ŚLEPY|_ zaułek
+ŚLINA|_ psa Pawłowa
+ŚLUZA|na kanale
+ŚMIEĆ|papierek na chodniku
+ŚRODA|po wtorku
+ŚRODEK|_ tarczy
+ŚPIĄCA|_ królewna
+ŚWIĄD|chęć drapania
+ŚWIST|_ bata
+TABOR|obóz husytów z wozów
+TABUN|_ dzikich koni
+TAJNY|_ agent
+TALAR|dawna moneta
+TALIB|bojownik z Afganistanu
+TALON|na paliwo
+TALON|_ na balon
+TANIO|w promocji
+TAPER|grał do niemego kina
+TARGI|_ książki
+TAROT|karty wróżki
+TATUŚ|kochany ojciec
+TEKST|_ piosenki
+TEMPO|allegro lub szybkie
+TEREN|_ budowy
+TERMY|rzymskie łaźnie
+TERAZ|_ albo nigdy
+TĘTNO|liczone na szyi
+TIARA|przydziału w Hogwarcie
+TŁUC|_ kotlety
+TOKAJ|wino z Węgier
+TOMIK|_ wierszy
+TOFFI|klei się do zębów
+TOPAZ|kamień szlachetny
+TOTEM|słup Indian
+TOWAR|na półce
+TRASA|_ koncertowa
+TRĄBA|_ słonia
+TREMA|przed występem
+TREŚĆ|_ książki
+TREND|nowa moda
+TROJE|_ dzieci
+TRUPA|_ cyrkowa
+TRZEĆ|_ marchewkę
+TRZEJ|_ muszkieterowie
+TULIĆ|_ dziecko
+TUMAN|_ kurzu
+TUPET|mieć czelność
+TUREK|mieszkaniec Ankary
+TURBO|doładowanie
+TUŁÓW|między głową a nogami
+TWARDY|orzech do zgryzienia
+TWIST|taniec z Pulp Fiction
+TYDZIEŃ|od środy do środy
+TYFUS|brzuszny lub plamisty
+TYKWA|bukłak z dyni
+TYŁEM|chodzi _ jak rak
+TYPEK|podejrzany _
+TYRAN|okrutny władca
+TYTUŁ|_ filmu
+UBIÓR|strój
+UBOGI|biedny
+UBRAĆ|_ choinkę
+UCIEC|_ z więzienia
+UCISK|_ klatki piersiowej
+UDANY|_ wieczór
+UGODA|zamiast procesu
+UKŁON|aktora po spektaklu
+UKŁAD|_ słoneczny
+UKRYĆ|schować
+UŁUDA|złudzenie
+UMIAR|zachować _
+UMOWA|z podpisami
+UMYSŁ|_ ścisły
+UPIÓR|_ w operze
+UPUST|rabat
+UPUST|_ krwi
+URODA|Miss Polonii
+URSUS|traktor
+URSUS|siłacz Ligii
+URWIS|łobuziak
+URWAĆ|_ guzik
+USIĄŚĆ|zająć krzesło
+USNĄĆ|zapaść w sen
+USTĘP|toaleta (daw.)
+USTKA|port na Pomorzu
+UŚPIĆ|_ czujność
+UTWÓR|_ muzyczny
+UWAGA|_, zły pies!
+VOLVO|szwedzkie auto
+VENOM|wróg Spider-Mana
+VERDI|autor Aidy
+VIPER|Dodge lub żmija
+WABIK|przynęta
+WAHAĆ|_ się
+WALOR|zaleta
+WAPNO|bielenie drzew
+WASAL|lennik
+WAŻKA|śmigłowiec nad stawem
+WAŻNY|istotny
+WAŻYĆ|_ sto kilo
+WĄTEK|_ główny serialu
+WĄTŁY|chuderlawy
+WBREW|_ rozsądkowi
+WCALE|ani trochę
+WDECH|_ i wydech
+WEJŚĆ|_ do środka
+WELUR|miękka tkanina kanapy
+WERWA|energia, zapał
+WEZYR|minister sułtana
+WĘDKA|na ryby
+WIARA|_ czyni cuda
+WIDEO|kasety VHS
+WIDMO|_ światła
+WIEKO|_ trumny
+WIEŚĆ|_ gminna niesie
+WIGOR|energia
+WINNY|oskarżony jest _
+WITAĆ|_ gości
+WIWAT|niech żyje!
+WIZJA|_ proroka
+WJAZD|do garażu
+WKRĘT|śruba do drewna
+WŁAZY|na studzienkach
+WODZE|_ fantazji
+WODNY|_ świat
+WOKÓŁ|dookoła
+WOLNO|_ jak żółw
+WOLNY|_ jak ptak
+WOŁAĆ|_ o pomoc
+WOREK|_ ziemniaków
+WOREK|_ treningowy
+WOŹNY|dzwonił w szkole
+WPAŚĆ|_ w poślizg
+WPŁYW|Księżyca na morze
+WRÓCIĆ|_ do domu
+WROTA|_ stodoły
+WRZÓD|_ żołądka
+WSPAK|od tyłu
+WSTAĆ|_ lewą nogą
+WSTĘP|_ wzbroniony
+WTEDY|nie teraz
+WYCIE|_ syreny
+WYDAĆ|_ resztę
+WYJŚĆ|_ na spacer
+WYJEC|list od pani Weasley
+WYKOP|dół pod fundament
+WYKAZ|lista
+WYLEW|_ rzeki
+WYLOT|z lotniska
+WYNOS|kawa na _
+WYPAD|_ za miasto
+WYPIĆ|_ do dna
+WYRAZ|słowo
+WYROK|_ sądu
+WYRWA|w murze
+WYSYP|_ grzybów
+WYŻEJ|szybciej, _, mocniej
+WZIĄĆ|_ byka za rogi
+WZORY|z fizyki
+WZLOT|_ i upadek
+WZROK|sokoli _
+WZWYŻ|skok _
+ZABÓR|pruski lub rosyjski
+ZADRA|w palcu
+ZAKAZ|_ parkowania
+ZAKON|_ templariuszy
+ZAKUP|_y w markecie
+ZALAĆ|_ sąsiada
+ZALEW|_ Szczeciński
+ZAMĘT|zamieszanie
+ZAMSZ|skóra na buty
+ZANIK|_ pamięci
+ZAPAS|_ paliwa
+ZAPIS|_ gry
+ZARYS|kontur
+ZASPA|_ śniegu
+ZATOR|korek na rzece
+ZAWAŁ|_ serca
+ZAWÓD|lekarz lub kucharz
+ZAWÓR|w rurze
+ZBIEG|_ okoliczności
+ZBIÓR|_ pusty
+ZDJĄĆ|_ buty
+ZDRÓJ|uzdrowisko
+ZDRÓW|_ jak ryba
+ZEFIR|ciepły wiatr
+ZENIT|nad głową
+ZENIT|_ sławy
+ZGAGA|pali w przełyku
+ZGODA|_ buduje
+ZGRAĆ|_ zdjęcia
+ZIMNY|_ jak lód
+ZJAWA|film z DiCaprio
+ZJEŚĆ|_ konia z kopytami
+ZŁUDA|miraż
+ZŁOTE|_ myśli
+ZMIEŃ|_ kanał
+ZMORA|nocna męka
+ZMOWA|_ milczenia
+ZMROK|po zachodzie słońca
+ZNICZ|_ olimpijski
+ZNANY|sławny
+ZOŁZA|wredna baba
+ZOMBI|żywy trup
+ZWADA|sprzeczka
+ZWIAD|patrol
+ZWROT|_ podatku
+ZWYKŁY|normalny
+ŻABOT|koronka pod szyją
+ŻARNA|mełły zboże
+ŻARTY|_ na bok
+ŻĄDŁO|_ pszczoły
+ŻĄDNY|_ krwi
+ŻĄDZA|_ pieniądza
+ŻERDŹ|długi drąg
+ŻETON|w kasynie
+ŻNIWA|w sierpniu
+ŻYCIE|_ jest piękne
+ŻYLAK|na łydce
+ŻYWOT|_ Briana
+ŻYWIĆ|karmić
+ŻWAWY|pełen energii
+BŁĄD|_ ortograficzny
+WŁAZ|do kanału
+BRYDŻ|karty dla czwórki
+BUREK|kundel z podwórka
+CYNIK|Diogenes
+CYNIK|kpi ze świętości
+COKÓŁ|podstawa pomnika
+DOWÓD|_ osobisty
+DRWAL|topór i krata
+DEMON|egzorcysta go wypędza
+FILTR|do kawy lub do zdjęć
+FREUD|kozetka i sny
+FOTKA|zdjęcie z telefonu
+GAZDA|gospodarz na Podhalu
+GERDA|szukała Kaja
+GMACH|duży budynek
+GWIZD|sędziego lub kibiców
+IMPAS|sytuacja bez wyjścia
+KOLBA|_ kukurydzy
+KOLBA|_ karabinu
+KRZYŻ|na Giewoncie
+KUKŁA|Marzanna
+LANCA|broń ułana
+ŁAZIĆ|włóczyć się
+MIRAŻ|złudzenie na pustyni
+MLECZ|przed dmuchawcem
+NASYP|_ kolejowy
+NETTO|na rękę
+BRUTTO|z podatkiem
+NUGAT|słodycz z Montélimar
+OPTYK|dobierze ci szkła
+ORNAT|ubrał się diabeł w _
+PALTO|dawny płaszcz
+SAPER|myli się tylko raz
+SITWA|klika
+SPRYT|_ lisa
+STYPA|po pogrzebie
+SZOSA|droga asfaltowa
+WATRA|ognisko harcerzy
+WIRAŻ|ostry zakręt
+ZGRYZ|aparat go prostuje
+RUSZT|na grillu
+URAZA|żal, który się chowa
+LUBIN|klub Zagłębie
+KONIN|węgiel i Warta
+KUTNO|bitwa nad Bzurą
+SANOK|autobusy Autosan
+TCZEW|most na Wiśle z 1857
+TYCHY|piwo i Fiat
+ŁOMŻA|nad Narwią
+GENUA|miasto Kolumba
+TURYN|Juventus
+SIENA|wyścig konny Palio
+SPLIT|pałac Dioklecjana
+VEGAS|Las _
+GABON|Libreville
+NIGER|Niamey
+NADIR|przeciwny do zenitu
+CZUŁY|_ na punkcie urody
+CZATY|wyglądanie wroga
+BŁAHY|mało ważny
+BUTNY|zuchwały
+BUŁKA|_ z masłem: łatwizna
+BŁONA|_ śluzowa
+MAZUT|gęsty olej opałowy
+KĘDZIOR|pukiel włosów
+ABSURD|bezsens
+ABSURD|Monty Python
+AFRYKA|Kilimandżaro
+AGENDA|terminarz
+ALBERT|_ Einstein
+ALFONS|_ Mucha, malarz
+ALEPPO|zburzone miasto Syrii
+AMATOR|nie zawodowiec
+AMONIT|skamieniały głowonóg
+AMPUŁA|lek w szkle
+AMULET|przynosi szczęście
+ANONIM|list bez podpisu
+ANTONI|święty od zgub
+APLAUZ|burza braw
+ARESZT|_ domowy
+ARKADA|łuk na kolumnach
+ARKUSZ|_ papieru
+ARKUSZ|w Excelu
+ARMATA|za duża na wróbla
+AROMAT|_ waniliowy
+ARTYZM|kunszt
+ASCEZA|życie pustelnika
+ASFALT|na jezdni
+ASPEKT|strona sprawy
+ATRAPA|udawany produkt
+AUKCJA|kto da więcej?
+AURORA|_ borealis
+AWARIA|_ prądu
+AWATAR|zdjęcie w profilu
+BABSKI|_ wieczór
+BACHUS|rzymski bóg wina
+BACHOR|niegrzeczne dziecko
+BAGNET|nóż na karabinie
+BAJZEL|bałagan
+BALAST|wyrzucany z balonu
+BALSAM|_ do ciała
+BAŁWAN|z marchewką
+BANNER|reklama na stronie
+BARDZO|_ dziękuję
+BARTEK|najsłynniejszy dąb
+BECZKA|_ śmiechu
+BECZKA|_ kiszonej kapusty
+BEŁKOT|niezrozumiała mowa
+BENITO|_ Mussolini
+BĘDZIE|jakoś to _
+BĘDZIN|zamek w Zagłębiu
+BĘKART|nieślubny syn króla
+BHUTAN|smok na fladze
+BIAŁKO|w diecie sportowca
+BIAŁKO|bita piana z jajka
+BIEDAK|bez grosza
+BIELMO|na oku
+BIEGAĆ|_ w maratonie
+BILANS|aktywa i pasywa
+BILBAO|Muzeum Guggenheima
+BIMBER|z domowej aparatury
+BISTRO|mała knajpka
+BIZNES|dobry interes
+BLISKI|_ Wschód
+BŁAGAĆ|_ na kolanach
+BŁĘDNY|_ rycerz
+BŁĘDNY|_ ognik
+BŁĘKIT|kolor nieba
+BOCIAN|na kominie
+BOGACZ|milioner
+BOGINI|Atena lub Wenus
+BOJLER|grzeje wodę
+BOJOWY|gaz lub okrzyk
+BOSMAN|z gwizdkiem na statku
+BÓSTWO|np. Swarożyc
+BRACIA|_ Grimm
+BRACIA|_ Karamazow
+BRANŻA|_ filmowa
+BRONIĆ|_ karnego
+BRUNEI|sułtanat na Borneo
+BRUTAL|bezwzględny typ
+BUDŻET|domowy lub państwa
+BUDOWA|koparki i dźwigi
+BUDZIĆ|_ podejrzenia
+BUKIET|_ kwiatów
+BURBON|whiskey z Kentucky
+BYDLAK|podły typ
+BYLINA|roślina wieloletnia
+BYSTRY|jak woda w Popradzie
+BZDURA|totalna głupota
+CAŁOŚĆ|pójść na _
+CASTRO|Fidel
+CEDZAK|do makaronu
+CELNIK|zagląda do bagażnika
+CENNIK|w salonie fryzjerskim
+CEZARY|_ Baryka
+CHASYD|pielgrzym w Leżajsku
+CHATKA|z piernika
+CHCIWY|jak Sknerus
+CHĘTNY|ochotnik
+CHODAK|drewniany but
+CHORAŁ|_ gregoriański
+CHOWAĆ|_ głowę w piasek
+CHRZEST|_ Polski, 966
+CHWAŁA|_ bohaterom!
+CHWILA|moment
+CHUTOR|kozacka osada
+CHYTRY|_ dwa razy traci
+CIASNO|_, ale własno
+CIASTO|_ drożdżowe
+CIASNY|za mały but
+CIENKI|_ Bolek
+CIOŁEK|młody byk
+CISZEJ|nie krzycz, _!
+CMOKAĆ|całować głośno
+CNOTKA|skromnisia
+COFNĄĆ|_ się w czasie
+CUDZE|_ chwalicie, swego…
+CUKIER|_ krzepi
+CWIBAK|keks z bakaliami
+CYGARO|kubańskie do dymu
+CYKADA|gra latem w Grecji
+CYKLON|wielki wir powietrza
+CYKUTA|wypił ją Sokrates
+CYTRUS|pomarańcza lub limonka
+CZAPKA|_ niewidka
+CZASEM|nie zawsze, ale bywa
+CZEPEK|pływaczki na głowie
+CZĘSTO|nierzadko
+CZUJKA|_ dymu
+CZUJNY|_ jak ważka
+CZUWAĆ|_ przy chorym
+CZYNSZ|płacisz za mieszkanie
+CZYSTO|_ i schludnie
+CZYTAĆ|_ między wierszami
+DALEKI|_ Wschód
+DALEKO|_ od szosy
+DALLAS|J.R. Ewing
+DAMSKI|fryzjer lub rower
+DANDYS|Oscar Wilde
+DEALER|sprzedaje auta w salonie
+DEBATA|_ prezydencka
+DEBIUT|pierwszy występ
+DEFEKT|wada fabryczna
+DEKRET|akt cara lub prezydenta
+DENVER|miasto na wysokości mili
+DESANT|lądowanie w Normandii
+DEWIZA|motto
+DEWIZA|obca waluta
+DĘBICA|opony
+DĘBLIN|Szkoła Orląt
+DIADEM|na głowie księżniczki
+DIALOG|rozmowa
+DŁUBAĆ|_ w nosie
+DŁUŻEJ|_ klasztora niż przeora
+DOBOSZ|gra na bębnie
+DOBROĆ|_ serca
+DOBRZE|_, że jesteś
+DOCENT|przed profesorem
+DOGMAT|wiary nie podważysz
+DOJAZD|_ do pracy
+DOKTOR|_ Dolittle
+DOKTOR|_ House
+DOKTOR|_ Żywago
+DOKTOR|_ Strange
+DOKĄDŚ|w jakieś miejsce
+DOMENA|adres strony
+DONALD|_ Trump
+DONICA|wielka na palmę
+DOROTA|w krainie Oz
+DOSTAĆ|_ prezent
+DOSTĘP|_ do internetu
+DRAPAĆ|_ się po głowie
+DRĄŻEK|do podciągania
+DROBNE|na bułki
+DROBNY|_ druk
+DROMON|okręt Bizancjum
+DRUHNA|obok panny młodej
+DRWINA|szyderstwo
+DUDNIĆ|jak pociąg na moście
+DWÓJKA|dawna najgorsza ocena
+DZIĘKI|_ za pomoc
+DZIKUS|z buszu
+DZIURA|_ budżetowa
+DZIURA|w serze
+DZIWAK|chodzi swoimi drogami
+DZIWIĆ|_ się światu
+DZIWNY|_ jest ten świat
+DŹWIĘK|_ i światło
+DŻOKEJ|na wyścigach konnych
+EDWARD|wampir ze Zmierzchu
+EDYCJA|_ limitowana
+EGOIZM|ja, ja i ja
+ELIPSA|spłaszczone koło
+ENIGMA|złamał ją Rejewski
+EPILOG|na końcu książki
+EPIZOD|_ serialu
+ERRATA|spis błędów w druku
+EUROPA|kontynent z Paryżem
+EUROPA|porwał ją Zeus
+FANTOM|do nauki reanimacji
+FARMER|_ z Teksasu
+FASADA|front budynku
+FENIKS|odradza się z popiołów
+FERRARI|czerwone z koniem
+FESTYN|wata cukrowa i kapela
+FETYSZ|obiekt kultu
+FIGURA|w szachach
+FILMIK|z kotkiem w sieci
+FIKCJA|zmyślone zdarzenia
+FIOLKA|_ laboratoryjna
+FLISAK|tratwą po Dunajcu
+FLORET|lekka broń szermierza
+FONDUE|ser i widelczyki
+FORTEL|wojenny podstęp
+FRAJDA|radocha
+FRAJER|naiwniak
+FRAZES|pusty slogan
+FUKSJA|kwiat i kolor
+FURGON|auto dostawcze
+GABLOTA|w muzeum lub auto
+GADŻET|Bonda od Q
+GALERA|okręt z niewolnikami
+GAŁGAN|szmata lub łobuz
+GAMBIA|wąski kraj w Afryce
+GANDHI|marsz solny
+GARBUS|samochód jak chrząszcz
+GDERAĆ|zrzędzić
+GEJSZA|japońska dama
+GIERKA|na telefonie
+GIGANT|pojechać na _
+GILDIA|cech kupców
+GŁADKI|jak pupa niemowlęcia
+GŁĘBIA|_ ostrości
+GŁOGÓW|obrona z 1109
+GŁODNY|zły, bo _
+GŁOSIĆ|_ kazanie
+GŁOSKA|mniejsza od sylaby
+GŁOŚNO|zbyt _, ścisz!
+GŁÓWKA|_ kapusty
+GŁÓWKA|_ pracuje
+GŁÓWNY|_ bohater
+GŁUCHY|jak pień
+GOETHE|autor Fausta
+GORSZY|nie lepszy
+GORYCZ|_ porażki
+GORZKO|_! na weselu
+GOTOWY|zwarty i _
+GOŚCIĆ|przyjmować u siebie
+GRABARZ|Undertaker po polsku
+GRAWER|napis na obrączce
+GROSIK|na szczęście
+GROŹBA|_ karalna
+GROŹNY|_ pies
+GRUBAS|przed dietą
+GRUDKA|_ ziemi
+GRYMAS|skrzywiona mina
+GRYZOŃ|chomik lub bóbr
+GRZĄDKA|z marchewką
+GRZECH|_ pychy
+GRZECH|_ ciężki
+GRZYWA|lwa lub fali
+GUJANA|kosmodrom w Kourou
+GULDEN|dawna waluta Holandii
+GUSTAW|przemienił się w Konrada
+GWINEA|Konakry
+HACZYK|z robakiem
+HACZYK|ukryty w umowie
+HAFTKA|zapięcie stanika
+HANDEL|kupno i sprzedaż
+HARACZ|płaci go restauracja
+HARPUN|broń kapitana Ahaba
+HAZARD|ruletka i automaty
+HELENA|piękność z Troi
+HERETYK|na stos z nim!
+HISTORIA|_ lubi się powtarzać
+HOBBIT|ma włochate stopy
+HONORY|oddaje je żołnierz
+HORROR|film z krzykiem
+HOSTIA|opłatek w kościele
+HRABIA|_ Monte Christo
+IBERIA|Hiszpania i Portugalia
+IDIOTA|głupek
+IDIOTA|powieść Dostojewskiego
+IDYLLA|sielanka
+IGLICA|_ Pałacu Kultury
+ILUZJA|_ magika
+IMPORT|z Chin
+IMPULS|_ elektryczny
+INTRUZ|nieproszony gość
+IRONIA|_ losu
+ISTOTA|_ rozumna
+ITALIA|Rzym i Mediolan
+JAKOŚĆ|nie ilość
+JANUSZ|skarpety i sandały
+JASIEK|poduszeczka
+JEDYNY|_ w swoim rodzaju
+JEANSY|spodnie z Levi'sa
+JORDAN|koszykarz Michael
+JORDAN|rzeka chrztu
+JUDASZ|30 srebrników
+JULIAN|_ Tuwim
+JUNIOR|młodszy sportowiec
+KABINA|_ kierowcy tira
+KACPER|duszek
+KADŁUB|statku lub samolotu
+KAFTAN|_ bezpieczeństwa
+KAJTEK|_ i Koko
+KALEKA|inwalida (daw.)
+KALISZ|najstarsze miasto Polski
+KAŁUŻA|skacze w nią Peppa
+KAMBUZ|kuchnia na statku
+KAMPUS|akademiki i wykłady
+KANTOR|wymiana walut
+KANSAS|dom Dorotki
+KAPŁAN|w świątyni
+KAPRYS|zachcianka
+KARBID|strzelanie z puszki
+KARCZMA|_ Rzym
+KARNET|na siłownię lub narty
+KARMIĆ|_ gołębie
+KARTEL|z Medellín
+KARZEŁ|biały w kosmosie
+KASETA|zwijana ołówkiem
+KASJER|skanuje twoje zakupy
+KASTET|na kostkach zbira
+KAUCJA|butelka zwrotna
+KĄPIEL|_ w wannie
+KEPLER|trzy prawa planet
+KIELICH|z winem mszalnym
+KIERAT|praca w kółko
+KLASER|ze znaczkami
+KLASYK|_ literatury
+KLĄTWA|_ faraona
+KLĘCZEĆ|_ w konfesjonale
+KLĘSKA|Napoleona pod Waterloo
+KLIENT|nasz pan
+KLIMAT|_ tropikalny
+KLISZA|dawny film do aparatu
+KLUCHA|_ w gardle
+KŁAMAĆ|_ jak z nut
+KŁAMCA|Pinokio
+KŁĘBEK|_ nerwów
+KŁĘBEK|_ wełny
+KŁOPOT|problem
+KNAJPA|bar
+KNEBEL|w ustach porwanego
+KOCHAŚ|absztyfikant
+KOCIAK|mały mruczek
+KODEKS|_ drogowy
+KOŁTUN|splątany włos
+KOMORA|_ serca
+KOMPAN|od kieliszka
+KOMUNA|_ paryska
+KONIEC|_ świata
+KONSUL|urzędnik za granicą
+KONTUR|zarys
+KONWÓJ|_ ciężarówek
+KOPNĄĆ|_ piłkę
+KOPUŁA|_ bazyliki św. Piotra
+KOPYTO|konia lub kozy
+KORPUS|_ kadetów
+KOSOWO|Prisztina
+KOTARA|gruba zasłona
+KOWBOJ|kapelusz i lasso
+KOŻUCH|na mleku
+KOŻUCH|na mróz
+KRAKSA|zderzenie
+KRATKA|w zeszycie do matmy
+KREDYT|_ hipoteczny
+KRESKA|linia
+KRETYN|dureń
+KREWNY|kuzyn lub stryj
+KRĘCIĆ|_ film
+KROMKA|_ chleba
+KROSNO|szkło i tkactwo
+KROPLE|do nosa
+KRUCHY|jak herbatnik
+KRUSZEC|złoto lub srebro
+KRWAWY|_ befsztyk
+KRWIAK|siniak
+KRYPTA|pod Wawelem
+KRYTYK|recenzent
+KRZYWA|_ wieża w Pizie
+KSIĘGA|_ Rodzaju
+KSYWKA|pseudonim
+KUBIZM|Picasso
+KUBRAK|kurtka marynarza
+KULAWY|_ kaczor
+KUNDEL|pies bez rodowodu
+KUPIEC|wenecki u Szekspira
+KURANT|melodia zegara
+KURCZĘ|_ pieczone!
+KURHAN|kopiec grobowy
+KURIER|z paczką
+KURORT|Krynica lub Sopot
+LAKIER|do paznokci
+LAMENT|głośny płacz
+LAWETA|wiezie zepsute auto
+LECZYĆ|robić to jak doktor
+LEKTOR|czyta w filmie
+LENNON|John w okularach
+LEPIEJ|_ późno niż wcale
+LESZEK|_ Biały
+LESZEK|_ Miller
+LESZNO|żużlowe Byki
+LĘBORK|miasto przed Łebą
+LICEUM|przed maturą
+LICHWA|pożyczka na 500%
+LIKIER|_ jajeczny
+LIMERYK|żart w pięciu wersach
+LIRYKA|obok epiki i dramatu
+LISTEK|_ figowy
+LISTWA|_ przypodłogowa
+LIŚCIK|miłosny na lekcji
+LOGIKA|_ Sherlocka
+LUDZIE|_ listy piszą
+LUDZKI|_ odruch
+LUDWIK|płyn do naczyń
+LUDWIK|_ XIV
+LUKIER|na pączku
+LUKSUS|pięć gwiazdek
+LUTNIA|instrument trubadura
+LUTNIK|Stradivarius
+ŁACHA|piasek pośrodku rzeki
+ŁACINA|martwy język
+ŁAGIER|obóz na Syberii
+ŁAJDAK|podlec
+ŁAWICA|_ śledzi
+ŁAŹNIA|_ turecka
+ŁĄCZYĆ|_ kropki
+ŁOPIAN|rzepy na psie
+ŁOSKOT|huk
+ŁOWICZ|wycinanki i pasiaki
+ŁUPINA|_ orzecha
+ŁUPIEŻ|białe na ramionach
+ŁYSINA|kolano na głowie
+MADERA|wyspa Cristiano Ronaldo
+MAGNAT|Radziwiłł
+MAGNAT|_ prasowy
+MAGNEZ|na skurcze
+MAJDAN|_ w Kijowie
+MAKATA|haftowana na ścianę
+MAKLER|na giełdzie
+MALAWI|jezioro i kraj
+MANEWR|_ wyprzedzania
+MANIAK|fanatyk
+MARIAN|_ Dziędziel
+MARINA|port jachtowy
+MARKER|do tablicy
+MARKET|Biedronka lub Lidl
+MARLEY|Bob z dredami
+MARKIZ|_ de Sade
+MARTWY|_ punkt
+MASOWY|na wielką skalę
+MATNIA|pułapka
+MAZGAJ|niezdarna oferma
+MĄDRALA|wie wszystko lepiej
+MEDIUM|rozmawia z duchami
+MEDYNA|święte miasto po Mekce
+MELINA|kryjówka meneli
+MENHIR|nosi go Obelix
+MENTOL|w miętówkach
+MENTOR|mistrz i doradca
+MĘCZYĆ|_ bułę
+MĘSTWO|odwaga żołnierza
+MIARKA|do mleka w proszku
+MIEDZA|spór Kargula i Pawlaka
+MIEDZA|granica pól
+MIELEC|Stal i lotnictwo
+MIENIE|majątek
+MIKADO|dawny cesarz Japonii
+MIMIKA|gra twarzą
+MIMOZA|roślina wstydliwa
+MISIEK|pluszak
+MŁOKOS|żółtodziób
+MŁYNEK|do kawy lub pieprzu
+MOCARZ|siłacz
+MODLIĆ|_ się pod figurą
+MOLOCH|żarłoczne bóstwo
+MOMENT|chwilka
+MONETA|orzeł i reszka
+MONTAŻ|po nakręceniu filmu
+MORGAN|_ Freeman
+MORSKI|wilk _
+MOSKIT|komar tropików
+MUMBAJ|Bollywood
+MUSIEĆ|nie mieć wyboru
+MUŚLIN|cienka tkanina
+MUSZLA|_ klozetowa
+MUSZLA|na plaży
+MUTANT|Wolverine
+NACISK|presja
+NADĘTY|jak balon
+NADZÓR|_ bankowy
+NAGRAĆ|_ płytę
+NAIWNY|wierzy we wszystko
+NAJAZD|_ Hunów
+NAKŁAD|liczba egzemplarzy
+NARADA|_ wojenna
+NARADZIĆ|_ się wspólnie
+NATURA|ciągnie wilka do lasu
+NAWIAS|kwadratowy lub okrągły
+NAWRÓT|_ choroby
+NAZWAĆ|_ rzecz po imieniu
+NEGLIŻ|skąpy strój nocny
+NELSON|_ Mandela
+NELSON|admirał spod Trafalgaru
+NESTOR|najstarszy w rodzie
+NEVADA|stan z Las Vegas
+NĘDZNY|ubogi i marny
+NICOŚĆ|pustka
+NICPOŃ|łobuz
+NIECKA|zagłębienie terenu
+NIEDOLA|nieszczęście
+NIEŁAD|_ artystyczny
+NIERAZ|wielokrotnie
+NIEWOLA|_ egipska
+NIEZŁE|całkiem _ ziółko
+NIZINA|_ Mazowiecka
+NOCNIK|tron malucha
+NOKAUT|sędzia liczy do 10
+NORWID|Cyprian Kamil
+NOWINA|Dobra _
+NOWOŚĆ|prosto z fabryki
+NOŻYCE|odezwą się, uderz w stół
+NUDZIĆ|_ się jak mops
+OBELGA|obraźliwe słowo
+OBELIX|wpadł do kotła
+OBERŻA|karczma
+OBIEKT|_ westchnień
+OBIEKT|_ zamknięty
+OBJAZD|gdy droga zamknięta
+OBLICZ|_ pole koła
+OBRONA|_ Częstochowy
+OBRĘCZ|kosza lub hula-hoop
+OBRZĘK|opuchlizna
+OBSADA|aktorzy w filmie
+OBSZAR|teren
+OBUWIE|na nogi
+OCHOTA|dzielnica Warszawy
+OCHOTA|chęć
+OCENIĆ|wystawić stopień
+OCHŁAP|kość z resztką mięsa
+ODCIEŃ|jasny lub ciemny
+ODCISK|_ palca
+ODCZYT|_ licznika
+ODDECH|wstrzymuje go nurek
+ODEJŚĆ|_ na emeryturę
+ODESSA|schody Eisensteina
+ODEZWA|do narodu
+ODGŁOS|_ kroków
+ODKRYĆ|_ Amerykę
+ODMOWA|nie
+ODNOGA|_ rzeki
+ODRZUT|po wystrzale
+ODZIEŻ|_ używana
+OFELIA|utonęła z miłości
+OFERTA|_ nie do odrzucenia
+OFIARA|_ losu
+OFICER|_ prowadzący
+OGONEK|w Ą i Ę
+OGÓREK|sezon na bzdury
+OHYDNY|wstrętny
+OJCIEC|_ chrzestny
+OJCZYM|nowy mąż mamy
+OKRUCH|_ chleba
+OKRZYK|hurra!
+OŁTARZ|przed nim ślub
+OŁTARZ|_ Wita Stwosza
+OMACKU|szukać po _
+OPIEKA|_ nad dzieckiem
+OPINIA|zdanie
+OPISAĆ|_ obraz
+OPŁATA|_ parkingowa
+OPRAWA|twarda _ książki
+OPRYCH|zbir
+ORACJA|uroczysta mowa
+ORKISZ|dawna pszenica
+OSKARD|_ górnika
+OSŁONA|tarcza
+OSOCZE|płyn we krwi
+OSTATNI|_ będą pierwszymi
+OSTRZE|_ noża
+OSZUST|metoda na wnuczka
+OTRĘBY|na trawienie
+OTUCHA|dodaje sił
+OTWOCK|sosny pod Warszawą
+OWACJA|na stojąco
+OWSIAK|róbta, co chceta
+OZDOBA|bombka lub broszka
+OZNAKA|_ szeryfa
+PAGODA|świątynia Azji
+PAKIET|_ wakacyjny
+PAKUŁY|konopie hydraulika
+PALACZ|dokłada do pieca
+PANIKA|_ na Titanicu
+PANICZ|syn dziedzica
+PAPLAĆ|gadać bez sensu
+PARADA|_ wojskowa
+PARDON|_, przepraszam
+PARDWA|ptak śnieżny
+PARIAS|poza kastą
+PARKAN|płot
+PARNAS|góra poetów
+PARTIA|_ szachów
+PASTEL|miękka kredka
+PASTOR|żonaty duchowny
+PATENT|chroni wynalazek
+PATROL|_ drogówki
+PATRON|_ szkoły
+PATYNA|zielony nalot na miedzi
+PERKAL|bawełna na fartuchy
+PERUKA|sztuczne włosy
+PESTKA|_ śliwki
+PESTKA|łatwizna
+PĘDZIĆ|gnać
+PĘKNĄĆ|_ ze śmiechu
+PIANKA|_ do golenia
+PIERÓG|ruski z patelni
+PIERZE|w poduszce
+PIĘTNO|znak na bydle
+PIĘKNO|w oczach patrzącego
+PIÓRKO|do wypchania poduszki
+PIWOSZ|gość na Oktoberfest
+PLAKAT|_ filmowy
+PLENER|malarze pod chmurką
+PLOMBA|u dentysty
+PŁASKI|jak naleśnik
+PŁOŃSK|miasto Ben Guriona
+PŁACIĆ|_ i płakać
+PŁOMYK|_ świecy
+PŁONĄĆ|_ jak pochodnia
+PŁÓTNO|_ malarza
+PŁYNNY|jak rtęć
+PŁYTKA|_ chodnikowa
+POBORCA|_ podatkowy
+POBIEC|_ po medal
+POCHÓD|_ pierwszomajowy
+POCZET|_ królów Matejki
+PODBIĆ|_ czyjeś serce
+PODBÓJ|_ kosmosu
+PODEST|pod mównicą
+PODPIS|autograf
+PODRÓŻ|_ dookoła świata
+PODWÓJ|_ stawkę
+PODZIW|zachwyt
+POEZJA|wiersze
+POGODA|dla bogaczy
+POGLĄD|własne zdanie
+POGROM|sromotna klęska
+POJAZD|na kołach
+POKARM|dla rybek
+POKUTA|po spowiedzi
+POLISA|ubezpieczenie
+POMAŁU|bez pośpiechu
+POMADA|do włosów
+POMOST|na jeziorze
+PONURY|_ żniwiarz
+PORADA|_ prawna
+PORCJA|na talerzu
+POROŻE|gubi je jeleń
+PORTAL|drzwi do innego świata
+PORTYK|kolumny przed wejściem
+PORTKI|spodnie
+POSADA|ciepła w urzędzie
+POSMAK|zostaje w ustach
+POSTAĆ|bohater
+POSTĘP|rozwój
+POSTÓJ|_ taksówek
+POŚCIG|filmowy na autostradzie
+POWAGA|brak jej klaunowi
+POWIAT|starosta nim rządzi
+POWIEW|_ wiatru
+POZIOM|_ morza
+POZNAĆ|_ nowych ludzi
+POŻREĆ|zjeść jak smok
+PRANIE|_ brudnych pieniędzy
+PREMIA|na święta w pracy
+PRESJA|nacisk
+PROCES|_ sądowy
+PROCES|spotkał Józefa K.
+PROFAN|nie zna się na sztuce
+PROLOG|na początku książki
+PROROK|Jeremiasz
+PROSIĆ|_ o rękę
+PROSTA|_ sprawa
+PROSTA|ostatnia na bieżni
+PROSTO|_ z mostu
+PRÓBKA|_ perfum
+PRÓŻNY|narcystyczny
+PRUSAK|mały karaluch
+PRYMUS|najlepszy uczeń
+PRYMAS|Wyszyński
+PRZEŁYK|z gardła do żołądka
+PSIKUS|cukierek albo _!
+PSTRYK|dźwięk włącznika
+PULPIT|ikonki na ekranie
+PUŁAWY|świątynia Sybilli
+PUSTAK|budowlany blok
+PUSTKA|_ w portfelu
+PUSTKI|w lodówce
+PUŚCIĆ|_ oko
+PYSZNY|smakowity
+RABATA|kwiaty przy alejce
+RADZIĆ|_ sobie
+RAMZES|faraon, _ II
+RAPTUS|w gorącej wodzie kąpany
+RASIZM|walczył z nim Mandela
+RATLER|mały piesek
+RAZOWY|ciemny chleb
+REALNY|prawdziwy
+REGENT|rządzi za małego króla
+REGATY|wyścig żaglówek
+REGION|Podlasie
+REGUŁA|wyjątek ją potwierdza
+REKRUT|świeży żołnierz
+RELIKT|pozostałość epoki
+REMIZA|dom straży pożarnej
+REMONT|farba i folia
+RESZKA|orzeł czy _?
+RESZTA|do wydania
+REWERS|moneta: nie awers
+REWANŻ|druga szansa po porażce
+RĘCZNY|_ hamulec
+ROCZNY|bilans lub urlop
+ROCKY|Balboa
+RODZIC|na wywiadówce
+RODZIĆ|_ na porodówce
+ROGACZ|zdradzany mąż
+ROLLER|kulka do pisania
+ROZEJM|przerwa w wojnie
+ROZDAĆ|_ karty
+ROZBÓJ|_ w biały dzień
+ROZKAZ|_ generała
+ROZLEW|_ krwi
+ROZPAD|_ atomu
+ROZWÓJ|_ osobisty
+RUBENS|malował pulchne damy
+RUDERA|dom do rozbiórki
+RUPIEĆ|stary grat
+RUSZYĆ|_ z kopyta
+RUTYNA|_ dnia codziennego
+RYBNIK|żużel i węgiel
+RYCINA|obrazek w książce
+RYKSZA|taksówka z Azji
+RYMARZ|robi siodła
+RZADKI|_ gatunek
+RZEPKA|zasadził ją dziadek
+RZUCIĆ|_ palenie
+RZUTKI|dart
+SADYBA|część Mokotowa
+SAFARI|_ w Kenii
+SALOWA|sprząta w szpitalu
+SAMARA|dziewczynka z Ringu
+SAMICA|lwica
+SAMIEC|kogut lub byk
+SANDAŁ|letni but
+SATYRA|wyśmiewa wady
+SCHEDA|spadek po ojcu
+SCHRON|na czas bomb
+SEKCJA|_ zwłok
+SEKRET|zdradzony przyjaciółce
+SEKTOR|_ gości
+SERWIS|_ kawowy
+SERWIS|piłka w grze
+SERWUS|cześć!
+SĄDZIĆ|_ po pozorach
+SIADAĆ|_ do stołu
+SIEDEM|_ dni tygodnia
+SIERŚĆ|zrzuca ją pies
+SIEWCA|obraz van Gogha
+SIUSIU|do nocnika
+SKANER|bagażu na lotnisku
+SKARGA|zażalenie
+SKARGA|kaznodzieja Piotr
+SKIBA|odwracana pługiem
+SKLEROZA|nie boli
+SKOBEL|zamknięcie szopy
+SKOWYT|wycie psa
+SKRYBA|przepisywał księgi
+SKRZYP|na włosy i paznokcie
+SKÓRKA|_ od banana
+SKRYPT|notatki studenta
+SKRZEP|w żyle
+SKURCZ|łydki w nocy
+SKUTEK|przyczyna i _
+SLOGAN|_ reklamowy
+SŁOŃCE|najbliższa gwiazda
+SŁUPSK|miasto na Pomorzu
+SŁÓWKO|z angielskiego
+SŁUŻBA|_ nie drużba
+SŁYNNY|sławny
+SMUCIĆ|robić przykrość
+SMUTNO|płakać się chce
+SMYCZEK|_ skrzypka
+SMOCZY|_ oddech
+SOBOTA|po piątku
+SOJUSZ|_ północnoatlantycki
+SPACER|po parku
+SPADEK|po bogatej cioci
+SPANIE|na sianie
+SPIKER|marszałek w Anglii
+SPISEK|teoria o płaskiej Ziemi
+SPLUWA|pistolet (pot.)
+SPOSÓB|_ na Alcybiadesa
+SPÓŁKA|z o.o.
+SPRAWA|_ dla reportera
+SPRZĘT|_ sportowy
+SPYTAĆ|_ o drogę
+STACJA|_ kosmiczna
+STALIN|Józef z Gruzji
+STARAĆ|_ się o pracę
+STATUA|_ Wolności
+STEREO|dźwięk z dwóch głośników
+STERTA|_ prania
+STOJAK|na rowery
+STOLEC|tron (daw.)
+STONKA|kartoflana w paski
+STRAJK|_ generalny
+STRATA|_ czasu
+STRAWA|jedzenie (daw.)
+STREFA|_ zero
+STREFA|_ kibica
+STROIĆ|_ gitarę
+STRZEC|_ jak oka w głowie
+STRZĘP|_ materiału
+STRZAŁ|_ w dziesiątkę
+STUDIO|_ nagrań
+STUPOR|osłupienie
+SUBARU|plejady na masce
+SUFLET|wyrósł w piekarniku
+SUFLER|podpowiada aktorom
+SUŁTAN|ma harem
+SUROWY|_ sędzia
+SUROWY|niegotowany
+SYGNET|pierścień z herbem
+SYLABA|ma-ma
+SYGNAŁ|_ karetki
+SYMBOL|serce to _ miłości
+SZABAS|święto od piątku wieczór
+SZAJBA|_ mu odbiła
+SZALEĆ|_ na parkiecie
+SZAMBO|pod domem na wsi
+SZARFA|miss lub wieńca
+SZARŻA|_ husarii
+SZATAN|diabeł
+SZCZAW|_ i mirabelki
+SZELKI|trzymają spodnie
+SZERPA|przewodnik na Everest
+SZEREG|_, kolejno odlicz!
+SZERYF|z gwiazdą
+SZKAPA|chuda kobyła
+SZKODA|_ gadać
+SZKRAB|maluch
+SZMATA|do podłogi
+SZMELC|złom
+SZNAPS|niemiecka wódka
+SZOFER|kierowca z PRL
+SZPARA|między zębami
+SZPULA|_ kabla
+SZPUNT|zatyka beczkę
+SZRAMA|na twarzy pirata
+SZUFLA|do węgla
+SZWANK|narazić na _
+SZYCHA|ważna osoba
+SZYDŁO|wyszło z worka
+SZYFON|zwiewna tkanina
+SZYPER|kapitan kutra
+SZYBKO|jak błyskawica
+ŚCIEMA|kłamstwo (slang)
+ŚCIGAĆ|_ się z czasem
+ŚLIPIA|oczy wilka
+ŚLISKI|jak węgorz
+ŚLUBNY|_ welon
+ŚMIERĆ|z kosą
+ŚMIGUS|_-dyngus
+ŚMIGŁO|_ helikoptera
+ŚPIOCH|wstaje w południe
+ŚPIWÓR|do namiotu
+ŚREDNI|między małym a dużym
+ŚWIDER|do otworów
+ŚWIEŻY|_ jak bułeczka
+ŚWIĘTO|dzień wolny
+ŚWIĘTY|_ Mikołaj
+ŚWINKA|_ Peppa
+ŚWINKA|morska lub choroba
+TABAKA|ciemny jak _ w rogu
+TAJFUN|azjatycki huragan
+TALENT|Mam _
+TAMPON|w torebce
+TAMTEN|nie ten
+TANDEM|rower dla dwojga
+TARTAK|deski z pni
+TECZKA|na dokumenty
+TELEKS|przed faksem
+TERCET|trio
+TERMOS|gorąca herbata w góry
+TERROR|strach
+TETRYK|zrzęda
+TĘTENT|_ koni
+TKANKA|_ tłuszczowa
+TLENEK|_ węgla
+TŁUMIK|na lufie
+TŁUMIK|w wydechu
+TOCZEK|kask dżokeja
+TOCZYĆ|_ pianę z pyska
+TOMASZ|niewierny _
+TORERO|z płachtą na byka
+TRAFIĆ|_ w dziesiątkę
+TRAWKA|zioło Marleya
+TRENDY|w modzie
+TRIUMF|wielkie zwycięstwo
+TROPIK|dach namiotu
+TROSKA|_ o zdrowie
+TRÓJKA|_ klasowa
+TRÓJKA|_ radiowa
+TRUCHT|wolny bieg
+TRUDNO|_, co zrobić
+TRUNEK|alkohol
+TRUTEŃ|leniwy pan z ula
+TRUTKA|na szczury
+TRWAŁA|_ ondulacja
+TRWOGA|jak _, to do Boga
+TRYTON|pół człowiek, pół ryba
+TRZASK|_ drzwiami
+TRZĄŚĆ|_ się jak galareta
+TULUZA|Airbus
+TUNIKA|strój Rzymianki
+TURBAN|na głowie Sikha
+TURNIA|skała w Tatrach
+TUVALU|tonący kraj wysp
+TWÓRCA|artysta
+TYPOWY|_ Seba
+UBOŻEĆ|tracić majątek
+UCHWYT|_ do telefonu
+UCZONY|naukowiec
+UDAWAĆ|_ Greka
+UDRĘKA|męczarnia
+UDUSIĆ|_ mięso w sosie
+UGRYŹĆ|_ się w język
+UJEMNY|poniżej zera
+UKRAŚĆ|przywłaszczyć
+ULOTKA|w skrzynce
+ULOTKA|przy leku
+UMARŁY|nieboszczyk
+UMRZEĆ|_ ze śmiechu
+UNIKAT|jedyny egzemplarz
+UPADEK|_ z roweru
+UPRZĄŻ|wspinacza lub konia
+UROCZY|pełen wdzięku
+USŁUGA|fryzjer lub hydraulik
+USTAWA|uchwala ją Sejm
+USTRÓJ|demokracja
+UŚCISK|_ dłoni
+UTOPIA|idealny świat
+UTOPIĆ|_ Marzannę
+UTRATA|_ prawa jazdy
+UŻYTEK|robić _ z rozumu
+VOODOO|laleczka i szpilki
+WAGNER|skomponował Walkirię
+WALUTA|euro lub jen
+WAMPIR|boi się czosnku
+WANDAL|niszczy przystanki
+WARHOL|zupa Campbell
+WARTKI|_ nurt
+WATAHA|_ wilków
+WĄSACZ|Piłsudski lub Wałęsa
+WĄCHAĆ|_ kwiatki od spodu
+WELWET|aksamit
+WERONA|miasto Romea i Julii
+WĘSZYĆ|_ spisek
+WIADRO|Ice Bucket Challenge
+WIĄZAĆ|_ koniec z końcem
+WIĄZKA|_ światła
+WICHER|silny wiatr
+WIEDZA|to potęga
+WIELKI|_ Zderzacz Hadronów
+WIERCH|Kasprowy _
+WIERNY|_ jak pies
+WIEŚCI|dobre lub złe
+WIKTOR|statuetka telewizyjna
+WILGOĆ|_ w piwnicy
+WIOSNA|_ Ludów
+WIOSKA|_ Smerfów
+WISIEĆ|_ na włosku
+WISIOR|na łańcuszku
+WITRAŻ|kolorowe szkło kościoła
+WIZYTA|u lekarza
+WŁADZA|_ deprawuje
+WŁOSKI|_ orzech
+WŁÓKNO|_ szklane
+WOJSKO|armia
+WOKODER|robot w piosence
+WOLNOŚĆ|_ słowa
+WRZASK|głośny krzyk
+WRZAWA|zgiełk
+WRÓŻBA|_ z fusów
+WSTĘGA|przecina ją burmistrz
+WSTRĘT|obrzydzenie
+WSTECZ|do tyłu
+WYBIEG|_ modelki
+WYBIEG|w zoo
+WYBOJE|na złej drodze
+WYBORY|_ parlamentarne
+WYBRAĆ|_ mniejsze zło
+WYBRYK|natury lub chuligana
+WYBUCH|_ wulkanu
+WYCIEK|ropy do morza
+WYCISK|dać komuś _
+WYCZYN|_ kaskadera
+WYDRUK|z drukarki
+WYGLĄD|powierzchowność
+WYJAZD|_ integracyjny
+WYMIAR|_ sprawiedliwości
+WYMYSŁ|bujna fantazja
+WYSKOK|_ młodzieńczy
+WYSOKO|_ w górach
+WYSŁAĆ|_ paczkę
+WYSPAĆ|_ się do południa
+WYSTĘP|_ na scenie
+WYŚCIG|_ szczurów
+WYWIAD|z gwiazdą
+WYWIAD|szpiedzy państwa
+WYŻYNA|_ Lubelska
+WZROST|na miarce w futrynie
+YAKUZA|japońska mafia
+ZABAWA|w chowanego
+ZABIEG|_ kosmetyczny
+ZABRZE|Górnik na Śląsku
+ZACHÓD|_ słońca
+ZADBAĆ|_ o siebie
+ZADYMA|bójka kiboli
+ZAGRAĆ|_ w kości
+ZAJAZD|_ na Litwie
+ZAJĘTY|_ numer telefonu
+ZAKOLE|_ rzeki
+ZAKOLE|łysina po bokach
+ZAKRĘT|_ serpentyny
+ZAKRES|_ obowiązków
+ZAMACH|_ stanu
+ZAMIAR|plan
+ZAMYSŁ|pomysł
+ZAPAŚĆ|nagłe osłabienie
+ZAPŁON|mieć opóźniony _
+ZAPORA|na rzece w Solinie
+ZARAZA|dżuma
+ZARZUT|_ prokuratora
+ZARZĄD|_ firmy
+ZASADA|_ ograniczonego zaufania
+ZASIĘG|kreski w telefonie
+ZASNĄĆ|liczyć barany, by _
+ZATARG|spór
+ZAWODY|_ pływackie
+ZBADAĆ|_ grunt
+ZBRODNIA|_ doskonała
+ZDOLNY|_, ale leniwy
+ZDROWY|_ jak rydz
+ZDOBYĆ|_ szczyt
+ZEPSUĆ|_ zabawkę
+ZESPÓŁ|_ muzyczny
+ZESTAW|_ obiadowy
+ZGIERZ|obok Łodzi
+ZGRAJA|_ łobuzów
+ZGUBIĆ|_ klucze
+ZIELSKO|chwasty
+ZIÓŁKO|niezłe z ciebie _
+ZIMOWY|_ płaszcz
+ZŁAMAĆ|_ nogę
+ZNIKAĆ|jak kamfora
+ZWIERZ|gruby dla myśliwego
+ZWŁOKI|w kostnicy
+ZWINNY|jak małpa
+ŻAKIET|damska marynarka
+ŻAŁOBA|czarny strój
+ŻARGON|_ prawników
+ŻARŁOK|Obelix
+ŻARCIK|drobny dowcip
+ŻEBRAĆ|_ pod kościołem
+ŻEBRAK|z kubkiem na drobne
+ŻEGNAJ|do widzenia na zawsze
+ŻENADA|wstyd oglądać
+ŻONATY|z obrączką
+ŻONKIL|żółty kwiat wiosny
+ŻÓŁWIK|powitanie pięściami
+ŻUCHWA|dolna szczęka
+ŻURNAL|pismo o modzie
+ŻYCZYĆ|_ sto lat
+ŻYWIEC|piwo z tańczącą parą
+ŻYWIOŁ|ogień lub woda
+SEZAM|otwórz się!
+OKAPI|kuzyn żyrafy w paski
+DRUID|Panoramix
+DRAGON|dawny kawalerzysta
+CESARZ|Napoleon lub Neron
+BUNGEE|skok na gumie
+BULDOG|pies Churchilla
+BURŻUJ|bogacz z hasła rewolucji
+BOJKOT|odmowa zakupów
+ŁUKASZ|ewangelista z wołem
+DWOREK|_ w Żelazowej Woli
+GALEON|statek na złoto Azteków
+HORACY|carpe diem
+HULTAJ|łobuz
+KUNSZT|mistrzostwo rzemieślnika
+KAPSEL|na butelce
+KORTEZ|zdobywca Meksyku
+GALANT|elegancki kawaler
+OSIŁEK|mięśniak
+SZARAK|zając
+SŁOWIK|śpiewa nocą w maju
+WAKAT|wolny etat
+ADMIRAŁ|dowódca floty
+ADMIRAŁ|motyl i stopień
+ADOPCJA|nowi rodzice dziecka
+AGENCJA|_ nieruchomości
+AGENTKA|Mata Hari
+AGRESJA|warczenie i zęby
+ALIANCI|Normandia 1944
+ALKOHOL|wzbroniony kierowcy
+AMBICJA|chęć bycia lepszym
+AMBITNY|mierzy wysoko
+ANALIZA|_ danych
+ANKIETA|pytania od studenta
+ANTRAKT|przerwa w teatrze
+APOSTOŁ|Piotr lub Paweł
+AREOPAG|sąd starożytnych Aten
+ARSENAŁ|skład broni
+ARTERIA|główna ulica
+ARTYKUŁ|w gazecie
+ARTYSTA|maluje lub śpiewa
+ASTERIX|_ i Obelix
+AUGIASZ|miał brudne stajnie
+AUTOMAT|_ z kawą
+BADANIE|_ wzroku
+BALEJAŻ|pasemka u fryzjera
+BALONIK|unosi go hel
+BAŁAGAN|w pokoju nastolatka
+BAMBOSZ|ciepły kapeć
+BANDERA|_ na maszcie
+BANDYTA|napada na bank
+BANKIET|przyjęcie z szampanem
+BANKNOT|z Sobieskim
+BANKOWY|_ przelew
+BARANEK|_ wielkanocny
+BARIERA|_ dźwięku
+BARWNIK|do jajek
+BARYŁKA|_ ropy
+BATONIK|słodki kioskowy zakup
+BEDUIN|z wielbłądem na pustyni
+BEZSENS|absurd
+BIOPSJA|pobranie wycinka
+BLOKADA|_ kontynentalna
+BLONDYN|jasnowłosy
+BOLESNY|_ upadek
+BONANZA|western z ranczem
+BRACTWO|_ kurkowe
+BRATOWA|szwagierka inaczej
+BROCZYĆ|_ krwią
+BRYCZKA|konny powóz
+BRYGADA|_ RR
+BRYGADA|_ remontowa
+BRYLANT|w pierścionku
+BRZMIEĆ|jak dzwon
+BUDYNEK|blok lub wieżowiec
+BUMERANG|wraca do rzucającego
+BUNKIER|_ Hitlera w Gierłoży
+BURRITO|meksykański zawijaniec
+CASTING|kolejka do roli
+CENTRUM|_ handlowe
+CENZURA|skreślała na Mysiej
+CHAŁUPY|_ welcome to
+CHANDRA|jesienny smutek
+CHEŁMNO|miasto zakochanych
+CHIMERA|lew, koza i wąż
+CHIŃSKI|_ mur
+CHŁODNY|_ wieczór
+CHŁOSTA|kara batem
+CHŁOPAK|_ z gitarą
+CHOCIAŻ|_ raz w życiu
+CHODZIĆ|_ na wagary
+CHOLERA|_ jasna!
+CHOLERA|Miłość w czasach zarazy
+CHOLEWA|górna część buta
+CHOROBA|_ morska
+CHORĄŻY|_ Kmicic
+CHRAPKA|ochota na cudze
+CHROBOT|myszy za ścianą
+CHRYPKA|po koncercie w gardle
+CHRONIĆ|_ przyrodę
+CHWALIĆ|_ dzień przed zachodem
+CHWILKA|momencik
+CHWYTAĆ|łapać
+CIEKAWY|_ świata
+CIENIAS|słaby zawodnik (pot.)
+CIESZYĆ|_ się jak dziecko
+CIESZYN|z drugiej strony Czechy
+COUNTRY|Johnny Cash
+CUDOWNY|_ lek
+CYFROWY|_ aparat
+CYJANEK|pachnie migdałami
+CYTOWAĆ|przytaczać słowa
+CYWILNY|_ ślub
+CZĄSTKA|_ elementarna
+CZERPAĆ|_ garściami
+CZERPAK|_ koparki
+CZŁONEK|_ klubu
+CZUŁOŚĆ|_ kochanka
+CZWARTA|po trzeciej
+CZWÓRKA|dobra ocena
+CZYNNIK|_ ludzki
+CZYŚCIEC|między niebem a piekłem
+CZYŚCIĆ|szorować
+DARMOWY|gratisowy
+DAROWAĆ|_ komuś życie
+DECYZJA|być czy nie być
+DEMAGOG|gra na emocjach tłumu
+DEPESZA|telegram
+DEPOZYT|w skrytce bankowej
+DESPOTA|Iwan Groźny
+DIAGRAM|wykres
+DIASPORA|Polonia
+DIETETYK|układa jadłospis
+DMUCHAĆ|_ na zimne
+DMUCHAĆ|_ w balonik
+DOBYTEK|cały majątek
+DOCENIĆ|zauważyć zalety
+DOCHODY|w zeznaniu PIT
+DODATEK|_ mieszkaniowy
+DODAWAĆ|robić plus
+DOGADAĆ|_ się z sąsiadem
+DOGONIĆ|_ króliczka
+DOJRZEĆ|jak wino lub ser
+DOKONAĆ|_ wyboru
+DOMATOR|woli kanapę od imprez
+DONIKĄD|most _
+DOOKOŁA|_ świata w 80 dni
+DOPIERO|_ co wstał
+DORADCA|_ finansowy
+DOROBEK|_ życia
+DOROŻKA|konna w Krakowie
+DOSTAWA|_ pizzy
+DOTRZEĆ|_ na szczyt
+DOTYKAĆ|_ eksponatów nie wolno
+DOWÓDCA|generał
+DOZORCA|cieć (pot.)
+DRAPACZ|_ chmur
+DRESZCZ|po plecach
+DRĘCZYĆ|robi to wyrzut sumienia
+DRYBLAS|wysoki chudy facet
+DRZAZGA|w palcu z deski
+DRZEWKO|_ bonsai
+DYLEMAT|_ więźnia
+DYMISJA|minister odchodzi
+DYNAMIT|_ Nobla
+DYSPUTA|uczona dyskusja
+DYSTANS|_ społeczny z pandemii
+DYWIZJA|_ generała Maczka
+DYWIZJON|303
+DZIEKAN|szef wydziału
+DZIAŁAĆ|_ komuś na nerwy
+DZIELNA|osiem w 8 : 2
+DŹWIGAĆ|nosić ciężary
+EKLIPSA|zaćmienie
+EKOLOG|przykuty do drzewa
+EKSPERT|zna się na rzeczy
+EKSPORT|sprzedaż za granicę
+EKSPRES|do kawy
+EKSPRES|_ polarny
+ELEGANT|_ z Mosiny
+ELEMENT|_ układanki
+ELIKSIR|_ młodości
+EPITET|_ w wierszu
+EPOLET|na ramieniu generała
+ESENCJA|_ z herbaty
+ESKADRA|_ samolotów
+ESKORTA|_ policji
+ESTRADA|scena koncertowa
+FABRYKA|_ snów
+FAKTURA|na firmę
+FANFARA|na cześć zwycięzcy
+FANTASY|smoki i elfy
+FASOLKA|_ po bretońsku
+FASTRYGA|luźny ścieg na próbę
+FAWORYT|ma najniższy kurs
+FEELING|wyczucie muzyka
+FENOMEN|niezwykłe zjawisko
+FIGURKA|z porcelany
+FILMOWY|_ zwiastun
+FILOZOF|Sokrates
+FINANSE|pieniądze firmy
+FIRCYK|_ w zalotach
+FLEGMA|_ angielska
+FOLWARK|_ zwierzęcy
+FORTECA|warownia
+FORTUNA|kołem się toczy
+FREGATA|okręt wojenny
+FRYZURA|irokez lub kok
+FUNKCJA|f(x)
+FUTERAŁ|na okulary
+GABINET|_ luster
+GALICJA|zabór austriacki
+GARSTKA|mała ilość ludzi
+GAŚNICA|czerwona w aucie
+GATUNEK|_ zagrożony
+GAWĘDA|opowieść przy ognisku
+GENEZA|pochodzenie
+GENIUSZ|_ z IQ 160
+GEOLOG|zbiera kamienie zawodowo
+GĘSTOŚĆ|masa przez objętość
+GLAZURA|płytki w łazience
+GŁODÓWKA|_ protestacyjna
+GŁOWICA|_ atomowa
+GŁUPIEC|osioł
+GŁUPOTA|nie boli
+GOBELIN|tkany obraz na ścianie
+GODNOŚĆ|_ osobista
+GONITWA|pościg
+GORLICE|Łukasiewicz i nafta
+GOTÓWKA|nie karta
+GRABIEŻ|rabunek
+GRANICA|z paszportem lub bez
+GROMADA|_ zuchów
+GROSZEK|zielony w sałatce
+GRUPOWY|_ bilet
+GRZBIET|_ książki
+GRZYWNA|kara w sądzie
+GUSTLIK|pancerny ze Śląska
+GWARDIA|_ szwajcarska
+GWIZDAĆ|na palcach
+HAMOWAĆ|_ na czerwonym
+HARMIDER|zgiełk
+HARPAGON|skąpiec Moliera
+HEGEMON|dominuje nad innymi
+HELLADA|starożytna Grecja
+HERBARZ|księga rodów
+HIGIENA|mycie rąk
+HIPNOZA|patrz na wahadełko
+HIPOTEZA|przypuszczenie
+HODOWAĆ|_ rybki
+HOJNOŚĆ|_ serca
+HOŁOTA|hałaśliwy motłoch
+HOMONIM|zamek i zamek
+HRABINA|_ Cosel
+HULANKA|zabawa do rana
+HUSARIA|skrzydła i kopie
+HYBRYDA|auto na benzynę i prąd
+IDEALNY|bez wad
+IKEBANA|sztuka układania kwiatów
+IMPLANT|_ zęba
+INICJAŁ|pierwsza litera imienia
+INTRYGA|spisek dworski
+INTERES|_ życia
+INWAZJA|_ kosmitów
+ISTOTNY|ważny
+JARMARK|_ dominikański
+JASEŁKA|przedstawienie o szopce
+JASKIER|bard Geralta
+JASNOŚĆ|_ ekranu
+JEDNOŚĆ|w niej siła
+JEDYNAK|nie ma rodzeństwa
+JEMIOŁA|całus pod nią w święta
+JEZUITA|zakonnik Bergoglio
+JUBILAT|świętuje pięćdziesiątkę
+JUPITER|reflektor na planie
+KABAŁA|wróżba z kart
+KADENCJA|_ prezydenta
+KAGANEK|_ oświaty
+KAJDANY|_ więźnia
+KALIBER|dziewięć milimetrów
+KAMRAT|towarzysz broni
+KANIBAL|Hannibal Lecter
+KANTATA|utwór Bacha na głosy
+KAPELAN|ksiądz w wojsku
+KAPITEL|głowica kolumny
+KAPSUŁA|_ czasu
+KARABIN|_ maszynowy
+KARAFKA|na wodę lub wino
+KARAWAN|ostatni pojazd
+KARIERA|_ od zera do milionera
+KARMNIK|dom sikorek zimą
+KASKADA|wodospad stopniami
+KASZMIR|wełna kozy z Himalajów
+KATORGA|ciężkie roboty cara
+KAZANIE|_ na Górze
+KAWAŁEK|_ tortu
+KIBITKA|wóz na Sybir
+KIESZEŃ|w spodniach
+KLAKSON|trąbi w korku
+KLASYKA|_ kina
+KLEJNOT|_ rodzinny
+KLINIKA|szpital z profesorem
+KLUCZYK|do pamiętnika
+KOCHANY|drogi
+KOKARDA|na prezencie
+KOLEBKA|_ demokracji
+KOLEJNY|następny
+KOLIZJA|stłuczka
+KOŁATKA|stuka w drzwi dworu
+KOŁCZAN|na strzały
+KOŁYSKA|bujane łóżeczko
+KOBIETA|_ zmienną jest
+KOBIETA|_ pracująca
+KOMENDA|_ policji
+KOMFORT|_ psychiczny
+KOMISJA|_ śledcza
+KOMITET|_ rodzicielski
+KOMÓRKA|_ nerwowa
+KOMÓRKA|telefon
+KOMPLET|_ na sali
+KOMPRES|_ na czoło
+KOMUNIA|zegarek i rower
+KONCERN|wielka grupa firm
+KONGRES|_ wiedeński
+KONKURS|_ Chopinowski
+KOPNIAK|na szczęście
+KOREKTA|poprawki w tekście
+KORONER|bada zwłoki w serialu
+KOROWÓD|taneczny pochód
+KORSARZ|pirat z patentem króla
+KORZYŚĆ|zysk
+KOSIARZ|ścina trawę na siano
+KOSZARY|dom żołnierzy
+KOSZYCE|drugie miasto Słowacji
+KOTWICA|_ Polski Walczącej
+KOWADŁO|kucie i ucho
+KRAWĘDŹ|_ stołu
+KREDENS|szafka na porcelanę
+KRUCHTA|przedsionek kościoła
+KRWOTOK|_ z nosa
+KRZYŻYK|w grze z kółkiem
+KSIĘŻYC|Srebrny Glob
+KSIĘŻNA|_ Diana
+KSZTAŁT|okrągły lub kwadratowy
+KUGLARZ|sztuki na jarmarku
+KULTURA|_ osobista
+KUPOWAĆ|_ oczami
+KURACJA|_ odchudzająca
+KURATOR|pilnuje skazanego
+KUSTOSZ|opiekun muzeum
+KWARTAŁ|trzy miesiące
+KWATERA|_ główna
+KWESTIA|_ smaku
+KWIATEK|_ do kożucha
+LATANIE|_ na paralotni
+LAMPION|puszczany w niebo
+LAUREAT|zdobywca nagrody
+LĄDOWAĆ|_ na Księżycu
+LEKARKA|kobieta w kitlu
+LEKTURA|_ obowiązkowa
+LEŻANKA|kozetka
+LICZNIK|nad kreską ułamka
+LITERAT|pisarz
+LOMBARD|zastaw za gotówkę
+LOJALNY|wierny przyjaciel
+LOKALNY|_ patriota
+LOKATOR|płaci czynsz
+LUBCZYK|zioło miłości
+LUBIANY|ma wielu przyjaciół
+LUCYFER|upadły anioł
+LUDNOŚĆ|mieszkańcy kraju
+LUNATYK|chodzi przez sen
+ŁACHMAN|ubranie żebraka
+ŁADOWAĆ|_ telefon
+ŁADUNEK|_ ciężarówki
+ŁAGODNY|jak baranek
+ŁAŃCUCH|_ pokarmowy
+ŁASKAWY|_ los
+ŁĄCZNIK|nosi meldunki
+ŁOŻYSKO|kulkowe w rolkach
+ŁUCZNIK|zodiakalny Strzelec
+MACHINA|_ wojenna
+MACOCHA|_ Kopciuszka
+MADONNA|Like a Prayer
+MADONNA|_ Częstochowska
+MAESTRO|mistrz batuty
+MAGAZYN|hala z paletami
+MAJĄTEK|_ ziemski
+MAKIETA|kolejki lub osiedla
+MALARIA|roznosi ją komar
+MALUTKI|bardzo mały
+MAMUSIA|przytula przed snem
+MANDRYL|kolorowy pysk małpy
+MANEKIN|na wystawie sklepu
+MANIERY|_ przy stole
+MANKIET|_ koszuli
+MARABUT|afrykański bocian
+MARTWIĆ|_ się na zapas
+MASAKRA|totalna porażka (pot.)
+MASZYNA|_ do szycia
+MATADOR|na arenie w Madrycie
+MATERIA|ożywiona lub ciemna
+MATRONA|poważna starsza dama
+MECENAS|sponsor artysty
+MELOMAN|bywa w filharmonii
+MENAŻKA|harcerski garnek
+MĘDRZEC|Salomon
+MĘŻATKA|już nie panna
+MIERZYĆ|_ siły na zamiary
+MIERNIK|_ prądu
+MIESZAĆ|_ w głowie
+MIEJSCE|_ parkingowe
+MIEJSKI|_ autobus
+MIĘCZAK|ślimak lub słabeusz
+MIGRANT|szuka domu w innym kraju
+MILCZEĆ|_ jak grób
+MILIARD|dziewięć zer
+MILICJA|MO
+MINIMUM|_ egzystencji
+MIŁOSNY|_ trójkąt
+MITENKI|rękawiczki bez palców
+MITOMAN|kłamie nałogowo
+MLECZNY|_ ząb
+MŁODOŚĆ|musi się wyszumieć
+MŁODSZY|_ brat
+MŁYNARZ|miele mąkę
+MNÓSTWO|bardzo dużo
+MODELKA|Anja Rubik
+MONOLOG|_ Hamleta
+MORALNY|_ kręgosłup
+MORFINA|silny lek z maku
+MOSIĄDZ|stop miedzi z cynkiem
+MOZAIKA|_ z kafelków
+MÓWNICA|_ sejmowa
+MROCZNY|_ Rycerz
+MRUCZEK|kot
+MUSTANG|Ford lub dziki koń
+MUTACJA|_ genu
+MYŚLNIK|pauza w tekście
+NABYTEK|nowa rzecz w domu
+NADMIAR|za dużo
+NAGONKA|_ na wilka
+NAPISAĆ|_ list
+NAPIWEK|dla kelnera
+NAPRAWA|_ roweru
+NAPRZÓD|_ marsz!
+NARKOZA|sen na operacji
+NATRĘT|nie daje spokoju
+NAUCZKA|lekcja na przyszłość
+NAUCZYĆ|_ się na błędach
+NAUKOWY|_ dowód
+NENUFAR|lilia wodna
+NERWICA|_ natręctw
+NERWOWY|obgryza paznokcie
+NIETAKT|gafa
+NIGDZIE|_ się nie spieszę
+NIRWANA|stan szczęścia buddysty
+NOCOWAĆ|_ u babci
+NONSENS|brednia
+NOTATKA|_ służbowa
+NUMEREK|w szatni
+OBELISK|z hieroglifami w Paryżu
+OBIBOK|leń
+OBIECAĆ|_ gruszki na wierzbie
+OBŁAWA|_ Kaczmarskiego
+OBROŃCA|z numerem 4 w piłce
+OBRONIĆ|_ rzut karny
+OBSESJA|chora fascynacja
+OBSTAWA|ochrona prezydenta
+OBUDZIĆ|_ się w środku nocy
+OCHRONA|przy wejściu do klubu
+ODBIJAĆ|_ piłkę
+ODCHODY|kupa zwierzęcia
+ODEBRAĆ|_ paczkę
+ODŁAMEK|_ szkła
+ODŁOŻYĆ|_ na później
+ODLUDEK|unika ludzi
+ODNOWIĆ|_ mieszkanie
+ODPALIĆ|_ fajerwerki
+ODPORNY|_ na wiedzę
+ODPRAWA|na lotnisku
+ODSETEK|procent całości
+ODYNIEC|samiec dzika
+ODZNAKA|_ sportowa
+OGNISTY|_ ptak
+OGÓLNIK|mało konkretna wypowiedź
+OGROMNY|gigantyczny
+OGLĄDAĆ|_ telewizję
+OKARYNA|gliniany flet
+OKIENKO|na poczcie
+OKŁADKA|_ płyty
+OKROPNY|straszny
+OKRUTNY|bez litości
+OKUPANT|najeźdźca w kraju
+OLBRZYM|Guliwer wśród Liliputów
+OLIMPIA|kolebka igrzysk
+OPARCIE|_ krzesła
+OPIEKUN|_ kolonii
+OPUŚCIĆ|_ gardę
+ORDYNAT|_ Michorowski
+ORGANKI|harmonijka ustna
+OSADNIK|gracz z Catanu
+OSIEDLE|bloki i trzepak
+OSOBNIK|podejrzany _
+OSTATNI|_ Mohikanin
+OSTROGA|na bucie jeźdźca
+OSTROŚĆ|_ noża
+OSZUKAĆ|_ przeznaczenie
+OSZALEĆ|_ na punkcie kota
+OŚRODEK|_ wypoczynkowy
+OTCHŁAŃ|bezdenna głębia
+OTWARTY|_ umysł
+PACIERZ|wieczorna modlitwa
+PACJENT|w poczekalni
+PAKOWAĆ|_ walizki
+PAMFLET|złośliwy utwór
+PANCERZ|_ żółwia
+PANOWAĆ|_ nad sobą
+PANTEON|rzymska świątynia bogów
+PAPIRUS|zwój z Egiptu
+PARAGON|z kasy
+PAROWÓZ|lokomotywa na węgiel
+PARTACZ|psuje każdą robotę
+PARTNER|_ w tańcu
+PASAŻER|_ na gapę
+PASKUDA|brzydal
+PASOŻYT|kleszcz lub tasiemiec
+PASZCZA|_ krokodyla
+PAWILON|_ handlowy
+PAZERNY|chciwy
+PĘCHERZ|na pięcie po wędrówce
+PERGOLA|podpora dla róż
+PERSONA|_ non grata
+PIECUCH|siedzi przy kominku
+PIECZEŃ|_ rzymska
+PIECZĘĆ|_ na liście
+PIEŚCIĆ|czule głaskać
+PIĘKNIŚ|laluś
+PIGUŁKA|gorzka do przełknięcia
+PIKADOR|konny na korridzie
+PIKIETA|protest pod biurem
+PIONIER|przeciera szlaki
+PISARKA|Tokarczuk lub Rowling
+PLACEBO|lek bez leku
+PLAGIAT|kradzież tekstu
+PLASTUŚ|mieszkał w piórniku Tosi
+PLISZKA|swój ogonek chwali
+PŁOMIEŃ|_ zapałki
+PŁATNIK|_ podatku
+POBOCZE|obok jezdni
+POBUDKA|_, wstać!
+PODANIE|_ o pracę
+PODCZAS|w trakcie
+PODDANY|_ króla
+PODGLĄD|_ wydruku
+PODJAZD|_ dla wózków
+PODKŁAD|pod puder
+PODKOWA|na szczęście
+PODMUCH|_ wiatru
+PODOBNY|jak dwie krople wody
+PODRÓBKA|fałszywy Adidas
+PODSTĘP|koń trojański
+POGADAĆ|_ przy piwie
+POGANIN|przed chrztem
+POGRZEB|_ i stypa
+POKAZAĆ|_ rogi
+POKONAĆ|_ smoka
+POKORNY|_ cielę dwie matki ssie
+POKRYWA|_ śnieżna
+POLICJA|997
+POLITYK|obiecuje przed wyborami
+POLOWAĆ|_ na promocje
+POMAGAĆ|_ staruszce
+POMOCNY|_ sąsiad
+POMYŁKA|_, zły numer
+POMROKA|ciemność dziejów
+PORANEK|_ przy kawie
+PORAŻKA|przegrana
+PORTIER|w hotelu przy wejściu
+PORYWAĆ|_ się z motyką na słońce
+POSIŁEK|obiad lub kolacja
+POSTAWA|_ zasadnicza
+POSTĘPY|robi je pilny uczeń
+POSTURA|budowa ciała
+POŚLIZG|na oblodzonej drodze
+POTĘŻNY|bardzo silny
+POTOMEK|wnuk lub prawnuk
+POTRAWA|danie
+POWAŻNY|_ jak trumna
+POWITAĆ|_ chlebem i solą
+POWOLNY|jak ślimak
+PREFEKT|Percy w Hogwarcie
+PREMIER|szef rządu
+PRESTIŻ|film Nolana o magikach
+PROBLEM|_ z głowy
+PRODUKT|na półce sklepowej
+PROJEKT|_ domu
+PROSTAK|gbur bez manier
+PROSZEK|_ do prania
+PROTEST|marsz z transparentami
+PROTEZA|sztuczna noga
+PRYZMAT|rozszczepia światło
+PRZECIW|_ komuś
+PRZEJAW|_ dobrej woli
+PRZEJŚĆ|_ na zielonym
+PRZEKAZ|_ pocztowy
+PRZELEW|_ bankowy
+PRZELOT|_ samolotem
+PRZEŁOM|_ Dunajca
+PRZEMOC|bicie i groźby
+PRZEMYT|kontrabanda
+PRZEPIS|na ciasto
+PRZESĄD|czarny kot i pech
+PRZEWÓD|kabel
+PRZEŻYĆ|_ na bezludnej wyspie
+PRZĄDKA|przy kołowrotku
+PRZODEK|pradziadek
+PRZODEK|miejsce pracy górnika
+PRZYJŚĆ|_ na świat
+PRZYKRY|_ zapach
+PRZYLOT|_ bocianów
+PRZYMUS|musisz i koniec
+PSOTNIK|figlarz
+PTASZEK|_ w klatce
+PTASZEK|_ w tabelce
+PUBLIKA|widownia
+PUCYBUT|przyszły milioner
+PUŁAPKA|_ na myszy
+PURPURA|kolor kardynała
+PYTANIE|na nie odpowiedź
+RABUNEK|_ w biały dzień
+RADIOWY|_ spiker
+RADOSNY|wesoły
+RADYKAŁ|skrajny w poglądach
+RARYTAS|rzadki przysmak
+RATOWAĆ|_ świat
+RATUNEK|pomoc
+REAKCJA|_ łańcuchowa
+REAKTOR|w Czarnobylu
+REBELIA|bunt
+RECITAL|solowy koncert
+REFERAT|_ na lekcję
+REFLEKS|szybki u kierowcy
+REFORMA|_ edukacji
+REJESTR|spis
+REKLAMA|przerywa film w TV
+RELACJA|_ na żywo
+RELAKS|na hamaku
+RELIGIA|buddyzm lub islam
+RENTGEN|zdjęcie kości
+REPLIKA|kopia
+RESPEKT|szacunek
+REZERWA|ławka w drużynie
+ROCZNIK|_ wina
+RODOWÓD|_ psa rasowego
+ROŚLINA|_ doniczkowa
+ROZGŁOS|sława w mediach
+ROZKŁAD|_ jazdy
+ROZMIAR|_ buta
+ROZMOWA|_ kwalifikacyjna
+ROZPACZ|czarna _
+ROZTWÓR|sól w wodzie
+RÓWNIEŻ|też
+RÓŻDŻKA|kij czarodzieja
+RUBIKON|przekroczył go Cezar
+RUBRYKA|_ w formularzu
+RYSOPIS|_ poszukiwanego
+RYSUNEK|_ ołówkiem
+RZĄDOWY|_ samolot
+RZĄDZIĆ|_ krajem
+RZEMIEŃ|skórzany pasek
+RZEŹNIA|Vonneguta: _ numer pięć
+SABOTAŻ|celowe psucie
+SAMOTNY|jak palec
+SAMURAJ|Tom Cruise był ostatni
+SARKAZM|Doktor House
+SARMATA|żupan i wąsy
+SATRAPA|namiestnik w Persji
+SCHEMAT|_ blokowy
+SCHOWAĆ|_ do kieszeni
+SCHOWEK|w aucie na rękawiczki
+SEMESTR|pół roku studenta
+SERYJNY|_ morderca
+SIECZKA|słoma dla konia
+SIEKACZ|przedni ząb
+SIENNIK|worek ze słomą do spania
+SINGIEL|nie ma pary
+SKANDAL|wielka afera
+SKALPEL|nóż chirurga
+SKANSEN|stare chaty w Sanoku
+SKŁADKA|na prezent dla pani
+SKLEPIK|z drożdżówkami w szkole
+SKOCZYĆ|_ na bungee
+SKORUPA|_ ślimaka
+SKRZELA|oddycha nimi ryba
+SKRĘCIĆ|_ kostkę
+SKROMNY|jak fiołek
+SKRYTKA|_ pocztowa
+SŁABOŚĆ|mieć _ do słodyczy
+SŁODYCZ|_ zemsty
+SŁODZIK|zamiast cukru
+SŁOWNIK|_ polsko-angielski
+SŁYCHAĆ|co _?
+SŁYSZEĆ|_ trawę rosnącą
+SMACZNY|pyszny
+SMOCZEK|w buzi niemowlaka
+SNAJPER|strzela z ukrycia
+SNOBIZM|metki na pokaz
+SOFISTA|Protagoras
+SOLFEŻ|śpiewanie nut na lekcji
+SOLIDNY|_ fachowiec
+SOLISTA|śpiewa bez chóru
+SPANIEL|pies z długimi uszami
+SPAWACZ|maska i iskry
+SPIRALA|kształt muszli ślimaka
+SPŁACIĆ|_ dług
+SPŁAWIK|unosi się, gdy bierze
+SPÓJNIK|i, oraz, lub
+SPONSOR|logo na koszulce
+SPRAWCA|_ wypadku
+SPRAWNY|w dobrej formie
+SPRYTNY|jak lis
+STADIUM|etap choroby
+STANCJA|pokój studenta
+STARSZY|_ brat
+STAROŚĆ|nie radość
+STARTER|_ Pokémona
+STARZEC|siwy dziadek
+STEWARD|podaje kawę w samolocie
+STODOŁA|na siano
+STOISKO|na targu
+STOPIEŃ|_ Celsjusza
+STRAGAN|stoisko z warzywami
+STRACIĆ|_ głowę
+STRUMYK|mały potok
+STUDIUM|_ w szkarłacie
+SUTANNA|strój księdza
+SWAWOLA|psoty i figle
+SYNONIM|wyraz bliskoznaczny
+SYNTEZA|_ jądrowa
+SZALONY|_ kapelusznik
+SZANTAŻ|zapłać, albo powiem
+SZARPAĆ|_ nerwy
+SZATNIA|numerek na kurtkę
+SZCZĘKA|dolna lub górna
+SZCZERY|_ do bólu
+SZEFOWA|kobieta na czele
+SZELEST|_ liści
+SZKOLNY|_ dzwonek
+SZKOPUŁ|sęk w sprawie
+SZLABAN|kara dla nastolatka
+SZLABAN|na przejeździe kolejowym
+SZPAGAT|rozkrok gimnastyczki
+SZPERACZ|reflektor na wieży
+SZTYGAR|przełożony górników
+SZTYLET|krótka broń skrytobójcy
+SZTYWNY|_ jak kij
+ŚLEDZIĆ|chodzić za kimś
+ŚLEPIEC|Homer
+ŚLICZNY|bardzo ładny
+ŚNIEŻNY|_ bałwan
+ŚREDNIA|_ na świadectwie
+ŚWIADEK|_ na ślubie
+ŚWIECIĆ|_ przykładem
+ŚWIETNY|znakomity
+ŚCIEŻKA|_ rowerowa
+ŚCISNĄĆ|_ pasa
+TABUNY|_ turystów
+TAJNIAK|policjant po cywilnemu
+TAKTYKA|plan trenera
+TANCERZ|na scenie Opery
+TANDETA|kiepska jakość
+TECHNIK|_ dentystyczny
+TEMPERA|farba na jajku
+TEQUILA|z solą i limonką
+TERAPIA|_ szokowa
+TĘSKNIĆ|_ za domem
+TĘTNIAK|groźne poszerzenie żyły
+TĘTNICA|_ szyjna
+TKANINA|jedwab lub len
+TŁUMACZ|_ przysięgły
+TŁUSZCZ|smalec lub masło
+TOKARKA|obrabia metal
+TOKSYNA|trucizna
+TORPEDA|broń okrętu podwodnego
+TORTURA|_ w lochach
+TRAGARZ|nosi bagaże na dworcu
+TRAKTAT|_ wersalski
+TRAWNIK|przed domem
+TREFNIŚ|błazen
+TRĘBACZ|gra hejnał
+TROFEUM|poroże na ścianie
+TROPIKI|gorące kraje
+TRÓJZĄB|broń Posejdona
+TRUJĄCY|_ bluszcz
+TRYPTYK|_ rzymski
+TRZEPAK|boisko dzieci PRL
+TRZEŹWY|zero promili
+TRZYMAĆ|_ kciuki
+TUBYLEC|miejscowy
+TUPOLEW|samolot 154M
+TURBINA|_ wiatrowa
+TWORZYĆ|być artystą
+UBIERAĆ|_ choinkę
+UBRANIE|w szafie
+UCHWAŁA|_ rady gminy
+UCIEKAĆ|brać nogi za pas
+UCZCIWY|_ znalazca
+UCZYNEK|dobry _
+UDERZYĆ|_ pięścią w stół
+UKRYWAĆ|_ prawdę
+ULICZKA|ślepa _
+ULICZNY|_ grajek
+UMIERAĆ|_ z nudów
+UNIFORM|mundur
+UPIORNY|_ dworek
+URODZAJ|obfite plony
+URWISKO|stroma ściana
+USTALIĆ|_ termin
+USTERKA|drobna awaria
+UŁATWIĆ|_ życie
+UWOLNIĆ|_ orkę
+WAHADŁO|w zegarze dziadka
+WALCZYĆ|_ do końca
+WARIANT|jedna z wersji
+WARSTWA|_ ozonowa
+WARTOŚĆ|_ odżywcza
+WARUNEK|na studiach: poprawka
+WARZYWO|marchew lub burak
+WAWRZYN|laur
+WAŻNIAK|zarozumialec
+WEHIKUŁ|_ czasu
+WERANDA|oszklony ganek
+WERDYKT|_ jury
+WETERAN|_ wojenny
+WĘDZONY|_ łosoś
+WIADOMO|_, o co chodzi
+WIANKI|puszczane na Wiśle
+WIARUS|stary żołnierz
+WIATRAK|z nim walczył Don Kichot
+WIECZNY|_ student
+WIEDŹMA|na miotle
+WIENIEC|na pogrzeb lub dożynki
+WIERCIĆ|_ się na krześle
+WIERZCH|_ dłoni
+WIERZYĆ|_ w duchy
+WIĘKSZY|nie mniejszy
+WINDSOR|zamek królów Anglii
+WINNICA|krzewy na wzgórzach
+WIRTUOZ|Paganini
+WIZERUNEK|_ gwiazdy
+WŁAŚNIE|_ tak!
+WŁÓCZYĆ|_ się bez celu
+WNIOSEK|_ o urlop
+WOJENNY|_ łup
+WOŁOMIN|bitwa pancerna, 1944
+WRZĄTEK|woda na herbatę
+WSZYSCY|_ kochają Raymonda
+WSTRZĄS|_ mózgu
+WYDANIE|_ kieszonkowe
+WYDAWCA|drukuje książki
+WYDATEK|koszt
+WYGODNY|_ fotel
+WYGRANA|w lotto
+WYJĄTEK|potwierdza regułę
+WYKOPAĆ|_ topór wojenny
+WYKOPKI|zbieranie ziemniaków
+WYMIANA|_ uczniów
+WYNAJĄĆ|_ mieszkanie
+WYNAJEM|_ mieszkania
+WYPADEK|_ przy pracy
+WYPŁATA|dziesiątego na koncie
+WYPRAWA|_ krzyżowa
+WYSIŁEK|_ fizyczny
+WYSTAWA|_ obrazów
+WYSTRÓJ|_ wnętrza
+WYSYPKA|przy ospie
+WYTRYCH|klucz włamywacza
+WZGÓRZE|_ wawelskie
+WZORZEC|_ metra w Sèvres
+ZABAWNY|śmieszny
+ZABOBON|wiara w czarnego kota
+ZABÓJCA|_ smoków
+ZABYTEK|stary zamek
+ZACHWYT|wow!
+ZAGŁADA|_ dinozaurów
+ZAGRODA|_ dla owiec
+ZAKALEC|w nieudanym cieście
+ZAKĄSKA|śledzik do wódki
+ZAKĄTEK|uroczy _
+ZAKOPAĆ|_ topór wojenny
+ZAMIANA|_ miejsc
+ZAMKNĄĆ|_ drzwi na klucz
+ZAPALIĆ|_ świeczkę
+ZAPISAĆ|_ plik
+ZAPŁATA|za pracę
+ZAPUKAĆ|_ do drzwi
+ZARADNY|zawsze da sobie radę
+ZARAZIĆ|_ śmiechem
+ZAROBEK|pieniądze za pracę
+ZASIŁEK|_ dla bezrobotnych
+ZASŁUGA|_ dla ojczyzny
+ZASTAWA|_ stołowa
+ZAWISZA|_ Czarny
+ZAWIEŚĆ|_ oczekiwania
+ZBIÓRKA|na szczytny cel
+ZBURZYĆ|_ mur
+ZBUDZIĆ|_ się ze snu
+ZDERZAK|_ auta
+ZDOBYCZ|łup drapieżnika
+ZDRAJCA|Judasz lub Brutus
+ZDRAPKA|loteria z monetą
+ZEMDLEĆ|stracić przytomność
+ZGADNĄĆ|trafić w odpowiedź
+ZIELONY|_ jak ogórek
+ZIELONE|gramy w _
+ZIEMSKI|_ padół
+ZŁOŚNIK|łatwo wybucha
+ZMIENIĆ|_ zdanie
+ZNIKNĄĆ|_ bez śladu
+ZNACHOR|Wilczur
+ZŁOŻONY|wyraz z dwóch
+ZWIERZĘ|kot lub krowa
+ZWIĄZEK|_ małżeński
+ZWIĄZEK|_ frazeologiczny
+ZWOLNIĆ|_ na zakręcie
+ZWYCZAJ|_ wigilijny
+ŻEGLARZ|kapitan jachtu
+ŻELAZKO|prasuje koszule
+ŻELAZNY|_ Tron
+ŻĄDANIE|_ okupu
+ŻAŁOSNY|godny litości
+ŻARTEM|pół _, pół serio
+ŻONGLER|piłeczki w powietrzu
+ŻYWNOŚĆ|jedzenie
+AKADEMIK|dom studenta
+ALCHEMIK|szuka kamienia filozofów
+AKTUALNY|na dziś
+ALLELUJA|_ i do przodu
+AMBASADA|placówka dyplomatów
+AMBULANS|karetka
+AMUNICJA|naboje
+ANALITYK|bada dane
+ANARCHIA|życie bez władzy
+APTECZKA|plastry i bandaż w aucie
+ARCHIWUM|_ X
+ARGUMENT|w dyskusji
+ARTEFAKT|łup Indiany Jonesa
+ASPIRYNA|na ból głowy
+ASYSTENT|_ sędziego
+ATRAMENT|do pióra
+ATRAKCJA|_ turystyczna
+AUTOGRAF|podpis gwiazdy
+AUTOPSJA|sekcja zwłok
+AWANTURA|kłótnia na cały blok
+AWANTURA|_ o Basię
+BANKOMAT|wypluwa gotówkę
+BARBAKAN|obronny w Krakowie
+BATALION|_ Zośka
+BEZCENNY|wart fortunę
+BEZDOMNY|bez dachu nad głową
+BEZRADNY|nie wie, co robić
+BIESIADA|śpiewy przy długim stole
+BIOGRAFIA|życie na papierze
+BISZKOPT|na tort
+BŁĘKITNY|_ jak niebo
+BOGACTWO|majątek
+BOKSERKI|męskie gatki
+BRATANEK|mówi do ciebie stryjku
+BRUTALNY|okrutny
+BRZDĘKAĆ|_ na gitarze
+CENTRALA|siedziba główna firmy
+CHOROWAĆ|leżeć z gorączką
+CHORĄGIEW|flaga na wieży
+CHUDNĄĆ|tracić kilogramy
+CIEKAWIE|robi się _
+CIEMNOŚĆ|widzę _
+CIERPIEĆ|_ za miliony
+CUKRZYCA|insulina i dieta
+CYLINDER|kapelusz magika
+CZAPECZKA|z daszkiem
+CZAROWAĆ|robić to jak wróżka
+CZASOWNIK|robić lub biec
+CZEKANIE|_ na autobus
+CZELUŚĆ|bezdenna otchłań
+CZERWONO|_-czarni
+CZOŁÓWKA|napisy na początku filmu
+CZYSTOŚĆ|pół zdrowia
+CZYTANIE|nauka z elementarza
+CZUPRYNA|bujne włosy
+DEFILADA|wojsko maszeruje
+DEMENCJA|zanik pamięci
+DEPRESJA|chandra lub Żuławy
+DESPERAT|gotów na wszystko
+DIAGNOZA|co powie lekarz
+DINOZAUR|gad z Parku Jurajskiego
+DOBROBYT|życie w luksusie
+DOCENIAĆ|_ małe rzeczy
+DOJECHAĆ|_ na czas
+DOKŁADKA|drugi talerz zupy
+DOKŁADNY|precyzyjny
+DOKUMENT|dowód lub paszport
+DOLEGLIWOŚĆ|ból pleców
+DOMYŚLIĆ|_ się prawdy
+DOROSNĄĆ|_ do roli ojca
+DOSTAWCA|_ pizzy
+DRABINKA|_ turniejowa
+DROBIAZG|mała rzecz
+DRUKOWAĆ|_ w kolorze
+DRYBLING|popis Messiego
+DUCHOWNY|ksiądz lub pastor
+DWUGŁOWY|jak orzeł Rosji
+DYKTATOR|Franco lub Kaddafi
+DYLIŻANS|na Dzikim Zachodzie
+DYNASTIA|Piastowie
+DYSKUSJA|wymiana poglądów
+DYWERSJA|akcja Cichociemnych
+DZIECIAK|smyk
+DZIEDZIC|przejmie dwór
+EDUKACJA|szkoła i nauka
+EKONOMIA|Adam Smith
+EKSMISJA|wyrzucenie z mieszkania
+EKSPONAT|w muzeum
+EKSTRAKT|_ z wanilii
+ELOKWENCJA|sztuka mówienia
+EMIGRANT|opuścił ojczyznę
+EMULSJA|farba lub kosmetyk
+EPIDEMIA|dżuma w Oranie
+EUFEMIZM|łagodniejsze słowo
+FAŁSZYWY|_ banknot
+FANTAZJA|_ ułańska
+FERALNY|pechowy
+FEMINIZM|prawa kobiet
+FILATELIA|zbieranie znaczków
+FLECISTA|z Hamelnu
+FORMACJA|_ Nieżywych Schabuff
+FORTECZNY|_ mur
+FRAGMENT|część całości
+FUNDACJA|_ Asimova
+GABARYTY|rozmiary
+GANGSTER|Al Capone
+GAZECIARZ|sprzedaje prasę na ulicy
+GEJOWSKI|_ klub
+GENIALNY|_ pomysł
+GILOTYNA|ścięła Ludwika XVI
+GLINIARZ|policjant (pot.)
+GŁUPSTWO|błahostka
+GNIEWNY|jeden z dwunastu ludzi
+GNIEŹDZIĆ|_ się w ciasnym pokoju
+GOFROWNICA|robi wafle w kratkę
+GOSPOSIA|sprząta na plebanii
+GOTOWOŚĆ|stan alarmowy
+GRANATNIK|broń piechoty
+GROTESKA|Gombrowicz
+GUMOWCE|kalosze
+GWIAZDOR|przystojniak z ekranu
+GWIEZDNY|_ pył
+HANDLARZ|_ dywanów
+HANDLOWY|przedstawiciel _
+HARMONIA|zgoda lub instrument
+HARCERZ|czuwaj!
+HELIKOPTER|śmigła i lądowisko
+HISTERIA|napad krzyku i płaczu
+HONOROWY|_ obywatel
+HOROSKOP|gwiazdy ci powiedzą
+HOTELOWY|_ pokój
+HRABSTWO|Hazzard lub Yorkshire
+HULTAJSKI|_ bigos
+IDIOTYZM|totalna głupota
+INCYDENT|drobne zajście
+INDIANIN|Winnetou
+INFEKCJA|zakażenie
+INSTYTUT|_ Pamięci Narodowej
+INTELEKT|rozum
+INWESTOR|kupuje akcje
+IZOLACJA|taśma na kablu
+JADALNIA|pokój z dużym stołem
+JADŁOSPIS|menu
+JAŁMUŻNA|datek dla żebraka
+JAŁOWIEC|owoce do bigosu
+JAPOŃSKI|_ ogród
+JARMUŻ|liście na chipsy
+JASKINIA|_ Raj
+JEDZENIE|obiad
+JODEŁKA|wzór na parkiecie
+JUTRZENKA|gwiazda poranna
+KALUMNIA|oszczerstwo
+KAMIENNY|_ krąg
+KAMPANIA|_ wyborcza
+KAMUFLAŻ|ubranie moro
+KANCLERZ|szef rządu Niemiec
+KANDYDAT|_ na prezydenta
+KANISTER|na benzynę
+KAPISZON|z pistoletu na odpuście
+KAPRYŚNY|jak kwietniowa pogoda
+KARALUCH|szkodnik w kuchni
+KARAWANA|psy szczekają, _ jedzie
+KARDYNAŁ|głosuje na konklawe
+KASKADER|skacze za aktora
+KATARZYNA|caryca Rosji
+KELNERKA|z tacą
+KIERUNEK|_ studiów
+KILOMETR|tysiąc metrów
+KINOWY|_ hit
+KLEPISKO|podłoga w chacie
+KLĘCZNIK|w kościele do modlitwy
+KLONOWY|_ syrop
+KŁUSOWNIK|poluje nielegalnie
+KOALICJA|rząd dwóch partii
+KOCHAJĄCY|_ mąż
+KOKLUSZ|choroba z kaszlem
+KOKIETKA|puszcza oczko
+KOLCZUGA|zbroja z kółek
+KOLEKCJA|_ znaczków
+KOLEJOWY|_ tor
+KOLEGIUM|_ kardynalskie
+KOLOROWO|jak w tęczy
+KOMANDOR|stopień w marynarce
+KOMBAJN|zboże mu niestraszne
+KOMISARZ|_ Rex
+KOMUNIZM|sierp i młot
+KONDUKTOR|bilety do kontroli!
+KONFETTI|papierki na weselu
+KONSULAT|wyda ci paszport
+KONTEKST|wyrwane z _u
+KONTENER|w porcie na statku
+KONTRAKT|umowa piłkarza
+KONTRAST|czerń i biel
+KONTUZJA|_ kolana piłkarza
+KOPALNIA|_ soli
+KORALOWY|_ sznur
+KORUPCJA|łapówki
+KOSTNICA|zimny dom zwłok
+KOŚCIUCH|chuderlak
+KRAKOWIAK|taniec z pawim piórem
+KRADZIEŻ|_ samochodu
+KREATURA|potwór lub łajdak
+KRÓLEWNA|_ na ziarnku grochu
+KRUSZYNA|mała istotka
+KRYJÓWKA|tu nikt cię nie znajdzie
+KRYNOLINA|suknia na obręczach
+KRYPTONIM|_ akcji
+KRZYKACZ|donośny awanturnik
+KRZYKNĄĆ|_ ze strachu
+KUCHARKA|na stołówce z chochlą
+KUCHENNY|_ zlew
+KULINARNY|_ program
+KUZYNKA|córka wujka
+KWADRANT|ćwiartka
+LABIRYNT|Tezeusz i nić
+LABRADOR|pies przewodnik
+LANDRYNKA|twardy cukierek
+LAPONIA|dom Mikołaja
+LASEROWY|_ wskaźnik
+LECZENIE|_ kanałowe
+LEGOWISKO|kosz psa
+LETARG|głęboki sen
+LICENCJA|_ na zabijanie
+LICYTACJA|po raz trzeci sprzedane
+LIMUZYNA|długie auto gwiazd
+LINGWISTA|bada języki
+LODOWISKO|na nim łyżwy
+LOGICZNY|sensowny
+LODÓWKA|magnesy na niej
+LOTNICZY|_ szlak
+LOTNISKO|Okęcie lub Balice
+LUDOŻERCA|kanibal
+LUDZKOŚĆ|mieszkańcy całej Ziemi
+LUKRECJA|czarne żelki
+LUNAPARK|karuzela i strzelnica
+ŁADOWNIA|_ statku
+ŁAKOCIE|słodycze
+ŁASKOTKI|śmiech od dotyku
+ŁYKOWATY|jak twarde mięso
+MAGICZNY|_ kwadrat
+MAGISTER|po obronie pracy
+MAKARENA|taniec z lat 90.
+MAKSIMUM|najwyższa wartość
+MAŁŻONEK|ślubny
+MAŁŻONKA|ślubna
+MAMROTAĆ|mówić pod nosem
+MARGINES|_ w zeszycie
+MARKOTNY|smutny
+MARSJANIN|zielony ludzik
+MARZYĆ|_ o niebieskich migdałach
+MASKOTKA|pluszowa na szczęście
+MEDYCYNA|studia lekarza
+MELDUNEK|raport żołnierza
+METEORYT|kamień z kosmosu
+MIKSTURA|lek do wypicia
+MIŁOŚNIK|amator czegoś
+MŁODZIEŻ|nastolatki
+MNIEJSZY|nie większy
+MODERATOR|usuwa hejt z forum
+MOKRADŁO|bagno
+MONARCHA|król lub cesarz
+MONOGRAM|inicjały na chustce
+MONSTRUM|potwór
+MORDERCA|zabójca
+MOTYWACJA|zapał do działania
+MOŹDZIERZ|tłuczek i zioła
+MUSZTRA|baczność, spocznij!
+MUZYCZNY|_ słuch
+MŚCICIEL|Zorro
+NABIERAĆ|robić kogoś w konia
+NABRZEŻE|cumują przy nim statki
+NACISKAĆ|_ guzik
+NACIĘCIE|na drewnie
+NADAJNIK|wysyła fale
+NADĄSANY|obrażony
+NADWAGA|za dużo kilogramów
+NADZIANY|bogaty (pot.)
+NAGRANIE|_ z monitoringu
+NAGROBEK|na cmentarzu
+NAIWNOŚĆ|wiara w bajki
+NAJEMNIK|żołnierz za pieniądze
+NAJEŹDŹCA|Szwed w Potopie
+NAKARMIĆ|_ kota
+NAKLEJKA|na zeszycie
+NAKRĘTKA|na śrubie
+NALEŚNIKI|_ suzette
+NAMIĘTNY|_ pocałunek
+NAMAWIAĆ|kusić
+NAPARSTEK|na palcu krawcowej
+NAPRAWIĆ|_ rower
+NAPOLEON|na białym koniu
+NARZEKAĆ|marudzić
+NARZĘDZIE|młotek
+NASIENIE|_ słonecznika
+NASTĘPNY|_, proszę!
+NASTĘPCA|_ tronu
+NATCHNIENIE|muza daje je poecie
+NAWAŁNICA|gwałtowna burza
+NEKROLOG|czarna ramka w gazecie
+NEOFITA|świeżo nawrócony
+NIEDOBÓR|_ witamin
+NIEDAWNO|przed chwilą
+NIEDUŻY|mały
+NIEKIEDY|czasami
+NIELETNI|nie kupi piwa
+NIESTETY|przykro mi, ale _
+NIEWIELE|mało
+NIEWINNY|_ jak dziecko
+NIEZNANY|_ sprawca
+NORMALNY|zwyczajny
+NOWICJUSZ|początkujący mnich
+NUDZIARZ|przynudza na imprezie
+NURKOWAĆ|_ z rurką
+OBCHODZIĆ|_ urodziny
+OBECNOŚĆ|_ obowiązkowa
+OBIECANKI|_ cacanki
+OBIEKTYW|_ aparatu
+OBIERACZKA|do ziemniaków
+OBLICZYĆ|_ wynik
+OBOJĘTNY|wszystko mu jedno
+OBRAŹLIWY|_ gest
+OBSERWOWAĆ|_ ptaki
+OBŻARTUCH|je za trzech
+OBYWATEL|_ Kane
+OCHOTNIK|zgłasza się sam
+OCHRONNY|_ kask
+ODBIERAĆ|_ telefon
+ODCHUDZANIE|dieta i siłownia
+ODGADNĄĆ|_ zagadkę
+ODKRYCIE|_ Ameryki
+ODKRYWAĆ|_ nowe lądy
+ODKURZAĆ|_ dywan
+ODLECIEĆ|_ do ciepłych krajów
+ODLEGŁY|daleki
+ODPISAĆ|_ na maila
+ODPOCZĄĆ|po pracy trzeba _
+ODPOWIEDŹ|_ A, B, C lub D
+ODPOCZYNEK|zasłużony na urlopie
+ODPUST|_ parafialny
+ODROBINA|_ szczęścia
+ODSETKI|rosną na lokacie
+ODSZUKAĆ|_ zgubę
+ODWAŻNIK|na wadze szalkowej
+ODWRÓCIĆ|_ się plecami
+ODWROTNY|_ skutek
+ODŹWIERNY|otwiera drzwi hotelu
+OGLĘDZINY|_ miejsca zbrodni
+OGÓREK|_ małosolny
+OGRODZIĆ|_ działkę
+OKRĘTOWY|_ dziennik
+OLBRZYMI|ogromny
+OPAKOWAĆ|_ prezent
+OPANOWAĆ|_ strach
+OPARZENIE|od wrzątku
+OPERATOR|_ koparki
+OPOWIEŚĆ|_ wigilijna
+OPTYMIZM|szklanka do połowy pełna
+OPTYMISTA|widzi świat na różowo
+ORYGINAŁ|nie kopia
+OSADNICY|_ z Catanu
+OSOBISTY|_ trener
+OSTROŻNY|chucha na zimne
+OSTRZEC|_ przed burzą
+OSZUSTWO|przekręt
+OŚWIECIĆ|_ kogoś
+OTWORZYĆ|_ okno
+OTWIERAĆ|_ puszkę Pandory
+PACHNIEĆ|_ różami
+PACZKOMAT|odbierzesz w nim zakupy
+PALINDROM|zaraz lub sedes
+PALISADA|ogrodzenie grodu
+PAMIĘTAĆ|_ o urodzinach
+PANIENKA|_ z okienka
+PARADOKS|_ kłamcy
+PARAGRAF|_ 22
+PARALOTNIA|skrzydło do latania
+PARANOJA|mania prześladowcza
+PARASOLKA|Mary Poppins
+PARKOWAĆ|_ równolegle
+PARTNERKA|_ w tańcu
+PARSZYWY|_ nastrój
+PARTYZANT|walczy w lesie
+PASTORAŁ|laska biskupa
+PASTUSZEK|przy szopce
+PATRIOTA|kocha ojczyznę
+PATRZEĆ|_ przez palce
+PĘKNIĘTY|_ wazon
+PIELGRZYM|idzie do Częstochowy
+PIERZYNA|z gęsich piór
+PIĄTKOWY|_ wieczór
+PIEKARNIK|temperatura 180°
+PIEKIELNY|_ upał
+PIENIĄDZ|nie śmierdzi
+PIENIACZ|lubi się sądzić
+PIERWOTNY|_ człowiek
+PIĘCIORO|_ dzieci
+PIĘKNOŚĆ|_ dnia (Buñuel)
+PINGPONG|tenis stołowy
+PISTOLET|_ na wodę
+PLACÓWKA|powieść Prusa
+PLAGIATOR|kradnie teksty
+PLANOWAĆ|_ urlop
+PLASTYKA|lekcja z farbami
+PŁASZCZYK|pod _iem nocy
+PŁETWONUREK|z butlą pod wodą
+POCHOPNY|_ wniosek
+POCHWAŁA|_ dyrektora
+POCHODNIA|ogień w ręku
+POCIESZAĆ|_ przyjaciółkę
+POCZEKAĆ|_ w kolejce
+PODJECHAĆ|_ pod dom
+PODKOLANÓWKI|długie skarpety
+PODMIEJSKI|_ pociąg
+PODPISAĆ|_ umowę
+PODRYWAĆ|flirtować
+PODSTAWA|_ programowa
+PODSŁUCH|pluskwa w biurze
+PODSUFITKA|w aucie nad głową
+PODWODNY|_ okręt
+PODWOZIE|_ samochodu
+PODWÓJNY|_ agent
+PODWÓRKO|trzepak i piaskownica
+POGROMCA|_ mitów
+POJEDNANIE|zgoda po kłótni
+POJEMNIK|na lunch
+POJUTRZE|za dwa dni
+POLECIEĆ|_ na wakacje
+POLECONY|_ list
+POLEROWAĆ|_ na błysk
+POŁĄCZYĆ|_ kropki
+POŁUDNICA|demon pól w skwarze
+POMOCNIK|_ Świętego Mikołaja
+POMYSŁOWY|_ Dobromir
+POMYŚLEĆ|_ dwa razy
+POPISOWY|_ numer
+POPRAWIĆ|_ ocenę
+POPRAWNY|bez błędów
+PORADNIK|_ małego skauta
+PORÓWNAĆ|_ ceny
+PORWANIE|_ dla okupu
+PORYWACZ|żąda okupu
+PORZĄDEK|ład po sprzątaniu
+PORZĄDKI|_ wiosenne
+PORZĄDNY|solidny
+POSADZKA|_ marmurowa
+POSADZIĆ|_ drzewo
+POSTRZAŁ|rana od kuli
+POSŁANIE|materac na podłodze
+POSZUKAĆ|_ igły w stogu siana
+POŚPIECH|wskazany przy pchłach
+POTRZASK|pułapka
+POTRZEBA|_ matką wynalazków
+POTYCZKA|mała bitwa
+POWIEŚĆ|_ kryminalna
+POWIĘKSZYĆ|_ zdjęcie
+POWRÓCIĆ|_ do domu
+POWTÓRKA|_ z rozrywki
+POZDRAWIAĆ|_ z wakacji
+POZWOLIĆ|_ sobie na luz
+POŻEGNAĆ|_ się z kolegą
+POŻYCZKA|_ pod zastaw
+PÓŁKSIĘŻYC|na fladze Turcji
+PRACOWNIA|_ krawiecka
+PRAWNICZY|_ język
+PRECEDENS|pierwszy taki wyrok
+PRĘDKOŚĆ|_ światła
+PRELEGENT|ma wykład na konferencji
+PREMIERA|_ filmu
+PRETEKST|dobra wymówka
+PROFESJA|zawód
+PROGNOZA|_ pogody
+PROGRAM|_ telewizyjny
+PROMOCJA|dwa w cenie jednego
+PROTOKÓŁ|_ z zebrania
+PROSTOTA|siła bez ozdób
+PROTOTYP|pierwszy egzemplarz
+PROWIANT|jedzenie na drogę
+PRÓBOWAĆ|_ do skutku
+PRYWATNY|_ detektyw
+PRZEBIEG|_ auta w kilometrach
+PRZECIĄG|okno i drzwi otwarte
+PRZECIEK|_ do prasy
+PRZEKĄSKA|coś na ząb
+PRZEKRĘT|oszustwo (pot.)
+PRZEKUPKA|z targu, głośna
+PRZEŁYKAĆ|_ ślinę
+PRZEMYSŁ|_ ciężki
+PRZEPAŚĆ|skok w _
+PRZEPŁYW|_ gotówki
+PRZERÓBKA|_ krawiecka
+PRZESADA|_ szkodzi
+PRZESTAĆ|_ palić
+PRZEWAGA|_ liczebna
+PRZEWRÓT|_ majowy
+PRZEZORNY|zawsze ubezpieczony
+PRZODKOWIE|na drzewie rodu
+PRZYBYSZ|gość z daleka
+PRZYCISK|_ windy
+PRZYJAZD|_ na dworzec
+PRZYJAŹŃ|Frodo i Sam
+PRZYKŁAD|na _
+PRZYLĄDEK|_ Horn
+PRZYMIERZAĆ|_ buty
+PRZYNĘTA|robak na haczyku
+PRZYROST|_ naturalny
+PRZYRODA|dzika natura
+PRZYRZĄD|_ pomiarowy
+PRZYSIĘGA|_ małżeńska
+PRZYSMAK|_ świętokrzyski
+PRZYSTAŃ|dla jachtów
+PRZYTULIĆ|_ misia
+PRZYZNAĆ|_ się do winy
+PSZENNY|_ chleb
+PULOWER|sweter bez guzików
+PURYTANIN|surowy protestant
+PUSTELNIK|mieszka w samotni
+PYSZAŁEK|zadziera nosa
+RACHUNKI|płacone co miesiąc
+RATUNKOWY|_ telefon
+REALISTA|twardo stąpa po ziemi
+RECEPCJA|w hotelu po klucz
+RECYDYWA|powrót do przestępstw
+RECENZJA|_ filmu
+REDAKCJA|zespół gazety
+REDUKCJA|_ biegu
+REDUTA|_ Ordona
+REFLEKTOR|świeci na scenę
+REKLAMÓWKA|foliówka
+REKORDZISTA|w Księdze Guinnessa
+RELIGIJNY|_ obrazek
+RENESANS|epoka da Vinci
+REPORTAŻ|gatunek Kapuścińskiego
+REPORTER|z mikrofonem na miejscu
+REPERTUAR|_ teatru
+REWOLWER|broń kowboja
+REZULTAT|wynik
+REZYDENT|szef siatki szpiegów
+ROBOTNIK|pracuje w fabryce
+ROCZNICA|_ ślubu
+RODZINNY|_ obiad
+ROMANTYK|kolacja przy świecach
+ROWERZYSTA|_ na ścieżce
+ROZBITEK|Robinson
+ROZBIÓR|_ zdania
+ROZDROŻE|na nim skręcisz
+ROZDANIE|_ kart
+ROZEBRAĆ|_ choinkę
+ROZGRZAĆ|_ silnik
+ROZPACZAĆ|_ po stracie
+ROZPOREK|zamek w spodniach
+ROZPRAWA|_ sądowa
+ROZRYWKA|kino lub gra
+ROZSĄDEK|zdrowy _
+ROZSTRÓJ|_ żołądka
+ROZUMIEĆ|_ się bez słów
+ROZWAŻNA|_ i romantyczna
+ROZWÓDKA|już nie żona
+RÓŻANIEC|paciorki i zdrowaśki
+RYCERSKI|_ turniej
+RYCZAŁT|podatek bez kosztów
+RYNSZTOK|ściek przy ulicy
+RZADKOŚĆ|biały kruk
+RZECZNIK|_ prasowy
+RZEMIOSŁO|cech i warsztat
+RZYMIANIN|nosił togę
+SAŁATKA|_ jarzynowa
+SAMOGŁOSKA|a, e lub o
+SAMOTNIK|żyje sam jak wilk
+SANITARKA|wojskowa karetka
+SCENOGRAF|projektuje dekoracje
+SCENARIUSZ|przed kręceniem filmu
+SEKRETNY|_ dziennik
+SEKUNDNIK|najszybsza wskazówka
+SENSACJA|gorący news
+SERENADA|śpiew pod balkonem
+SERPENTYNA|kręta droga w górach
+SKAKANKA|trening boksera
+SKARBIEC|w podziemiach banku
+SKARBONKA|świnka na monety
+SKLEROZA|gdzie moje okulary?
+SKŁADNIK|_ ciasta
+SKOROSZYT|teczka lub plik Excela
+SKORUPIAK|krab lub rak
+SKRAJNY|ekstremalny
+SKRZYNIA|na skarb pirata
+SŁODZIAK|uroczy szczeniak
+SŁOWIANIN|Polak lub Czech
+SŁOWNICTWO|zasób wyrazów
+SŁUCHACZ|_ radia
+SMAKOSZ|zna się na jedzeniu
+SMARKACZ|gówniarz
+SMAROWAĆ|_ chleb
+SOBOWTÓR|wygląda jak ktoś inny
+SOLARIUM|sztuczna opalenizna
+SPADOCHRON|po wyskoku z samolotu
+SPARING|walka na treningu
+SPARTAKUS|przywódca niewolników
+SPEŁNIAĆ|_ życzenia
+SPEKTAKL|przedstawienie
+SPODENKI|_ piłkarza
+SPODZIEWAĆ|_ się dziecka
+SPOKOJNY|_ jak mnich
+SPOTKANIE|_ po latach
+SPOWIEDŹ|w konfesjonale
+SPOŻYCIE|_ cukru
+SPRZECIW|_, Wysoki Sądzie!
+SPRZEDAŻ|_ detaliczna
+SPRZĄTACZKA|mop i ścierka
+SPRZĄTANIE|_ świata
+STANDARD|przyjęta norma
+STANOWCZY|nieugięty
+STAROPOLSKI|_ bigos
+STATYSTA|przechodzi w tle filmu
+STOLICZKU|_, nakryj się!
+STRASZAK|pistolet na ślepaki
+STRASZNY|_ dwór
+STRASZYĆ|robi to duch
+STRATEGIA|plan wojenny
+STRZELAĆ|_ z łuku
+STRZELEC|_ wyborowy
+STRZELNICA|tarcze i pistolety
+SUBTELNY|delikatny
+SUCHARKI|_ dla chorego
+SUMIENIE|gryzie po grzechu
+SUPLEMENT|_ diety
+SYLWETKA|figura
+SYMPATIA|dziewczyna ze szkoły
+SYMULANT|udaje chorobę
+SYMFONIA|dziewiąta _ Beethovena
+SYNDROM|_ sztokholmski
+SYPIALNY|_ wagon
+SYRENKA|_ Ariel
+SZACHISTA|Magnus Carlsen
+SZALENIE|_ zakochany
+SZALET|_ miejski
+SZARLATAN|oszust udający lekarza
+SZCZEGÓŁ|diabeł w nim tkwi
+SZCZEKAĆ|robi to pies
+SZCZEBEL|_ drabiny
+SZCZYPCE|_ kraba
+SZERMIERZ|_ z floretem
+SZEROKO|oczy _ zamknięte
+SZKATUŁKA|na biżuterię
+SZKODNIK|stonka lub kornik
+SZTACHETA|deska z płotu
+SZTANDAR|_ pułku
+SZTUCZKA|_ karciana
+SZTUCZNY|_ kwiat
+SZUBRAWIEC|łajdak (daw.)
+SZWADRON|oddział kawalerii
+SZWEDZKI|_ stół
+SZYDERCA|kpi ze wszystkich
+SZYDEŁKO|babcia robi nim serwetki
+SZYBKOŚĆ|_ geparda
+SZYKOWAĆ|_ się do wyjścia
+ŚCIEMNIAĆ|kłamać (pot.)
+ŚMIAŁOŚĆ|odwaga
+ŚMIETNIK|kontenery pod blokiem
+ŚPIEWNIK|pieśni z chwytami
+ŚPIOSZKI|ubranko niemowlaka
+ŚWIADKOWIE|_ Jehowy
+ŚWIATŁOWÓD|szybki internet
+ŚWIŃSTWO|podły czyn
+ŚWISTAK|zawija w sreberka
+TABLICZKA|_ mnożenia
+TAJEMNY|_ kod
+TANECZNY|_ krok
+TANCERKA|na obrazie Degasa
+TELEGRAM|dawna krótka wiadomość
+TELEDYSK|klip na MTV
+TELEPATIA|czytanie w myślach
+TERMINAL|_ na lotnisku
+TERRORYSTA|podkłada bombę
+TOALETKA|lustro i kosmetyki
+TOLERANCJA|akceptacja inności
+TOREBKA|_ damska
+TRADYCJA|co kraj, to obyczaj
+TRANSFER|_ piłkarza
+TROGLODYTA|jaskiniowiec
+TRUBADUR|śpiewał damom o miłości
+TRUCIZNA|arszenik
+TRUDNOŚĆ|poziom w grze
+TRUPOSZ|film z Johnnym Deppem
+TRYBUNAŁ|sąd na wysokim szczeblu
+TRZĘSIENIE|_ ziemi
+TWARDZIEL|Rambo
+TYGRYSEK|ma ogon jak sprężyna
+UBIKACJA|WC
+UCIECZKA|_ z kina Wolność
+UCZCIWOŚĆ|_ popłaca
+UCZULONY|_ na orzechy
+UDERZENIE|cios
+UKOCHANY|najdroższy
+ULUBIONY|_ kolor
+UNIKALNY|jedyny taki
+UNIWEREK|studiuje się na nim
+UPARCIUCH|osioł w ludzkiej skórze
+URATOWAĆ|_ życie
+URODZONY|_ 4 lipca
+UROCZYSTY|_ apel
+URZĄDZIĆ|_ mieszkanie
+USŁYSZEĆ|_ echo
+UTRZYMAĆ|_ równowagę
+UWIELBIAĆ|bardzo lubić
+WACHLARZ|dama się nim chłodzi
+WALENTYNA|Tierieszkowa
+WANDALIZM|graffiti na zabytku
+WARIATKA|_ tańczy
+WARKOCZE|Pippi
+WARSZTAT|_ samochodowy
+WCZEŚNIE|_ rano
+WĘDRÓWKA|_ ludów
+WERTEPY|dziury w polnej drodze
+WESELNY|_ tort
+WIDOCZNY|_ gołym okiem
+WIECZNOŚĆ|czekać całą _
+WIDOKÓWKA|kartka z wakacji
+WIEŚNIAK|chłop
+WIERNOŚĆ|_ małżeńska
+WIEWIÓRKA|orzeszki i dziupla
+WIOSENNY|_ kwiat
+WIOSŁOWAĆ|_ w kajaku
+WIĘZIENIE|kratki i cela
+WIŚNIÓWKA|domowa nalewka
+WITRYNA|_ sklepowa
+WKRĘCAĆ|_ żarówkę
+WŁAMANIE|robota rabusia
+WŁAMYWACZ|wytrych i latarka
+WŁASNOŚĆ|_ prywatna
+WŁOCHATY|_ pająk
+WŁÓCZNIA|broń Spartan
+WŁÓCZĘGA|bez domu i celu
+WOJOWNIK|Conan
+WOLONTARIUSZ|pomaga za darmo
+WRAŻLIWY|_ na piękno
+WRAŻENIE|zrobić dobre _
+WSCHODNI|_ front
+WSPÓLNIK|_ w zbrodni
+WSPINACZ|na ściance z liną
+WYBIERAĆ|_ mniejsze zło
+WYBRZEŻE|_ Bałtyku
+WYBACZYĆ|darować winę
+WYCIĄGAĆ|_ wnioski
+WYDRĄŻYĆ|_ dynię
+WYGNANIE|kara dla Adama i Ewy
+WYGRYWAĆ|_ w pokera
+WYJAŚNIĆ|_ zagadkę
+WYJECHAĆ|_ w Bieszczady
+WYKRZYKNIK|!
+WYMYŚLIĆ|_ hasło
+WYNALAZCA|Pomysłowy Dobromir
+WYOBRAZIĆ|_ sobie
+WYPEŁNIĆ|_ ankietę
+WYPOCZĄĆ|_ nad morzem
+WYPUŚCIĆ|_ z rąk
+WYRZUCIĆ|_ śmieci
+WYROSTEK|_ robaczkowy
+WYRÓWNAĆ|_ rachunki
+WYSOKOŚĆ|mierzy ją altimetr
+WYSTAWIĆ|_ do wiatru
+WYSŁANNIK|poseł króla
+WYSTRZAŁ|_ z armaty
+WYZWANIE|_ TikToka
+ZABIERAĆ|_ zabawki
+ZABÓJCZY|_ uśmiech
+ZABŁĄDZIĆ|_ w lesie
+ZACHCIANKA|kaprys
+ZACHODNI|_ wiatr
+ZACHOWAĆ|_ spokój
+ZADZIORNY|skory do kłótni
+ZAGINĄĆ|_ bez wieści
+ZAIMEK|on, ona, ono
+ZAKŁADNIK|w rękach terrorysty
+ZAKLĘCIE|hokus-pokus
+ZAKONNIK|w habicie
+ZAKRĘCIĆ|_ kran
+ZALICZKA|część zapłaty z góry
+ZALICZYĆ|_ egzamin
+ZAMIENIĆ|_ siekierkę na kijek
+ZAMIATAĆ|_ podłogę
+ZAMROZIĆ|_ mięso
+ZAPALNIK|_ bomby
+ZAPALENIE|_ płuc
+ZAPASOWY|_ klucz
+ZAPROSIĆ|_ na urodziny
+ZAPŁACIĆ|_ kartą
+ZAPIEKANKA|bułka z pieczarkami
+ZARĘCZYNY|pierścionek i klęczenie
+ZAROBIĆ|_ na chleb
+ZARODNIK|_ grzyba
+ZASADZKA|napad z ukrycia
+ZASTĘPCA|_ dyrektora
+ZASZCZYT|honor
+ZASŁUŻONY|_ odpoczynek
+ZATRUCIE|_ pokarmowe
+ZATRZYMAĆ|_ czas
+ZAUWAŻYĆ|dostrzec
+ZAWIESIĆ|_ buty na kołku
+ZAWODOWY|_ żołnierz
+ZAZDROSNY|_ mąż
+ZAĆMIENIE|_ Słońca
+ZBAWICIEL|Jezus
+ZBUDOWAĆ|_ zamek z piasku
+ZDARZENIE|_ drogowe
+ZDOLNOŚĆ|_ kredytowa
+ZDOBYWCA|_ Everestu
+ZDRADZIĆ|_ sekret
+ZDZIWIĆ|_ się
+ZEZNANIE|_ podatkowe
+ZJEŻDŻAĆ|_ na nartach
+ZJAWISKO|_ paranormalne
+ZŁAMANIE|_ nogi
+ZMĘCZONY|po maratonie
+ZMIERZYĆ|_ temperaturę
+ZNIEWAGA|obraza
+ZNIŻKA|_ studencka
+ZOOLOGIA|nauka o zwierzętach
+ZWIASTUN|zapowiedź filmu
+ZWIEDZIĆ|_ muzeum
+ZWIERZAK|pupil
+ZWYCIĘZCA|na podium najwyżej
+ŻAGLOWIEC|Dar Pomorza
+ŻARTOWNIŚ|robi psikusy
+ŻEGLOWAĆ|_ po Mazurach
+ŻOŁNIERZYK|_ ołowiany
+ŻYCIORYS|CV
+ŻYCZENIE|spełni je złota rybka
+ŻYCZLIWY|dobry dla ludzi
+ŻYWOPŁOT|zielone ogrodzenie

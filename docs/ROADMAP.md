@@ -151,3 +151,6 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   Zeszyt offline ma 3 z wycofanych par (ALE|piwo jasne, UCZYĆ|się, ITP|itd.): nowy zeszyt (`node tools/make_pack.js`) po B5 i B6.
   Do decyzji Filipa przed pokazaniem gry publicznie: hasła z podtekstem (`11_podtekst`, `21_podtekst2`) mają poziom 3, więc trafiają do
   zwykłej gry na poziomie trudnym i wyżej (np. CYCKI, NUDES, MISJONARZ|klasyczna pozycja); opcje: przełącznik w lobby albo poziom 5 (tylko kategoria).
+- 2026-12-26 (2): dużo nowych haseł do gry ogólnej: `35_wiecej2.txt`, 5358 par (z poziomami), czyli ok. +52% (było 10 281).
+  Najwięcej do odpowiedzi 4–7-literowych, których gra ogólna nie miała wcale. Fakty z wiedzy ogólnej, przeczytane raz pod kątem
+  błędów, bez sprawdzania w źródłach. Nowe narzędzie `tools/import_pairs.py`: zwarte listy haseł → plik banku i poziomy.

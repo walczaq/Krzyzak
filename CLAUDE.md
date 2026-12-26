@@ -20,6 +20,7 @@ node tools/make_pack.js              # zeszyt offline: 50 krzyżówek bez powtó
 node tools/meta.js                   # poziomy i kategorie: liczności, ostrzeżenia (musi być bez UWAGA)
 python3 tools/check_bank.py          # kontrola całego banku
 python3 -I tools/new_pairs_check.py KATALOG   # nowe pary przed dopisaniem do banku
+python3 -I tools/import_pairs.py LISTY       # zwarte listy (`3KOT|hasło;hasło`): kontrola; `--write NN_nazwa "Nagłówek"` zapisuje plik banku i poziomy
 node test/engine_test.js             # generator, zasady, kody gier (rtFail: 0, fails: 0)
 # testy w przeglądarce: najpierw serwery
 python3 -m http.server 8765 --bind 127.0.0.1 &  python3 test/mock_ntfy.py &
