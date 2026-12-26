@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="krz-build" content="98a6d76c870a">
+<meta name="krz-build" content="691b0c9ce031">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f0f10">
 <meta name="description" content="Krzyżak: skandynawka na kafelkach dla dwojga. Gracie na żywo, każdy na swoim telefonie.">
@@ -29278,7 +29278,8 @@ function closeNet() {
   snapNow(NET);
   NET.alive = false;
   rtcClose(NET);
-  if (NET.es) NET.es.close();
+  if (NET.es) { const s = NET.es; NET.es = null; s.close(); }
+  clearInterval(NET.wsT);
   clearTimeout(NET.timer); clearInterval(NET.pollT);
   NET = null;
 }
@@ -29296,16 +29297,46 @@ async function poll(n, first) {
     if (n.alive) netStatus('off');
   }
 }
+// the live stream: a WebSocket where the server has one (own relay, ntfy), else server-sent events
+function connectWs(n) {
+  let ws, opened = false;
+  const since = n.lastId ? '?since=' + encodeURIComponent(n.lastId) : n.polled ? '?since=all' : '';
+  try { ws = new WebSocket(`${SRV.replace(/^http/, 'ws')}/${n.topic}/ws${since}`); } catch (e) { return false; }
+  n.es = ws; n.wsAt = Date.now(); n.wsPing = false;
+  ws.onopen = () => { opened = true; n.backoff = 1500; n.wsAt = Date.now(); netStatus('ok'); flushPending(n); if (!n.polled) poll(n, false); };
+  ws.onmessage = ev => {
+    n.wsAt = Date.now();
+    let m; try { m = JSON.parse(ev.data); } catch (e) { return; }
+    if (m && m.event === 'open' && m.relay) n.wsPing = true; // our relay answers "ping" with "pong" (ntfy sends keepalives itself)
+    try { onRaw(n, m, false); } catch (e) { console.error('room message', e); }
+  };
+  ws.onclose = () => {
+    if (n.es !== ws) return;
+    n.es = null;
+    if (!opened && !n.wsOnce) { n.noWs = true; connect(n); return; } // no WebSocket on this server or network: the older stream
+    netStatus(navigator.onLine === false ? 'off' : 'wait'); retry(n);
+  };
+  ws.onerror = () => {};
+  clearInterval(n.wsT);
+  n.wsT = setInterval(() => {
+    if (n.es !== ws || !n.alive) { clearInterval(n.wsT); return; }
+    if (Date.now() - n.wsAt > 70000) { try { ws.close(); } catch (e) {} if (n.es === ws) ws.onclose(); return; } // a dead link that never said goodbye
+    if (n.wsPing && ws.readyState === 1) { try { ws.send('ping'); } catch (e) {} }
+  }, 25000);
+  ws.addEventListener('open', () => { n.wsOnce = true; });
+  return true;
+}
 function connect(n) {
   if (!n.alive) return;
-  if (n.es) { n.es.close(); n.es = null; }
-  let es;
+  if (n.es) { const old = n.es; n.es = null; old.close(); }
+  if (!n.noWs && typeof WebSocket === 'function' && connectWs(n)) return;
+  let es, esOpen = false;
   try { es = new EventSource(`${SRV}/${n.topic}/sse${n.lastId ? '?since=' + encodeURIComponent(n.lastId) : n.polled ? '?since=all' : ''}`); } // an empty room: miss nothing sent since the poll
   catch (e) { retry(n); return; }
   n.es = es;
-  es.onopen = () => { n.backoff = 1500; netStatus('ok'); flushPending(n); if (!n.polled) poll(n, false); };
+  es.onopen = () => { esOpen = true; n.backoff = 1500; netStatus('ok'); flushPending(n); if (!n.polled) poll(n, false); };
   es.onmessage = ev => { let m; try { m = JSON.parse(ev.data); } catch (e) { return; } try { onRaw(n, m, false); } catch (e) { console.error('room message', e); } };
-  es.onerror = () => { if (n.es !== es) return; es.close(); n.es = null; netStatus(navigator.onLine === false ? 'off' : 'wait'); retry(n); };
+  es.onerror = () => { if (n.es !== es) return; es.close(); n.es = null; if (!esOpen) n.noWs = false; netStatus(navigator.onLine === false ? 'off' : 'wait'); retry(n); };
 }
 function retry(n) {
   clearTimeout(n.timer);

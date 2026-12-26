@@ -67,6 +67,12 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test
 
 `src/core.js`: bank, generator, zasady, kody gier (formaty 3–11, opis przy `encodeGame`). Formaty: 3/4 zwykła/z zegarem (stare), 5/6 Razem na zmianę (stare), 7/8 Razem jednocześnie, 11 z bajtem flag (zegar, nowa wymiana, zmyłki, motto, 16: odgadnięte motto wykłada litery), 12/13 = 7/8 z mottem, 14/15 = 12/13 z wykładaniem liter, 16 = na żywo przeciwko sobie (wyścig, własne stojaki; bajt flag), flaga 32 w 11 = turowe razem. Zmiany zasad wprowadzaj tak, by stare kody grały po staremu (flaga albo nowy format).
 
+## Serwer przekaźnika
+
+- Gra na żywo idzie przez serwer z protokołem ntfy (`SRV` w `src/index.src.html`): strumień WebSocket (`/ws`), a gdy serwer go nie ma, SSE; do tego bezpośrednie połączenie telefonów (WebRTC).
+- `relay/`: własny serwer (Cloudflare Workers + Durable Objects, darmowy plan), opis w `relay/README.md`. 2026-12-25 ntfy.sh zaczął odrzucać wiadomości ze stron (403), stąd własny serwer.
+- `test/mock_ntfy.py` ma WebSocket; `--no-ws` udaje serwer tylko z SSE. Nowy test: `python3 test/empty_room_test.py`.
+
 ## Zeszyt offline
 
 - `krzyzak-offline.html` = ta sama gra z `src/zeszyt.json` w środku: 50 gotowych krzyżówek (10 Małych, 10 Średnich, 15 Dużych z mottem, 15 Olbrzymich z mottem). Działa bez internetu, postęp każdej krzyżówki w `localStorage` (`krzk3:pk:N`).
