@@ -66,7 +66,7 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 
 | Segment | Zakres |
 |---|---|
-| D1 | iPhone: manifest strony, żeby po dodaniu do ekranu początkowego działały powiadomienia (iOS 16.4+) |
+| D1 ✓ | (zrobione 2026-12-26: `manifest.webmanifest`, ikony `icons/`, `tools/make_icons.py`) iPhone: manifest strony, żeby po dodaniu do ekranu początkowego działały powiadomienia (iOS 16.4+) |
 | D2 | Duże plansze Razem: generator w Web Workerze (telefon nie przycina się przy 4× Dużej) |
 | D3 | Pomysł A z końcówki gry przeciwko sobie: premia za hasło dzielona według liter (czeka na decyzję Filipa) |
 | D4 | Motorsport, AI, Psychologia i Kino do 2× Duża i wyżej: więcej 1–3-literowych odpowiedzi z tematu (AI ma 105 różnych 2-literowych, Motoryzacja 218), potem `node tools/theme_caps.js --write` |
