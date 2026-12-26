@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="krz-build" content="ee40b10b54bc">
+<meta name="krz-build" content="c1bcec5176b1">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f0f10">
 <meta name="description" content="Krzyżak: skandynawka na kafelkach dla dwojga. Gracie na żywo, każdy na swoim telefonie.">
@@ -28823,7 +28823,7 @@ const plural = (n, one, few, many) => n === 1 ? one : (n % 10 >= 2 && n % 10 <= 
 const cleanName = s => String(s || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, 16);
 const rid8 = n => { const a = crypto.getRandomValues(new Uint8Array(n)); return Array.from(a, b => 'abcdefghijkmnpqrstuvwxyz23456789'[b % 32]).join(''); };
 const CID = rid8(8);
-const SRV = (() => { try { const u = new URLSearchParams(location.search).get('serwer'); if (u && /^https?:\/\/[^\s"'<>]+$/.test(u)) return u.replace(/\/+$/, ''); } catch (e) {} return 'https://ntfy.envs.net'; })(); // ntfy.sh began to refuse messages sent from web pages (403 blocked, 2026-12-25)
+const SRV = (() => { try { const u = new URLSearchParams(location.search).get('serwer'); if (u && /^https?:\/\/[^\s"'<>]+$/.test(u)) return u.replace(/\/+$/, ''); } catch (e) {} return 'https://krzyzak-relay.walczynskifilip.workers.dev'; })(); // own relay (relay/, Filip's Cloudflare account) since 2026-12-26; // ntfy.sh began to refuse messages sent from web pages (403 blocked, 2026-12-25)
 const TOPIC = rid => 'krzyzak-' + rid;
 const me = {
   name: cleanName(LS.get('krzk3:me')),
@@ -28886,7 +28886,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li>Telefon pamięta hasła z Waszych gier (wymieniacie się tą pamięcią w pokoju), więc nowa plansza bierze słowa, których jeszcze nie było. Wracają tylko krótkie łączniki typu „i”, „na”, „AR”, za każdym razem z inną podpowiedzią.</li></ul>
 <h4>Gra na żywo</h4><ul>
 <li>Utwórz grę i wyślij link raz. Druga osoba otwiera go w przeglądarce telefonu, bez konta i instalacji.</li>
-<li>Ruchy przesyła darmowy serwer ntfy.envs.net. Pokój pamięta grę przez około 12 godzin na serwerze, a Wasze telefony dłużej: gdy ktoś otworzy grę, telefon odświeży stan.</li>
+<li>Ruchy przesyła własny serwer gry. Pokój pamięta grę przez około 12 godzin na serwerze, a Wasze telefony dłużej: gdy ktoś otworzy grę, telefon odświeży stan.</li>
 <li>W jednym pokoju możecie rozegrać dowolnie wiele gier: po końcu wybierz <b>Nowa gra</b>.</li>
 <li>Ruch drugiej osoby słychać i widać od razu (na Androidzie także wibracja). W menu ⋯ możesz wyłączyć dźwięk albo włączyć powiadomienia, gdy gra jest w tle (Android i komputer; na iPhonie tylko po dodaniu gry do ekranu początkowego).</li></ul>`;
 $('helpBtn').onclick = () => openSheet('Zasady', HELP);
