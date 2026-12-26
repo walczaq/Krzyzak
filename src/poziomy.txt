@@ -15669,3 +15669,12 @@
 2|ŻYCZENIE|spełni je złota rybka
 2|ŻYCZLIWY|dobry dla ludzi
 3|ŻYWOPŁOT|zielone ogrodzenie
+3|TYK|_, _! mówi zegar
+2|POKORNE|_ cielę dwie matki ssie
+2|BRAK|z _u laku dobry kit
+3|PORADNIK|_ młodego skauta
+2|SŁYSZEĆ|_, jak trawa rośnie
+1|RYBY|_ i dzieci głosu nie mają
+2|HU|_! _! ha! Nasza zima zła
+2|BĘC|na tego _! (wyliczanka)
+2|KULAWY|chodzi o kuli
