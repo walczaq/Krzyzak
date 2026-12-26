@@ -154,3 +154,8 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 - 2026-12-26 (2): dużo nowych haseł do gry ogólnej: `35_wiecej2.txt`, 5358 par (z poziomami), czyli ok. +52% (było 10 281).
   Najwięcej do odpowiedzi 4–7-literowych, których gra ogólna nie miała wcale. Fakty z wiedzy ogólnej, przeczytane raz pod kątem
   błędów, bez sprawdzania w źródłach. Nowe narzędzie `tools/import_pairs.py`: zwarte listy haseł → plik banku i poziomy.
+- 2026-12-26 (3): pomiar, czego brakuje najbardziej: na planszę wypada ok. 2,4 odpowiedzi 1-literowych, 6,7 dwuliterowych i 7,8 trzyliterowych,
+  więc to krótkie odpowiedzi powtarzają się najszybciej (słowa 4+ starczają na setki gier). `37_krotkie3.txt`: 1478 haseł do odpowiedzi
+  1–2-literowych (było ok. 1050), nowe odpowiedzi m.in. MŚ, PŚ, LM, TG, OR, IF, UP, AO, EO, OA. Uzupełnianki z kawałkiem słowa
+  („_losze na deszcz”) tylko z jednoznacznym kontekstem: ok. 3,5 na planszę na średnim, 2 na trudnym.
+  Wycofane przekręcone powiedzenia z części 2 (zgłoszone przez Filipa „tyk-tak” i 8 innych), poprawione w `36_wiecej3.txt`.

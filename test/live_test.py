@@ -32,7 +32,10 @@ async def play_good_tiles(page, count=2, use_drag=False):
         cell = page.locator(f'#board [data-k="{k}"]')
         tile = page.locator(f'#rack [data-ri="{ri}"]')
         if use_drag:
-            tb = await tile.bounding_box(); cb = await cell.bounding_box()
+            tb = None
+            while tb is None:  # the rack may be redrawn at this very moment
+                tb = await tile.bounding_box()
+            cb = await cell.bounding_box()
             await page.mouse.move(tb['x'] + tb['width'] / 2, tb['y'] + tb['height'] / 2)
             await page.mouse.down()
             await page.mouse.move(tb['x'] + 20, tb['y'] - 20, steps=4)

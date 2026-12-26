@@ -15678,3 +15678,1481 @@
 2|HU|_! _! ha! Nasza zima zła
 2|BĘC|na tego _! (wyliczanka)
 2|KULAWY|chodzi o kuli
+1|A|_ psik!
+1|A|_ kuku!
+1|A|_ kysz!
+1|A|_ fe!
+1|A|_ niech to!
+1|A|_ to ci heca!
+1|A|strona _ płyty
+2|A|_ propos
+2|A|_1, poziom językowy
+2|A|pierwszy wierzchołek
+3|A|_ cappella
+3|A|_ priori
+3|A|_ conto
+3|A|typ grypy: _ lub B
+3|A|_ kto umarł, ten nie żyje
+4|A|_ posteriori
+4|A|szkarłatna u Hawthorne'a
+4|A|440 herców w kamertonie
+1|B|klasa obok A i C
+1|B|drugi wierzchołek
+1|B|początek banana
+2|B|strona _ płyty
+2|B|_-boy tańczy breakdance
+3|B|miękki ołówek (symbol)
+3|B|żółtaczka typu _
+4|B|dźwięk h obniżony
+4|B|goniec w zapisie (ang.)
+1|C|kształt rogala
+1|C|sto u Rzymian
+1|C|początek cebuli
+2|C|kabel USB-_
+2|C|prawo jazdy na wywrotkę
+3|C|gama bez krzyżyków _-dur
+3|C|niedobór: szkorbut
+3|C|w graficie (symbol)
+3|C|w diamencie (symbol)
+4|C|liczby zespolone
+2|D|Joanna _'Arc
+2|D|muszkieter _'Artagnan
+2|D|pół tysiąca u Rzymian
+2|D|witamina z tranu
+3|D|litera jak łuk z cięciwą
+3|D|niedobór: krzywica
+4|D|struna między A i G
+4|D|deuter (symbol)
+4|D|dioptria (symbol)
+4|D|ocena: ledwo zdane (USA)
+1|E|_-papieros
+1|E|_-recepta
+1|E|_ tam!
+1|E|litera jak grzebień
+2|E|_-hulajnoga
+2|E|_-podpis
+2|E|_-dowód
+3|E|_. coli, bakteria jelitowa
+3|E|najcieńsza struna gitary
+3|E|najczęstsza w angielskim
+4|E|_120, koszenila
+4|E|litera zgubiona u Pereca
+1|F|Formuła 1 w skrócie: _1
+1|F|początek foki
+2|F|myśliwiec _-16
+2|F|stopnie Fahrenheita
+3|F|w paście do zębów (znak)
+3|F|funkcja: _(x)
+3|F|forte w nutach
+3|F|głośno w nutach
+4|F|ogniskowa (symbol)
+1|G|początek gitary
+2|G|5_, szybka sieć
+2|G|dziesiąta część deka
+2|G|Mercedes klasy _
+3|G|zegarek _-Shock
+3|G|9,81 m/s²
+3|G|przyspieszenie ziemskie
+1|H|_2O: woda
+1|H|początek hamaka
+2|H|litera jak bramka rugby
+2|H|_&M, sklep z ubraniami
+2|H|dwie kreski i mostek
+3|H|twardy ołówek (symbol)
+3|H|najlżejszy gaz (symbol)
+3|H|wysokość (symbol)
+4|H|nieme we francuskim
+1|I|_ już!
+1|I|_ w dzień, _ w nocy
+1|I|_ żyli długo _ szczęśliwie
+1|I|Romeo _ Julia
+1|I|Bolek _ Lolek
+1|I|Tom _ Jerry
+1|I|Adam _ Ewa
+1|I|Piękna _ Bestia
+1|I|chleb _ sól
+2|I|_ basta!
+2|I|_ po ptakach
+2|I|_ wilk syty, _ owca cała
+2|I|Zbrodnia _ kara
+2|I|Ogniem _ mieczem
+2|I|Flip _ Flap
+2|I|Kargul _ Pawlak
+2|I|Bonnie _ Clyde
+2|I|Wojna _ pokój
+3|I|_ gra gitara!
+3|I|_ śmieszno, _ straszno
+3|I|kij _ marchewka
+3|I|Duma _ uprzedzenie
+3|I|Mistrz _ Małgorzata
+3|I|Stary człowiek _ morze
+1|J|litera jak haczyk
+1|J|litera przed K
+1|J|ostatnia w słowie kraj
+1|J|początek jabłka
+2|J|piosenkarka _.Lo
+2|J|_.K. Rowling od Pottera
+3|J|_-pop, muzyka z Tokio
+4|J|energia: 1 N·m (symbol)
+1|K|król w talii
+1|K|początek i koniec kajaka
+2|K|_2, drugi szczyt świata
+2|K|telewizor 4_
+2|K|5 tys. to 5 _
+3|K|Józef _. z Procesu
+3|K|w bananach (symbol)
+1|L|M, _, XL
+1|L|początek lodów
+1|L|na dachu auta kursanta
+2|L|litera jak kąt prosty
+2|L|1000 ml (symbol)
+2|L|ruch skoczka na planszy
+2|L|pojemność kartonu mleka
+2|L|pół setki u Rzymian
+1|Ł|przekreślone l
+1|Ł|początek Łeby i Łomży
+1|Ł|druga w słowie złoto
+1|Ł|trzecia w słowie małpa
+1|Ł|ostatnia w słowie był
+2|Ł|polska, Czech jej nie ma
+1|M|między S a L
+1|M|złote łuki McDonalda
+1|M|_&_'s, kolorowe drażetki
+1|M|litera jak dwa szczyty
+1|M|odwrócone W
+1|M|sto centymetrów (symbol)
+1|M|tysiąc u Rzymian
+2|M|panowie na drzwiach WC
+2|M|sportowe BMW
+4|M|morderca w filmie Langa
+1|N|obrócone Z
+1|N|początek i koniec nylonu
+2|N|luz na skrzyni auta
+2|N|neutralny bieg automatu
+2|N|obok M na klawiaturze
+3|N|78% powietrza (symbol)
+3|N|jednostka siły (symbol)
+3|N|konsola Nintendo _64
+3|N|kierunek na Polarną
+1|Ń|kończy jesień
+1|Ń|kończy kwiecień
+1|Ń|ostatnia w słowie dzień
+1|Ń|toru_ski piernik
+1|Ń|pozna_skie koziołki
+1|Ń|gda_ski Neptun
+1|Ń|jele_ na rykowisku
+1|Ń|trzecia w słowie hańba
+2|Ń|hiszpańskie ñ po polsku
+1|O|_ nie!
+1|O|_ tak!
+1|O|_ co chodzi?
+1|O|_ której godzinie?
+1|O|zakład _ stówę
+1|O|kształt opony
+2|O|Sen _ Warszawie
+2|O|_ północy w Paryżu
+2|O|_ własnych siłach
+2|O|_ chlebie i wodzie
+2|O|_ krok od sukcesu
+3|O|_ suchym pysku
+3|O|_ dwóch takich, co…
+4|O|pierwiastek nr 8 (symb.)
+1|Ó|początek ósemki
+1|Ó|druga w słowie góra
+1|Ó|druga w słowie król
+1|Ó|r_ża z kolcami
+1|Ó|og_rek kiszony
+1|Ó|c_rka, nie syn
+1|Ó|kr_lik z kapelusza
+1|Ó|wymienia się na o
+1|P|tu zostawisz auto (znak)
+1|P|początek piątku
+1|P|początek pizzy
+2|P|litera jak chorągiewka
+3|P|piano w nutach
+3|P|cicho w nutach
+3|P|_!nk, piosenkarka
+1|R|warczy w słowie traktor
+1|R|początek i koniec roweru
+1|R|najtrudniejsza dla malca
+2|R|robot _2-D2
+2|R|_&B, muzyka Beyoncé
+2|R|cofanie w aucie
+2|R|połowa średnicy (symbol)
+3|R|zastrzeżone w kółku
+4|R|wieża w zapisie (ang.)
+1|S|mniejszy niż M
+1|S|na piersi Supermana
+1|S|syczy w alfabecie
+1|S|początek i koniec sosu
+2|S|kształt serpentyny
+3|S|_7 z Gdańska do Krakowa
+3|S|kształt haka rzeźnika
+4|S|zapach piekła (symbol)
+1|Ś|miękkie s
+1|Ś|początek śliwki
+1|Ś|początek środy
+1|Ś|druga w słowie oślica
+1|T|litera jak młotek
+1|T|początek i koniec tematu
+2|T|krzyż bez czubka
+2|T|czołg _-34
+2|T|1000 kg (symbol)
+2|T|różowe logo telefonii
+3|T|Mr. _ z Drużyny A
+3|T|płynny terminator _-1000
+4|T|limfocyt _
+4|T|okres (symbol)
+1|U|_ dentysty
+1|U|litera jak magnes
+1|U|otwarte, nie kreskowane
+2|U|_2, zespół Bono
+2|U|_ boku
+2|U|_ władzy
+2|U|_ kresu sił
+2|U|_ stóp Giewontu
+3|U|_ schyłku dnia
+3|U|paliwo reaktora (symbol)
+3|U|kształt kolanka syfonu
+1|W|igła _ stogu siana
+1|W|_ pustyni i _ puszczy
+1|W|Alicja _ Krainie Czarów
+1|W|_ nogi!
+1|W|_ lewo zwrot!
+1|W|_ Szczebrzeszynie chrząszcz
+2|W|_ czepku urodzony
+2|W|_ zdrowym ciele zdrowy duch
+2|W|burza _ szklance wody
+2|W|_ 80 dni dookoła świata
+2|W|George _. Bush
+2|W|żarówka: 60 _
+3|W|_ te pędy!
+1|Y|obok x w równaniu
+1|Y|litera jak proca
+1|Y|kończy buty i koty
+1|Y|druga w słowie syn
+1|Y|druga w słowie ryba
+2|Y|druga niewiadoma
+2|Y|litera jak rozwidlenie
+2|Y|przed Z po angielsku
+2|Y|_MCA, hit Village People
+3|Y|ma go tylko samiec
+4|Y|i greckie
+4|Y|itr (symbol)
+1|Z|_ dnia na dzień
+1|Z|herbata _ cytryną
+1|Z|chleb _ masłem
+1|Z|chrapanie w komiksie
+1|Z|leżące N
+1|Z|Jeden _ dziesięciu
+2|Z|_ przymrużeniem oka
+2|Z|_ kamienną twarzą
+2|Z|_ ręką na sercu
+2|Z|trzecia niewiadoma
+2|Z|ostatnia po angielsku
+2|Z|Dragon Ball _
+2|Z|wyjść _ siebie
+3|Z|_ czym do gościa?
+3|Z|World War _
+3|Z|trzecia oś układu
+1|Ź|miękkie z
+1|Ź|początek źródła
+1|Ź|ostatnia w słowie gałąź
+1|Ź|ostatnia w słowie maź
+1|Ź|pa_dziernik po wrześniu
+1|Ź|łabęd_ w jeziorze
+1|Ź|nied_wiedź lubi miód
+1|Ź|między lud_mi
+2|Ź|gwó_dź programu
+3|Ź|ja_ń psychologa
+1|Ż|to samo co rz
+1|Ż|kończy alfabet
+1|Ż|mo_e, nie morze
+1|Ż|nó_ka, bo noga
+1|Ż|wie_a w Pizie
+1|Ż|_ółw z bajki Ezopa
+1|Ą|w_ż boa
+1|Ą|z_b mądrości
+1|Ą|d_b Bartek
+1|Ą|r_czka w r_czkę
+1|Ą|ostatnia w słowie są
+2|Ą|druga w alfabecie
+3|Ą|nigdy nie zaczyna słowa
+3|Ą|mówić ę, _ (z pańska)
+1|Ć|c z kreską
+1|Ć|miękkie c
+1|Ć|początek ćwiczenia
+1|Ć|ostatnia w słowie być
+1|Ć|_wir, _wir! wróbel
+1|Ć|_wiartka jabłka
+2|Ć|kończy bezokoliczniki
+3|Ć|początek Ćmielowa
+1|Ę|g_ś na Marcina
+1|Ę|zaj_ty telefon
+1|Ę|r_ka w r_kę
+1|Ę|wi_zień w celi
+1|Ę|pi_ć, sześć, siedem
+1|Ę|dzi_ki wielkie
+1|Ę|t_cza po deszczu
+1|Ę|ostatnia w słowie imię
+1|V|5 u Rzymian
+2|V|litera jak klucz żurawi
+2|V|kształt dekoltu w serek
+2|V|230 _ w gniazdku
+3|V|_-2, rakieta von Brauna
+1|RA|_dar policji drogowej
+3|RA|bóg z dyskiem na głowie
+3|RA|Amon-_
+4|RA|świecił w zegarkach
+4|RA|_ra avis: biały kruk
+4|RA|jazzman Sun _
+2|AK|powstańcza armia (skrót)
+2|AK|podziemna armia z wojny
+2|AK|_-47, kałasznikow
+3|AK|armia Grota-Roweckiego
+3|AK|_cent na przedostatnią
+4|AK|stan z Juneau (skrót)
+1|RO|_wer z koszykiem
+1|RO|_bot sprzątający
+2|RO|_zum i godność człowieka
+2|RO|_DO, ochrona danych
+2|RO|_mans biurowy
+3|RO|domena z Bukaresztu
+1|KA|_czka Dziwaczka
+1|KA|pszczół_ Maja
+1|KA|_losze na deszcz
+1|KA|_tedra na Wawelu
+1|KA|żarów_ Edisona
+2|KA|_ra śmierci
+2|KA|_sa fiskalna
+4|KA|duch życia faraona
+1|RE|druga nuta
+1|RE|_kin ludojad
+1|RE|_szta dla pana
+1|RE|_fren piosenki
+1|AM|I _ from Poland
+1|AM|_! i zupka zjedzona
+1|AM|_or z łukiem
+2|AM|9 rano w USA: 9 _
+2|AM|_ulet na szczęście
+2|AM|_basador pokoju
+3|AM|fale średnie (radio)
+3|AM|Akademia Medyczna (skr.)
+4|AM|modulacja amplitudy
+1|PO|_ pierwsze…
+2|PO|_ herbacie
+2|PO|_ godzinach
+1|AL|_bum ze zdjęciami
+2|AL|_e jaja!
+2|AL|_ Bundy, sprzedawca butów
+2|AL|_fabet Morse'a
+2|AL|_-Kaida
+3|AL|_ Jazeera
+3|AL|_ Gore, wiceprezydent
+1|AU|jęk po uszczypnięciu
+1|AU|_tobus szkolny
+1|OP|_ona w rowerze
+1|OP|_łatek na Wigilię
+1|OP|_ady deszczu
+2|OP|_era Moniuszki
+2|OP|_tyk sprzedaje okulary
+4|OP|_-art, złudzenia wzroku
+1|KO|_t w butach
+1|KO|_ala na eukaliptusie
+1|KO|_lega z pracy
+2|KO|koniec walki w ringu
+2|KO|cios kończący walkę
+2|KO|_szmar z ulicy Wiązów
+2|KO|_smos, ostateczna granica
+1|OK|kciuk w górę
+1|OK|_ulary babci
+1|OK|_ręt wojenny
+2|OK|_rągły stół
+1|AT|_las świata
+1|AT|_leta na bieżni
+2|AT|_rakcja wieczoru
+3|AT|domena z Wiednia
+3|AT|@ czytane po angielsku
+4|AT|nietrwały pierwiastek 85
+1|YO|_da, mistrz Jedi
+1|YO|New _rk
+1|YO|_uTube, filmiki
+1|YO|_! mówi raper
+2|YO|_ko Ono
+2|YO|_rk z kokardą
+2|YO|_ ziom!
+3|YO|ja po hiszpańsku
+3|YO|_semite, park w USA
+1|AN|_ioł stróż
+1|AN|_tena na dachu
+2|AN|przedimek przed apple
+2|AN|_kieta uliczna
+2|AN|_tylopa z sawanny
+2|AN|_gielska herbata
+3|AN|_-225 Mrija, olbrzym
+4|AN|ukraiński samolot (skr.)
+1|AA|do pilota: 2 baterie _
+1|AA|gardło u lekarza: _!
+2|AA|cienka bateria (symbol)
+3|AA|grupa trzeźwiejących
+4|AA|linie American (skrót)
+1|YT|łapka w górę i dzwonek
+1|YT|kanały i subskrypcje
+1|YT|serwis z vlogami (skrót)
+1|YT|czerwony play (skrót)
+2|YT|portal wideo Google'a
+2|YT|tam obejrzysz teledysk
+1|SA|_łatka z majonezem
+1|SA|_la gimnastyczna
+1|SA|_mba w Rio
+1|SA|_rna na polanie
+1|SA|_molot do Londynu
+2|SA|giełdowa spółka (skrót)
+3|SA|hitlerowskie bojówki
+4|SA|brunatne koszule (skrót)
+1|RZ|to samo co ż
+1|RZ|wymienia się na r
+1|RZ|piszemy tak po p, b i t
+1|RZ|_eka Wisła
+1|RZ|_epa z bajki
+1|RZ|g_yb w lesie
+1|RZ|k_esło z oparciem
+1|RZ|mo_e Bałtyckie
+2|RZ|_eźnik od szynki
+1|LO|_komotywa Tuwima
+1|LO|_dówka w kuchni
+1|LO|_dy na patyku
+1|LO|_ndyn nad Tamizą
+2|LO|J. _, piosenkarka
+2|LO|po podstawówce (skrót)
+2|LO|licealna szkoła (skrót)
+1|DR|_ Dolittle
+1|DR|przed nazwiskiem lekarza
+1|DR|_abina strażaka
+1|DR|_zewo z gałęziami
+2|DR|_ Watson
+2|DR|_ Quinn
+2|DR|tytuł naukowy (skrót)
+2|DR|_oga krajowa
+3|DR|_ Alban, raper dentysta
+3|DR|_ Dre, raper
+3|DR|_ Jekyll
+1|EA|oc_n Spokojny
+2|EA|_ Sports
+2|EA|wydaje FIF-ę i Simsy
+2|EA|t_tr Narodowy
+2|EA|_sy, łatwe (ang.)
+2|EA|r_ktor w Czarnobylu
+2|EA|herbata _rl Grey
+3|EA|Electronic Arts
+3|EA|_st End, dzielnica
+1|MO|_rze Bałtyckie
+1|MO|_st na Wiśle
+1|MO|_tyl na kwiatku
+1|MO|_je, nie twoje
+2|MO|milicja z PRL (skrót)
+2|MO|przed policją (skrót)
+2|MO|_ Salah, piłkarz
+2|MO|_wa ojczysta
+3|MO|_ Farah, biegacz
+1|SP|podstawówka (skrót)
+1|SP|szkoła z klasą 1 i 8
+1|SP|_odnie na szelkach
+1|SP|_aghetti po bolońsku
+1|SP|_ort to zdrowie
+3|SP|przed z o.o.
+3|SP|spółka w skrócie
+4|SP|znak polskich samolotów
+1|TR|_amwaj na szynach
+1|TR|_zy świnki
+1|TR|_uskawki ze śmietaną
+1|TR|_aktor na polu
+2|TR|_ąba powietrzna
+2|TR|_yb rozkazujący
+3|TR|domena z Ankary
+1|WA|_welski smok
+1|WA|_rkocz Roszpunki
+1|WA|_kacje nad morzem
+1|WA|_mpir z Transylwanii
+1|WA|_nna z pianą
+2|WA|stolica na rejestracji
+2|WA|_rszawa da się lubić
+1|OT|_ i wszystko
+1|OT|_warte drzwi
+1|OT|k_ na płocie
+1|OT|p_ na czole
+2|OT|_ tak sobie
+2|OT|_ręby na śniadanie
+3|OT|_ello Szekspira
+3|OT|dodać _uchy
+1|AB|_rakadabra!
+1|AB|kr_ na plaży
+2|AB|_onament na siłownię
+2|AB|_solutna cisza
+2|AB|_ażur na lampie
+3|AB|uniwersalny biorca krwi
+3|AB|najrzadsza grupa krwi
+1|NY|_lon na rajstopy
+3|NY|Big Apple (skrót)
+3|NY|Manhattan i Bronx (skr.)
+3|NY|miasto Carrie Bradshaw
+3|NY|daszek czapki Yankees
+3|NY|_sa na Śląsku
+4|NY|stan z Albany (skrót)
+1|ÓW|s_ka mądra głowa
+1|ÓW|mr_ka w kopcu
+1|ÓW|kr_ka, ciągutka
+1|ÓW|gł_ka pracuje
+3|ÓW|ten, nie _
+1|OZ|Czarnoksiężnik z _
+1|OZ|k_iołek Matołek
+1|OZ|k_a na łące
+2|OZ|_on nad biegunem
+2|OZ|zielona kraina z bajki
+3|OZ|cena złota za 1 _
+3|OZ|ok. 28 gramów (skrót)
+4|OZ|wał polodowcowy
+1|DI|_nozaur z Jury
+1|DI|_sco polo
+2|DI|Lady _
+3|DI|księżna Walii w skrócie
+1|IR|_landia, zielona wyspa
+1|IR|w_ w rzece
+2|IR|_ena Santor
+2|IR|_onia losu
+2|IR|_okez z osiedla
+3|IR|m_ domowy
+3|IR|pilot działa na _
+4|IR|fale z pilota TV (skrót)
+1|RU|_da wiewiórka
+1|RU|_bin, czerwony kamień
+1|RU|k_k na gałęzi
+2|RU|_letka w kasynie
+3|RU|domena z Moskwy
+2|PD|przeciwny do pn.
+2|PD|w dół na mapie (skrót)
+3|PD|kierunek na Tatry (skr.)
+1|MN|_iam, pycha!
+1|MN|_ich w klasztorze
+1|MN|_ożenie i dzielenie
+2|MN|ko_ata w zamku
+2|MN|gi_azjum przed liceum
+4|MN|pierwiastek 25 (symbol)
+1|PE|_ppa, różowa świnka
+1|PE|_rła w muszli
+1|PE|_ruka klauna
+1|PE|_ron kolejowy
+4|PE|folia malarska (skrót)
+1|NN|pa_a młoda
+1|NN|A_a i Elsa
+1|NN|wa_a z prysznicem
+3|NN|anonim w aktach (skrót)
+3|NN|nieznany sprawca (skrót)
+3|NN|na grobie nieznanego
+1|IM|_ więcej, tym lepiej
+1|IM|daj _ spokój
+1|IM|_bir w herbacie
+1|IM|z_a za oknem
+1|IM|_preza do rana
+2|IM|k_ono japońskie
+2|IM|kl_at umiarkowany
+1|ME|_dal olimpijski
+1|ME|_wa nad plażą
+1|ME|_tr krawiecki
+1|ME|_ble z Ikei
+1|ME|_ch na kamieniu
+2|ME|mnie po angielsku
+2|ME|mistrzostwa Europy: _
+3|ME|_a culpa
+1|KR|_okodyl z Nilu
+1|KR|_owa daje mleko
+2|KR|Wawel na rejestracji
+2|KR|_ew nie woda
+3|KR|domena z Seulu
+1|TA|nie ten, lecz _
+1|TA|_ma bobrów
+1|TA|da_ ważności
+1|TA|_niec towarzyski
+2|TA|_ndem dla dwojga
+4|TA|w kondensatorach (symb.)
+1|KS|_iężyc w pełni
+1|KS|_iążka pod choinkę
+1|KS|ta_ówka na lotnisko
+2|KS|kapłan w skrócie
+2|KS|_ero dokumentu
+2|KS|se_misja
+3|KS|wikary przed nazwiskiem
+1|DA|kto _ więcej?
+1|DA|_j grabę!
+1|DA|co _ się zrobić?
+2|DA|wręczy prezent
+2|DA|jak Bóg _
+2|DA|_ się lubić
+4|DA|_ capo: od początku
+1|EP|_oka lodowcowa
+1|EP|skl_ spożywczy
+1|EP|cz_ek pływaka
+2|EP|krótka płyta
+2|EP|l_ na muchy
+3|EP|między singlem a albumem
+3|EP|płyta z 4 piosenkami
+1|ET|bil_ do kina
+1|ET|kr_ w trawniku
+1|ET|_ykietka na słoiku
+2|ET|_ dzwoni do domu
+2|ET|kosmita z długim palcem
+2|ET|_ui na okulary
+3|ET|obcy na rowerze Elliotta
+1|IG|serduszka pod zdjęciem
+1|IG|stories i filtry (skrót)
+1|IG|tam influencer ma konto
+1|IG|_ła w stogu siana
+1|IG|_loo z lodu
+1|IG|_rzyska olimpijskie
+3|IG|_ Nobel
+1|OC|n_ i dzień
+1|OC|k_ w kratkę
+1|OC|_et do sałatki
+1|OC|p_ałunek w czoło
+2|OC|obowiązkowa polisa auta
+2|OC|w parze z AC
+2|OC|płaci je każdy kierowca
+1|RS|Ma_, czerwona planeta
+1|RS|wa_zawska Syrenka
+2|RS|ko_arz z opaską
+3|RS|domena z Belgradu
+1|SK|_ok o tyczce
+1|SK|ma_a karnawałowa
+1|SK|_arpetki nie do pary
+2|SK|_rzypce Paganiniego
+3|SK|domena z Bratysławy
+3|SK|Spodek na rejestracji
+1|OS|n_ Pinokia
+1|OS|_ioł Shreka
+1|OS|_a ma żądło
+3|OS|Windows lub Linux (skr.)
+3|OS|Android to też _
+3|OS|mac_ na laptopie
+3|OS|_. Tysiąclecia
+1|ES|pi_ na smyczy
+1|ES|_emes na telefonie
+1|ES|kr_ka w zeszycie
+1|ES|mi_zkanie na wynajem
+3|ES|domena z Madrytu
+3|ES|_kalator w metrze
+4|ES|Eroica w tonacji _-dur
+1|SN|wio_a po zimie
+1|SN|so_a z szyszką
+1|SN|_y kolorowe
+2|SN|_ajper na dachu
+4|SN|brąz: Cu i _
+4|SN|rozpatruje kasacje
+1|IN|_diana Jones
+1|IN|_ternet w telefonie
+1|IN|k_o za rogiem
+3|IN|_ blanco
+3|IN|w modzie (ang.)
+3|IN|co modne, jest _
+4|IN|_ flagranti
+4|IN|_ spe
+1|GO|widzę _ w oddali
+1|GO|_łąb pocztowy
+1|GO|_ryl w zoo
+2|GO|Pokémon _
+2|GO|idź po angielsku
+2|GO|_ndola w Wenecji
+3|GO|kamienie na kratkach
+4|GO|japońska plansza 19 × 19
+1|CR|_istiano Ronaldo
+2|CR|_7, portugalski napastnik
+2|CR|Mi_osoft Billa Gatesa
+3|CR|na zderzaku (symbol)
+4|CR|w nierdzewce (symbol)
+1|KW|_iat w wazonie
+1|KW|_aśna cytryna
+1|KW|_adrat ma 4 boki
+2|KW|moc czajnika: 2 _
+2|KW|tysiąc watów (symbol)
+3|KW|1,36 konia mechanicznego
+1|RN|cza_y kot
+1|RN|zia_o piasku
+1|RN|sa_a na polanie
+1|RN|tu_iej rycerski
+4|RN|gaz z granitu (symbol)
+1|ZR|_ób to sam
+1|ZR|_ywać kwiaty
+2|ZR|_az zawijany
+4|ZR|w koronach zębów (symb.)
+1|ZW|_iedzać muzea
+1|ZW|_ierzę domowe
+1|ZW|_ycięzca na podium
+2|ZW|zaraz będę (czat)
+1|UR|_na wyborcza
+1|UR|b_za z piorunami
+1|UR|k_czak na Wielkanoc
+1|UR|_odziny z tortem
+1|UR|_lop nad morzem
+2|UR|m_ berliński
+3|UR|miasto z zigguratem
+4|UR|miasto Chaldejczyków
+1|SU|_kienka w grochy
+1|SU|_szarka do włosów
+1|SU|_doku w gazecie
+1|SU|_m wąsaty w rzece
+4|SU|ZSRR po angielsku (skr.)
+2|NL|o_ine, nie offline
+3|NL|domena z Amsterdamu
+4|NL|naklejka na aucie z Hagi
+1|OM|_let z trzech jaj
+1|OM|d_ na wsi
+1|OM|k_in z sadzą
+2|OM|_! na lekcji jogi
+3|OM|mantra jogina
+3|OM|wolt przez amper
+3|OM|_ega, koniec alfabetu
+4|CT|badanie w tunelu (skr.)
+1|ID|_ol nastolatek
+3|ID|numer gracza w grze
+3|ID|_iota Dostojewskiego
+4|ID|ciemna strona u Freuda
+3|IE|przeglądarka przed Edge
+1|RP|Sejm _
+1|RP|prezydent _
+2|RP|III _ od 1989
+3|RP|orzeł w koronie (skrót)
+1|BA|_jka na dobranoc
+1|BA|_lon na hel
+1|AI|ChatGPT to _
+1|AI|mądra maszyna (skrót)
+1|AI|m_l od szefa
+2|AI|rysuje obrazki z opisu
+2|AI|_kido, sztuka walki
+3|CA|domena z Toronto
+3|CA|w mleku (symbol)
+4|CA|ok. po łacinie (skrót)
+1|EU|_ropa to kontynent
+1|EU|_ro w portfelu
+2|EU|n_tralny kolor
+1|II|dwa na rzymskim zegarze
+2|II|Elżbieta _
+2|II|luty w dacie rzymskiej
+3|II|Fryderyk _ Wielki
+1|MU|odgłos z obory
+1|MU|_cha w zupie
+1|MU|_zeum figur woskowych
+2|MU|jemu krócej
+3|MU|Manchester United (skr.)
+1|PT|dzień przed sob.
+1|PT|po czw.
+1|PT|_ak w klatce
+3|PT|domena z Lizbony
+4|PT|w katalizatorze (symbol)
+1|UK|ł_ i strzały
+1|UK|_ład słoneczny
+1|UK|s_nia balowa
+2|UK|kraj po brexicie (skrót)
+2|UK|kraj Big Bena (skrót)
+1|WE|_sele w remizie
+2|WE|my po angielsku
+2|WE|_ Lwowie
+1|ZN|_aczek na kopercie
+1|ZN|_ak drogowy
+1|ZN|_icz na grobie
+2|ZN|_ów to samo
+4|ZN|mosiądz: Cu i _
+4|ZN|na rynnie (symbol)
+1|DE|_szcz za oknem
+2|DE|_ja vu
+2|DE|domena z Berlina
+1|IO|rad_ w kuchni
+2|IO|w_sna, ach to ty
+3|IO|igrzyska (skrót)
+3|IO|Paryż 2024 (skrót)
+4|IO|krowa z mitu greckiego
+4|IO|obok Europy i Ganimedesa
+4|IO|strzeżona przez Argusa
+1|JA|_jko na twardo
+1|JA|_błko Adama
+2|JA|_ cię kręcę!
+4|JA|tak po norwesku
+1|KI|_wi, zielony owoc
+1|KI|_no pod gwiazdami
+1|KI|_ełbasa z grilla
+1|KI|_lo cukru
+3|KI|_ czort?
+1|PS|_tryk i światło
+1|PS|PlayStation w skrócie
+2|PS|_ Kocham cię (film)
+2|PS|_ychiatra słucha
+4|PS|koń mechaniczny Niemca
+1|AC|_ Milan
+1|AC|t_a z drinkami
+2|AC|w parze z OC
+2|AC|polisa od stłuczki
+2|AC|pl_ Czerwony
+3|AC|_apulco, kurort Meksyku
+4|AC|prąd z gniazdka (ang.)
+1|HR|c_ząszcz w trzcinie
+1|HR|c_apie w nocy
+1|HR|c_zan do szynki
+2|HR|_abia Monte Christo
+3|HR|chorwacka domena
+3|HR|rekruter tam pracuje
+1|KC|le_ja w szkole
+2|KC|a_ja ratunkowa
+2|KC|wyznanie w SMS-ie
+2|KC|buziaki w SMS-ie (skrót)
+3|KC|kodeks umów i spadków
+3|KC|fun_ja kwadratowa
+1|ML|pół litra = 500 _
+1|ML|_eko w kartonie
+1|ML|_ecz na trawniku
+2|ML|na strzykawce (skrót)
+3|ML|cm³ inaczej
+1|PN|przed wt.
+1|PN|dzień po ndz.
+2|PN|w górę na mapie (skrót)
+2|PN|kierunek: Bałtyk (skrót)
+2|PN|_ącze na balkonie
+2|RH|_ plus lub minus
+3|RH|konflikt serologiczny
+4|RH|od rezusa (we krwi)
+2|TB|1000 gigabajtów (symbol)
+2|TB|duży dysk: 2 _
+1|UT|n_a z pięciolinii
+1|UT|b_y na obcasie
+1|UT|a_o z salonu
+2|UT|_rata pamięci
+3|UT|Salt Lake City (skrót)
+4|UT|jej miejsce zajęło do
+1|AJ|b_ka o Kopciuszku
+1|AJ|cz_nik na kuchence
+1|AJ|j_ko na twardo
+1|AJ|krzyk ukłutego
+1|BI|_let do teatru
+1|BI|_ceps na siłowni
+1|BI|_eg po zdrowie
+2|BI|_lard i kije
+3|BI|Podlasie na tablicy
+3|BI|dwa (przedrostek)
+1|BO|_cian na gnieździe
+1|BO|_rsuk z jamy
+1|BO|_isko Orlik
+2|BO|z powodu tego, że
+4|BO|_ Derek, aktorka
+1|CE|_bula w śmietanie
+1|CE|_gła na budowie
+2|CE|_la więzienna
+3|CE|na ładowarce i zabawce
+3|CE|unijny znaczek jakości
+4|CE|iskrzy w zapalniczce
+1|CZ|_erwony Kapturek
+1|CZ|_apka niewidka
+1|CZ|_ekolada z orzechami
+1|CZ|klu_ do drzwi
+2|CZ|o_y szeroko zamknięte
+3|CZ|domena z Pragi
+2|DC|konkurent Marvela
+2|DC|Batman i Superman
+2|DC|AC/_
+3|DC|Biały Dom: Waszyngton _
+4|DC|prąd z baterii (ang.)
+2|EE|w_kend w górach
+2|EE|_, nie wierzę
+4|EE|domena z Tallinna
+1|EJ|kl_ w tubce
+1|EJ|kol_ka do kasy
+1|EJ|ol_ na patelni
+1|EJ|j_ torebka
+2|EJ|zawołanie na ulicy
+2|GE|_niusz Einstein
+3|GE|General Electric (skrót)
+4|GE|domena z Tbilisi
+4|GE|półprzewodnik (symbol)
+1|HA|_k na ryby
+1|HA|_mak między drzewami
+1|HA|_rfa anioła
+2|HA|sto arów
+2|HA|10 000 m²
+2|HA|pole rolnika (skrót)
+3|HA|_ Long, zatoka
+1|IP|l_a z miodem
+1|IP|l_iec w kalendarzu
+2|IP|adres w sieci
+3|IP|192.168.0.1 to adres _
+1|JE|_den, dwa, trzy
+1|JE|_ż z kolcami
+1|JE|wcina obiad
+1|JE|_leń na rykowisku
+2|JE|_, pije i popuszcza pasa
+1|LE|_w w cyrku
+1|LE|_karz dyżurny
+1|LE|_niwiec na gałęzi
+2|LE|_ Mans, 24 godziny
+3|LE|francuski przedimek
+3|LE|_ Chiffre, wróg Bonda
+3|LE|Liga Europy (skrót)
+1|MG|_ła nad jeziorem
+2|MG|w tabletce: 500 _
+2|MG|tysięczna grama (symbol)
+3|MG|na skurcze łydek (symb.)
+4|MG|w czekoladzie (symbol)
+1|NK|ba_ z lokatami
+1|NK|szy_a na kanapkę
+2|NK|dawny polski Facebook
+2|NK|portal ludzi ze szkoły
+1|NR|He_yk Sienkiewicz
+1|NR|_ 1 na liście
+1|NR|_ buta
+2|NR|w adresie domu (skrót)
+1|OJ|_ciec i syn
+1|OJ|w_sko na paradzie
+2|OJ|_czyzna nasza
+2|OJ|s_a w sosie
+2|OJ|b_ownik karate
+2|OJ|_, będzie się działo
+2|PM|17:00 to 5 _
+3|PM|czas po lunchu (ang.)
+4|PM|szef z Downing Street
+1|RB|a_uz latem
+1|RB|he_ata z cytryną
+1|RB|to_a na zakupy
+1|RB|ga_ wielbłąda
+3|RB|klub _ Lipsk
+1|RF|su_er na fali
+1|RF|ha_a anioła
+2|RF|to_ w doniczce
+3|RF|Moskwa to stolica _
+1|TL|_en w powietrzu
+1|TL|bu_a z gazem
+1|TL|a_as świata
+2|TT|ge_o warszawskie
+3|TT|wende_a korsykańska
+1|WY|_spa skarbów
+1|WY|_, nie my
+1|WY|_dra nad rzeką
+1|WY|no_ rok
+1|WY|_ to macie fajnie!
+1|BU|co mówi duszek?
+1|BU|duch krzyczy: _!
+1|BU|_ty narciarskie
+1|CD|srebrny krążek z muzyką
+1|CD|płyta z dziurką
+2|CD|_ Projekt Red
+2|CD|przed Spotify
+2|CD|_-ROM w komputerze
+1|CM|10 mm
+1|CM|wzrost: 180 _
+1|CM|_entarz Powązki
+1|CM|na miarce krawcowej
+1|DJ|puszcza muzykę na weselu
+1|DJ|miesza płyty w klubie
+2|DJ|_ Bobo
+2|DJ|wieczór przy konsolecie
+3|DJ|_ Khaled
+4|DJ|domena Dżibuti
+1|DM|10 cm
+1|DM|_uchać na zimne
+1|DM|jedna dziesiąta metra
+2|DM|wiadomość na Instagramie
+2|DM|o_owa odpowiedzi
+3|DM|marka niemiecka (skrót)
+1|FA|so_ w salonie
+1|FA|_raon w piramidzie
+1|FA|_rtuch kucharki
+2|FA|al_ i omega
+2|FA|_buła filmu
+1|FI|wi-_ w kawiarni
+1|FI|_lm w kinie
+2|FI|gwiezdne sci-_
+2|FI|_lip z konopi
+3|FI|domena z Helsinek
+3|FI|sprzęt hi-_
+4|FI|1,618…
+1|GA|jo_ na macie
+1|GA|_zeta codzienna
+1|GA|wa_ w łazience
+1|GA|_rnitur na wesele
+1|GA|_binet dyrektora
+4|GA|Atlanta i Georgia (skr.)
+1|HE|on po angielsku
+1|HE|_likopter TOPR-u
+2|HE|_j, sokoły!
+4|HE|drugi po H
+1|HO|_bbit z Shire
+3|HO|_ Chi Minh
+3|KB|1024 bajty (symbol)
+3|KB|mały plik: 5 _
+1|KG|na sztandze: 100 _
+1|KG|ziemniaki: 2 _
+1|KG|mąka: 1 _
+1|KM|maraton: 42 _
+1|KM|do Krakowa 50 _
+1|KM|_inek w kiełbasie
+2|KM|150 pod maską (skrót)
+1|LT|a_ana w ogrodzie
+2|LT|ku_ura osobista
+2|LT|wo_ w gniazdku
+3|LT|domena z Wilna
+1|MC|Sknerus _Kwacz
+1|MC|_Donald's z frytkami
+2|MC|_ Hammer
+2|MC|Paul _Cartney
+2|MC|rymuje na scenie (skrót)
+3|MC|mistrz ceremonii (rap)
+4|MC|domena z Monako
+4|MD|domena z Kiszyniowa
+4|MD|doktor w USA (skrót)
+1|MM|1/10 cm
+1|MM|najmniejsza na linijce
+2|MM|deszczu spadło 20 _
+3|MM|Marilyn w skrócie
+3|MM|ga_a, litera grecka
+1|MY|_dło w kostce
+1|MY|_sz w norce
+1|MY|mój po angielsku
+4|MY|antyutopia Zamiatina
+1|PC|gra na _, nie na konsoli
+1|PC|_hać wózek
+2|PC|blaszak pod biurkiem
+2|PC|nie Mac, lecz _
+2|PC|_hła w cyrku
+1|PL|_aster na ranę
+1|PL|_ecak na wycieczkę
+2|PL|na polskiej rejestracji
+2|PL|po kropce w polskich WWW
+2|PL|_. Zbawiciela
+1|RM|fa_a z krowami
+2|RM|a_ata na wróble
+2|RM|ho_ony nastolatka
+3|RM|badanie w tubie (skrót)
+3|RM|magnes i huk w szpitalu
+2|SB|bezpieka z PRL (skrót)
+3|SB|teczki i tajniacy PRL
+1|SM|_ok wawelski
+1|SM|_ycz dla psa
+2|SM|pi_o z gratulacjami
+2|SM|straż z blokadą na koło
+1|SR|_ebrny medal
+1|SR|_oka na drzewie
+3|SR|przeciwieństwo Jr.
+4|SR|czerwień fajerwerków
+2|TH|_riller Jacksona
+2|TH|_or z młotem
+4|TH|domena z Bangkoku
+2|TJ|czyli w skrócie
+1|TY|hej, _!
+1|TY|_grys w paski
+1|TY|_tuł książki
+1|TY|kwia_ w wazonie
+2|TY|być z kimś na _
+2|TY|kto, jak nie _?
+1|ZŁ|sto groszy (skrót)
+1|ZŁ|na metce: 99 _
+1|ZŁ|_oty medal
+1|ZŁ|_odziej w więzieniu
+1|AŻ|_ tyle?!
+1|AŻ|pl_a w Sopocie
+2|AŻ|b_ant na polu
+2|CB|radio kierowców tirów
+2|CB|mobilki, słychać mnie?
+2|CB|radio z gruszką (skrót)
+1|CH|brzmi jak h
+1|CH|_mura deszczowa
+1|CH|_leb z masłem
+1|CH|_oinka z bombkami
+1|CH|da_ nad głową
+3|CH|domena z Berna
+2|CL|Renault _io
+3|CL|sól: Na i _
+3|CL|w wybielaczu (symbol)
+3|CL|Champions League (skrót)
+1|CU|_d nad Wisłą
+1|CU|_kier w kostkach
+3|CU|rudy metal (symbol)
+2|DS|akademik (skrót)
+3|DS|kieszonkowe Nintendo
+1|ER|s_ z dziurami
+1|ER|_a lodowcowa
+1|ER|row_ na dwóch kołach
+1|ER|komput_ z myszką
+4|ER|Ostry dyżur w oryginale
+1|EX|_-mąż
+2|EX|dawna miłość (skrót)
+2|EX|_cel z tabelką
+3|EX|_ libris
+3|EX|_ aequo
+4|EX|_ cathedra
+1|FE|_rie zimowe
+1|FE|_! Nieładnie!
+2|FE|_niks z popiołów
+3|FE|rdzewieje (symbol)
+3|FE|szpinak i krew (symbol)
+1|FR|_ytki z keczupem
+1|FR|a_ykański słoń
+2|FR|domena z Paryża
+2|FR|_ak pingwina
+1|FU|kung-_
+1|FU|_, śmierdzi!
+1|FU|_tro z norek
+2|FU|to_ dla wegan
+1|GD|_ynia nad morzem
+2|GD|_zie jest Wally?
+2|GD|_ybym był bogaczem
+3|GD|Neptun na rejestracji
+2|GG|dawny polski komunikator
+2|GG|status: zaraz wracam
+3|GG|koniec partii na czacie
+1|GM|_ach opery
+3|GM|koncern z Detroit (skr.)
+3|GM|wójt nią rządzi (skrót)
+4|HG|żywe srebro (symbol)
+4|HG|w amalgamacie (symbol)
+1|HM|_, ciekawe…
+2|HM|mruknięcie myśliciela
+2|HP|drukarki i laptopy
+2|HP|Potter w skrócie
+2|HP|pasek życia (skrót)
+3|HZ|gniazdko: 50 _
+3|HZ|monitor gracza: 144 _
+3|HZ|częstotliwość (symbol)
+4|HZ|ludzkie ucho od 20 _
+1|IŁ|p_ka nożna
+1|IŁ|s_a przyciągania
+1|IŁ|m_osny list
+3|IŁ|tłusta glina
+3|IŁ|radziecki samolot _-2
+1|IŻ|b_uteria ze złota
+2|IŻ|obn_ka cen
+3|IŻ|że w starych listach
+1|JĄ|znam _ od lat
+1|JĄ|za_c pod miedzą
+2|JĄ|_dro Ziemi
+2|JĄ|pokocha _ Romeo
+3|KK|kary i więzienia (skrót)
+4|KK|art. 148: zabójstwo
+3|KP|prawo pracownika (skrót)
+2|LP|czarna płyta (skrót)
+3|LP|pierwsza rubryka tabeli
+3|LP|Linkin Park (skrót)
+1|LU|_dzik z kasztanów
+1|LU|_stro na ścianie
+1|LU|_ty, miesiąc z 28 dniami
+3|LU|domena Luksemburga
+1|MB|bo_a atomowa
+1|MB|bo_ka na choince
+1|MB|ba_us dla pandy
+1|MB|ko_ajn na polu
+2|MB|zdjęcie: 5 _
+2|MB|milion bajtów (symbol)
+3|MB|Mercedes-Benz (skrót)
+1|ND|po sob.
+1|ND|wi_a do góry
+1|ND|ba_a zbójów
+2|NP|powiedzmy (skrót)
+1|NZ|be_yna na stacji
+3|NZ|kraj hobbitów i kiwi
+4|NZ|All Blacks (skrót)
+1|OŚ|_ czasu
+1|OŚ|ł_ z porożem
+1|OŚ|_miornica ma 8 ramion
+1|OŚ|k_ć dla psa
+2|OŚ|koło się na niej kręci
+2|OŚ|X lub Y w wykresie
+3|OŚ|Niemcy, Włochy i Japonia
+1|PU|Kubuś _chatek
+1|PU|_szcza Białowieska
+2|PU|_stynia Błędowska
+4|PU|w reaktorze obok uranu
+1|QR|kod z kwadracików
+1|QR|kod skanowany telefonem
+2|QR|kod do menu w knajpie
+2|SF|Lem pisał _
+2|SF|statki i obcy (gatunek)
+3|SF|San Francisco (skrót)
+1|TU|podpisz się _
+1|TU|_ nie wolno palić
+1|TU|_lipan z Holandii
+1|TV|_N i Polsat
+1|TV|pilot do niego (skrót)
+2|TV|M_, kanał z teledyskami
+2|TV|plazma na ścianie (skr.)
+2|UA|domena z Kijowa
+3|UA|tryzub w adresie WWW
+3|UA|g_wa w smoothie
+1|UA|stat_ Wolności
+2|UE|gwiazdki na niebieskim
+2|UE|w niej od 2004 (skrót)
+2|UE|Brexit: wyjście z _
+2|UJ|w_ek Dobra Rada
+3|UJ|studiował tam Kopernik
+3|UJ|Akademia Krakowska dziś
+2|VR|gogle i wirtualny świat
+2|VR|świat w goglach (skrót)
+3|VR|Oculus lub Quest
+3|VS|Ali _ Frazier
+3|VS|Alien _ Predator
+1|WC|papier i spłuczka
+1|WC|ubikacja (skrót)
+2|WC|idzie tam król piechotą
+2|WC|Kaczka do _
+3|WC|_ Kwadrans
+1|WF|zwolnienie z _
+1|WF|dwa ognie na lekcji
+1|WF|trampki i dres na lekcji
+1|WZ|_rost dziecka
+3|WZ|trasa wschód-zachód
+3|WZ|trasa _ w Warszawie
+1|WŁ|_ochy w kształcie buta
+1|WŁ|_adca pierścieni
+1|WŁ|_osy na głowie
+4|XE|lampa aparatu (symbol)
+2|XY|osie na wykresie
+3|XY|płeć męska w genach
+1|ŚP|_iąca królewna
+1|ŚP|_iewa pod prysznicem
+2|ŚP|na nekrologu (skrót)
+2|ŚP|przed imieniem zmarłego
+1|ŚW|_. Mikołaj
+1|ŚW|_iatło w tunelu
+1|ŚW|_inka skarbonka
+1|ŚW|_ieca na torcie
+1|BB|ho_y po pracy
+1|BB|ho_it w norze
+2|BB|A_A z Waterloo
+3|BB|_ King, bluesman
+3|BB|krem _
+3|BB|Wielki Brat (skrót)
+1|CV|pisze je szukający pracy
+1|CV|list motywacyjny i _
+3|CV|Citroën 2_
+1|FB|niebieskie lajki (skrót)
+1|FB|tablica i znajomi (skr.)
+1|FM|RMF _
+4|FM|88-108 MHz (skrót)
+1|GB|pamięć telefonu: 128 _
+1|GB|pakiet danych: 30 _
+2|GB|1000 megabajtów (symbol)
+2|GP|wyścig F1 (skrót)
+3|GP|Monako i Monza: _
+1|HD|Full _
+1|HD|ostry obraz (skrót)
+3|HD|Harley w skrócie
+1|HI|cześć po angielsku
+1|IQ|mądry ma wysokie
+2|IQ|przeciętne to 100
+1|IS|jest po angielsku
+3|IS|domena z Reykjavíku
+1|IT|to po angielsku
+1|IT|branża programisty
+2|IT|programiści i serwery
+3|IT|straszny klaun Kinga
+3|IT|domena z Rzymu
+1|IV|przed V
+2|IV|kwiecień w dacie (rzym.)
+3|IV|Karol _ Luksemburski
+4|IV|kroplówka (ang. skrót)
+1|IX|przed X
+2|IX|wrzesień w dacie (rzym.)
+4|JW|GROM to _ 2305
+2|LG|telewizor z Korei
+2|LG|obok Samsunga
+3|LG|Life's Good
+2|LV|55 rzymskie
+3|LV|domena z Rygi
+3|LV|torebka Vuittona (skrót)
+3|LV|Las Vegas (skrót)
+3|NB|nawiasem mówiąc (skrót)
+3|NB|New Balance (skrót)
+3|NE|północny wschód (ang.)
+3|NV|Las Vegas i Reno (stan)
+3|PB|w akumulatorze (symbol)
+3|PB|rekord życiowy biegacza
+3|PH|7 to odczyn obojętny
+3|PH|mierzy je lakmus
+3|PH|mydło: _ 5,5
+4|PH|cytryna ma ok. 2
+3|PR|Polskie Radio (skrót)
+3|QI|chińska gimnastyka _gong
+1|SĄ|gdzie _ klucze?
+1|SĄ|_siad zza płotu
+1|SĄ|oni _
+3|SĄ|_ gusta i guściki
+3|SE|południowy wschód (ang.)
+1|TI|_tanic na dnie
+4|TI|lekki metal (symbol)
+1|TĘ|daj _ książkę
+1|TĘ|_cza po deszczu
+1|UF|już po strachu: _!
+1|UF|_o, latający spodek
+2|UF|_, jak gorąco!
+1|UV|okulary z filtrem _
+2|UV|promienie z solarium
+2|UV|opala i szkodzi (skrót)
+3|UV|lampa do banknotów
+2|VI|czerwiec w dacie (rzym.)
+3|VI|Paweł _, papież
+2|VW|Golf i Passat (skrót)
+2|VW|Garbus (skrót)
+1|WG|_ mnie
+3|WG|zdaniem kogoś (skrót)
+1|XD|haha w SMS-ie
+2|XD|śmiech nastolatka
+1|XI|przed XII
+2|XI|11 _: święto w Polsce
+2|XI|listopad w dacie (rzym.)
+2|XI|jedenaście u Rzymian
+1|XL|między L a XXL
+1|XL|koszulka po L
+2|XP|Windows z zieloną łąką
+2|XP|zdobywa je gracz (skrót)
+1|XS|mniejszy niż S
+2|XV|piętnaście u Rzymian
+2|XX|dwadzieścia u Rzymian
+2|XX|wiek lotu na Księżyc
+3|XX|kobieta w genach
+1|BE|być po angielsku
+1|BE|_! Nie rusz tego
+2|BE|to _ or not to _
+3|BE|domena z Brukseli
+2|BY|przez po angielsku
+2|BY|Stand _ Me
+4|BY|domena z Mińska
+1|DO|robić po angielsku
+2|ŁO|_ matko!
+1|ŁO|_dyga róży
+1|ŁO|_paty do śniegu
+1|OR|lub po angielsku
+1|OR|_zeł bielik
+1|OR|t_ kolejowy
+1|OR|_ka w oceanarium
+2|OR|to be _ not to be
+2|IF|jeśli po angielsku
+3|IF|warunek w programie
+4|IF|wiersz Kiplinga (oryg.)
+1|UP|w górę po angielsku
+1|UP|_adek z roweru
+1|UP|_ał w lipcu
+2|UP|napój 7_
+2|UP|start-_
+3|UP|urząd pracy (skrót)
+1|SO|_wa w nocy
+1|SO|_pot z molo
+1|SO|_k z pomarańczy
+2|SO|więc po angielsku
+2|SO|_snowiec w Zagłębiu
+4|SO|sąd okręgowy (skrót)
+2|US|tam składasz PIT
+2|US|_ Open
+2|US|Stany (skrót)
+2|US|urząd skarbowy (skrót)
+1|US|_ta do całowania
+1|US|autob_ do szkoły
+2|MŚ|mundial (skrót)
+2|MŚ|mistrzostwa świata: _
+2|PŚ|Puchar Świata (skrót)
+3|MS|milisekunda (symbol)
+3|MS|_ Office
+2|LM|Liga Mistrzów (skrót)
+3|LN|Liga Narodów (skrót)
+4|LN|logarytm naturalny
+3|TG|tangens (skrót)
+3|TG|sinus przez cosinus
+3|DB|decybel (symbol)
+3|DB|koncert: 110 _
+3|DB|głośność (symbol)
+3|HL|hektolitr (symbol)
+3|HL|100 litrów (symbol)
+1|FC|_ Barcelona
+2|FC|klub piłkarski (skrót)
+2|FC|_ Porto
+2|JR|Robert Downey _
+3|JR|syn o imieniu ojca (USA)
+1|MR|_ Bean
+1|MR|pan po angielsku (skrót)
+1|MR|_ówka w kopcu
+1|MR|_óz na szybie
+3|MR|_ Muscle
+3|UB|bezpieka Bieruta (skrót)
+3|UB|stalinowska bezpieka
+1|UB|k_ek z kakao
+1|UB|gr_y portfel
+1|UB|śl_ w kościele
+2|UM|urząd miasta (skrót)
+2|UM|_ysł ścisły
+1|UM|d_a z wnuka
+1|UM|r_ kapitana Morgana
+3|UG|urząd gminy (skrót)
+3|UG|Uniwersytet Gdański
+1|UG|dł_ do spłaty
+1|UG|m_ol u Pottera
+1|UG|_otować zupę
+3|WP|Wojsko Polskie (skrót)
+3|WP|Wirtualna Polska
+2|PW|kotwica z 1942 (skrót)
+3|PW|Polska Walcząca (skrót)
+3|PP|Poczta Polska (skrót)
+4|PP|pianissimo (symbol)
+3|NW|północny zachód (ang.)
+3|SW|południowy zachód (ang.)
+1|SW|_eter na drutach
+1|SW|_etry od babci
+1|RR|hu_a! okrzyk radości
+1|RR|te_arium z wężem
+3|MW|megawat (symbol)
+4|MW|elektrownia ma ich setki
+2|MP|mistrzostwa Polski: _
+2|MP|aparat w telefonie: 50 _
+1|MP|la_a na biurku
+1|MP|ko_ot z wiśni
+1|MP|ko_as harcerza
+3|GS|wiejski sklep z PRL
+2|DT|dom towarowy (skrót)
+2|BP|zielona stacja paliw
+2|HB|zwykły ołówek (symbol)
+4|HB|hemoglobina (symbol)
+3|TP|_-Link, router
+3|TP|dawna Telekomunikacja
+1|AO|kak_ z mlekiem
+1|AO|ch_s na biurku
+2|AO|ci_, bella!
+3|AO|_rta, główna tętnica
+1|EO|Rom_ i Julia
+1|EO|wid_ z wakacji
+2|EO|rod_ na byku
+2|EO|ster_ w aucie
+1|OA|b_ dusiciel
+1|OA|k_la na drzewie
+1|OA|_za na pustyni
+1|OE|N_ i jego arka
+2|OE|p_ta przeklęty
+2|OE|al_s na oparzenia
+1|IA|co krzyczy osioł?
+1|IA|Mar_ i Józef
+1|IA|b_ły miś
+1|IA|kw_t na kapeluszu
+2|IA|h_cynt w doniczce
+2|AE|m_stro za pulpitem
+2|AE|_robik do muzyki
+2|AE|Izr_l nad Jordanem
+3|AE|t_kwondo z Korei
+1|OU|Y_Tube
+2|OU|c_ntry z banjo
+1|IU|akwar_m z rybkami
+1|IU|pod_m dla zwycięzców
+2|IU|solar_m i opalenizna
+2|UI|r_na zamku
+2|UI|int_cja kobieca
+1|ST|_ół z powyłamywanymi…
+1|ST|_okrotka na łące
+1|ST|mia_o nad Wisłą
+1|ST|_raż pożarna
+3|ST|_. Moritz
+1|SZ|_afa z ubraniami
+1|SZ|_alik na szyi
+1|SZ|my_ i ser
+1|SZ|_koła podstawowa
+1|DZ|_ień dobry!
+1|DZ|_iadek i wnuczek
+1|DZ|_wonek do drzwi
+1|DZ|pienią_e w portfelu
