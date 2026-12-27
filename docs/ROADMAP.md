@@ -171,3 +171,8 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   Po częściach 3–5 na łatwym poziomie co czwarte hasło było uzupełnianką z kawałkiem słowa (8 z 30, wcześniej 0). Teraz generator
   bierze ich najwyżej 3 na planszę Średnią (4 na łatwym poziomie, na innych planszach proporcjonalnie; kategorie bez limitu).
   Olbrzymia na łatwym poziomie nigdy się nie układała (za mało łatwych haseł na jedną całość): teraz powstaje z dwóch połówek.
+- 2026-12-27: `41_nowe5.txt`: 2377 haseł do ok. 1750 nowych odpowiedzi 5–9-literowych (częste słowa, których gra nie miała wcale).
+  Gra ogólna ma teraz 23 223 hasła i 13 237 odpowiedzi (przed 26 grudnia: 10 281 i 6651).
+  Drugie czytanie plików 35–40 (ok. 10 500 par): 19 par wycofanych i poprawionych na końcu pliku 40, m.in. błędne ÓW|s_ka mądra głowa,
+  Ó|druga w słowie król (trzecia), IM|_ Memoriam (In memoriam), przekręcone cytaty (MIŚ, TRZA) i nieścisłości (TIR, WIJE, JURA, BRANDY, MARINE).
+  Fakty nadal z wiedzy ogólnej, bez sprawdzania w źródłach po jednym.
