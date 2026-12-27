@@ -23287,3 +23287,5204 @@
 2|LOSOWANIE|_ grup
 2|LOSOWANIE|lotto na żywo
 2|WSTYDLIWY|rumieni się
+2|A|mała miseczka stanika
+2|A|_ może do mnie?
+2|A|_ gdzie są moje majtki?
+2|A|kochasz mnie, _ ją?
+2|A|_ mąż o niczym nie wie
+1|A|ostatnia w słowie pupa
+1|A|druga w słowie majtki
+2|B|plan _, gdy da kosza
+2|B|_DSM, bicze i pejcze
+2|B|początek biustu
+2|C|początek cnoty i cycków
+2|C|pełna miseczka stanika
+2|D|duża miseczka stanika
+2|D|początek dekoltu
+1|E|druga w słowie seks
+2|E|_-papieros po wszystkim
+2|E|_-randka przez kamerkę
+2|E|_-mail do kochanki
+2|F|początek flirtu i figli
+2|F|_-word, brzydkie słowo
+2|F|miseczka jak dwa melony
+1|G|punkt _, szukają go lata
+2|G|punkt rozkoszy
+2|G|_-string, skąpe majtki
+2|G|początek golizny
+2|H|_2O, ratunek na kacu
+2|H|początek haremu i harców
+2|H|trzecia w słowie ochota
+1|I|kolacja _ śniadanie
+1|I|ty _ ja pod prysznicem
+2|I|kajdanki _ pejcz
+2|I|szpilki _ nic więcej
+2|I|jeden _ ten sam kochanek
+2|J|początek jęku i języczka
+2|J|ostatnia w słowie całuj
+2|J|pierwsza w słowie jędrna
+2|K|trzecia w słowie seks
+2|K|kończy stanik
+2|K|kończy numerek
+2|K|początek kaca i kajdanek
+2|L|początek lateksu
+2|L|kończy burdel
+2|L|kończy motel i hotel
+2|L|gumki dla pewnych siebie
+2|M|S i _, skóra i pejcze
+2|M|kończy orgazm
+2|M|początek malinki
+2|N|początek nagości
+2|N|kończy erotoman
+2|N|kończy Don Juan
+1|O|_ tak, jeszcze!
+1|O|zakład _ całusa
+2|O|„Historia _”, erotyk
+2|O|_ Boże, nie przestawaj!
+2|O|_ matko, mąż wrócił!
+2|O|pierwsza w słowie orgazm
+2|O|wielkie _ na finał
+2|P|początek pupy i piersi
+2|P|trzecia w słowie pupa
+3|Q|_uickie, szybki numerek
+2|R|początek rozporka
+2|R|początek rui i rozpusty
+2|R|film _ w USA: golizna
+2|R|kończy kawaler
+1|S|pierwsza w słowie seks
+2|S|_ i M, skóra i pejcze
+2|S|kończy klaps
+2|S|rozmiar kusej kiecki
+2|T|mokry _-shirt
+2|T|konkurs mokrego _-shirtu
+2|T|początek tyłka
+2|T|kończy biust
+1|U|_ mnie czy _ ciebie?
+1|U|noc _ kochanki
+2|U|_ sąsiadki pod kołdrą
+2|U|_ mnie są świece i wino
+2|U|druga w słowie dupa
+2|U|druga w słowie pupa
+2|V|głęboki dekolt w _
+2|V|początek viagry
+2|V|dekolt w literę
+1|W|_ łóżku czy na stole?
+1|W|_ samych skarpetkach
+1|W|kochanek _ szafie
+2|W|_ stroju Adama
+2|W|_ samych szpilkach
+2|W|_ trójkę raźniej
+2|W|_ delegacji bez obrączki
+2|W|klaps _ pośladek
+2|W|gumka _ portfelu
+2|X|buziak na końcu SMS-a
+2|X|_XX na okładce filmu
+2|X|trzy takie to film 18+
+2|Y|chromosom faceta
+2|Y|druga w słowie cycki
+2|Y|druga w słowie tyłek
+1|Z|_ kim śpisz?
+1|Z|całus _ języczkiem
+1|Z|randka _ Tindera
+2|Z|noc _ nieznajomą
+2|Z|śpi _ szefem
+2|Z|kończy striptiz
+2|Z|ona _ nim, on _ inną
+2|Z|wóda _ colą
+2|Z|szampan _ pantofelka
+2|Ó|druga w słowie łóżko
+2|Ó|_smy drink, film się urwał
+2|Ó|n_żka pod stołem
+2|Ó|sp_dniczka mini
+2|Ą|poci_g do sąsiadki
+2|Ą|obci_gnij spódniczkę
+2|Ą|szósta w słowie trójkąt
+2|Ą|pi_ta rano, impreza trwa
+2|Ć|kończy uwieść
+2|Ć|_wiartka wódki i ogórek
+2|Ć|chu_, dziki popęd
+2|Ć|kończy kochać i całować
+1|Ę|druga w słowie jęk
+2|Ę|ch_ć na sąsiada
+2|Ę|pi_kna i naga
+2|Ę|nami_tna noc
+2|Ę|wst_p tylko 18+
+2|Ę|kończy pragnę i pieszczę
+1|Ł|początek łóżka
+2|Ł|ca_us z języczkiem
+2|Ł|go_a prawda
+2|Ł|go_y i wesoły
+2|Ł|cia_o do grzechu
+2|Ń|po_czochy i szpilki
+2|Ń|ko_ i jeździec (pozycja)
+2|Ń|ta_ce na rurze
+2|Ń|doko_czmy tę flaszkę
+2|Ś|początek świntuszenia
+2|Ś|_wintuch w sweterku
+2|Ś|go_ć w cudzym łóżku
+2|Ś|nago_ć na plaży
+2|Ś|pie_ć mnie powoli
+2|Ź|we_ mnie, tygrysie!
+2|Ź|je_dziec, pozycja
+2|Ź|jed_my do ciebie!
+2|Ź|wyobra_nia i szpilki
+2|Ż|początek żądzy
+2|Ż|trzecia w słowie łóżko
+2|Ż|_igolak i bogata pani
+2|Ż|_ona w delegacji
+2|Ż|_el intymny
+2|KA|_c po imprezie
+2|KA|_masutra na nocnej szafce
+2|KA|_napa, bo żona zła
+2|KA|_jdanki z futerkiem
+2|KA|_lesony, koniec nastroju
+2|KA|szu_ męża na Tinderze
+2|KA|las_ z plakatu
+2|KA|kiec_ ledwo za pupę
+2|KA|szmin_ na kołnierzyku
+2|KA|malin_ na szyi
+2|KA|sukien_ do zerwania
+2|KA|wód_ z colą
+2|AR|b_manka i jej dekolt
+2|AR|k_a za brak majtek
+2|AR|p_a w aucie na leśnej
+2|AR|st_y, ale jary
+2|AR|zeg_ek i nic więcej
+2|AR|mal_z i naga modelka
+2|AR|g_soniera na randki
+2|AR|b_, tam się podrywa
+2|AR|cz_na koronka
+2|AR|zap_owane szyby
+2|AR|cz_ nagich ramion
+2|AL|_kohol i złe decyzje
+2|AL|_kowa, miejsce figli
+2|AL|_imenty, pamiątka
+2|AL|m_inka na szyi
+2|AL|z_oty i komplementy
+2|AL|t_ia osy
+2|AL|p_ec na ustach
+2|AL|k_esony, koniec romansu
+2|AL|sypi_nia pełna jęków
+1|NA|_ golasa
+1|NA|_ Tinderze w prawo
+1|NA|ochota _ ciebie
+2|NA|_ pieska
+2|NA|_ jeźdźca
+2|NA|_ misjonarza
+2|NA|kochanek _ telefon
+2|NA|_ kacu nic nie smakuje
+2|NA|pies _ baby
+2|NA|_ waleta w jednym łóżku
+2|NA|klapsy _ życzenie
+2|NA|_ szybko w przebieralni
+2|NA|ostro _ stole
+2|NA|_ łyżeczkę, czule
+2|AN|st_ik na klamce
+2|AN|sp_ie na łyżeczkę
+2|AN|koch_ek w szafie
+2|AN|t_ga, mało materiału
+2|AN|r_dka w ciemno
+2|AN|r_o bez majtek
+2|AN|szamp_ i truskawki
+2|AN|b_an z podtekstem
+2|AN|k_apa po kłótni
+2|AN|rozbier_y poker
+2|AN|pij_y jak bela
+2|AN|_ioł w stringach
+2|AK|w_acje z kochankiem
+2|AK|m_ijaż po nocy
+2|AK|s_sofon i świece
+2|AK|sm_ ust
+2|AK|ł_omy kąsek z siłowni
+2|AK|zn_ na szyi
+2|AK|_robatyka w sypialni
+2|AK|_t i naga modelka
+2|AK|_tor filmów 18+
+2|AK|b_łażan, sprośne emoji
+2|TA|_ trzecia
+2|TA|_ druga, czyli kochanka
+2|TA|_ jedyna, co weekend inna
+2|TA|_ noc zostaje między nami
+2|TA|_lia osy
+2|TA|_niec na rurze
+2|TA|_nga, skąpe majtki
+2|TA|cno_ dawno stracona
+2|TA|os_tnie piwo? akurat!
+2|TA|ocho_ na więcej
+2|TA|_ blondynka od szefa
+2|TA|kobie_ fatalna
+2|IN|_ flagranti, na gorącym
+2|IN|_ vino veritas
+2|IN|_tymna bielizna
+2|IN|w_o i świece
+2|IN|mal_ka na szyi
+2|IN|T_der: w prawo!
+2|IN|_tercyza przed ślubem
+2|IN|k_o, ostatni rząd
+2|IN|g_ z tonikiem
+2|IN|dr_k z palemką
+2|IN|_spiracja z Kamasutry
+2|LA|_teks, ciasno i lśni
+2|LA|_ska w bikini
+2|LA|szk_nka na odwagę
+2|LA|czerwone _tarnie
+2|LA|go_s w saunie
+2|LA|u_la, ale kiecka!
+2|LA|_ Vida Loca, impreza
+3|LA|_ petite mort, orgazm
+1|ZA|_ zdrowie pięknych pań!
+1|ZA|_ dużo wypił
+2|ZA|_ stodołą po weselu
+2|ZA|_ szybko skończył
+2|ZA|_ cienka ściana w hotelu
+2|ZA|klaps _ karę
+2|ZA|wyjść _ mąż
+2|ZA|_bawki dla dorosłych
+2|ZA|_ tę noc dziękuję
+2|ZA|_ krótka mini
+2|ZA|całus _ zasłoną
+2|ZA|_ głośno, sąsiedzi śpią!
+2|ZA|chwycił ją _ kolano
+2|KO|_chanka w czerwieni
+2|KO|_ndom w portfelu
+2|KO|_ronki i szpilki
+2|KO|_lana pod stołem
+2|KO|_niak po kolacji
+2|KO|fi_-miko w delegacji
+2|KO|al_hol dodaje odwagi
+2|KO|_kietka mruga
+2|KO|_ń i jeździec
+2|KO|_c i wino
+2|AS|_ w łóżku, zero w kuchni
+2|AS|karta w rozbieranego
+2|AS|m_aż z happy endem
+2|AS|l_ka z plakatu
+2|AS|b_en nago o północy
+2|AS|p_ek od stringów
+2|AS|p_ do pończoch
+2|AS|cz_ na figle
+2|AS|C_anova i jego podboje
+2|AS|w łóżku mistrz
+2|RO|_zwód po latach zdrad
+2|RO|_gacz, zdradzany mąż
+2|RO|_mans w biurze
+2|RO|_zporek w dół
+2|RO|_zbierany poker
+2|RO|_zkosz nie z tej ziemi
+2|RO|e_tyka po północy
+2|RO|e_tyczny sen
+2|RO|mok_ i gorąco
+2|RO|ost_ w sypialni
+2|RO|_zebrana do naga
+2|RO|_deo, kto dłużej usiedzi
+2|RA|_ndka z Tindera
+2|RA|_no w cudzym łóżku
+2|RA|_j dla singli
+2|RA|zd_da na boku
+2|RA|_jstopy w siatkę
+2|RA|_miona gladiatora
+2|RA|ma_ton w sypialni
+2|RA|Kamasut_, poradnik
+2|RA|_tuj, mąż wraca!
+2|RA|_z, dwa, stanik w górę
+1|PA|_, kotku, zadzwonię!
+2|PA|_ i nigdy nie zadzwonił
+2|PA|_, misiu, było miło
+2|PA|_ra w zaparowanym aucie
+2|PA|_sek od stringów
+2|PA|_nna młoda w podwiązce
+2|PA|s_nie na golasa
+2|PA|s_ć nago
+2|PA|chło_k na telefon
+2|PA|_pieros po wszystkim
+2|PA|_lce lizać, ta kelnerka
+2|PA|czułe pożegnanie rano
+2|PA|rzucił w progu i znikł
+1|MA|_ ochotę na sąsiadkę
+2|MA|_ czym oddychać
+2|MA|_ branie w klubie
+2|MA|_ chcicę jak kot w marcu
+2|MA|_ duże… poczucie humoru
+2|MA|_saż z finałem
+2|MA|_linka na szyi
+2|MA|_jtki na żyrandolu
+2|MA|_cho z siłowni
+2|MA|jaki _ rozmiar?
+2|MA|mąż _, kochanka bierze
+2|MA|_ gumki w portfelu
+2|MA|nie _ nic pod sukienką
+2|MA|_ żonę, ale nie mówi
+2|EN|podniec_ie rośnie
+2|EN|_ergia na drugą rundę
+2|EN|mokry s_
+2|EN|s_ erotyczny
+2|EN|zaprosz_ie do sypialni
+2|EN|spełni_ie pod kołdrą
+2|EN|westchni_ie z rozkoszy
+1|PO|papieros _ wszystkim
+1|PO|_całuj mnie tu!
+2|PO|_ ciemku trafi wszędzie
+2|PO|_ pijaku wyznał miłość
+2|PO|_ dobroci albo z pejczem
+2|PO|_ trzecim drinku śmielej
+2|PO|_ ślubie boli głowa
+2|PO|_ północy tylko 18+
+2|PO|_liż, nie gryź
+2|PO|klaps _ tyłku
+2|PO|_ godzinach z szefem
+2|PO|_dwiązka panny młodej
+2|PO|_żądanie od progu
+2|PO|_ kielichu na odwagę
+2|OB|_cisłe dżinsy
+2|OB|_jęcia w windzie
+2|OB|_rączka w kieszeni
+2|OB|_ciągnij tę mini!
+2|OB|s_ota w klubie
+2|OB|_sesja na punkcie stóp
+2|OB|_iecał zadzwonić rano
+2|OB|_lizuje usta
+2|OB|_nażona na plaży
+1|NO|_ chodź do łóżka!
+1|NO|_ to cyk!
+2|NO|_ pokaż, co masz
+2|NO|_ i wylądowali w łóżku
+2|NO|_c poślubna
+2|NO|_gi do samej ziemi
+2|NO|_cny numerek
+2|NO|c_ta stracona
+2|NO|_ bra, bez stanika
+2|NO|_, zdejmuj dalej!
+2|NO|_ nie, znowu skarpetki!
+1|OK|_, ale tylko raz!
+2|OK|zgoda przed igraszkami
+2|OK|krótka zgoda na randkę
+2|OK|sm_ing i druhna
+2|OK|r_ bez seksu
+2|OK|sz_, żona wróciła!
+2|OK|_o puszczone barmance
+2|OK|sk_ w bok, do sąsiadki
+2|OK|kr_ w ciasnych dżinsach
+2|OK|_, zgaś światło
+2|YT|goliznę stamtąd usuną
+2|YT|serwis, nie ten dla 18+
+2|YT|filmiki, ale w ubraniach
+2|YT|prz_ulona do klaty
+2|YT|r_m bioder
+2|YT|wiz_a u kochanki
+2|YT|apet_ na więcej
+2|AM|_ant w garderobie
+2|AM|_orek strzela
+2|AM|3 _, pisze eks
+2|AM|r_iona gladiatora
+2|AM|s_ w wannie, szkoda
+2|AM|s_a w łóżku
+2|AM|kl_ka i wywieszka
+2|AM|k_asutra na wyrywki
+2|AM|w_p z papierosem
+2|AM|s_iec alfa
+2|AM|d_a lekkich obyczajów
+2|AM|k_era w sypialni
+2|AA|baterie do wibratora
+2|AA|paluszki do zabawki
+2|AA|mityng po latach picia
+2|AA|kluby dla trzeźwych
+2|AA|„nie piję od roku”
+2|AA|tam nikt nie stawia
+2|AA|klub byłych pijaków
+2|SA|_una na golasa
+2|SA|_tyna na gołym ciele
+2|SA|_ksofon do striptizu
+2|SA|_dysta z pejczem
+2|SA|_do-maso, skóra i bicze
+2|SA|ma_ż na cztery ręce
+2|SA|_lsa biodro w biodro
+2|SA|_motny wieczór z winem
+2|SA|_natorium i romanse
+2|OD|_ tyłu
+2|OD|_ pasa w dół
+2|OD|_ ściany do ściany
+2|OD|_ pierwszego wejrzenia
+2|OD|_ razu do sypialni
+2|OD|_ jutra nie piję
+2|OD|_lot, czyli orgazm
+2|OD|m_elka bez ubrania
+2|OD|r_eo w sypialni
+2|OD|sp_nie w dół!
+2|OD|_waga po trzech piwach
+2|OD|szminka _ kochanki
+1|AU|reakcja na klapsa
+2|AU|krzyk przy depilacji
+2|AU|_! nie gryź tak mocno!
+2|AU|_! mocniej! (masochista)
+2|AU|ugryziony w ucho
+2|AU|s_na na golasa
+2|AU|_to i tylne siedzenie
+2|AU|wosk kapie na skórę
+2|IS|m_iek do przytulania
+2|IS|_kra między nimi
+2|IS|p_ać do eks po pijaku
+2|IS|m_jonarz, klasyk
+2|IS|zw_ męski, krawat
+2|IS|m_s mokrego podkoszulka
+2|IS|b_, jeszcze raz w łóżku
+2|SI|_, _! szepcze Latynos
+2|SI|„tak” w łóżku z Włochem
+2|SI|_kanie w krzakach po piwie
+2|SI|_likon w biuście
+2|SI|mi_aczek w łóżku
+2|SI|_łownia i spocone ciała
+2|SI|_edem grzechów głównych
+2|KR|_ocze w dżinsach
+2|KR|_ągłe biodra
+2|KR|se_et alkowy
+2|KR|_oplówka po imprezie
+2|KR|_ęci ją mundur
+2|KR|mo_a koszulka
+2|KR|_zyk zza ściany
+2|KR|od_yte ramiona
+2|KR|za_apiany wieczór
+2|YO|_lo, raz się żyje, pijemy
+2|YO|butelka rumu i _ ho ho!
+2|YO|siema, mała (raper)
+3|YO|_ni w tantrze
+2|RE|_zerwacja na godziny
+2|RE|_kord w łóżku: dwie minuty
+2|RE|G_y i pokój zabaw
+2|RE|_akcja na jej dekolt
+2|RE|ha_m, sto żon
+2|RE|p_zerwatywa
+2|RE|sek_tarka i szef
+2|RE|_ggaeton, biodro w biodro
+2|EL|hot_ na godziny
+2|EL|mot_ przy trasie
+2|EL|mod_ bez koszulki
+2|EL|burd_ w czerwieni
+2|EL|przyjaci_ z bonusem
+2|EL|kusici_ w garniturze
+2|EL|uwodzici_ z basenu
+2|EL|but_ka na odwagę
+2|EL|gra w but_kę
+2|AT|m_erac skrzypi
+2|AT|domin_or z pejczem
+2|AT|l_eks i pejcz
+2|AT|sz_nia na plaży nudystów
+2|AT|s_yna na łóżku
+2|AT|wibr_or na baterie
+2|AT|apar_ i naga modelka
+2|AT|małpka w mailu kochanki
+2|OS|wł_y na klacie
+2|OS|_tra jazda w sypialni
+2|OS|_tatni drink, a potem hotel
+2|OS|rozk_z pod kołdrą
+2|OS|d_yć, boli mnie głowa
+2|OS|b_o i nago
+2|OS|n_ w dekolcie
+2|PR|_ezerwatywa, gumka
+2|PR|_ysznic we dwoje
+2|PR|_osto w usta
+2|PR|_osecco i jacuzzi
+2|PR|gaszą seksaferę w firmie
+2|PR|ratuje posła po wpadce
+2|PR|prze_aszam, nie to łóżko
+2|PR|za_oszenie na śniadanie
+2|PR|_ześcieradło w kłębku
+2|IA|p_na w wannie
+2|IA|d_beł w spódnicy
+2|IA|c_ło bez ubrania
+2|IA|c_sna mini
+2|IA|c_rki na karku
+2|IA|m_ł tylko skarpetki
+2|IA|b_ła noc w klubie
+2|IA|w_dro obok łóżka na kacu
+2|AD|n_zy pod kołdrą
+2|AD|sch_zka o północy
+2|AD|zdr_a i rozwód
+2|AD|pośl_ek w koronce
+2|AD|g_ka na podryw
+2|AD|_res sąsiadki
+2|AD|r_a na kaca: klin
+2|AD|ukł_ bez zobowiązań
+2|AD|_orator z kwiatami
+2|PI|_ersi jak melony
+2|PI|_eszczoty do rana
+2|PI|_wo na odwagę
+2|PI|_gułka po wpadce
+2|PI|_eprzyk nad ustami
+2|PI|_lot w łóżku, seks nie
+2|PI|_j do dna!
+2|PI|_kantny SMS
+2|PI|_ękny i nagi
+2|PI|_ętro wyżej skrzypi łóżko
+1|ON|_ na dole, ona na górze
+2|ON|_ już, ona jeszcze nie
+2|ON|_ chrapie, ona czeka
+2|ON|turn me _!
+2|ON|k_dom w portfelu
+2|ON|ż_a w delegacji, impreza
+2|ON|szal_a noc
+2|ON|zasł_a i podglądacz
+2|ON|_ udaje, że śpi
+2|ON|_ dzwoni rano, ona zmyka
+4|ON|hard-_, wzwód po ang.
+2|OT|_warty związek
+2|OT|_warta na propozycje
+2|OT|och_a na sąsiada
+2|OT|k_ka w łóżku
+2|OT|m_el na godzinę
+2|OT|d_yk pod stołem
+2|OT|cn_a do stracenia
+2|OT|idi_a z pięknym tyłkiem
+2|OP|_aska na oczy
+2|OP|_alanie bez stanika
+2|OP|_ętana żądzą
+2|OP|chł_ na jedną noc
+2|OP|st_a pod stołem
+2|OP|_erator filmu 18+
+2|OP|_is na Tinderze: 185 cm
+2|OP|k_ulacja królików
+2|OR|_gazm udawany na medal
+2|OR|_gia w Rzymie
+2|OR|g_set ściska biust
+2|OR|g_ąco pod kołdrą
+2|OR|am_y biurowe
+2|OR|k_onka na udzie
+2|OR|hum_ po seksie
+2|OR|rozp_ek sam się rozpiął
+2|OR|k_ek od szampana
+2|EA|stript_se, rozbieranka
+2|EA|r_lity show z jacuzzi
+2|EA|id_ł: łysy i bogaty
+2|EA|kr_tywna w łóżku
+2|EA|r_kcja na dekolt
+2|EA|t_tr, a nie orgazm
+3|EA|sun, s_ and sex
+2|EP|_izod z barmanem
+2|EP|skl_ z wibratorami
+2|EP|sz_t do ucha
+2|EP|sz_nij mi coś brzydkiego
+2|EP|l_kie od piwa stoły
+2|EP|z_suty materac po nocy
+2|NI|_ razu od ślubu
+2|NI|_c pod spodem
+2|NI|_mfomanka, wciąż jej mało
+2|NI|_e dziś, boli głowa
+2|NI|_e przestawaj!
+2|NI|_eprzyzwoita propozycja
+2|NI|sta_k na klamce
+2|NI|_e mów żonie!
+2|NI|pa_ w kusej spódnicy
+2|RU|_ja jeleni i w biurze
+2|RU|_ra i tancerka
+2|RU|_ch bioder
+2|RU|_miane lica po całusie
+2|RU|_szt i facet bez koszulki
+2|RU|_nda druga, tym razem na stole
+2|RU|b_net z kurortu
+2|TR|_ójkąt bez zazdrości
+2|TR|_zy razy w jedną noc
+2|TR|_unek na śmiałość
+2|TR|_zeźwy? od wczoraj nie
+2|TR|_zeszczy łóżko
+2|TR|_yska szampan
+2|TR|fu_o na gołe ciało
+2|TR|pa_zy na dekolt
+2|TR|_ener i spocone maty
+2|TR|tea_ zamiast orgazmu
+1|DO|_ mnie czy _ ciebie?
+2|DO|_ rosołu się rozebrać
+2|DO|_ naga, panowie!
+2|DO|_ białego rana
+2|DO|usta _ ust
+2|DO|_tknij mnie tu
+2|DO|_minatrix, pani z pejczem
+2|DO|_ ostatniej kropli
+2|DO|klapsy aż _ czerwoności
+2|DO|szepce świństwa _ ucha
+2|DO|na raz, _ dna
+2|DO|przytul się _ mnie
+2|KU|mają się _ sobie
+2|KU|_szenie na balkonie
+2|KU|_lki gejszy
+2|KU|_rtyzana na dworze
+2|KU|_lig i grzaniec
+2|KU|s_teczny na potencję
+2|KU|_ rozkoszy, na szczyt
+2|IM|_ więcej wina, tym śmielej
+2|IM|_ dłuższy, tym lepszy
+2|IM|_ grubszy portfel, tym…
+2|IM|_preza bez majtek
+2|IM|_potencja, zmartwienie pana
+2|IM|k_ono i nic pod spodem
+2|IM|z_ny prysznic na chuć
+2|IM|_ ciemniej, tym odważniej
+2|SP|_anie na golasa
+2|SP|_odnie na podłodze
+2|SP|_ódniczka ledwo co
+2|SP|_rośny dowcip
+2|SP|_ocona noc
+2|SP|_lecione ciała
+2|SP|_irytus na odwagę
+2|SP|_rężyny śpiewają nocą
+2|SP|wy_a singli i bikini
+2|ET|kobi_a fatalna
+2|ET|p_ting na kanapie
+2|ET|f_ysz stóp
+2|ET|s_ka czystej
+2|ET|m_resa lorda
+2|ET|koki_ka mruga okiem
+2|ET|sekr_ sąsiadki
+2|ET|brun_ z siłowni
+2|BA|_langa do białego rana
+2|BA|_rman dolewa za uśmiech
+2|BA|_lkon i naga sąsiadka
+2|BA|za_wa dla dorosłych
+2|BA|za_wka na baterie
+2|BA|_jerant i jego gadka
+2|BA|lam_da, udo przy udzie
+2|BA|_by i wóda
+2|ZN|_ak na szyi, nie komar
+2|ZN|_ajomy z pracy: romans
+2|ZN|_udzony mąż
+2|ZN|_ów boli ją głowa
+2|ZN|mężczy_a na telefon
+2|ZN|nie_ajomy w łóżku
+2|WA|_nna z bąbelkami
+2|WA|_rgi do całowania
+2|WA|śpimy na _leta
+2|WA|_mp w czerwieni
+2|WA|ka_ na do widzenia
+2|WA|zaba_ w pokojówkę, 18+
+2|WA|roz_lone łóżko
+2|WA|_chlarz i nic pod nim
+2|WA|_lizka z zabawkami 18+
+2|RZ|_ęsy i trzepot
+2|RZ|_uciła go na łóżko
+2|RZ|_eźba zamiast koszulki
+2|RZ|ma_enie o masażyście
+2|RZ|ma_ec, koty wariują
+2|RZ|mala_ i naga modelka
+2|RZ|leka_ od potencji
+2|RZ|dekolt _uca się w oczy
+2|RZ|g_ech pod kołdrą
+2|RZ|b_uch piwny
+2|RZ|dob_e, nie przestawaj!
+2|AI|dziewczyna bez ciała
+2|AI|wirtualna kochanka
+2|AI|dopisze ci podryw
+2|AI|m_l do kochanki
+2|AI|flirtuje, a ciała brak
+1|WE|_ dwoje pod prysznicem
+2|WE|_ troje w jednym łóżku
+2|WE|_ śnie świntuszy
+2|WE|_sele i świadek z druhną
+2|WE|s_ter, a pod nim nic
+2|WE|_stchnienie za ścianą
+2|WE|_zwij hydraulika, kotku
+2|WE|_ź mnie do łóżka
+2|WE|_jdź, drzwi otwarte
+2|WE|_ mnie budzisz tygrysa
+1|BO|chodź, _ zasnę
+2|BO|_kserki i skarpetki
+2|BO|_ski w samych dżinsach
+2|BO|_so, nago i wesoło
+2|BO|_sko było, zadzwoń!
+2|BO|_li ją głowa? trudno
+2|BO|_ndage, sznurki i węzły
+2|BO|ciszej, _ sąsiedzi!
+2|BO|zdejmij, _ zerwę!
+2|BO|zdradza, _ może
+2|BO|śpi osobno, _ chrapie
+1|TO|zróbmy _ w windzie
+2|TO|robią _ głośno, słychać
+2|TO|„_” robi się po ciemku
+2|TO|kto _ zdjął mój stanik?
+2|TO|_rebka i gumki
+2|TO|_aleta w klubie we dwoje
+2|TO|_ nie tak, jak myślisz!
+2|TO|au_ i tylne siedzenie
+2|TO|ero_man z wąsem
+2|TO|_pless na plaży
+2|TO|_rt i tancerka w środku
+2|TO|ile _ trwa? trzy minuty
+2|TO|czyje _ majtki?
+2|TE|dobry w _ klocki
+2|TE|_ nogi, ten uśmiech
+2|TE|_ sprawy po 23:00
+2|TE|_quila, sól i cytryna
+2|TE|_ściowa za ścianą
+2|TE|_st ciążowy i panika
+2|TE|mo_l we dwoje
+2|TE|ho_l bez bagażu
+2|TE|_ stringi to sznurek!
+2|TE|czyje są _ skarpetki?
+2|TE|_ usta i oczy
+2|KI|_ecka ledwo za pupę
+2|KI|_ełbasa z podtekstem
+2|KI|_cia mruczy w łóżku
+2|KI|cyc_ w staniku
+2|KI|majt_ w kieszeni
+2|KI|szpil_ i nic więcej
+2|KI|kajdan_ i klucz
+2|KI|_no, ostatni rząd, buzi
+2|ST|_osunek przerywany
+2|ST|_ringi z koronki
+2|ST|_anik w zębach
+2|ST|_riptizer na stole
+2|ST|_ara miłość
+2|ST|_oi na baczność
+2|ST|biu_ w koronce
+2|ST|u_a do ust
+2|ST|czy_a na trzy palce
+2|ST|ko_ium pielęgniarki
+2|WC|szybki numerek w klubie
+2|WC|kolejka pań w klubie
+2|WC|tu kończy nocny kebab
+2|WC|klęczy tu po imprezie
+2|WC|sprośne rymy na ścianie
+2|WC|tam z głową po weselu
+1|JA|_ na górze, ty na dole
+2|JA|_jecznica po wspólnej nocy
+2|JA|_dę, męża nie ma?
+2|JA|mąż, kochanek i _
+2|JA|_cuzzi i szampan
+2|JA|ona, on i _ w środku
+2|JA|_błko i golas w raju
+2|JA|to nie _, to wino
+2|JA|_ja ze stali, twardziel
+2|JA|ty i _ na jednym kocu
+2|DA|może _, może nie
+2|DA|_j mi buzi
+2|DA|_ma bez majtek
+2|DA|_ch i kocie amory
+2|DA|_rmowe drinki dla pań
+2|DA|_lej, nie przestawaj!
+2|DA|zdra_ ze szwagierką
+2|DA|_ się namówić na drinka
+2|IR|w_tualny seks
+2|IR|fl_t w windzie
+2|IR|_ytuje ją chrapanie
+2|IR|w_uje na rurze
+1|ID|masz 18 lat? pokaż _
+2|ID|bramkarz mówi: pokaż _
+2|ID|w_ać jej wszystko
+2|ID|_ealny tyłek
+2|ID|_iota z siłowni
+2|ID|_źmy już do łóżka!
+2|ID|_zie do łóżka sama
+2|AC|m_ho w stringach
+2|AC|p_zka gumek
+2|AC|k_ morderca
+2|AC|kol_ja przy świecach
+2|AC|_zkolwiek żonaty, flirtuje
+2|AC|z_zepny dekolt
+2|AC|podryw_z z kurortu
+2|PE|_jcz i kajdanki
+2|PE|_ruka blond i szpilki
+2|PE|_rwersja pod muszką
+2|PE|_rfumy kochanki na szyi
+2|PE|_tting w kinie
+2|PE|_łne usta
+2|PE|_rły i nic więcej
+2|PE|su_rman w slipach
+2|ES|s_ja bez ubrań
+2|ES|_emes: „jesteś sama?”
+2|ES|_presso po nocy
+2|ES|d_sous z koronki
+2|ES|dr_zcz i pocałunek
+2|ES|dr_ i nic pod spodem
+2|ES|pi_ na baby
+2|ES|inter_ w spodniach
+2|AG|n_ość na plaży
+2|AG|n_a prawda
+2|AG|n_ie ramiona
+2|AG|n_usek w saunie
+2|AG|_onia po weselu
+2|AG|odw_a i trzy piwa
+2|AG|in fl_ranti z sąsiadem
+2|AG|w_on sypialny we dwoje
+2|CZ|_ułe słówka
+2|CZ|_arna koronka
+2|CZ|_erwona szminka
+2|CZ|_ysta na trzy palce
+2|CZ|_tery nogi pod kołdrą
+2|CZ|poń_ochy i pas
+2|CZ|li_ba z podtekstem: 69
+2|CZ|_yj to stanik?
+2|CZ|_erwone latarnie
+2|DR|_ink z palemką
+2|DR|_apie go po plecach
+2|DR|_eszcz od pocałunku
+2|DR|_uga runda
+2|DR|_uhna i świadek
+2|DR|_zwi na klucz, kotku
+2|DR|zaz_osna żona
+2|DR|koł_a i dwie głowy
+2|DR|bio_a w ruchu
+2|DR|seksuolog z tytułem
+2|IT|k_el pokojówki
+2|IT|just do _ (w sypialni)
+2|IT|kob_ka z tramwaju
+2|IT|l_r wina na głowę
+2|IT|m_yng trzeźwych
+2|IT|b_a śmietana i brzuch
+2|IT|w_aj, przystojniaku
+2|IT|let's do _, baby
+2|SO|_czyste usta
+2|SO|_ hot, mała!
+2|SO|_fa zamiast łóżka
+2|SO|_bota bez majtek
+2|SO|_lo w łóżku, bez pary
+2|SO|_ndaż: kto udaje orgazm
+2|UR|_ok osobisty
+2|UR|_lop od żony
+2|UR|_ologa boi się każdy
+2|UR|_odziny i tort z tancerką
+2|UR|_wany film po wódce
+2|UR|b_del w czerwieni
+2|UR|b_za w łóżku
+2|UR|fig_a klepsydry
+2|UR|k_tyzana królewska
+2|UR|n_kowanie pod kołdrę
+2|UR|r_a i szpilki
+2|UR|k_ort i romans
+2|UP|push-_ robi cuda
+2|UP|pin-_ w szafce wojaka
+2|UP|p_a w leginsach
+2|UP|gr_owy seks
+2|UP|d_a w stringach
+2|UP|z_a na kaca
+2|UP|gł_i, ale przystojny
+2|UP|gł_oty po pijaku
+2|UP|_ojna noc
+2|UP|_ał i nagie ramiona
+2|TI|_ amo, szepcze Włoch
+2|TI|_nder: w prawo
+2|TI|_ulowe stringi
+2|TI|strip_z na stole
+2|TI|bu_k z koronkami
+2|RN|cza_a koronka
+2|RN|wie_y? tylko do piątku
+2|RN|niewie_y mąż
+2|RN|po_o, film dla dorosłych
+2|RN|tu_us i animator
+3|RN|ho_y, napalony po ang.
+2|OZ|r_ebrana do naga
+2|OZ|r_porek w dół
+2|OZ|p_a na jeźdźca
+2|OZ|p_ycja z Kamasutry
+2|OZ|r_pusta do rana
+2|OZ|r_wód i wolność
+2|OZ|_iębły w łóżku
+2|SK|_ok w bok
+2|SK|_óra i bicz
+2|SK|_arpetki w łóżku
+2|SK|_rzypi łóżko
+2|SK|_onsumowane małżeństwo
+2|SK|_ąpe majteczki
+2|SK|_acowany szef
+2|SK|mę_i zapach
+2|SK|pa_i od pończoch
+2|SK|bo_i tors
+2|SK|_onana po weselu
+2|CA|_łus z języczkiem
+2|CA|_łuj mnie!
+2|CA|_ły w malinkach
+2|CA|_łowanie w windzie
+2|CA|chci_ w marcu
+2|CA|koci_ w łóżku
+2|CA|tygrysi_ w łóżku
+2|CA|łobuzi_ w szpilkach
+2|CA|_ła noc bez snu
+2|CI|zrobię _ dobrze
+2|CI|kupię _ drinka
+2|CI|pokażę _ mój tatuaż
+2|CI|_asna mini
+2|CI|_ało do grzechu
+2|CI|_arki na karku
+2|CI|_emno i przyjemnie
+2|CI|_cho, mąż śpi!
+2|CI|zimno _? chodź tu
+2|CI|szepnę _ coś brzydkiego
+2|CI|rozepnę _ stanik
+2|LE|_żanki w spa
+2|LE|_niwy niedzielny seks
+2|LE|_karz od wstydliwych spraw
+2|LE|_ginsy i przysiady
+2|LE|_tni romans
+2|LE|o_jek do masażu
+2|LE|_piej na górze?
+2|LE|_pszy model: nowa żona
+1|CO|_ masz pod sukienką?
+2|CO|_ ty na to, kotku?
+2|CO|_ noc inna
+2|CO|_ za tyłek!
+2|CO|_ ona w nim widzi? kasę
+2|CO|_ było w Vegas…
+2|CO|_ drugi facet kłamie
+2|CO|_ robisz dziś w nocy?
+2|CO|_lą popija wódkę
+2|CO|_ szafa kryje? kochanka
+2|CO|_ sąsiadka widziała?
+2|DE|markiz _ Sade
+2|DE|eau _ parfum na szyi
+2|DE|_likatnie gryzie w ucho
+2|DE|_kolt do pępka
+2|DE|_legacja, czyli romans
+2|DE|_ssous z koronki
+2|DE|_serem jest ona
+2|DE|mo_lka bez stroju
+2|DE|bur_l i jego madame
+2|DE|_tektyw śledzi męża
+2|DE|_monica w lateksie
+2|DE|_pilacja, auć
+2|MR|_ Grey cię teraz przyjmie
+2|MR|_ Big i Carrie
+2|MR|_uczy z rozkoszy
+2|MR|_uga do barmanki
+2|MR|_oczny kochanek
+2|MR|_ Right na jedną noc
+2|MR|_ówki w majtkach
+2|PS|dopisek: „jestem naga”
+2|PS|„kocham” na końcu listu
+2|PS|„spal to, żona patrzy”
+2|PS|_oty pod kołdrą
+2|PS|kla_ w pupę
+2|PS|kie_ki seks
+2|PS|dopisek na liście do eks
+2|KS|celibat w skrócie
+2|KS|skrót osoby bez żony
+2|KS|se_ na plaży
+2|KS|se_owna jak cholera
+2|KS|se_apil sąsiada
+2|KS|e_ dzwoni o trzeciej
+2|KS|late_ i bat
+2|KS|e_tra duże… oczy
+2|KS|bo_erki w serduszka
+2|KS|ma_ymalna rozkosz
+2|HA|_rem sułtana
+2|HA|_lka pod suknią
+2|HA|_rce pod kołdrą
+2|HA|_ftki i niecierpliwość
+2|HA|_mak dla dwojga
+2|HA|c_ta wolna, impreza
+2|HA|_lo, jesteś sama?
+2|HA|_ńba po tej nocy
+2|HA|_, przyłapani!
+2|LO|_dy z podtekstem
+2|LO|_dowaty prysznic na chuć
+2|LO|_ki do pasa, nic więcej
+2|LO|_t i numerek w toalecie
+2|LO|_welas z kurortu
+2|LO|_rd i pokojówka
+2|LO|_gin: kocica69
+2|LO|_kal go-go
+2|EU|_foria po orgazmie
+2|EU|_nuch w haremie
+2|EU|Z_s i jego kochanki
+2|EU|_ro wetknięte za stringi
+2|EU|muz_m erotyki
+2|WY|_uzdana noc
+2|WY|_dekoltowana bluzka
+2|WY|_skakuje z tortu
+2|WY|_łącz światło!
+2|WY|_najęty pokój na godziny
+2|WY|_rywa na gitarę
+2|WY|_ się nie krępujcie
+2|WY|_ dwoje, do sypialni!
+2|WY|_gięta na stole
+2|WY|no_ kochanek
+2|WY|zdro_ seks
+2|WY|domo_ striptiz
+2|WY|_smarowana olejkiem
+1|TU|_ mnie pocałuj
+2|TU|_, trochę niżej!
+2|TU|_lą się pod kocem
+2|TU|_ się rozbierz
+2|TU|śpisz _ czy u żony?
+2|TU|_rlać się w sianie
+2|TU|_ i teraz, na stole
+2|TU|_sz do rzęs spływa
+2|TU|kto _ jeszcze jest? mąż!
+2|TU|o _, właśnie tak!
+2|SZ|_pilki w łóżku
+2|SZ|_afa i kochanek
+2|SZ|_minka na kołnierzyku
+2|SZ|_lafrok spada
+2|SZ|_ampan leje się strumieniem
+2|SZ|_ef i sekretarka
+2|SZ|_ept do ucha
+2|SZ|_alona noc
+2|SZ|gej_a w kimonie
+2|SZ|my_ką pod kołdrę
+2|SZ|rozko_ne mruczenie
+2|ŁO|_że z baldachimem
+2|ŁO|_buz w skórzanej kurtce
+2|ŁO|_tr z plakatu
+2|ŁO|_ matko, jaki tyłek!
+2|ŁO|cia_ do schrupania
+2|ŁO|ciep_ pod kołdrą
+2|ŁO|by_ miło, nie dzwoń
+2|ŁO|ko_ łóżka leży stanik
+2|ŁO|go_ i wesoło
+2|ND|blo_ynka i szef
+2|ND|blo_yn z plaży
+2|ND|wi_a i szybki numerek
+2|ND|ra_ka z kacem
+2|ND|weeke_ w spa
+2|ND|lege_a łóżkowa
+2|ND|ko_om w portfelu
+2|ND|bo_age, węzły i sznur
+2|NR|podała mu zły _
+2|NR|kelnerka zapisała mu _
+2|NR|_ na serwetce
+2|NR|_ pokoju szeptem
+2|NR|jaki masz _, piękna?
+2|NR|jej _ szminką na lustrze
+2|UL|królowa i tłum samców
+2|UL|k_ki gejszy
+2|UL|t_ mnie mocniej
+2|UL|przyt_anka nocą
+2|UL|cz_e gryzie w ucho
+2|UL|kosz_a na gołe ciało
+2|UL|_ica czerwonych latarni
+2|ER|_otyczny masaż
+2|ER|_ekcja o poranku
+2|ER|_otoman z wąsem
+2|ER|_a singli
+2|ER|_otyk w nocnej telewizji
+2|ER|num_ek w delegacji
+2|ER|kawal_ do wzięcia
+2|ER|p_fumy na szyi
+2|ER|ogi_ z biura
+2|ER|keln_ka i jej dekolt
+2|ER|mat_ac skrzypi
+2|EO|rod_ w sypialni
+2|EO|wid_ z dopiskiem 18+
+2|EO|n_n nad klubem go-go
+2|EO|Rom_ pod jej balkonem
+2|EO|n_fita w łóżku
+2|DZ|_woni eks po pijaku
+2|DZ|_iki seks
+2|DZ|_iurka w rajstopach
+2|DZ|_ień dobry, kim jesteś?
+2|DZ|_iwny sen o sąsiadce
+2|DZ|żą_a i żar
+2|DZ|na_y w saunie
+2|DZ|cu_a żona
+2|DZ|cu_e łóżko
+2|DZ|bar_o głośna sąsiadka
+2|CH|_cica sąsiada
+2|CH|_uć, popęd
+2|CH|_rapie po wszystkim
+2|CH|_ippendales w stringach
+2|CH|_łop jak dąb
+2|CH|ko_anka w szafie
+2|CH|ci_o, sąsiedzi śpią
+2|CH|wzdy_a do sąsiadki
+2|CH|w samych majtka_
+2|CH|w samych szpilka_
+2|CH|o_! jak dobrze!
+2|IG|tam fotki w bikini
+2|IG|_raszki łóżkowe
+2|IG|f_le w sianie
+2|IG|f_i z koronki
+2|IG|f_ura modelki
+2|IG|podgląda tam eks
+2|IG|serduszka pod bikini
+2|IG|fotki byłej, lajk o 3:00
+2|IG|w_or w łóżku
+2|ME|kiss _!
+2|ME|touch _!
+2|ME|love _ tender
+2|ME|_lony pod bluzką
+2|ME|_tresa lorda
+2|ME|nu_r na serwetce
+2|ME|nu_rek po godzinach
+2|ME|_ta na szczycie rozkoszy
+2|US|_ta pełne obietnic
+2|US|k_ić sąsiada
+2|US|bi_t w koronkach
+2|US|cał_ z języczkiem
+2|US|l_tro nad łóżkiem
+2|US|m_kuły i olejek
+2|US|k_a sukienka
+2|US|pok_a w szpilkach
+2|US|Wen_ bez majtek
+2|US|m_zę cię mieć
+2|AB|z_awa dla dorosłych
+2|AB|z_awka na baterie
+2|AB|_solutnie naga
+2|AB|_stynencja? od jutra
+2|AB|b_ka w bikini, petarda
+2|AB|k_ina prysznicowa
+2|AB|k_aret z tancerkami
+2|AB|s_at czarownic, nago
+2|ZW|_ierzę w łóżku
+2|ZW|_iązek bez zobowiązań
+2|ZW|_inny język
+2|ZW|_iązana jedwabiem
+2|ZW|_is męski, krawat
+2|ZW|_ilżone usta
+2|ZW|ro_ód i impreza
+2|ZW|ro_iąż mi gorset
+2|ZW|_ykły seks? nuda
+1|MY|ty i ja pod kołdrą
+2|MY|_ dwoje i jedna kołdra
+2|MY|_ w jednym śpiworze
+2|MY|_dło i dwa ciała
+2|MY|_śli tylko o jednym
+2|MY|z_słowe usta
+2|MY|z_sły szaleją
+2|MY|_cie pleców we dwoje
+2|MY|_ w wannie, dzieci u babci
+2|MY|_ to robimy w kuchni
+3|OE|p_ta i jego muzy
+2|NN|wa_a dla dwojga
+2|NN|pa_a młoda w podwiązce
+2|NN|ra_e figle
+2|NN|ko_a pozycja
+2|EE|w_kend tylko we dwoje
+2|EE|w_kend i kac
+2|GA|_cie w dół!
+2|GA|_pić się w dekolt
+2|GA|_rsoniera kochanka
+2|GA|_dka na podryw
+2|GA|na_ prawda
+2|GA|_ś światło, zboczuchu
+2|EJ|_, łapy przy sobie!
+2|EJ|_, oczy mam wyżej!
+2|EJ|_, to mój mąż!
+2|EJ|g_sza w kimonie
+2|EJ|ol_ek na plecy
+2|EJ|p_cz w szafie
+2|EJ|w_ście dla pań gratis
+2|EJ|kol_ka wódki
+2|NE|_gliż o poranku
+2|NE|_gliż, skąpy strój
+2|NE|_tflix i chill
+2|NE|_on nad nocnym klubem
+2|NE|cud_ pośladki
+2|NE|noc_ harce
+2|NE|wspól_ śniadanie
+2|UA|seks_lny apetyt
+2|UA|wirt_lny seks
+2|RR|b_, zimno bez majtek
+2|RR|g_, tygrysico!
+2|RR|Fe_ari i blondynka
+2|LI|ma_nka na szyi
+2|LI|_zać lody
+2|LI|_zak z podtekstem
+2|LI|_st miłosny
+2|LI|b_ski kontakt
+2|LI|_bido jak wulkan
+2|LI|a_bi dla męża
+2|LI|bie_zna z koronki
+2|LI|_stonosz i samotna pani
+2|LU|_ do gardła!
+2|LU|_bieżny wzrok
+2|LU|_stro nad łóżkiem
+2|LU|_brykant w szufladzie
+2|LU|_źne obyczaje
+2|LU|k_b nocny
+2|LU|k_cz do jej sypialni
+2|JE|_ lody i patrzy mu w oczy
+2|JE|_st tylko jedno łóżko
+2|JE|_ździec bez konia
+2|JE|_szcze raz!
+2|JE|_dwab na ciele
+2|JE|_dna kołdra, dwie osoby
+2|JE|_leń z rogami, jak mąż
+2|JE|_ ostrygi przed randką
+2|JĄ|boli _ głowa
+2|JĄ|on _ rozbiera wzrokiem
+2|JĄ|kręci _ mundur
+2|JĄ|podnieca _ jego głos
+2|TĄ|śpi z _ z kadr
+2|TĄ|przyłapany z _ blondynką
+2|TĄ|kto przyszedł z _ laską?
+2|TĘ|zapamięta _ noc
+2|TĘ|zdejmij _ sukienkę
+2|TĘ|kto wypił _ flaszkę?
+2|SĄ|_ nadzy i weseli
+2|SĄ|_siadka w bikini
+2|SĄ|_siedzi słyszą
+2|SĄ|_ w łóżku, nie odbierają
+2|SĄ|_ już na ty i bez ubrań
+2|AŻ|_ łóżko pękło
+2|AŻ|_ pięć razy w nocy
+2|AŻ|_urowe rajstopy
+2|AŻ|tak, _ sąsiedzi wstali
+2|AŻ|mas_ stóp
+2|AŻ|mas_ysta i olejek
+2|AŻ|tatu_ nad pośladkiem
+2|ŻE|udaje, _ śpi
+2|ŻE|mówi, _ jest wolny
+2|ŻE|mówi, _ to tylko kolega
+2|ŻE|_l intymny
+2|ŻE|mo_ do mnie?
+2|ŻE|mo_my to zrobić cicho
+1|TY|tylko _ i szampan
+2|TY|_łek nie z tej ziemi
+2|TY|_grys w łóżku
+2|TY|_ na górze?
+2|TY|_lko raz, obiecuję
+2|TY|do_k pod stołem
+2|TY|kręcisz mnie _!
+2|TY|_ i ja, i jedna kołdra
+2|TY|_łeczek w dżinsach
+2|WU|_lkan w sypialni
+2|WU|d_znaczny żart
+2|OJ|_ tam, _ tam, raz!
+2|OJ|przyst_niak z siłowni
+2|OJ|up_na noc
+2|OJ|m_a czy twoja sypialnia?
+2|OJ|_, jak ciasno w śpiworze
+2|OH|_ yes, _ yes! (z filmu)
+2|OH|alk_ol i śmiałość
+2|OH|_, baby, jeszcze!
+2|UF|_, mąż nic nie widział
+2|UF|s_it z lustrem
+2|AJ|_, nie gryź!
+2|AJ|b_er na podryw
+2|AJ|m_tki w kieszeni
+2|AJ|k_danki i pejcz
+2|AJ|r_stopy w siatkę
+2|AJ|t_emnice alkowy
+2|AJ|d_ mi buzi
+2|HO|_, _, _! Mikołaj w stringach
+2|HO|_tel na godzinę
+2|HO|_rmony szaleją
+2|HO|c_dź do łóżka
+2|HO|c_dzi spać nago
+2|HI|cześć na Tinderze
+2|HI|_, mała! (na Tinderze)
+2|HI|_szpański kochanek
+2|HI|_pnoza nagich bioder
+2|HE|_, _, świntuszek!
+2|HE|c_mia między nimi
+2|HE|_donista w łóżku
+2|HE|_llo, przystojniaku!
+2|FU|_, skarpetki w łóżku!
+2|FU|_tro na gołe ciało
+2|FU|_rtka i kochanek ucieka
+2|FU|per_my kochanki
+2|FE|_, świntuchu!
+2|FE|_, co za bezwstyd!
+2|FE|_tysz stóp
+2|FE|_romony w powietrzu
+2|FE|_mme fatale
+2|FE|a_ra z pokojówką
+2|FE|seksa_ra w biurze
+2|FE|_ler: pękła gumka
+2|XL|gumki dla optymisty
+2|XL|przechwałka na gumce
+2|XL|jego koszula na niej
+2|XS|rozmiar stringów
+2|XS|rozmiar skąpego bikini
+2|XD|śmiech na widok slipów
+2|XD|śmiech w odpowiedzi eks
+2|XX|buziaki w SMS-ie
+2|XX|chromosomy pani
+2|XY|chromosomy samca
+2|SM|klapsy i bicz (skrót)
+2|SM|klub z lochem i pejczem
+2|SM|skóra, pejcz, ból (skr.)
+2|GG|stare „poklikamy?”
+2|GG|kiedyś tam flirtowano
+2|GG|tam: „masz fotkę?”
+2|DM|„hej, piękna” na IG
+2|DM|tam wpada nagie foto
+2|DM|śliski podryw na IG
+2|KG|na Tinderze mniej o 10 _
+2|KG|silikon w niej: 2 _
+2|KG|ona: „mam 55 _” (kłamie)
+2|CM|18 _, chwali się
+2|CM|obcas: 12 _
+2|CM|mini: 30 _ materiału
+2|CM|jej wymiary: 90-60-90 _
+2|KM|„2 _ od ciebie” (Tinder)
+2|KM|kochanka 5 _ od domu
+2|NP|fetysz, _. stopy
+2|NP|afrodyzjak, _. ostryga
+2|NP|pozycja, _. na łyżeczkę
+2|NP|_. klapsy lub wosk
+2|BI|woli i panie, i panów
+2|BI|kręcą go obie płcie
+2|BI|_kini ze sznurków
+2|BI|_odra w ruchu
+2|BI|_ust wylewa się z gorsetu
+2|BI|_gamista, dwie żony
+2|BI|_ustonosz na klamce
+2|GO|_-_, taniec na rurze
+2|GO|_ły i wesoły
+2|GO|_ły w saunie
+2|GO|ona _ rozbiera wzrokiem
+2|GO|pocałuj _ w szyję
+2|GO|_rset i podwiązki
+2|GO|_rąca sąsiadka
+2|GO|_dziny szczytu w sypialni
+2|GO|_lnij się, drapiesz mnie
+2|GO|_lizna na scenie
+2|HD|widać każdy pieprzyk
+2|HD|ostra jakość filmu 18+
+2|UV|opala nudystów
+2|UV|parzy pośladki na plaży
+2|UV|solarium bez majtek
+2|TV|gra zamiast seksu
+2|TV|on patrzy w _, ona czeka
+2|TV|nocą leciały tam erotyki
+2|TV|zabójca nocy małżeńskich
+2|DJ|gra, gdy wszyscy pijani
+2|DJ|puszcza wolne na koniec
+2|VR|gogle i wirtualny seks
+2|PM|11 _, „wpadniesz?”
+2|ZŁ|100 _ za gumką stringów
+2|ZŁ|200 _ za godzinę, hotel
+2|ZŁ|_ap mnie, jeśli umiesz
+2|ZŁ|_amane serce
+2|ZŁ|_y nawyk: eks o trzeciej
+2|ZŁ|_ote stringi na bal
+2|BE|świntuszyć jest _
+2|BE|_z majtek
+2|BE|_z stanika
+2|BE|_z zobowiązań
+2|BE|_zwstydna mini
+2|SE|_ks na plaży, drink
+2|SE|_ksowny sąsiad
+2|SE|_sja w bieliźnie
+2|SE|_ksi listonosz
+2|SE|_n o sąsiadce
+2|OŚ|_wiadczyny po pijaku
+2|OŚ|r_nie mu… pewność siebie
+2|OŚ|g_cinna sypialnia
+2|OŚ|dor_li tylko!
+2|OŚ|c_ pod kołdrą drgnęło
+2|OŚ|gł_ny seks za ścianą
+2|OŚ|mił_ć po wódce
+2|NĄ|z in_ w hotelu
+2|NĄ|z jed_ i z drugą
+2|MĄ|z _ żoną? niemożliwe!
+2|MĄ|_ż wcześniej wrócił
+2|MĄ|_ż pod pantoflem
+2|MĄ|_dra, ale w łóżku szalona
+2|MĄ|_ka na gołych pośladkach
+2|MĘ|_ski striptiz
+2|MĘ|_żatka na podrywie
+2|MĘ|_ka depilacji
+2|MU|_skuły i olejek
+2|MU|zdejmij _ krawat zębami
+2|MU|podoba _ się teściowa
+2|MU|_za malarza, nago
+2|MO|_delka bez stanika
+2|MO|_cny drink
+2|MO|_tel na godziny
+2|MO|_kra bluzka
+2|MO|_jito i maślane oczy
+2|BY|_k z siłowni
+2|BY|szkoda _ tego tyłka
+2|BY|robi wszystko, _ ją mieć
+2|BY|_ła żona dzwoni
+2|BY|_ło miło, pa
+2|MI|daj _ buzi
+2|MI|zrób _ dobrze
+2|MI|rozepnij _ stanik
+2|MI|wskocz _ do łóżka
+2|MI|śniłaś _ się nago
+2|MI|_łosny trójkąt
+2|MI|_kroskopijne bikini
+2|MI|_siaczek w slipach
+2|MI|zrób _ malinkę
+2|MI|wstyd _ za wczoraj
+2|UD|masaż _
+2|UD|_awany orgazm
+2|UD|_o w kabaretce
+2|UD|nagość do połowy _
+2|ZE|sypia _ szwagierką
+2|ZE|facet _ stringami w ręku
+2|ZE|_ mną nie zaśniesz
+2|ZE|_rwana podwiązka
+2|ZE|_psute łóżko po nocy
+2|ZE|_rwij mi tę kieckę
+2|ZE|wrócił _ szminką na szyi
+2|IŻ|b_uteria i nic więcej
+2|IŻ|p_ama zabija nastrój
+2|IŻ|przyznał, _ ma żonę
+2|SU|_kienka spada na podłogę
+2|SU|_rowy pan z pejczem
+2|SU|_nie się po rurze
+2|FA|_ntazje spod prysznica
+2|FA|_cet na telefon
+2|FA|_rtuszek i nic więcej
+2|FA|_uny gonią nimfy
+2|FA|_talna kobieta
+2|FI|_gle w stodole
+2|FI|_u, ale nogi!
+2|FI|_lm dla dorosłych
+2|FI|_rankę zasłoń, kotku
+2|GU|_mka w portfelu
+2|GU|_zik rozpięty zębami
+2|GU|_ma pękła
+2|NU|_mer na serwetce
+2|NU|_dysta na plaży
+2|NU|_merek w windzie
+2|NU|_da w sypialni
+2|NU|_rkuje pod kołdrę
+2|NU|ma_al uwodzenia
+2|DU|_żo pije, mało pamięta
+2|DU|_szno w śpiworze
+2|DU|_et pod kołdrą
+2|DU|_ży materac dla trojga
+2|RY|_tm bioder
+2|RY|_kowisko i dyskoteka
+2|RY|_wal w kalesonach
+2|BU|_rdel w czerwieni
+2|BU|_telka na odwagę
+2|BU|_dzik po upojnej nocy
+2|BU|_ziak w szyję
+2|BU|_duar damy
+2|CY|_cki w staniku
+2|CY|_lindry i goła klata
+2|CY|_nik w łóżku
+2|TĘ|spójrz na _ kieckę!
+1|KOT|marcowy amant
+2|KOT|jęczy nocą na dachu
+2|KOT|_łuje się na sianie
+2|KOT|mruczy, gdy go drapać
+2|LEM|_oniada z wkładką
+2|LEM|prob_ z rozporkiem
+1|GRA|_ w rozbieranego
+1|GRA|_ w butelkę
+2|GRA|wstępna, byle nie krótka
+2|GRA|_natowe body z koronki
+1|BAR|drinki, podryw, kac
+1|BAR|tu leją i nalewają
+2|BAR|łowisko singli
+2|BAR|_manka i napiwki
+2|BAR|opróżnił go i zasnął
+2|BAR|tu lądują po rozwodzie
+2|LEW|w łóżku, w pracy kotek
+1|PAN|_ do towarzystwa
+2|PAN|_ i jego pejcz
+2|PAN|_ od kablówki i pani domu
+2|PAN|_ w stringach? czemu nie
+2|PAN|_ młody szuka obrączki
+1|OKO|puszczone do barmanki
+2|OKO|mruga do sąsiada
+2|OKO|perskie, czyli flirt
+2|OKO|puszczone zza kieliszka
+2|TOR|_s jak z plakatu
+2|TOR|_t z tancerką w środku
+2|TOR|_ebka z gumkami
+2|LAS|koc, komary i dwoje
+2|LAS|auto z parą na szybach
+2|LAS|_ka nie z tej ziemi
+2|LAS|go_ w jeziorze
+2|LAS|tu parkują zakochani
+2|BAL|_kon i nagi sąsiad
+2|BAL|_anga do rana
+2|BAL|_ w maskach i bez majtek
+2|BAL|_dachim nad łóżkiem
+2|BAL|maskowy, nie wiesz z kim
+1|NOS|czerwony od wódki
+2|NOS|utknął w jej dekolcie
+2|NOS|„duży _, duży…”
+2|NOS|wtyka go w cudze łóżko
+2|NOS|_i tylko szpilki
+1|PAS|_ do pończoch
+2|PAS|_ cnoty i zgubiony klucz
+2|PAS|żart poniżej niego
+2|PAS|rozpina go pierwszy
+2|PAS|trzyma pończochy
+2|KOŃ|jeździec go lubi
+2|KOŃ|_czy przed nią, przeprasza
+2|KOŃ|biały, a na nim książę
+2|KOŃ|ona na nim jak Godiva
+2|LIS|_ty miłosne od eks
+2|LIS|_tek figowy i nic więcej
+2|LIS|rudy amant kury
+2|LIS|futro na gołe ramiona
+2|OSA|talia modelki
+2|OSA|talia, że dłonią objąć
+2|OSA|użądliła go w pośladek
+2|SER|wino, _ i do łóżka
+2|SER|do wina, na randkę
+2|SER|_ce jak dzwon
+2|SER|de_ na jej brzuchu
+1|BEZ|_ majtek
+1|BEZ|_ stanika
+2|BEZ|_ zobowiązań
+2|BEZ|pod kołdrą _ niczego
+2|BEZ|_wstydna propozycja
+2|BEZ|_senna noc we dwoje
+2|BEZ|_ gumki ani rusz
+2|BEZ|_ przebaczenia w sypialni
+2|BEZ|_ cenzury, tylko 18+
+2|MIT|_ o podwójnym orgazmie
+2|MIT|Leda i łabędź
+1|DOM|_ publiczny
+2|DOM|_ina z pejczem
+2|DOM|_ uciech i czerwone światło
+2|DOM|_owy striptiz dla męża
+2|DOM|_inacja w lateksie
+2|DOM|wolny od dzieci: szał
+1|NOC|ta po weselu
+1|NOC|pełna jęków
+2|NOC|_ w hotelu, faktura firmowa
+2|NOC|krótka, gdy się kochają
+2|NOC|_na koszula do zdjęcia
+2|NOC|z nieznajomym
+2|NOC|ostatnia na wolności
+2|GAZ|_ela w szpilkach
+2|LOT|numerek na wysokości
+2|LOT|_ do Vegas, powrót z żoną
+2|LOT|stewardesa ma go dziś
+1|SEN|mokry
+2|SEN|po seksie przychodzi
+2|SEN|_sualne usta
+2|SEN|_na po całej nocy
+2|SEN|erotyczny z sąsiadem
+2|SEN|udaje go, gdy ona chce
+2|ŁUK|Amora
+2|ERA|_ Tindera
+2|ERA|kam_ w sypialni
+2|ERA|_ singli
+2|KOS|_tium króliczka
+2|KOS|_zula jego, na niej
+2|KOS|_miczny orgazm
+2|KOS|_z od barmanki
+2|RAK|_ieta w sypialni
+2|RAK|pozycja na _a
+2|RAK|czerwony po nagiej plaży
+2|RIO|samba w samych piórach
+2|RIO|karnawał prawie nago
+2|RIO|miasto kusych bikini
+2|SÓL|zlizana przed tequilą
+2|SÓL|tequila, cytryna i ona
+2|ZEW|_ natury w środku nocy
+1|ŻAR|w sypialni
+2|ŻAR|_liwy kochanek
+2|ŻAR|_ówka zgaszona, ręce…
+1|ALE|_ tyłek!
+1|ALE|_ ciacho!
+2|ALE|_ nogi!
+2|ALE|_ się wczoraj upił!
+2|ALE|żonaty, _ miły
+2|ALE|brzydki, _ bogaty
+2|ALE|chcę, _ nie mogę
+2|BYK|kawał chłopa
+2|BYK|ma stado i nie narzeka
+2|BYK|ryczy zza ściany nocą
+2|KAP|_, _ i dwoje pod prysznicem
+2|KAP|_tur i nic więcej
+2|KAP|wosk na skórę: _, _
+2|MAT|_erac ledwo zipie
+2|NAD|lustro _ łóżkiem
+2|NAD|_zy w jeziorze nocą
+2|NAD|_ ranem wraca w szpilkach
+2|NAD|kto _ kim w tej pozycji?
+2|NAD|pochyla się _ nią
+1|RAJ|golasy i jabłko
+2|RAJ|pierwsza plaża nudystów
+2|RAJ|_stopy w oczka
+2|RAJ|dwoje nagich i wąż
+2|RAJ|_d po klubach go-go
+2|RAJ|w ramionach kochanka
+1|SAM|singiel w walentynki
+2|SAM|_ w łóżku, a było nas dwoje
+2|SAM|_iec alfa
+2|SAM|_ na _ z szefową
+2|SAM|śpi i narzeka
+2|SOK|_ z kiszonych na kaca
+2|SOK|do wódki, z pomarańczy
+2|SOK|z wódką, udaje niewinny
+1|AKT|naga modelka i malarz
+2|AKT|zdjęcie bez ubrań
+2|AKT|_ywna w łóżku
+2|AKT|_orka filmów 18+
+2|AKT|w nim pani bez majtek
+2|AKT|pani naga, w ramie
+2|BOT|flirtuje na Tinderze
+2|BOT|udaje Olę, 23, blisko
+2|BOT|pisze „hej, przystojny”
+2|CEL|_nik sprawdza jej kabaretki
+2|CEL|ona leci na kasę, to _
+2|EGO|podnosi je numerek
+2|EGO|męskie, wrażliwe na cm
+2|EGO|faceta po koszu spada
+1|EWA|naga w raju
+2|EWA|w samym listku figowym
+2|EWA|skusiła Adama
+2|EWA|pierwsza golaska
+2|KOD|do sejfu z zabawkami
+2|KOD|żona zna, kasuj SMS-y
+2|KOD|w motelu zamiast klucza
+2|MAJ|_tki na żyrandolu
+2|MAJ|_ówka i flaszka
+2|MAJ|hormony buzują
+2|MAJ|bzy i amory
+2|MAK|_ijaż do zmycia rano
+2|MAK|_symalna rozkosz
+2|MAK|s_ na ciebie
+2|MAN|ro_s biurowy
+2|MAN|_ekin w bikini
+2|MAN|_dat za igraszki w aucie
+2|MUR|randka pod nim, buzi
+2|MUR|_arz bez koszulki
+2|MUR|_owany podryw
+2|MUR|oprzyj mnie o _ i całuj
+2|NEO|_n „Peep show”
+2|NEO|_n nad klubem go-go
+1|NIE|_ dziś, głowa mnie boli
+1|NIE|_ przestawaj!
+2|NIE|_ bez gumki!
+2|NIE|„_” znaczy „_”
+2|NIE|_ dzwoń, jestem z żoną
+2|NIE|_ mój stanik, a czyj?
+2|NIE|_wierna od piątku
+2|NIE|_znajoma w łóżku
+2|PAL|_ec na ustach
+2|PAL|_ą się po drugim numerku
+2|PAL|_ma, hamak i ich dwoje
+2|POT|po upojnej nocy
+2|POT|spływa po nagich plecach
+2|POT|miłość go wyciska
+2|POT|_em papieros
+2|POT|w sypialni jak w saunie
+1|ROK|_ bez seksu
+2|ROK|_: 365 pozycji
+2|ROK|dwanaście miesięcy postu
+2|RÓG|przyprawiony mężowi
+2|RÓG|zdradzany nosi dwa
+2|SAN|_atorium i romanse
+2|SAN|_dałki i nic więcej
+2|SOS|SMS z nudnej randki
+2|SOS|na jej palcu, oblizuje
+2|SOS|ratuj, on opowiada o eks
+1|TOP|_less na plaży
+2|TOP|kusy, nad pępek
+2|TOP|_i się w objęciach
+2|TOP|_modelka na ramieniu
+2|TOP|krótki, bez stanika
+2|WAL|_c, potem łóżko
+2|WAL|_entynki i kac
+2|WAL|_ka na poduszki, nago
+2|WAR|_gi jak maliny
+2|WAR|_iatka w łóżku
+2|WAR|_kocz do pasa i nic więcej
+2|WAR|_ta grzechu
+2|WIR|_tualna randka
+2|WIR|w jacuzzi
+2|WIR|_ujący stanik nad głową
+1|WĄŻ|namówił Ewę
+2|WĄŻ|kusił nagą parę
+2|WĄŻ|kusiciel z raju
+2|WĄŻ|boa na tancerce
+2|ŁAD|_ny tyłek
+2|ŁAD|_uje wibrator
+2|AUT|_o i tylne siedzenie
+2|AUT|_ograf na piersi
+2|BIS|drugi raz tej nocy
+2|BIS|_zkopt po wspólnej nocy
+2|BIS|prosi o niego w łóżku
+2|BIS|druga runda pod kołdrą
+2|BUT|_elka wina i już
+2|BUT|_onierka z różą
+2|BUT|ze szpilką, fetysz
+2|BUT|zgubiony w jego sypialni
+2|DAR|_mowe drinki
+2|GAJ|_owy i harce w krzakach
+2|HEL|biwak, wódka i golasy
+1|KAC|kara za wczoraj
+2|KAC|rano po kawalerskim
+2|KAC|leczy się go klinem
+2|KAC|i nieznajoma w łóżku
+2|KAC|morderca po weselu
+2|KAC|skutek „ostatniego”
+2|KAC|suszy i dudni
+2|KIT|„zadzwonię”: wciska _
+2|KIT|„byłem w pracy”: to _
+2|KIT|_el i pokojówka
+1|KOC|w lesie, dla dwojga
+2|KOC|pod nim ręka wędruje
+2|KOC|_ica w łóżku
+2|KOC|_ham cię, powiedz żonie
+2|KOC|jeden, a was dwoje
+2|LIT|_r wódki na łebka
+2|LIT|_ania jęków
+2|LIT|z_owała się i dała numer
+1|LUZ|_ w majtkach
+2|LUZ|bez gorsetu
+2|LUZ|po trzech głębszych
+1|MIŚ|pluszowy, czyli mąż
+2|MIŚ|„_, zrób herbatki”
+2|MIŚ|pieszczotliwie o mężu
+1|NIC|ma pod szlafrokiem
+1|NIC|strój na plażę nudystów
+2|NIC|_ pod spodem
+2|NIC|plus szpilki, cały strój
+2|NIC|_ nie było, kochanie
+2|NIC|„z seksu nici”: dziś _
+2|NIC|„_ się nie stało” rano
+2|NÓŻ|_ka pod stołem
+2|NÓŻ|_ki do samej szyi
+1|RUM|z colą, na odwagę
+2|RUM|w nim mojito i amory
+2|RUM|_ieniec po propozycji
+2|SAD|_ystka w szpilkach
+2|SAD|_ysta i pejcz
+2|SAD|zakazane jabłko i Ewa
+1|SPA|masaż, szlafrok, romans
+2|SPA|olejki i nagie plecy
+2|SPA|_ć nie dają sąsiedzi
+2|SPA|_dła jej halka
+2|SPA|_ł ze szwagierką
+2|SPA|_liła się ze wstydu
+2|ZĄB|na jej uchu, delikatnie
+2|ZĄB|przygryza jej wargę
+1|ADA|w stroju _ma
+2|ADA|n_je się tylko do łóżka
+2|ADA|g_ świństwa przez sen
+2|BAS|_en i goła kąpiel
+2|BEN|_efity: seks z przyjacielem
+2|BIT|_a śmietana i jej brzuch
+2|BIT|_ do kręcenia tyłkiem
+2|BIT|twerk do niego
+2|BIT|techno i spocone ciała
+2|BOB|fryzura wampa z lat 20.
+2|BOK|skok do sąsiadki
+2|BOK|trzyma na nim kochankę
+2|BOK|_serki i nic więcej
+2|BOK|śpi na nim, obrażona
+2|BOK|_iem do niej, na łyżeczkę
+2|BUS|wiezie pijanych gości
+1|DLA|_ pań za darmo
+1|DLA|_ dorosłych
+2|DLA|wibrator _ niej
+2|DLA|_ dwojga, z bąbelkami
+2|DLA|_ niej rzucił żonę
+2|DON|_ Juan w podróży
+2|DON|_żuan z remizy
+1|DWA|_ ciała, jeden koc
+2|DWA|_ razy i zasnął
+2|DWA|_dzieścia centymetrów
+2|DWA|_ stringi na krzyż
+2|DWA|_ kieliszki, jedno łóżko
+2|DYM|z klubu we włosach
+2|DYM|papieros po wszystkim
+2|FOX|_trot i ręka na pośladku
+2|GEN|_ niewierności
+2|HAK|_i i liny, lubi bondage
+1|ILE|_ miałaś przede mną?
+2|ILE|_ to ma centymetrów?
+2|ILE|_ razy? pytają koledzy
+2|ILE|_ bierzesz za godzinę?
+2|ILE|_ wypiłeś?
+2|KAR|_ta w rozbieranego
+2|KAR|_nawał bez stanika
+2|KAR|_eta kochanki
+2|KUR|_ort i romans
+2|KUR|_tyna w dół, bielizna też
+2|LED|_wo okrywa pośladki
+2|LOG|_in na portal dla dorosłych
+2|LOS|zetknął ich w windzie
+2|LÓD|kostka na brzuchu
+2|LÓD|w drinku i po plecach
+2|LÓD|topnieje na jej plecach
+2|MOC|wódki w procentach
+2|MOC|_ne uda
+2|MOC|_no mnie trzymaj
+2|MOC|noc pełna _nych wrażeń
+2|MOL|w szafie z kochankiem
+2|MOL|zjadł mu slipy
+2|PAT|_rzy jej w dekolt
+2|PAT|za_rzony w jej nogi
+2|PRO|_szę mocniej
+2|PRO|_fesjonalistka w lateksie
+2|PRO|_cent w żyłach
+2|PRO|_secco na śniadanie
+2|PRO|_wokacja w mini
+2|RAM|_iona jak konary
+2|RAM|_iączko spada
+2|RAM|spadło jej _iączko
+2|REN|_ifer w slipach męża
+2|REN|t_er i spocone maty
+2|ROD|_eo w łóżku
+2|ROD|u_a na sprzedaż
+2|ROD|p_ukt z sex shopu
+2|RON|ko_ka na udzie
+2|RON|ko_kowe body
+1|STO|_ żon w haremie
+2|STO|_ lat! i wyskakuje z tortu
+2|STO|_sunek, nie do pracy
+2|STO|_lik dla dwojga
+2|STO|_nóżka lubi pończochy
+2|TYP|podejrzany, z czatu
+2|TYP|spod baru, z tekstem
+2|ZŁY|sen o teściowej
+2|ZŁY|mąż w drzwiach
+2|ZŁY|_ pies, dobry kochanek
+2|ALI|_ Baba i 40 kochanek
+2|ALI|_menty w kopercie
+2|ALT|_anka, noc, ich dwoje
+2|BIG|Mister, miłość Carrie
+2|BON|_ na masaż we dwoje
+2|BUK|_iet na przeprosiny
+2|BUK|_iet róż i majtki w pudełku
+2|BUK|wycięte na nim serce
+2|CAR|_men kusi cygarem
+2|CAR|_yca i jej faworyci
+2|COŚ|_ ma pod płaszczem
+2|COŚ|„_ nas łączy”: łóżko
+2|COŚ|szepnij mi _ brzydkiego
+2|COŚ|_ twardego na kaca
+2|DAN|_cing w sanatorium
+2|HIT|sex shopu: wibrator
+2|HIT|z plaży: topless
+2|HIT|sylwestra: jego slipy
+1|IŚĆ|_ z kimś do łóżka
+2|IŚĆ|_ z nim, czy nie _?
+2|IŚĆ|_ w tango
+2|IŚĆ|_ w miasto bez obrączki
+1|JAK|_ ci było?
+2|JAK|_ masz na imię? (rano)
+2|JAK|_ go Pan Bóg stworzył
+2|JAK|_ króliki
+2|JAK|_ mocno? na cały blok
+2|JAK|_ ty to robisz językiem?
+2|KAT|_ w skórze, amator pejcza
+2|KAT|_alog bielizny
+2|KIJ|bejsbolowy męża
+2|KIJ|hokejowy… i nie tylko
+1|KIM|z _ śpisz?
+2|KIM|z _ mnie zdradzasz?
+2|KIM|pod _ skrzypi łóżko?
+2|KIM|z _ ten całus na fotce?
+2|KIM|_ono i nic pod spodem
+2|KRA|_wat i nic więcej
+2|KRA|_dziony całus
+2|KRA|mo_ koszulka
+2|KRA|_ina rozkoszy
+1|KTO|_ dziś na górze?
+2|KTO|_ dziś śpi na kanapie?
+2|KTO|_ ci rozpiął stanik?
+2|KTO|_ był w szafie?
+2|KTO|_ zgasił światło?
+2|KTO|a to _? kolega z siłowni
+2|KTO|_ tak jęczy? spytał sąsiad
+2|LAT|18 _ i więcej
+2|LAT|_eksowe rękawiczki
+2|LAT|_arnia i pani pod nią
+2|LAT|facet po 60, ona 25 _
+2|LOK|opada na nagie plecy
+2|LOK|_al ze striptizem
+2|LĘK|przed teściową
+2|LĘK|przed wizytą urologa
+2|LĘK|przed drugą randką
+2|LĘK|przed porannym widokiem
+2|MAG|_ia pierwszej nocy
+2|MAG|_iczna noc w hotelu
+2|MAR|_kiz de Sade
+2|MAR|_zenie senne o szefie
+2|MAR|_zec, koty szaleją
+2|MEM|z podtekstem
+2|MEM|o teściowej
+2|MEM|„Netflix i chill”
+2|PAD|_ł jak kłoda po drugim razie
+2|PAD|on woli go od żony
+1|PIN|żona go nie zna
+2|PIN|_-up w szafce wojaka
+2|PIN|zmienił po zdradzie
+2|POP|_ęd nie sługa
+2|POP|_ielniczka po seksie
+2|POP|_rawiny bez majtek
+2|POP|_corn i ręka pod kocem
+2|PÓŁ|_nagi strażak
+2|PÓŁ|_ litra na odwagę
+2|PÓŁ|_naga na okładce
+1|PĘD|do sypialni
+2|PĘD|po_ płciowy
+2|PĘD|dodaj „po”, będzie chuć
+2|RAZ|szybki, w przebieralni
+2|RAZ|tylko _, obiecuję
+2|RAZ|_ na wozie, _ pod kołdrą
+2|RAZ|_ na jeźdźca, _ na boku
+2|RAZ|pierwszy, na wariata
+2|RED|_ light district
+2|RED|lady in _
+2|RED|_ Bull z wódką
+2|REX|z miłości szalał za suką
+2|REX|pies na baby, dosłownie
+2|SIR|_, czekam na klapsy
+1|SUM|z wąsami, a goły
+2|SĄD|rozwodowy
+2|SĄD|tu kończą się romanse
+2|SĄD|boski za grzechy ciała
+2|TAG|#golizna to _
+2|TAG|#randka lub #pośladki
+2|TIK|nerwowy po randce
+2|TIK|bu_ z koronkami
+2|TON|_ głosu z sekstelefonu
+1|UPS|gumka pękła
+2|UPS|_, test pozytywny!
+2|UPS|_, pomyliłem pokoje
+2|UPS|_, wysłałam to szefowi
+2|UPS|_, stanik mi się rozpiął
+2|USB|ładuje wibrator
+2|VAN|zaparowany pod lasem
+2|WAŁ|_ek czeka na męża
+2|WAŁ|_eczki do chwytania
+2|WAŁ|_konić się po seksie
+2|WUJ|na weselu pod stołem
+2|WUJ|pijany, podrywa druhny
+2|WUJ|z wąsem, tańczy z każdą
+2|WÓZ|z sianem, a w nim oni
+1|ŻAL|singla w walentynki
+2|ŻAL|po numerze z eks
+2|ŻAL|_uzje w dół!
+2|ŻAL|po nieudanej randce
+2|ŻAL|rano, po szefie
+2|ABS|_olutnie naga
+2|ABS|_tynencja od piątku
+2|ALA|ma kota i kochanka
+2|ALA|_ i As pod jedną kołdrą
+1|ANI|_ słowa żonie!
+2|ANI|_ razu w tym miesiącu
+2|ANI|_ majtek, _ wstydu
+2|ANI|_ na pieska, _ na jeźdźca
+2|ANI|_oł w stringach
+2|ANI|_ grama wstydu
+2|ARA|papuga, co świntuszy
+2|ARA|wygadała żonie kochankę
+1|BIĆ|_ kochanka pejczem
+2|BIĆ|_ się o barmankę
+2|BIĆ|serce chce _ mocniej
+2|BIĆ|pejczem, na życzenie
+2|BÓG|stworzył go nagiego
+2|BÓG|miłości: Amor
+2|BÓG|wina: Bachus
+2|BÓG|Eros
+2|BÓG|orgii i wina
+2|BĄK|puszczony na randce
+2|BĄK|puszczony pod kołdrą
+2|CAL|osiem ich? chyba w snach
+2|CAL|szpilka ma ich pięć
+2|CZY|_ masz gumkę?
+2|CZY|_ jesteś sama?
+2|CZY|_ tu wolne, piękna?
+2|CZY|_ twój mąż wie?
+2|CZY|tak _ nie, zdejmujesz?
+2|CZY|kocha _ tylko chce?
+1|DAL|_ej, _ej, nie przestawaj!
+2|DAL|_i się ponieść żądzy
+1|DAĆ|chcę ci _ buzi
+2|DAĆ|muszę ci _ klapsa
+2|DAĆ|_ kosza na randce
+2|DAĆ|_ się ponieść
+2|DAĆ|w szyję, przed imprezą
+2|DAĆ|_ numer barmanowi
+2|DNA|do _, panowie!
+2|DNA|wypij do _
+2|DNA|test ojcostwa
+2|DNA|„kto jest ojcem?” powie
+2|DNA|zdradził listonosza
+1|DNO|kieliszka
+2|DNO|butelki po weselu
+2|DNO|je_ łóżko, dwie osoby
+2|DNO|moralne po Vegas
+2|DNO|kieliszka, stały widok
+1|DÓŁ|od bikini
+2|DÓŁ|ręka wędruje w _
+2|DÓŁ|rozporek w _!
+2|DÓŁ|po rozstaniu
+2|DÓŁ|bieliźniany, z koronki
+2|DĄB|pod nim całus i mrówki
+2|FRY|_zjerka i plotki o kochanku
+2|GOL|_as w saunie
+2|GOL|_izna po 23:00
+2|GOL|_i się tu i tam
+2|GOL|_onka, potem golizna
+2|GPS|zdradził, że był u niej
+2|GPS|żona śledzi nim męża
+2|GPS|szuka drogi do kochanki
+2|GRU|_dzień i koc dla dwojga
+2|GUZ|_ik rozpięty zębami
+2|GUZ|pamiątka z tyłu auta
+2|HAL|_ka i podwiązki
+2|HAL|_o, jesteś sama?
+2|HOL|całus w hotelowym
+2|HOP|_ do łóżka!
+2|HOP|_-_ na sprężynach
+2|ICH|_ troje, jedno łóżko
+2|ICH|łączy _ tylko łóżko
+2|ICH|c_o, mąż śpi
+2|ICH|przyłapał _ na kanapie
+2|ITD|całus, szyja, stanik _.
+2|ITD|kino, kolacja, łóżko _.
+2|JAD|_ę, męża nie ma?
+2|JAD|_alnia, łazienka, wszędzie
+2|JAD|_ą do hotelu na godziny
+2|JAŚ|poduszka, świadek nocy
+2|KEN|gładki w majtkach
+2|KEN|facet bez… szczegółów
+2|KEN|wee_d w łóżku
+1|KĄT|stanik rzucony w _
+2|KĄT|trój_ miłosny
+2|KĄT|majtki rzucone w _
+2|KĄT|swój _ na schadzki
+2|LEK|na potencję
+2|LEK|na wzwód: niebieski
+2|LEK|_ko pijana
+2|LEK|na kaca: klin
+2|LĄD|wy_ują w jednym łóżku
+2|LĄD|wy_owali w sypialni
+2|MAC|_ho w slipach
+2|MAC|_anka na parkiecie
+2|MAC|s_zny kąsek
+2|MUS|_kularny ogrodnik
+2|MUS|nie _isz iść do domu
+1|MĄŻ|rogacz
+2|MĄŻ|wraca za wcześnie
+2|MĄŻ|w delegacji, ona szaleje
+2|MĄŻ|ostatni się dowiaduje
+2|MĄŻ|_ i żona, i kochanka
+2|MĄŻ|wróci o szóstej, szybko!
+2|NIK|_t nie patrzy, całuj!
+2|NIK|_omu ani słowa!
+2|NIK|_t tak nie robi jak ty
+2|NIK|pik_ i nagie stopy
+2|NIŻ|_ej, jeszcze _ej!
+2|NIŻ|lepszy w łóżku _ mąż
+2|NOE|upił się i leżał nago
+2|NOE|każdemu dał do pary
+2|NOE|swatał zwierzęta
+2|ODA|_liska z haremu
+2|OGR|Shrek w sypialni
+2|OGR|_zej mnie
+2|OGR|_odnik i znudzona dama
+2|OGR|_omny… apetyt
+1|ONA|_ na górze, on na dole
+2|ONA|_ udaje, on puchnie z dumy
+2|ONA|szal_ noc
+2|ONA|ż_ w delegacji
+2|ONA|s_ta na skrzypiące łóżko
+2|ONA|_ chce, on ogląda mecz
+2|ONA|ta druga
+2|ONA|_ na nim, on w szoku
+2|ONO|on, ona i _: trójkąt
+2|ONO|wpadka? to będzie _
+2|ONO|_ za dziewięć miesięcy
+2|PAW|puszcza go pijany
+2|PAW|stroi się do godów
+2|PER|_wersja pod muszką
+2|PER|_fumy innej na koszuli
+2|PER|_ły i nic więcej
+2|PER|su_ tyłek
+2|PET|po wszystkim gaszony
+2|PET|_ting w ostatnim rzędzie
+2|PET|_ w popielniczce, szminka
+2|PIK|_antna fotka
+2|PIK|kolor w rozbieranym
+2|PIK|_nik i nagie stopy
+1|POD|_ kołdrą
+2|POD|co masz _ spodem?
+2|POD|_wiązka w zębach
+2|POD|_ryw na litość
+2|POD|_niecona od rana
+2|POD|_ stołem jej stopa
+2|POD|_ prysznicem we dwoje
+2|POD|_ jednym kocem
+2|POD|_glądacz zza firanki
+1|PSY|chłopy to _
+2|PSY|_choza na punkcie biustu
+2|PSY|_cholog od seksu
+2|RAD|zd_a i rozwód
+2|RAD|po_nik: Kamasutra
+2|ROM|_ans w pracy
+2|ROM|_antyk, a pije jak smok
+2|ROM|_eo pod jej balkonem
+2|RYŚ|kot z pazurem w łóżku
+1|RÓW|_ hydraulika nad spodniami
+2|RÓW|_ny gość, stawia kolejkę
+2|RÓW|widać, gdy się schyla
+2|RÓŻ|jej usta i policzki
+2|RÓŻ|_owe kajdanki
+2|RÓŻ|bukiet 50 _ i kolacja
+1|SMS|„śpisz?” o północy
+2|SMS|od kochanki, żona czyta
+2|SMS|„jestem naga” w komórce
+2|SMS|„mąż wyszedł, wpadaj”
+2|SMS|„tęsknię” po pijaku
+1|SYN|podobny do listonosza
+2|SYN|listonosza, nie męża
+1|TAM|_ mnie nie łaskocz!
+2|TAM|niżej, jeszcze niżej, _!
+2|TAM|_, gdzie nie sięga bikini
+2|TAM|_ i z powrotem, aż skrzypi
+1|TYŁ|_ek w dżinsach
+2|TYŁ|od _u na łyżeczki
+2|TYŁ|w leginsach kształtny
+2|TYŁ|ona ogląda, gdy on idzie
+2|TŁO|_czno na parkiecie
+2|UFO|widziane po ósmym piwie
+2|UFO|po bimbrze lądowało
+2|ULA|kosz_ i nic więcej
+1|UNO|_, dos, tres, tequila!
+2|ZŁO|kusi w szpilkach
+2|ZŁO|_dziej damskiej bielizny
+2|ĆMA|lata pod latarnią nocą
+2|ĆMA|nocna, krąży po klubach
+2|ĆMA|_ barowa, żyje nocą
+2|ŁOŚ|rogacz w lesie
+1|ŁYK|dla kurażu
+2|ŁYK|wina prosto z ust
+2|ŁYK|_nij, będzie śmielej
+2|ŁYK|jeden i spał
+2|ŁZA|kapie na list od eks
+2|ŁZA|ze śmiechu na jego widok
+1|ŻYĆ|_ na kocią łapę
+2|ŻYĆ|_ z trzema naraz
+2|ŻYĆ|_ w grzechu
+2|ŻYĆ|_ bez seksu? po co?
+1|ABC|podstawy całowania
+2|ABC|elementarz Kamasutry
+2|ABC|_ miłości, poradnik
+2|BAN|za golizną na FB
+2|BAN|za nagie zdjęcie
+2|BAN|_an i bita śmietana
+2|BAN|_dażem oczy, resztę ustami
+2|BAĆ|nie _ się teściowej
+2|BAĆ|_ się dentysty i urologa
+2|BAĆ|_ się żony w kapciach
+1|BOA|z piór, na gołą szyję
+2|BOA|tancerka ma je na szyi
+2|BOA|pierzaste, jedyny strój
+2|BOA|puszyste, na striptiz
+2|BUM|łóżko nie wytrzymało
+2|BUM|_, i deska pękła
+2|BUM|zderzenie… bioder
+1|BYĆ|wolę _ na górze
+2|BYĆ|_ albo nie _… w ciąży
+2|BYĆ|_ niegrzeczną
+2|BYĆ|_ tą trzecią
+2|BYĆ|_ nago na plaży
+2|BÓL|głowy, wymówka
+2|BÓL|_ głowy zamiast seksu
+2|BÓL|przyjemność masochisty
+2|BÓL|głowy po szampanie
+2|CAP|śmierdzi, a kozy lecą
+2|CUD|_owne pośladki
+2|CUD|_za żona
+2|CUD|_owna noc
+2|CUD|że jeszcze śpią razem
+2|CŁO|na wibrator z Chin
+2|DAG|„20 _ szynki i gumki”
+2|DOK|_tor od potencji
+2|EMO|_ji bakłażana
+2|EMO|_ji brzoskwini
+2|EMO|_cje w alkowie
+2|FAN|jej OnlyFans, płaci
+2|FAN|zbiera majtki gwiazd
+2|FAN|_tazja spod prysznica
+2|GAD|_żet na baterie, brzęczy
+2|GAD|oślizgły podrywacz
+2|GAL|_ant z kwiatkiem
+1|HOT|_ dog z podtekstem
+2|HOT|_ line, szept za opłatą
+2|HOT|_el na godziny
+2|HOT|_el, recepcja, pan Nowak
+2|JOD|na zadrapane plecy
+1|JUŻ|„_?” pyta ona po minucie
+2|JUŻ|_ się rozbieram
+2|JUŻ|_ po? spytała
+2|JUŻ|_ się ubierasz?
+1|JĘK|z sypialni sąsiadów
+2|JĘK|udawany dla męża
+2|JĘK|rozkoszy
+2|JĘK|mocny, a ściany cienkie
+2|KIA|na jej tylnej kanapie
+2|KIL|_ka drinków i stanik w kąt
+2|KIL|_t i nic pod spodem
+2|KIL|_o w biuście
+2|KOP|_ertówka i gumka
+2|KUL|_ki gejszy
+2|KUL|_a u nogi: mąż
+2|KĘS|smaczny, w stringach
+2|LAN|_ie szampana na dekolt
+2|LEJ|_, barman, do pełna!
+2|LEJ|_e się wino
+2|LEJ|o_ek na plecy
+2|LEJ|o_ki do masażu
+2|LEŃ|w sypialni wciąż na dole
+2|LEŃ|w łóżku leży jak kłoda
+2|LOL|śmiech z nagiej fotki
+2|LOL|na jego 20 cm
+2|LUB|_ieżny uśmieszek
+2|LUB|_ię na jeźdźca
+2|LUB|_rykant
+2|LUB|szybko _ dwa razy
+2|LUB|ś_ po dwóch tygodniach
+1|LWI|_ca w łóżku
+2|LWI|_ apetyt na seks
+2|LWI|_e pazury na plecach
+2|MOP|po imprezie w łazience
+2|MOP|po mokrym panieńskim
+2|MOD|_elka bez bikini
+2|MOD|_ny kozaczek i mini
+2|MÓL|w szafie obok kochanka
+1|NAS|mąż _ nakrył!
+2|NAS|jest _ troje w łóżku
+2|NAS|łączy _ tylko seks
+2|NAS|sąsiad _ słyszy
+2|NUR|w basenie bez majtek
+2|NUR|dać _a pod kołdrę
+1|OBA|ściska _ pośladki
+2|OBA|_ półdupki ma jędrne
+2|OBI|k_eta fatalna
+2|OBI|r_ą to w aucie
+2|OBI|r_ć dobrze
+2|OBI|_ecał, że się rozwiedzie
+2|OKA|całą noc bez zmrużenia _
+2|OKA|_zja czyni kochanka
+1|ONI|_ znowu to robią!
+2|ONI|za ścianą znów _
+2|ONI|kochają się za ścianą
+2|OTO|_ ona, jak ją Bóg stworzył
+2|OTO|_ skutki wódki
+2|OTO|_ mój numer, piękna
+2|PAR|_kiet i ocieranie
+2|PAR|klub dla _: swingersi
+2|PAR|s_ing bez koszulek
+1|PIĆ|trzeba _ do dna
+2|PIĆ|_ do lustra
+2|PIĆ|_ na umór
+2|PIĆ|_ szampana z pantofelka
+2|PIĆ|_ z jej pępka
+2|POR|_anne igraszki
+2|POR|_no, film 18+
+2|POR|roz_ek w dół
+2|PSU|_je nastrój: mama dzwoni
+1|PĘK|_ła gumka
+2|PĘK|nie kwiatów, a gumek
+2|RAP|d_ie ją po plecach
+2|RAP|brzydkie słowa do bitu
+2|ROS|rozebrać się do _ołu
+2|RYK|zza ściany o północy
+2|RYK|_owisko i dyskoteka
+2|RYK|godowy jelenia
+2|RYM|do „dupa”: zupa
+2|RÓJ|kochanków wokół niej
+2|SNY|mokre
+2|SNY|erotyczne o sąsiadce
+2|SNY|te z nagim szefem
+2|SOL|_arium bez bikini
+2|SOL|_o w łóżku
+2|SOR|po wieczorze kawalerskim
+2|SOR|tam z kłopotliwą zabawką
+1|TAK|zza ściany: „_! _! _!”
+2|TAK|zgoda na numerek
+2|TAK|_, _, tutaj!
+2|TAK|_, panie Grey
+2|TAK|_ głośno, że sąsiad pukał
+2|TAK|zgoda przed ołtarzem
+2|TAK|na wszystko, po winie
+2|TEN|_ trzeci
+2|TEN|_ trzeci w trójkącie
+2|TEN|_ wieczór i tamta noc
+2|TEN|kto to _ Marek?!
+2|TEN|_isistka w mini
+2|TUR|_nus, animator i romans
+2|TUR|kul_ysta w slipach
+2|URL|_op bez żony
+2|ZOO|małpy bez wstydu
+2|ZOO|małpie zaloty za kratą
+2|ŁEB|_ pęka na kacu
+2|ŁEB|pęka po weselu
+2|ŹLE|_ mi z tym, że żonaty
+2|ŹLE|skacowany czuje się _
+2|ŹLE|nie było _, trzy minuty
+1|ŻEL|intymny z apteki
+2|ŻEL|poślizg w sypialni
+2|ŻEL|chłodzący na klapsy
+2|ŻEL|z drogerii, obok gumek
+2|ABY|_ żona się nie dowiedziała
+2|ABY|b_ i wóda
+2|ABY|_ do rana, byle mocno
+2|ABY|_ tylko mąż nie wrócił
+1|ACH|_, jak dobrze!
+2|ACH|_, te jego oczy
+2|ACH|na widok jego klaty
+2|AHA|_, więc to ten „kolega”
+2|AHA|_, jesteś żonaty…
+2|AHA|_, w szafie ktoś kichnął
+2|AIR|_bag, czyli silikon
+2|ANG|t_o, uda i róża
+2|ART|_ysta i naga muza
+2|ART|p_y? nie, seksu
+1|ASY|cztery w rozbieranym
+2|ASY|ona ma dwa pod bluzką
+2|BAD|_ boy w skórze
+2|BAD|_ Romance, Gaga
+2|BAD|_aj, doktorze!
+2|BAT|dla niegrzecznych
+2|BAT|w lochu dominy
+2|BAT|na nagie pośladki
+2|BAT|zabawka sadysty
+1|BEŻ|kolor majtek babci
+2|BUD|_zik po upojnej nocy
+2|BUD|_owlaniec bez koszulki
+2|CAT|_woman w lateksie
+2|CAT|_fight w kisielu
+1|CIA|_ło bez ubrań
+2|CIA|_cho z siłowni
+2|CIA|_sna kiecka
+2|CIA|_rki na plecach
+2|CÓŻ|_, było miło, pa
+2|CÓŻ|„_, zdarza się każdemu”
+2|CÓŻ|_ szkodzi raz spróbować?
+1|DAJ|_ buzi!
+2|DAJ|_ numer, piękna
+2|DAJ|_ klapsa!
+2|DAJ|_ mi dziś spokój
+2|DAJ|_ mi to na stole
+2|DEL|_ikatny klaps
+2|DEL|_egacja i obrączka w kieszeni
+2|DEL|skasuj nagie fotki!
+2|DUO|we dwoje w łóżku
+2|DUO|_ w łóżku, trio w głowie
+2|DĄĆ|_ w balonik po imprezie
+2|DĄĆ|_ w alkomat, nie w żagle
+2|EKG|skacze, gdy ona wchodzi
+2|FON|tele_ od kochanki
+2|FON|sakso_ i striptiz
+1|GDY|_ mąż w delegacji
+2|GDY|_ zgaśnie światło…
+1|GIN|z tonikiem, na odwagę
+2|GIN|_ekolog i nogi w górę
+2|GIN|z ogórkiem, a potem ona
+2|GIN|_ie w jej dekolcie
+2|GUY|bad _
+2|HEJ|_, piękna!
+2|HEJ|_, _, przystojniaku!
+2|HEJ|SMS od eks o północy
+2|HEJ|początek na Tinderze
+2|ITP|wino, świece, całusy _.
+2|ITP|stringi, pejcze _.
+1|JEJ|_ mąż i jego żona
+2|JEJ|szminka nie _: czyja?
+1|KOK|sekretarka go rozpuszcza
+2|KOK|_ietka z loży
+2|KOK|_tajl na odwagę
+2|KUC|_harka i nagi fartuszek
+2|KWA|_drans i po wszystkim
+2|LEP|_ na baby: bryka
+2|LEP|_ na kobiety
+2|LEP|na laski: gitara
+2|LEP|_szy w łóżku niż w kuchni
+2|LEP|_ki od miodu brzuch
+2|LWY|w łóżku, w pracy myszy
+2|MEN|_talność macho
+2|MEN|_u: ostrygi i ona
+2|MIA|_ła na sobie tylko perfumy
+2|MIA|_ła być jedna noc
+2|MIA|_sto grzechu, Vegas
+1|MIN|trzy _ i po wszystkim
+2|MIN|_us: ma żonę
+2|MIN|_i ledwo za tyłek
+2|MYĆ|_ się we dwoje
+2|MYĆ|_ jej plecy
+2|MYĆ|pod prysznicem kochankę
+2|NAM|hotel da _ jedno łóżko
+2|NAM|zrób _ zdjęcie w łóżku
+2|NAM|_iętny pocałunek
+2|NAM|_iętność od progu
+2|NAM|dajcie _ dziś spokój
+2|NEW|_ York i „Seks w mieście”
+2|NIĆ|_ stringów między pośladkami
+2|NIĆ|cienka jak te stringi
+1|OBY|_ gumka nie pękła
+2|OBY|_ mąż nie wrócił!
+2|OBY|_ nie zadzwonił do eks
+2|OBY|_ rano pamiętał jej imię
+2|OBY|_czajów lekkich dama
+2|OLA|_boga, golas!
+2|OLA|g_sy na plaży
+2|ONE|_-night stand, numerek
+2|ONE|_ też mają ochotę
+2|ONE|_ na wieczorze panieńskim
+2|OSY|mają talię jak modelki
+2|OUT|make-_, całowanie
+2|PKP|kuszetka i nieznajoma
+2|PKP|wagon sypialny i romans
+2|PKP|pociąg, nie seksualny
+2|POL|_iż mnie
+2|POL|_ewana szampanem
+2|POL|_icjant w stringach
+2|PRA|_gnę cię od zaraz
+2|PRA|_lka wiruje, oni też
+2|PSA|wyprowadza _ do sąsiadki
+1|PUB|podryw na kufel
+2|PUB|siódme piwo i karaoke
+2|PUB|_liczny całus w ogródku
+2|PUK|_, _, hydraulik!
+2|PUK|_, _! mąż pod drzwiami
+2|PUK|sąsiad w ścianę: _, _!
+2|ROB|co _i twoja ręka tam?
+2|ROB|_ię to z miłości
+2|RUŃ|puszysta pod gołą pupą
+2|SEK|30 _. i po wszystkim
+2|SEK|_ret z sypialni
+2|SEK|_retarka prezesa
+1|SIĘ|kochają _
+1|SIĘ|całują _
+2|SIĘ|rozbierz _!
+2|SIĘ|puszczać _
+2|SIĘ|upić _ i pisać do eks
+2|SIĘ|umawia _ na seks
+2|SIĘ|migdalić _
+2|SYK|otwieranej puszki piwa
+2|SYK|_nęła, gdy kapał wosk
+2|SĘK|_ w tym, że żonaty
+2|SĘK|w desce, nie w spodniach
+2|TEL|_efon od kochanki
+2|TEL|ho_ na godziny
+1|TEŻ|ja _ chcę!
+2|TEŻ|jego żona _ ma kochanka
+2|TEŻ|ja _ cię pragnę
+2|TEŻ|sąsiad _ to słyszał
+2|TKA|ko_ mruczy
+2|TKA|za_ny nos na perfumy
+2|TOŃ|jej oczu, tonie w niej
+2|TUZ|_in gumek w paczce
+2|TUZ|_ w łóżku, dwójka w kuchni
+1|UDO|podwiązka na nim
+2|UDO|rozcięcie je odsłania
+2|UDO|_wodnij, że to 20 cm
+2|UDO|_ przy udzie w tańcu
+2|UDO|ręka pod stołem na nim
+2|VIP|loża, szampan i hostessy
+2|VIP|ma prywatny taniec
+2|WIN|_da, stój między piętrami!
+2|WIN|_o i rozpięty guzik
+2|WIN|wygrana: numer barmanki
+2|WOŃ|jej perfum na jego szyi
+2|WOŃ|kochanki na koszuli
+2|WOŃ|gorzały o poranku
+2|WYĆ|_ z rozkoszy
+2|WYĆ|_ do księżyca po rozstaniu
+2|WYĆ|jak kot w marcu
+2|WĄS|łaskocze w udo
+2|WĄS|pod nosem amanta
+2|WĄS|_aty kochanek
+2|WĄS|łaskocze przy całusie
+2|ZAD|_owolona rano
+2|ZAD|w spandeksie
+2|ZAD|_rapane plecy
+2|ZAŚ|ona _ poszła z drugim
+2|ZAŚ|_piewaj mi do ucha
+2|ZIP|suwak sukienki po ang.
+2|ZŁA|_pany na zdradzie
+2|ZŁA|żona czeka z wałkiem
+2|ZŁA|bo nie zadzwonił
+1|ŚPI|_ nago
+2|ŚPI|_ z szefem
+2|ŚPI|po seksie od razu
+2|ŚPI|obok, czyj to mąż?
+2|ŚPI|po winie jak suseł
+2|ŚPI|na łyżeczkę
+2|ŻUR|na kaca, z jajkiem
+2|AGA|_wa, z niej tequila
+2|AKA|kochanek _ hydraulik
+2|AKA|_demik i nocne wizyty
+2|AKA|w_cje z kochankiem
+2|AKR|_obatyka w łóżku
+2|AKR|_obata z Kamasutry
+2|AND|Sex _ the City
+2|AND|sun, sea _ sex
+2|AND|_rzejki i trzy wina
+2|AND|„_ Just Like That…”
+2|ANO|_nim na czacie dla dorosłych
+2|ANO|_nse towarzyskie
+2|ARS|_enał zabawek pod łóżkiem
+1|BRA|no _, bez stanika
+2|BRA|stanik po angielsku
+2|BRA|za_ła mu spodnie
+2|BRA|_tnia dusza na kacu
+2|BRA|push-up po angielsku
+2|BRR|zimne stopy pod kołdrą
+2|BRR|zimny prysznic na chuć
+2|BUC|pisze „tylko seks”
+2|BUC|nie zadzwoni po nocy
+2|BYŁ|_a żona dzwoni
+2|BYŁ|_ w łazience z druhną
+2|BYŁ|_ miły, dopóki nie zasnął
+2|BYŁ|_ nagi i zdziwiony
+2|BĘC|z łóżka w środku nocy
+2|BĘC|na łóżko, z kieliszkiem
+2|CDN|po drugiej rundzie _.
+2|CDN|„reszta po śniadaniu”
+2|CHI|_chot pod kołdrą
+2|CHI|_ppendales
+2|CHI|_rurg od piersi
+2|CHI|_li, afrodyzjak
+2|CYT|_ryna do tequili
+1|DAM|_ ci klapsa
+2|DAM|_ ci wszystko
+2|DAM|_ska bielizna w aucie
+2|DAM|_ się namówić na drinka
+2|DAM|_ ci numer
+2|DAŁ|_ się uwieść
+2|DAŁ|_ jej numer i całusa
+2|DAŁ|barman _ jej drinka
+2|DES|_er z truskawek na brzuchu
+2|ELA|_styczne stringi
+2|END|happy _ po masażu
+2|END|week_ w sypialni
+2|END|kal_arz strażaków
+2|ENE|_rgia na drugą rundę
+2|ENE|_rgetyk z wódką
+2|FRA|_ncuski, z języczkiem
+2|FRA|_ncuz i szampan
+2|GNA|_ go do niej chuć
+2|GNA|_ do kochanki po pracy
+2|HMM|_, czyje to majtki?
+2|HMM|_, a ty masz żonę?
+2|HMM|„_, tam bliżej…”
+2|IDĘ|_ do łóżka, idziesz?
+2|IDĘ|_ do ciebie, otwórz
+2|IDĘ|_ wziąć prysznic, chodź
+2|ILU|_ miałaś facetów?
+2|ILU|z _ już spałaś?
+2|ILU|_zja, że miał 20 cm
+2|ISK|_rzy między nimi
+2|JET|_ set i modelki na jachcie
+2|KAW|_aler do wzięcia
+2|KAW|_ka po wspólnej nocy
+2|KAW|_ał drania z obrączką
+2|KAW|_iarnia, pierwsza randka
+2|KUB|_ek wina i sofa
+2|KUB|_a, rum i salsa
+2|KUP|_ gumki i mleko
+2|KUP|_a śmiechu w łóżku
+2|KUP|_ jej drinka
+2|KUP|_idyn
+2|MAM|_ na ciebie ochotę
+2|MAM|_ gumkę
+2|MAM|nie _ nic pod spodem
+2|MAM|_ kosmate myśli
+2|MAM|_ żonę, ale…
+2|MIL|_a nieznajoma
+2|MNĄ|kochaj się ze _
+2|MNĄ|śpij ze _
+2|MNĄ|ze _ i z nią naraz?
+2|MON|_ogamia? nudzi go
+2|MÓJ|_ ogierze!
+2|MÓJ|_ mąż nic nie wie
+2|MÓW|_ mi świństwa
+2|MÓW|_ do mnie „pani”
+2|MÓW|nie _ żonie
+2|MÓW|szeptem, świntuchu
+2|NOK|_aut po piątym kielichu
+2|NÓG|cztery pary _? orgia
+2|NÓG|plątanina czterech _
+2|NÓW|ciemna noc na schadzkę
+1|OCH|_, nie przestawaj!
+2|OCH|_! mocniej!
+2|OCH|_ota na coś ostrego
+2|OCH|k_anka prezesa
+2|OCH|jęk rozkoszy
+2|ODE|_jdź, ty świntuchu!
+2|ODE|_rwij guzik zębami
+2|ODE|m_lka bez stroju
+2|OHO|_, ktoś ma chcicę!
+2|OHO|_, bokserki w serca!
+2|OHO|alk_l dodaje urody
+2|OLE|_jek na plecy
+2|OLE|_, byczku! (w łóżku)
+2|OLE|k_żanka i szef
+2|OSP|_ały ranek po nocy
+2|OWO|to i _ pod kołdrą
+2|OWO|zakazany _c
+2|PIC|na wodę, te 20 cm
+2|PIC|„będę dzwonił” to _
+2|POZ|_a na pieska
+2|POZ|_a z Kamasutry
+2|POZ|_ycja 69
+1|RAN|_dka w ciemno
+2|RAN|_o po, kto to?
+2|RAN|_ne igraszki
+2|RAN|_ki na plecach po nocy
+2|REA|_kcja w spodniach
+2|REA|_lity show z jacuzzi
+2|REA|k_tywny w łóżku
+2|SIA|_no i dwoje golasów
+2|SIO|_dełko i jeździec
+2|SIO|_, kocie, to nie twoje łóżko
+2|SIŁ|_ownia i nagie klaty
+2|SIŁ|po nocy bez _
+2|SIŁ|_a przyciągania
+2|SKA|la_ na jedną noc
+2|SKA|mę_ sauna
+2|SKA|_cowana druhna
+2|SKA|_rpetki zostaw!
+2|SUK|_ienka do zerwania
+2|SUK|_ces: dała mu numer
+1|SZA|_mpan z pępka
+2|SZA|_leństwo bez majtek
+2|SZA|gej_ w kimonie
+2|SZA|_fa i kochanek
+2|SZT|12 _. gumek w paczce
+2|SZT|_uka kochania
+2|SZT|_ywny… kołnierzyk
+1|TUL|_ mnie całą noc
+2|TUL|_ się do mnie
+2|TUL|_ipany po kłótni
+2|TUL|_, kochaj, nie marudź
+2|TUŻ|_ przed szczytem
+2|TUŻ|_ po ślubie, już się kłócą
+2|TUŻ|_ za ścianą się kochają
+2|TYS|5 _ za noc w Vegas
+2|TYS|_iąc i jedna noc
+1|UDA|w pończochach
+2|UDA|drżą po wszystkim
+2|UDA|mini odkrywa
+2|UDA|_je orgazm
+2|UDA|rozmasuj mi je, kotku
+2|UDA|ściskają jeźdźca
+2|ULE|_gła barmanowi
+2|ULE|_ganie pokusie
+2|ULE|cz_ dotyka
+2|WAM|_pirzyca z klubu
+2|WAN|_na we dwoje
+1|WAS|ilu _ śpi w tym łóżku?
+2|WAS|obudziły _ jęki sąsiadki
+2|WAS|kto _ przyłapał?
+1|WIE|mąż o niczym nie _
+2|WIE|sąsiadka _ wszystko
+2|WIE|_czór panieński
+2|WIE|_rność? tylko w dni robocze
+1|WOW|co za tyłek!
+2|WOW|reakcja na jej kieckę
+2|WOW|_! zdejmuj dalej!
+2|ZŁE|_ i niedobre: teściowa
+2|ZŁE|_ miejsce na seks: winda
+2|ŁAM|_ mi serce, byle w łóżku
+1|ŁAP|_ stanik, leci!
+2|ŁAP|_y precz!
+2|ŁAP|_ za pośladek
+2|ŁKA|po rozstaniu w poduszkę
+1|AUĆ|klaps za mocny
+2|AUĆ|_, nie zębami!
+2|AUĆ|depilacja bikini
+2|AUĆ|wosk na nagiej skórze
+2|BAY|_watch, biust i ratownik
+2|BIJ|_ mnie mocniej, pani!
+2|BIJ|_ mnie, kochaj mnie
+2|BIŁ|_ rekordy na Tinderze
+2|BIŁ|ją pejczem na życzenie
+2|BOI|on _ się teściowej
+2|BOI|_ się ślubu
+2|BOI|_ się, że żona się dowie
+2|BOM|_ba w bikini
+2|BOM|seks_ba
+2|BOY|toy _, młody kochanek
+2|CIĘ|chcę _
+2|CIĘ|pragnę _
+2|CIĘ|wielbię _, masz gumkę?
+2|CIĘ|_ta riposta na podryw
+2|CIĘ|rozbiorę _ wzrokiem
+2|COL|_a z wódką
+2|FIU|_, _! gwizd na mini
+2|FIU|_, _, ale nogi!
+2|FIU|gwizd budowlańca
+2|FUJ|_, jego skarpetki!
+2|FUJ|_, całus po kebabie
+2|FUJ|zdjął buty i czar prysł
+2|GAN|_ek i pocałunek na nim
+2|GÓR|_a od bikini
+2|GÓR|_ą ona!
+2|GÓR|_ka całusów
+2|HAS|_ło do sejfu z zabawkami
+1|IDĄ|_ do łóżka, nie spać
+2|IDĄ|_ do ciebie czy do niej?
+2|IDĄ|_ za rękę do hotelu
+1|IDŹ|_ do łóżka, zaraz przyjdę
+2|IDŹ|_ stąd, mąż wraca!
+2|IDŹ|_ precz, zboczeńcu!
+2|JAZ|_da bez trzymanki
+2|KIC|_, _, do sypialni
+2|KIC|_ia pod kołdrą
+2|KIC|skok króliczka Playboya
+2|KIP|_iący temperament
+2|KIP|dopalony po seksie
+2|LEG|_insy opinają pośladki
+2|LEG|_endarny kochanek
+2|LEG|_ł obok niej w ubraniu
+1|LEŻ|_ i pachnij
+2|LEŻ|_ grzecznie, zwiążę cię
+2|LEŻ|_ę i czekam na ciebie
+2|MAD|_ame z domu uciech
+2|MAS|_aż z finałem
+2|MAS|_ka na oczy, resztę zdejmij
+2|MAS|_ochista prosi o więcej
+2|MOI|_ faceci: dwaj naraz
+2|MOI|_ byli: dwunastu
+2|NIĄ|śpi z _ w delegacji
+2|NIĄ|żona wie, że z _ pisze
+2|NOŚ|_ mnie na rękach
+2|PAF|jego urok: _!
+2|PAF|_, i leżą w łóżku
+2|PAF|strzelił Amor: _!
+2|PIJ|_ do dna!
+2|PIJ|_any jak bela
+2|PIJ|_ tequilę z pępka
+2|PIJ|_ę, więc kocham wszystkich
+2|PIJ|_, bo wystygnie wódka
+2|PĄS|na licu po komplemencie
+2|PĄS|_owa ze wstydu
+2|PĄS|_owe policzki
+2|REJ|wodzi _ w sypialni
+2|REJ|_s, majtek bez majtek
+2|RYB|_acy i syrena topless
+2|RYB|gruba _a i utrzymanka
+2|RĄK|bez _, samymi ustami
+2|RĄK|_ nie odrywa od niej
+1|SEX|_ shop
+1|SEX|_ on the beach, drink
+2|SEX|_ bomba
+2|SEX|_y bielizna
+2|SEX|płeć w paszporcie
+2|SKI|_, a potem jacuzzi
+2|SKI|mę_ i spocony
+2|TAO|_ miłości: bez pośpiechu
+2|TEA|_tralny orgazm
+2|TEA|_ for two, potem łóżko
+2|TEJ|po _ nocy boli wszystko
+2|TEJ|_ pani podziękujemy
+2|TEJ|_ blondynce kup drinka
+2|TOY|_ boy, młody kochanek
+2|TYK|do_ pod stołem
+2|TYK|_-tak, a on wciąż gotowy
+2|TYR|sa_ gonił nimfy
+2|TYR|_olski strój, dekolt i piwo
+2|USG|po upojnych wakacjach
+2|WAŻ|_ne: gumka
+1|WSI|wesele na _ i stodoła
+2|WSI|siano i dwoje na _
+2|YOU|I want _! (w łóżku)
+2|YOU|_ are so sexy
+2|YOU|miss _, ex
+2|ZNA|_ Kamasutrę na pamięć
+2|ZNA|_jomość z jednej nocy
+2|ZNA|_lazła szminkę na koszuli
+2|ZNA|_ki na szyi
+2|ŁEZ|_ po rozwodzie nie było
+1|ŻON|harem: sto _
+2|ŻON|klub cudzych _
+2|ŻON|_aty, a kręci
+2|ŻON|_koś na podrywie
+2|ŻYJ|_ szybko, kochaj często
+2|ŻYJ|pij, _, kochaj
+2|ŻYŁ|na kocią łapę
+2|ŻYŁ|_ z trzema i wpadł
+2|ŻYŁ|z teściową pod dachem
+2|AMO|ti _
+2|AMO|ti _, szepcze Włoch
+2|BAJ|_er na barmankę
+2|BAJ|_eczka o panu z kablówki
+2|BAJ|opowieść męża o korku
+2|BIO|_dra w ruchu
+2|BIO|Tindera: „180 cm”
+2|BIO|tam: „bez zobowiązań”
+2|BIO|_logia: pszczółki i kwiatki
+2|BYM|ja _ z nim poszła
+2|BYM|gdyby nie żona, to _…
+2|CYC|bujny w dekolcie
+2|CYC|jeden z dwóch w staniku
+2|CYC|_ki jak balony
+2|EKS|dzwoni po pijaku
+2|EKS|pisze „tęsknię” o 3:00
+2|EKS|wpada „po rzeczy”
+2|EKS|seks z nim to błąd
+2|EKS|_cytująca noc
+2|EKS|_taza
+2|EKS|lajkuje zdjęcia w bikini
+2|FAW|_oryta króla
+2|FUN|_ w sypialni
+2|GRO|_źna pani z pejczem
+2|GRO|_no pełne facetów wokół niej
+2|HAR|_em i eunuch
+2|HAR|_ce na sianie
+1|HIC|_, jeszcze po jednym
+2|HIC|_, pijany w komiksie
+2|HIC|pijak między słowami
+2|KOB|_ietka w czerwieni
+2|KOB|_ieta fatalna
+2|KOL|_acja ze śniadaniem
+2|KOL|_ana pod stołem
+2|KOL|_ejka dla wszystkich!
+2|LIM|_onka z tequilą
+2|LIM|_uzyna i panieński
+2|LIM|_it kieliszków? jaki _it?
+2|LIZ|_ać loda
+2|LIZ|_ak z podtekstem
+2|LIZ|_ak i dołeczki
+2|LIZ|ob_uje wargi
+2|LUC|_yfer w spódnicy
+1|MAL|_inka na szyi
+2|MAL|_arz i jego naga muza
+2|MAL|_utka mini
+2|MAP|_a jej pieprzyków
+2|MRU|_czy pod dotykiem
+2|MRU|_ga do sąsiada
+2|NAJ|_lepszy kochanek w bloku
+2|NAJ|_pierw całus, potem stanik
+2|NIM|śpi z _ czy z tamtym?
+2|NIM|on w szafie, mąż pod _
+2|NIM|pod _ czy na _?
+2|NIM|_fomanka
+2|NOW|_a kochanka, stary numer
+2|NOW|kiss me _
+2|NUM|_er na szybko
+2|NUM|_erek w windzie
+2|OPA|_lona bez paska od stanika
+2|OPA|_ska na oczy
+2|OPA|_nuj żądze!
+2|OPA|_dnij, sukienko!
+2|OPI|_łka po trzech drinkach
+2|OPI|_lstwo, zły doradca
+2|OPI|_nia: świetny w łóżku
+2|PAP|_ieros po
+2|PAP|_cie kochanka pod łóżkiem
+2|PAP|_ryka i ostrygi
+2|PIA|_na w wannie, dwa kieliszki
+2|PIE|_szczoty
+2|PIE|_prz i wanilia
+2|PIE|_rś w dłoni
+2|PIE|_s na baby
+2|POB|_udka o świcie
+2|PUP|_a w bikini
+2|PUP|_ilek księżnej
+2|PUP|klepanie po _ie
+2|RES|inte_ w spodniach
+2|RES|_tauracja, świece, hotel
+2|ROZ|_bierz mnie!
+2|ROZ|_porek w dół
+2|ROZ|_pusta
+2|ROZ|_kosz
+2|ROZ|_ebrana do naga
+2|ROZ|_wódka szuka
+2|ROZ|_puść włosy
+2|SAT|_ynowa pościel
+2|SAT|_yr i nimfy
+2|SAT|_ysfakcja łóżkowa
+2|SES|_ja w koronkach
+2|SES|_ja u seksuologa
+2|SHI|_t, mąż wrócił!
+2|SMA|_czny kąsek
+2|SMA|_ruj mi plecy
+2|STA|_nik na klamce
+2|STO|_łek i lap dance
+2|STR|_ingi
+2|STR|_iptiz
+2|STR|_ażak na panieńskim
+2|TAB|_letka na potencję
+2|TAB|_u: seks teściów
+2|TAB|_oret i taniec z krzesłem
+2|TUP|_et na randce
+2|TUP|_ot szpilek nad ranem
+2|TUP|_ie szpilką na barze
+2|UCH|szept do _a
+2|UCH|przygryzać w _o
+2|UCH|_, ale ściska gorset!
+2|UCH|b_ na łóżko!
+2|UCH|w _u jej język
+2|UNA|_ noche, señorita
+2|VAL|_entino, amant kina
+2|WAD|_y męża: chrapie i żyje
+2|WAD|sto _, ale w łóżku ogień
+2|WEŹ|_ mnie tu i teraz
+2|WEŹ|_ mnie, ogierze!
+2|WEŹ|_ gumkę, na wszelki
+2|WEŹ|_ prysznic, potem mnie
+2|WIT|_aj w moim łożu
+2|WOJ|_ownik w sypialni
+2|WOJ|_na o kołdrę
+2|ZAC|_iąg do rozbierania
+2|ZAC|_hłanny kochanek
+2|ZAC|_iszna polana i koc
+2|ZIM|_ny prysznic na chcicę
+2|ZIM|_a i dwa ciała pod kocem
+2|ZŁĄ|śpi ze _ kobietą
+2|ZŁĄ|udaje _, lubi klapsy
+2|ŻAB|_a czeka na całusa
+2|ŻAB|_ka, rzekł do kochanki
+2|ŻEŚ|gdzie_ był, w burdelu?
+2|ŻEŚ|kiedy_ ściągnął spodnie?
+2|ŻUL|spod sklepu, z promilami
+2|ŻUL|_iki i piwko na ławce
+2|ŻUL|zbiera na jabola
+2|ŻYW|_iołowa w łóżku
+2|ŻYW|_a, gorąca i chętna
+1|SEKS|najstarszy sport świata
+2|SEKS|bez niego tylko przyjaźń
+2|SEKS|sport łóżkowy
+2|SEKS|pali kalorie w sypialni
+2|SEKS|„w ZSRR go nie ma”
+2|SEKS|po kłótni najlepszy
+2|SEKS|_oholik nie ma dość
+2|SEKS|przyjaciele z nim: układ
+1|NAGI|bez niczego
+2|NAGI|_ w śniegu po saunie
+2|NAGI|_ kochanek na balkonie
+2|NAGI|tors ratownika
+2|NAGI|w listku figowym
+1|NAGA|modelka na obrazie
+2|NAGA|Godiva na koniu
+2|NAGA|Wenus w muszli
+2|NAGA|w samych perfumach
+2|NAGA|_ sesja do kalendarza
+1|GOŁY|nie ma nic na sobie
+2|GOŁY|_ i wesoły
+2|GOŁY|w saunie jak każdy
+2|GOŁY|król po striptizie
+2|GOŁY|uciekł bez spodni
+2|GOŁA|_ baba w kalendarzu
+2|GOŁA|przegrała w pokera
+2|GOŁA|_ pupa na plaży
+2|GOŁA|_ klata ratownika
+2|GOŁE|_ baby w kalendarzu
+2|GOŁE|pośladki na wydmach
+2|GOŁE|_ ramiona i szampan
+2|GOŁO|_ i wesoło
+2|GOŁO|_ na plaży za wydmą
+1|PIWO|trunek na odwagę
+2|PIWO|przy trzecim ona piękna
+2|PIWO|z pianką, brzuch po nim
+2|PIWO|upiększa ludzi w klubie
+2|PIWO|jedno i do domu, akurat
+2|PIWO|zimne po gorącej nocy
+2|WINO|rozplątuje język, stanik
+2|WINO|wytrawne, a ona słodka
+2|WINO|kończy się w sypialni
+2|WINO|z nim śmielej
+2|WINO|Dionizos lał je na orgii
+2|WÓDA|czysta, na weselu
+2|WÓDA|rozwiązuje języki
+2|WINA|kieliszek _ na odwagę
+2|WINA|zdrada to jego _
+2|WINA|butelka _ i sofa
+2|WINY|zdradził, a nie czuje _
+2|WINY|rozwód z orzekaniem o _
+1|KLIN|lek na kaca
+2|KLIN|rano, bo wczoraj było
+2|KLIN|piwko na dzień po
+2|UPIĆ|_ się i dzwonić do eks
+2|UPIĆ|_ się z miłości
+2|PIJE|_, żeby zapomnieć eks
+2|PIJE|do lustra
+2|PIJE|za zdrowie pań
+2|PIJE|szampana z pantofelka
+2|PIJĄ|weselnicy, do rana
+2|PIJĄ|_ bruderszaft i całus
+2|PIŁA|z nami do rana
+2|PIŁA|tequilę z cudzego pępka
+1|BUZI|daj _!
+2|BUZI|_ w ostatnim rzędzie
+2|BUZI|bez języczka
+2|BUZI|słodkie na pożegnanie
+2|BUZI|„daj” i nadstawia usta
+1|USTA|do całowania
+2|USTA|szminka je kusi
+2|USTA|w dzióbek na selfie
+2|USTA|smakują winem
+2|USTA|przygryzione, gdy patrzy
+2|UDKO|w kabaretce
+2|UDKO|pieszczotliwie o nodze
+2|UDKO|z podwiązką
+2|BODY|koronkowe, z haftkami
+2|BODY|przezroczyste na randkę
+2|BODY|„ciało” po ang., gorące
+1|MINI|kusa spódniczka
+2|MINI|ledwo zakrywa pośladki
+2|MINI|wiatr ją podwiewa
+2|MINI|im krótsza, tym lepsza
+2|MINI|w niej na barowym stołku
+1|FIGI|koronkowe
+2|FIGI|zgubione w jego aucie
+2|FIGI|czerwone na sylwestra
+2|FIGI|na żyrandolu
+2|FIGI|jej, z kokardką
+2|SLIP|obcisły, jego
+2|SLIP|_ z wypchaną skarpetką
+2|SLIP|chippendale ma tylko go
+2|SLIP|biały, ciasny, męski
+1|GUMA|pękła, będzie dziecko
+2|GUMA|w portfelu na wszelki…
+2|GUMA|kondom potocznie
+2|GUMA|smakowa, nie do żucia
+2|GUMY|z kiosku, nie do żucia
+2|GUMY|kupuje przed randką
+2|GUMĄ|z _ bezpieczniej
+2|GUMĘ|zakłada _ przed…
+2|DUPA|tyłek dosadnie
+2|DUPA|_ wołowa, nie kochanek
+2|DUPA|w za ciasnych spodniach
+2|DUPY|obrabiać komuś
+2|DUPY|_ nie urywa
+2|PUPA|w leginsach
+2|PUPA|opalona bez paska
+2|PUPA|kręci nią przy barze
+1|ŻONA|wraca za wcześnie
+2|ŻONA|czeka w domu, on w barze
+2|ŻONA|nie wie o blondynce
+2|ŻONA|cudza kusi bardziej
+2|ŻONA|śpi, a on pisze do innej
+2|ŻONA|_ i kochanka na weselu
+2|ŻONY|boi się _ i teściowej
+2|ŻONY|bez _ na kawalerskim
+2|ŻONĘ|ma _ i trzy kochanki
+2|ŻONĘ|przytula cudzą _
+2|ŻONO|_, to nie tak, jak myślisz!
+2|MĘŻA|ma w domu, a w barze…
+2|MĘŻA|ma _, a pisze z innym
+2|MĘŻA|przeprasza _ za kochanka
+2|MĘŻA|zdradza z hydraulikiem
+2|ROGI|przyprawia mężowi
+2|ROGI|ma diablica i mąż
+2|ROGI|zdradzany je nosi
+2|GODY|jelenie wtedy szaleją
+2|GODY|zwierzaki bez wstydu
+2|GODY|ptasie zaloty
+1|CHUĆ|dziki popęd
+2|CHUĆ|ciągnie go do niej
+2|CHUĆ|w marcu u kotów
+2|CHUĆ|staropolska ochota
+2|EROS|syn Afrodyty z łukiem
+2|EROS|_ i Tanatos u Freuda
+2|EROS|grecki Amor
+1|AMOR|strzela w zakochanych
+2|AMOR|goły, ze skrzydłami
+2|AMOR|nagi łucznik
+2|AMOR|jego strzała: motyle
+1|PARA|w zaparowanym aucie
+2|PARA|na szybach auta
+2|PARA|pod jednym kocem
+2|PARA|_ w łóżku obok, a ty sam
+2|PARA|całuje się na ławce
+2|PARA|majtek w jego kieszeni
+2|PARY|dwie zamieniają się nocą
+2|PARY|swingersi to _
+2|PARY|cztery nogi, dwie _
+1|DAMA|lekkich obyczajów
+2|DAMA|_ do towarzystwa
+2|DAMA|_ w salonie, w łóżku…
+2|DAMA|w czerwieni, na łowach
+2|DAMY|_ dworu i ich tajemnice
+2|DAMY|od _ do tygrysicy
+1|WAMP|z papierosem
+2|WAMP|kusi i porzuca
+2|WAMP|femme fatale
+2|WAMP|czerwone usta, łzy panów
+2|LALA|z siłowni i solarium
+2|LALA|dmuchana, bez zazdrości
+2|LALA|„cześć, _!” z beemki
+2|LALA|z sex shopu, na pompkę
+2|MYSZ|w pracy, w łóżku lwica
+2|MYSZ|szara, pod nią koronki
+2|SUKA|dla niej pies zwariował
+2|BICZ|w dłoni dominy
+2|BICZ|i lateks
+2|BICZ|smaga niegrzecznych
+2|BATY|od pani w lateksie
+2|BATY|„_ poproszę, pani”
+2|PASY|i liny do sypialni
+2|PASY|do pończoch
+2|LINY|do wiązania w sypialni
+2|LINA|krępuje kochanka
+2|WOSK|kapie na nagie plecy
+2|WOSK|kapie, masochista mruczy
+2|WOSK|na depilację bikini
+2|WOSK|gorący, a potem „auć!”
+1|KLUB|go-go
+2|KLUB|nocny, łowisko singli
+2|KLUB|swingersów
+2|KLUB|tylko dla dorosłych
+2|KLUB|migają tam gołe ramiona
+2|BARY|facet ma szerokie
+2|BARY|zamyka je po kolei
+2|BARU|spod _ do cudzego łóżka
+2|BARU|z _ prosto do niej
+1|RURA|taniec na niej
+2|RURA|striptizerka ją lubi
+2|RURA|w klubie, nie wodna
+2|RURA|pionowa, do wygibasów
+2|RURY|tancerka się jej trzyma
+2|RURĘ|udami ściska ją tancerka
+2|TRIO|o jedną osobę za dużo
+2|TRIO|ona, on i sąsiad
+2|TRIO|nieparzysta w łóżku
+2|DUET|zgrany w sypialni
+2|DUET|jęków zza ściany
+2|DUET|pod prysznicem
+2|ŁOŻE|baldachim i kajdanki
+2|ŁOŻE|królewskie, a śpi sam
+2|ŁOŻE|zdrady świadek
+2|SOFA|na niej kończą wieczór
+2|SOFA|mąż na niej za karę
+2|SOFA|nie do spania, a jednak
+2|SOFA|Netflix, wino i…
+2|SOFY|spod _ wyjęła stringi
+2|SOFĘ|zesłany na _ przez żonę
+1|NOCY|jednej _ w Vegas
+2|NOCY|tej _ nikt nie spał
+2|NOCY|pamiątka z _: malinka
+2|NOCY|tysiąca i jednej
+2|NOCE|białe i gorące
+2|NOCE|bezsenne, nie samotne
+2|NOCE|_ z nią, dni z żoną
+2|NOCĄ|sąsiad słyszy jęki
+2|NOCĄ|_ chodzą kochankowie i koty
+1|RANO|kto to leży obok?
+2|RANO|śniadanie w jego koszuli
+2|RANO|nie pamięta jej imienia
+2|RANO|wymyka się na palcach
+2|RANO|kac i cudze łóżko
+2|RANO|boli głowa i sumienie
+2|ŚPIĄ|po dwóch rundach
+2|ŚPIĄ|_ na łyżeczkę
+2|ŚPIĄ|osobno po kłótni
+2|ŚPIJ|_, kotku, ja wychodzę
+2|ŚPIJ|_ ze mną, nie na sofie
+1|SMAK|jej ust
+2|SMAK|zakazanego owocu
+2|SMAK|malin i jej szminki
+2|SMAK|ma _ na sąsiadkę
+2|OCZY|przewraca nimi w łóżku
+2|OCZY|zawiązane apaszką
+2|OCZY|błądzą po jej dekolcie
+2|OCZY|zasłonięte jedwabiem
+2|OCZY|maślane po winie
+2|OCZU|nie odrywa od dekoltu
+2|RĘCE|błądzą pod kocem
+2|RĘCE|związane krawatem
+2|RĘCE|_ przy sobie, panie!
+2|RĘCE|wszędzie, miał być masaż
+2|RĘCE|przykute do ramy łóżka
+2|RĘKA|wędruje pod spódnicę
+2|RĘKA|na jej kolanie w kinie
+2|RĘKA|zabłądziła na udo
+2|DŁOŃ|ześlizgnęła się z talii
+2|DŁOŃ|na pośladku w tańcu
+2|DŁOŃ|klaps to jej robota
+2|NOGA|pod stołem zaczepia jego
+2|NOGA|w pończosze z koronką
+1|NOGI|do samej ziemi
+2|NOGI|splątane pod kołdrą
+2|NOGI|miękną na jego widok
+2|NOGI|miękkie po wszystkim
+2|NOGI|w kabaretkach
+2|NOGI|długie, a mini krótka
+2|OLEJ|rozgrzany na jej plecy
+2|OLEJ|„_ go, są lepsi”
+2|KREM|wsmarowany w jej plecy
+2|KREM|do opalania, do podrywu
+2|LODY|jadła, patrząc na niego
+2|LODY|lizane z podtekstem
+2|LODY|na patyku, językiem
+2|LODA|liże i mruga
+2|MIÓD|zlizany z brzucha
+2|MIÓD|na jej ustach
+2|MIÓD|słodki, w sypialni klei
+2|BITA|_ śmietana na brzuchu
+2|BITA|_ śmietana i jego język
+2|JAJA|ze stali u macho
+2|JAJA|ma je facet i koszyk
+2|JAJA|robi sobie z teściowej
+2|JAJO|męskie w liczbie poj.
+2|PTAK|w rozporku, żartem
+2|PIES|_ na kobiety
+2|SWAT|łączy pary na weselu
+1|ŚLUB|po trzech dniach w Vegas
+2|ŚLUB|i koniec z podrywem
+2|ŚLUB|wpadka i szybki _
+2|ŚLUB|po nim boli głowa
+2|TEŚĆ|na weselu z druhną
+2|TEŚĆ|pilnuje, by spali osobno
+2|ZIĘĆ|śpi osobno u teściowej
+2|ZIĘĆ|teściowa mu nie ufa
+1|SZEF|romans z nim w delegacji
+2|SZEF|zaprasza na kolację, sam
+2|SZEF|przyłapany z sekretarką
+1|AUTO|tylne siedzenie, noc
+2|AUTO|buja się na parkingu
+2|AUTO|zaparowane pod lasem
+2|AUTO|ciasno, ale bardzo chcą
+2|AUTA|na tylnym siedzeniu _
+2|AUTA|_ na leśnym parkingu bujają się
+2|STÓG|siana, a w nim golasy
+2|STÓG|kłuje w gołe plecy
+2|ŁĄKA|mrówki w majtkach i koc
+1|KINO|ostatni rząd, całusy
+2|KINO|popcorn i ręka na udzie
+2|KINO|film nieważny, ciemno
+2|KINO|nocne, tylko 18+
+1|FILM|dla dorosłych
+2|FILM|urwał mu się po wódce
+2|FILM|hydraulik i zero fabuły
+2|FILM|z „momentami”
+2|FILM|od 18 lat
+2|AKTY|z nagimi modelkami
+2|AKTY|goła wystawa w galerii
+2|AKTY|nago w ramach
+2|AKTU|malarz _ i goła muza
+2|MUZA|naga, inspiruje malarza
+2|MUZA|kochanka poety
+2|MUZA|leci w klubie do macanek
+1|POZA|na jeźdźca
+2|POZA|69
+2|POZA|_ z Kamasutry
+2|POZA|„na łyżeczkę” to taka
+2|POZA|_ domem ma kochankę
+2|POZA|naga modelka ją trzyma
+2|POZY|zmieniają co minutę
+2|POZY|Kamasutra je opisuje
+2|LIST|bez podpisu, z perfumami
+2|LIST|pachnie jej perfumami
+2|LIST|„spal go, mąż czyta”
+2|CZAT|kocica69 na nim pisze
+2|CZAT|świntuszą tam nocą
+2|CZAT|randka bez wychodzenia
+2|CZAR|prysł przy skarpetkach
+2|CZAR|prysł po pierwszej nocy
+2|CZAR|_ uwodziciela
+2|UROK|rzuciła na żonatego
+2|UROK|osobisty podrywacza
+2|UROK|działa po dwóch winach
+2|KUSI|dekoltem
+2|KUSI|_ i ucieka
+2|KUSI|cudza żona
+2|KUSI|wąż w raju
+2|KUSA|mini
+2|KUSA|_ sukienka, długie nogi
+2|KUSE|majteczki
+2|KUSE|_ szorty na siłowni
+1|KARA|klaps w pośladek
+2|KARA|dla niegrzecznego: pejcz
+2|KARA|za zdradę: sofa
+2|KARA|za spóźnienie: zero buzi
+2|KARY|od pani w masce
+2|KARY|_ i nagrody w sypialni
+2|WALC|przytulany, potem hotel
+2|WALC|ręka coraz niżej
+2|WŁOS|na poduszce, nie żony
+2|WŁOS|obcy na marynarce
+2|WŁOS|blond na jego swetrze
+2|WŁOS|nie w zupie: na poduszce
+2|SZAL|ukrywa malinkę szefa
+2|SZAL|opadł, a pod nim nic
+2|OGON|diablicy na balu
+2|OGON|kota sterczy w marcu
+2|LADY|_ Chatterley i gajowy
+2|LADY|_ na salonach, w łóżku…
+2|LADY|_ Marmalade z „Moulin Rouge”
+2|LADY|_ Godiva nago na koniu
+2|LORD|i pokojówka
+2|KRÓL|i jego faworyty
+2|KRÓL|nagi w bajce
+2|KRÓL|nagi, a nikt nie mówi
+2|KAMA|_ sutra
+2|JOGA|nago we dwoje
+2|JOGA|kobra, pies… i Kamasutra
+2|JOGA|po niej gibka w łóżku
+2|MATA|podłogowa zamiast łóżka
+2|MATA|_ Hari, uwodziła i szpiegowała
+1|RYTM|bioder
+2|RYTM|sprężyn o północy
+2|RYTM|łóżko wybija go sąsiadom
+2|PULS|skacze, gdy ona wchodzi
+2|PULS|120 po jednym całusie
+2|TUBA|z lubrykantem
+1|UCHU|język w _
+2|UCHO|przygryzione z czułością
+2|UCHO|przy ścianie, bo jęczą
+2|UCHO|tam szepcze świństwa
+2|UCHA|świństwa szeptane do _
+2|JĘKI|słyszy cały pion bloku
+2|JĘKI|udawane w filmie 18+
+1|OCHY|i achy zza ściany
+2|OCHY|sąsiadka udaje je co noc
+1|ACHY|i ochy zza ściany
+2|TOBĄ|chcę z _ zgrzeszyć
+2|TOBĄ|upijam się _
+2|SOBĄ|śpią ze _, ale to nic
+2|SOBĄ|zerwali ze _ ubrania
+1|RAZY|trzy _ jednej nocy
+2|RAZY|od pejcza
+2|RAZY|„ile _ dziś?”
+2|RAZU|od _ do łóżka
+2|RAZU|ani _ od świąt
+2|OBOK|leży, a jak ma na imię?
+2|OBOK|śpi i chrapie po seksie
+2|OBOK|łóżko _ znów skrzypi
+2|ZNÓW|dzwoni eks
+2|ZNÓW|_ ją boli głowa
+2|ZNÓW|_ się rozbiera
+2|ZNÓW|_ obudził się nie u siebie
+2|TYLE|aż _ razy w jedną noc?
+2|TYLE|_ facetów, a żaden wolny
+1|MIEĆ|_ kochanka
+2|MIEĆ|_ chcicę
+2|MIEĆ|_ kosmate myśli
+2|MIEĆ|_ czym oddychać
+2|MIEĆ|_ branie
+2|MIAŁ|_ to być tylko masaż
+2|MIAŁ|_ trzy kochanki
+2|MIAŁ|_ tylko skarpetki
+1|DAŁA|mu kosza
+2|DAŁA|mu numer, ale zły
+2|DAŁA|się namówić na drinka
+2|DAŁA|mu klapsa
+1|MOŻE|_ do mnie na drinka?
+2|MOŻE|_ jeszcze raz?
+2|MOŻE|_ zdejmiesz to?
+2|MOŻE|nie _, bo boli ją głowa
+1|CHCĘ|_ cię tu i teraz
+2|CHCĘ|_ jeszcze raz!
+2|CHCĘ|_ zobaczyć cię nago
+2|CHCĘ|_, ale mąż patrzy
+2|CHCE|jeszcze raz, on już śpi
+2|CHCE|_ tylko jednego
+2|CHCE|_ się rozwieść z żoną, mówi
+2|WOLĘ|_ być na górze
+2|WOLĘ|_ cię bez ubrania
+2|WOLĘ|_ wysokich brunetów
+2|WOLI|starsze panie
+2|WOLI|brunetki, żonę ma rudą
+2|LUBI|_ na ostro
+2|LUBI|_ być związana
+2|LUBI|_, gdy ciągnąć za włosy
+2|RWIJ|_ koszulę, guziki to nic!
+2|RWIJ|„nie _ tych rajstop!”
+2|RWIE|laski na basenie
+2|RWIE|guziki w pośpiechu
+2|RWIE|barmankę na gadkę
+2|GRYŹ|_ mnie w szyję
+2|GRYŹ|nie _, wampirze!
+2|LIŻE|loda i patrzy mu w oczy
+2|LEJE|barman, aż padną
+2|LEJE|wosk na plecy
+2|WIJE|się na rurze
+2|WIJE|się z rozkoszy
+2|LEŻY|w cudzym łóżku i myśli
+2|LEŻY|obok, naga i zadowolona
+2|LEŻY|stanik na dywanie
+2|LEŻĘ|_ naga i czekam
+2|LEŻĘ|_, a on robi mi masaż
+2|STOI|_ i czeka na rozkaz pani
+2|STOI|na baczność… w slipach
+2|STOI|przy barze, szuka pary
+2|STOI|_ na golasa w oknie
+2|WISI|stanik na klamce
+2|WISI|_ jej to, że żonaty
+2|PĘKŁ|rozporek w tańcu
+2|PĘKŁ|szew na jej pośladkach
+2|PĘKA|głowa po weselu
+2|PĘKA|łóżko, sąsiad ze śmiechu
+2|PĘKA|gumka
+1|ZGAŚ|_ światło i chodź
+2|ZGAŚ|_ papierosa, druga runda
+1|PUKA|mąż do drzwi sypialni
+2|PUKA|sąsiad: „ciszej tam!”
+2|PUKA|stukot łóżka? sąsiad _
+1|OKNO|ucieka nim kochanek
+2|OKNO|podglądacz zerka w nie
+2|OKNO|niezasłonięte u sąsiadki
+2|OKNA|kochanek skoczył z _
+2|MAMA|dzwoni w złym momencie
+2|MAMA|po dziewięciu miesiącach
+2|MAMA|pyta: „kiedy wnuki?”
+2|TATA|po wpadce zostanie nim
+2|BABA|z wozu, kochanka na wóz
+2|BABA|chłop w kiecce dla jaj
+2|BABA|_ z jajami
+2|BABA|goła w kalendarzu
+2|BABY|_, wino i śpiew
+2|BABY|pies na _
+2|BABY|gołe z kalendarza
+2|GOŚĆ|hotelu na godziny
+2|GOŚĆ|w cudzych slipach
+2|GOŚĆ|hotelu, z „kuzynką”
+2|PANI|z pejczem
+2|PANI|_ domu i hydraulik
+2|PANI|szuka pana, anons
+2|PANA|szuka przez anons
+2|PANA|panny uwodzą _ młodego
+2|PANA|_ hydraulika wezwała w halce
+1|KAWA|„wejdziesz na górę?”
+2|KAWA|po nocy we dwoje
+2|KAWA|pretekst, by wszedł
+2|KAWĘ|„wejdziesz na _?”
+2|KAWĘ|„na _” o północy? jasne
+2|SHOT|z pępka tancerki
+2|SHOT|jeden za drugim do rana
+2|SHOT|wypity z jej dekoltu
+2|PIWA|trzy _ i odwaga
+2|PIWA|_, kiełbaski i podryw
+2|PIWA|po sześciu _ kocha świat
+2|LITR|wódki na łebka
+2|LITR|_ wina i zrzuciła buty
+2|SETA|i galareta, potem podryw
+2|SETA|na odwagę przed randką
+2|SETĘ|strzelić sobie na odwagę
+2|MDLI|rano po weselu
+2|MDLI|ją co rano, zrobi test
+2|BRAK|majtek pod sukienką
+2|BRAK|zahamowań po winie
+2|BRAK|seksu: narzeka mąż
+1|ZERO|majtek
+2|ZERO|zahamowań po tequili
+2|ZERO|seksu od Wigilii
+2|ZERO|wstydu na plaży nudystów
+2|ZERO|procent to nie impreza
+2|ZSRR|„u nas seksu nie ma”
+2|FIAT|126p, ciasno we dwoje
+2|CAŁA|w malinkach
+2|CAŁA|_ sala patrzy na jej dekolt
+2|CAŁA|w pianie
+2|CAŁA|_ naga oprócz szpilek
+2|CAŁY|w szmince
+2|CAŁY|_ blok słyszał
+2|CAŁY|w pocałunkach
+2|CAŁE|ciało w dreszczach
+2|CAŁE|łóżko w płatkach róż
+2|MIŁO|było, nie dzwoń
+2|MIŁO|ciepło, ciasno i _
+2|MIŁY|ale żonaty
+2|MIŁY|brzydki, ale _
+2|MIŁA|noc, nie dzwoń więcej
+2|BZYK|szybki numerek (pot.)
+2|BZYK|komar i sąsiad to lubią
+2|BZYK|szybki, w windzie
+2|MACA|melony na targu
+2|MACA|ją wzrokiem
+2|MACA|po ciemku szuka haftki
+2|TULI|cudzą żonę w tańcu
+2|TULI|poduszkę po rozstaniu
+2|TULĄ|się na jednym leżaku
+1|LATO|romans z ratownikiem
+2|LATO|golizna na plaży
+2|LATO|miłość na dwa tygodnie
+2|LATO|krótkie kiecki, procenty
+2|ZIMA|idealna pora na koc
+2|ZIMA|zimne stopy na łydkach
+2|MAPA|jej pieprzyków
+2|MAPA|punkt G? na niej brak
+2|IKEA|jej łóżko już skrzypi
+2|IKEA|tam wybierają łóżko
+2|KŁAM|_ dalej, że jesteś sam
+2|KŁAM|„_ ładnie, że tęskniłeś”
+2|WYRO|łóżko w slangu
+2|WYRO|wskakuj do niego!
+2|WYRO|skrzypi pod dwojgiem
+2|BIEG|przez hotel w ręczniku
+2|BIEG|przez płot od kochanki
+2|ŚLAD|szminki na kołnierzyku
+2|ŚLAD|zębów na szyi
+2|ŚLAD|paznokci na plecach
+2|ŚWIT|szpilki w ręku, taksówka
+2|ŚWIT|o nim wraca z imprezy
+2|ŚWIT|pora wymknąć się od niej
+2|PARK|całusy na ławce
+2|PARK|nocny spacer i całusy
+2|TAXI|buzi na tylnej kanapie
+2|TAXI|po weselu, buty w ręku
+2|UBER|powrót z cudzego łóżka
+2|DACH|kocie amory w marcu
+2|DACH|golas na nim po imprezie
+1|KARK|całusy i ciarki
+2|KARK|napakowany z siłowni
+2|KARK|pocałunek od tyłu
+2|DRES|„ej, mała!” z beemki
+2|DRES|trzy paski i podryw
+2|WĄSY|łaskoczą przy całusie
+2|WĄSY|amant z lat 80. ma je
+2|WĄSY|pornogwiazda z lat 70.
+2|TORS|nagi, z kalendarza
+2|TORS|olejek, światło i on
+2|TORS|strażaka bez koszulki
+2|LOŻA|szampan i tancerki
+2|LOŻA|VIP-ów w klubie go-go
+2|MODA|na majtki w panterkę
+2|MODA|stringi nad dżinsami
+2|INNY|_ facet w jej łóżku
+2|INNY|kochanek co weekend
+2|INNY|zapach na jego koszuli
+2|INNA|kobieta w jego koszuli
+2|INNA|_, gdy żona w pracy
+2|INNA|leży na jej poduszce
+2|INNE|pozycje niż misjonarz
+2|ORAZ|mąż _ kochanek w windzie
+2|ORAZ|pani _ dwóch panów
+2|ATAK|chcicy
+2|ATAK|zazdrości o byłego
+2|ATAK|bioder na parkiecie
+2|OBAJ|kochankowie w szafie
+2|OBAJ|kochają tę samą
+2|OBAJ|kręcą się przy barmance
+2|OBIE|kochanki się poznały
+2|OBIE|piersi w jednej dłoni
+2|OBIE|bliźniaczki całował _
+2|RANA|kac od _
+2|RANA|imprezują do białego _
+2|RANA|kochali się do _
+2|RANY|_, to moja szwagierka!
+2|RANY|po rozwodzie
+2|OPIS|w nim „szukam przygód”
+2|IDEA|trójkąta: jej czy jego?
+2|NIKT|_ nie musi wiedzieć
+2|NIKT|_ nie słyszał? cały blok!
+2|NIKT|tak nie całuje jak ty
+2|NASZ|_ mały sekret
+2|NASZ|_ szybki numerek
+2|KROK|w dżinsach uwiera
+2|KROK|szew spodni, a pod nim…
+2|KROK|jeden do grzechu
+2|KROK|_ od łóżka
+2|KASA|ona kocha go za nią
+2|KASA|ma ją, więc ma i modelkę
+2|TAKI|_ tyłek to skarb
+2|TAKA|_ noc raz na rok
+2|TAKA|_ mini, że widać wszystko
+2|KTOŚ|jęczy za ścianą
+2|KTOŚ|_ zostawił u niej slipy
+2|KTOŚ|_ dzwoni, a ty jesteś nago
+2|OBCY|facet pod kołdrą
+2|OBCY|zapach perfum na szyi
+2|OBCY|w łóżku rano
+2|OBCA|baba pod prysznicem
+2|OBCA|_ szminka na szklance
+1|CMOK|buziak w komiksie
+2|CMOK|w szyję i ciarki
+2|CMOK|w pupę
+2|LECZ|przystojny, _ żonaty
+2|LECZ|_ się na kaca klinem
+2|ALBO|_ ja, _ kochanka!
+2|ALBO|_ ze mną, _ na sofę
+2|MROK|w nim łatwiej grzeszyć
+2|MROK|schadzki lubią go
+2|WITA|_ kochanka w szlafroku
+2|WITA|_ go naga w drzwiach
+2|OWOC|zakazany, a jak smakuje
+2|OWOC|Ewa nadgryzła
+2|WIEK|18+, sprawdza bramkarz
+2|WIEK|jej skłamany na Tinderze
+2|WIEK|_ nie gra roli po viagrze
+2|KNUR|obleśny typ z baru
+2|KNUR|świntuch
+2|KNUR|rozpłodowy w chlewni
+2|WENA|poety po nocy z muzą
+2|AMOK|zmysłów
+2|AMOK|zazdrosnego męża
+2|AMOK|miłosny
+2|UŁAN|malowany, uwodził panny
+2|MARA|nocna: eks w progu
+2|ANNA|_ Karenina, romans z oficerem
+2|BYŁO|_ miło, nie dzwoń
+2|BYŁO|_ warto, mimo kaca
+2|BYŁO|_ gorąco i skrzypiało
+2|KOMU|_ otworzysz w szlafroku?
+2|KOMU|_ szepczesz świństwa?
+2|KEKS|seks z literówką
+2|WILK|_ w owczej skórze z Tindera
+2|KOSA|_ trafiła na kochankę męża
+2|KURA|domowa, z pejczem
+2|KURA|domowa, a nocą wamp
+2|KUPA|śmiechu i dwoje w łóżku
+2|KLIP|z tyłkami w basenie
+2|KLIP|raper, basen, bikini
+2|ŻART|z brodą, o teściowej
+2|ŻART|sprośny przy wódce
+2|ŻART|poniżej pasa
+2|ŻART|świński na weselu
+2|SZOK|żona w szafie z sąsiadem
+2|SZOK|pod sukienką zero majtek
+1|TRZY|_ razy w jedną noc
+2|TRZY|_ minuty i już chrapie
+2|TRZY|_ drinki i spada stanik
+2|NICK|kocica69
+2|NICK|napalony30
+2|NICK|ogier z Gdyni, na czacie
+2|STOS|gumek na wszelki wypadek
+2|STOS|majtek w kącie sypialni
+2|PASI|_e mi ten układ: bez ślubu
+2|PASY|czerwone po gorsecie
+2|GOLI|nogi przed randką
+2|GOLI|_ się tu i ówdzie
+2|GOLI|w saunie wszyscy
+2|GOŁĄ|z _ klatą po rynku
+2|GOŁĄ|_ nogą zaczepia go pod stołem
+2|BOSO|_ przez park ze szpilkami w ręku
+2|BOSO|wraca z imprezy
+2|BOSO|_ i bez majtek po trawie
+2|BOSA|i w jego koszuli rano
+2|WPIĆ|_ się w jej usta
+2|WBIĆ|_ się w lateks
+2|WBIĆ|_ paznokcie w plecy
+2|BUTY|zostawił przy jej łóżku
+2|BUTY|„_ zostaw na sobie”
+2|SZEW|z tyłu pończochy
+2|SZEW|puścił na pośladkach
+2|SZYK|i sznyt w koronkach
+2|WDÓW|pocieszyciel _
+2|ZŁAP|_ mnie, a będę twoja
+2|ZŁAP|_ go za krawat i do sypialni
+2|ŁAPA|na pośladku, potem plask
+2|ŁAPY|przy sobie!
+2|ŁAPY|precz od mojej żony!
+2|KIWA|na niego palcem z łóżka
+2|KIWA|palcem barmanka
+2|MRUK|za dnia, nocą świntuch
+2|MRUŻ|_ oczy, zdejmuję ręcznik
+2|PSOT|noc pełna _
+2|PSIA|pozycja od tyłu
+2|KOTY|marcowe amory
+2|KOTY|w marcu drą się o seks
+2|KOTA|ma _ na punkcie jej nóg
+2|KOTA|w marcu nie zatrzymasz
+2|TALK|w łóżku wolą dirty _
+2|TALK|dirty _, sprośne słówka
+2|LOVE|make _, not war
+2|LOVE|_ story z Tindera
+2|LOVE|_ hotel w Tokio
+2|KISS|French _, z języczkiem
+2|BABE|„kotku” po angielsku
+2|BABY|„oh _!” w łóżku
+2|SEXY|_ bielizna na rocznicę
+2|SEXY|gorąca po angielsku
+2|GIRL|pin-up _ na plakacie
+2|SOLO|w łóżku bez pary
+2|SOLO|akcja na tapczanie
+2|SOLO|wakacje po rozwodzie
+2|KLIK|haftki i stanik w dół
+2|KLIK|zapięte kajdanki
+2|TRIK|na rozpięcie stanika
+2|CHAM|podrywa na „ej, ty”
+2|CHAM|nie zadzwonił po nocy
+2|CZUJ|_ się jak u siebie, zdejmij to
+2|CZYN|_ chuligański: goły na meczu
+2|DOLE|on na _, ona na górze
+2|DOLE|na _ też wydepilowana
+2|GÓRĘ|zdejmij _, zostań w dole
+2|GÓRĘ|ona woli _
+2|GÓRA|od bikini zniknęła
+2|GÓRA|_ czy dół, kochanie?
+2|LOCH|czeka w nim domina
+2|LEWA|noga w jej łóżku
+2|LEWA|„wstał z jej _ strony”
+2|LEWY|sierpowy od jej męża
+2|LEWY|numer na boku
+2|SKOK|w bok po pracy
+2|SKOK|do cudzego łóżka
+2|SKOK|z tortu w bikini
+2|BOKU|kochanka na _
+2|BOKU|ma kogoś na _
+2|BOKI|zrywać z jego slipów
+2|SPAĆ|_ z szefem
+2|SPAĆ|_ nago
+2|SPAĆ|nie dają sąsiedzi
+2|SPAĆ|_ ze sobą, a nie obok
+2|ŚPIĘ|_ nago, a ty?
+2|ŚPIĘ|_ dziś u ciebie
+2|ŚNIĆ|_ o sąsiadce bez ręcznika
+2|ŚNI|_ się mu naga szefowa
+2|CIEŃ|dwóch ciał na zasłonie
+2|TIPS|zadrapał mu plecy
+2|TIPS|szpon na plecach
+2|TUSZ|rozmazany po nocy z nim
+2|TUSZ|po upojnej nocy: panda
+2|BRWI|unosi znacząco w barze
+2|FALA|gorąca, przy orgazmie
+2|FALE|zmyły jej górę od bikini
+2|UPAŁ|w sypialni, śpią nago
+2|KOLA|do wódki, z bąbelkami
+2|COLA|i wódka na domówce
+2|GINU|trzy _ i całuje każdego
+2|RUMU|butelka _ i nowy tatuaż
+2|ALKO|_, disco i rwanie
+2|PROM|_il do odwagi
+2|PROM|wódka bez cła i hulanki
+2|BIBA|domówka, goście w wannie
+2|RAUT|flirt w smokingu
+2|LANS|na plaży w stringach
+2|RUDA|kochanka, żona blondynka
+2|RUDY|włos na poduszce
+2|RUDY|chytrus podrywa druhny
+2|ŁYSY|_ i bogaty szuka młodszej
+2|ŁYSA|depilacja totalna
+2|NIMI|między _ iskrzy
+2|NAMI|zasuńcie za _ zasłony
+2|NAMI|między _ tylko koszulka
+2|SAMA|w łóżku, za to z zabawką
+2|SAMA|„jesteś dziś _?”
+2|SAMI|w domu, dzieci u babci
+2|SAMI|„nareszcie _!”
+2|SAME|szpilki i nic więcej
+2|SAME|_ grzeszne myśli
+2|SAMO|_ z siebie spadło, przysięga
+2|WADA|chrapie po seksie
+2|WADY|chrapie i nie dzwoni
+2|WŁAŹ|_ do szafy, mąż idzie!
+2|WŁAŹ|_ pod kołdrę, zimno
+2|WOŁA|„jeszcze!”
+2|WOŁA|_ go naga z łazienki
+2|WYJE|bo go rzuciła
+2|WYJE|z rozkoszy zza ściany
+2|WYJĄ|koty w marcu
+2|ZIEW|w trakcie seksu, ups
+2|ZIEW|on gada o eks, ona…
+2|ŻYJE|_ w grzechu
+2|ŻYJE|_ z dwiema i obie nie wiedzą
+2|ŻYJĄ|_ bez ślubu, babcia w szoku
+2|ŻEBY|_ tylko mąż nie wrócił!
+2|TWÓJ|_ mąż już wyszedł?
+2|TWÓJ|mój dom czy _?
+2|TWÓJ|_ tyłek, moje ręce
+2|TWÓJ|_ stanik wisi na lampie
+2|MOJE|_ miejsce czy twoje?
+2|MOJE|„to nie _ majtki!”
+2|MOIM|w _ łóżku rządzę ja
+2|JEGO|_ koszula na niej
+2|JEGO|_ żona myśli, że jest w pracy
+2|JEMU|_ stoi… herbata na stole
+2|NIEJ|u _ zostawił skarpetki
+2|NICH|jedno z _ udaje orgazm
+2|NICH|któryś z _ jest w szafie
+2|DWIE|_ kreski na teście
+2|DWIE|_ kochanki, jedna Wigilia
+2|DWIE|_ poduszki, a śpią na jednej
+2|RUJA|klacz wtedy szaleje
+2|LULU|po seksie on od razu
+2|PIEC|żar w sypialni jak _
+2|PIJE|z jej pępka
+2|SKĄD|_ ta malinka?
+2|SKĄD|_ masz te kajdanki?
+2|SKĄD|_ u ciebie męskie slipy?
+2|DOBA|hotelowa, byli godzinę
+2|OSÓB|wanna dla dwóch _
+2|OŻEŃ|_ się z nią, a nie tylko śpij
+2|OŻYŁ|po wiagrze
+2|PALI|po wszystkim
+2|PALĄ|po seksie na balkonie
+2|BLEF|„mam 190” w profilu
+2|BLEF|żonatego: „singiel”
+2|FAKT|że żonaty, przemilczał
+2|GEST|palcem: chodź do łóżka
+2|GEST|ma _, stawia wszystkim
+2|GRAŁ|w rozbieranego do slipów
+2|GRAJ|_ ze mną w butelkę
+2|GRAM|_ w rozbieranego, już bez butów
+2|HAFT|po weselu na trawniku
+2|HOLU|całowali się w _ hotelu
+2|HURA|_, dzieci śpią!
+2|HURA|_, okres przyszedł!
+2|JEST|_ tylko jedno łóżko
+2|JEST|_ żonaty, ale „to skomplikowane”
+2|KORT|i trener bez koszulki
+2|KRYĆ|_ kumpla przed jego żoną
+2|KRYJ|_ mnie, jestem niby u ciebie
+2|KUSY|szlafroczek
+2|KUSY|fartuszek pokojówki
+2|LICO|w rumieńcu po całusie
+2|LIPA|a miało być 20 cm
+2|LIPA|seks? _, dzieci nie śpią
+2|LUFA|kieliszek wódki na raz
+2|MAŁA|„ej, _, masz ogień?”
+2|MAŁA|tak mówi do niej macho
+2|MAŁE|_ co nieco w łóżku
+2|MAŁE|_, ale jędrne
+2|MAŁY|_, ale wariat
+2|MAŁY|_ wybryk na delegacji
+2|MAŁO|_ jej było jednego
+2|MAŁO|pamięta z wesela
+2|MAŁO|snu, dużo wrażeń
+2|DUŻA|miseczka
+2|DUŻA|_ wódka i mała odwaga
+2|DUŻE|oczy na widok dekoltu
+2|DUŻE|„ma _… doświadczenie”
+2|DUŻY|przechwałka na Tinderze
+2|DUŻY|„_, nie?” pyta w slipach
+2|DUŻO|wypił, mało pamięta
+2|DUŻO|gada, mało robi w łóżku
+2|MNIE|chodź do _
+2|MNIE|weź _ tu i teraz
+2|MNIE|_ też boli głowa
+2|MOWA|ciała: rozpięty guzik
+2|MOWA|miłosna do barmanki
+2|NOWA|_ kochanka, stare kłamstwa
+2|NOWA|_ bielizna, a on ogląda mecz
+2|NOWE|majtki na randkę
+2|NOWE|_ łóżko, stara żona? odwrotnie
+2|NOWY|_ rok i cudze łóżko
+2|NOWY|kochanek, ten sam hotel
+2|NUDA|w łóżku po 20 latach
+2|NUDA|seks tylko w sobotę
+2|NUDY|w łóżku? kup pejcz
+2|OPÓR|stawia zamek sukienki
+2|PADŁ|po trzecim kieliszku
+2|PADŁ|po pierwszej rundzie
+2|PION|sąsiedzi słyszą cały
+2|PION|wódka go odbiera
+2|PIÓR|boa z _
+2|PLAC|_ Pigalle i czerwone neony
+2|PLAN|upić, uwieść, uciec
+2|PLAN|kino, taniec, śniadanie
+2|PLUS|na teście ciążowym
+2|PLUS|osiemnaście _
+2|PRĄD|przechodzi przy dotyku
+2|REJS|jacht, szampan, romanse
+2|ROLA|pokojówki w sypialni
+2|ROLA|kochanki: czekać na SMS
+2|ROLE|pani i sługi, w sypialni
+2|RÓŻA|w zębach tancerza tanga
+2|RÓŻE|po zdradzie: tuzin
+2|RÓŻE|na przeprosiny dla żony
+2|RÓŻY|płatki _ na łóżku
+2|RYBY|„jadę na _” mówi żonie
+2|SIEĆ|zarzuca ją podrywacz
+2|SIEĆ|pończochy w rybacką
+2|SPAM|„gorące panie z okolicy”
+2|SPAM|mail o powiększaniu
+2|SPOD|_ kołdry wystaje obca stopa
+2|SPOD|_ łóżka wyciągnęła cudze stringi
+2|SPÓR|kto dziś na górze
+2|STAŁ|_ goły w oknie i machał
+2|STAŁ|_ przy barze i kupował drinki
+2|STAN|błogi po wszystkim
+2|STAN|błogosławiony po urlopie
+2|STAN|wskazujący na spożycie
+2|STAN|cywilny: „skomplikowany”
+2|STAW|kąpali się w nim nago
+2|STEK|bzdur dla żony
+2|STÓŁ|sprawdzili nocą, mocny
+2|SZUM|w głowie po szampanie
+2|TŁUM|adoratorów barmanki
+2|TROP|szminka na szklance
+2|TYCI|_, a miało być 20 cm
+2|TYCI|stringi
+2|TYŁU|od _ na łyżeczkę
+2|TYŁU|zamek sukienki z _
+2|TYŁU|„rozepnij mi z _”
+2|TYŁY|krągłe w leginsach
+2|UDAJ|_, że ci dobrze
+2|UDAJ|_, że cię nie znam
+2|UDEM|_ przy udzie na parkiecie
+2|UDAĆ|_ orgazm
+2|UDAĆ|_ ból głowy
+2|ULGA|gdy dostała okres
+2|ULGA|po zdjęciu gorsetu
+2|ULGA|mąż nic nie zauważył
+2|ULEC|_ urokowi barmana
+2|UNIK|przed teściową
+2|UNIK|przed całusem wujka
+2|WARG|dotyk _ na szyi
+2|WLEC|_ się do domu po weselu
+2|WODA|na kaca od rana
+2|WZÓR|cnót, a nocą diablica
+2|WZÓR|panterka na majtkach
+2|ZNAK|na szyi po nocy
+2|ZNAĆ|_ jej ciało na pamięć
+2|ZNAĆ|_ po nim, że pił
+2|ZWIS|męski: krawat
+2|ZWIS|męski, wiązany pod szyją
+2|ADAM|nagi w raju
+2|ADAM|listek figowy i Ewa
+2|ADAM|pierwszy golas
+2|EDEN|dwoje golasów i jabłko
+2|EDEN|raj nudystów
+2|OSET|kłuje golasa na łące
+2|RAMA|łóżka, do kajdanek
+2|AMEN|po spowiedzi z tej nocy
+2|KRAB|szczypie golasa w tyłek
+2|KASK|jedyny strój na motorze
+2|YORK|New _, Carrie i Big
+2|ALPY|narty, grzaniec i romans
+2|EURO|100 _ za gumkę stringów
+2|KIER|kolor miłosny w talii
+2|KIER|serca w rozbieranym
+2|ANTY|_koncepcja w portfelu
+2|YETI|nagi, ale futro ma
+2|RZUT|okiem na jej nogi
+2|RZUT|_ stanikiem na scenę
+2|SYNA|robili _ w aucie
+2|PORA|_ do łóżka
+2|PORA|_ na drugą rundę
+2|KOSZ|dostał go na Tinderze
+2|KOSZ|zamiast numeru telefonu
+2|ZOOM|na jej dekolt
+2|ZOOM|na zdjęciu w bikini
+2|ROSA|nagie stopy o świcie
+2|DATA|ślubu, zapomniał: sofa
+2|PAPA|„_!” i tyle go widziała
+2|IGLU|grzeją się w nim ciałami
+2|PUMA|dojrzała łowczyni
+2|WRAK|człowieka po weselu
+2|TORT|z tancerką w środku
+2|KART|talia _ do rozbieranego
+2|MAIL|miłosny, trafił do żony
+2|TANI|podryw na „ej, mała”
+2|PORT|w każdym inna dziewczyna
+2|LATA|za spódniczkami
+2|ETUI|na wibrator
+2|ETUI|na gumki, eleganckie
+2|OPOS|udaje śpiącego, jak mąż
+2|ALOE|żel na klapsy
+2|RZYM|cesarskie orgie
+2|ATUT|jej dekolt
+2|ECHO|jęków na klatce
+2|TACA|śniadanie do łóżka
+2|PSIK|„a _!” z szafy
+2|ZUPA|na kaca, ogórkowa
+2|CYCE|biust, nieładnie
+2|SADO|_-maso
+2|SADO|_-maso, lochy i skóra
+2|MASO|sado-_
+2|MASO|_chista lubi klapsy
+2|BDSM|skóra, sznury, pejcze
+2|BDSM|Grey i jego hobby
+2|GOGO|taniec w klatce
+2|GOGO|_ girl na rurze
+2|NUDE|sukienka jak naga skóra
+2|FIGA|z makiem, zero seksu
+2|WAGA|skłamana na Tinderze
+2|CIĄG|trzydniowy, z wódką
+2|HAJS|wtyka tancerce za gumkę
+2|SEJF|na biżuterię kochanki
+2|WIEM|„_, że masz żonę”
+2|CZYJ|to stanik w aucie?
+2|JEDZ|ze mnie sushi
+2|JEDŹ|_ do niej i nie wracaj!
+2|WRÓĆ|_ do łóżka, jest szósta
+2|WRÓG|męża: kochanek
+2|UŻYĆ|_ gumki
+2|LEJĘ|wosk na twoje plecy
+2|MYJE|jej plecy pod prysznicem
+2|SOKU|trochę _ do tej wódki
+2|LECI|na kasę
+2|LECI|na bruneta z baru
+2|LECI|stanik na scenę
+2|LECĘ|_ na ciebie
+2|PCHA|się do łóżka
+2|PUŚĆ|_ oczko barmance
+2|PUŚĆ|_ mnie, mąż idzie!
+2|RZUĆ|_ męża, bądź moja
+2|RZUĆ|_ mnie na łóżko
+2|RZUĆ|_ palenie, nie mnie
+2|SŁÓW|bez _, sam język
+2|SŁÓW|brzydkich _ nie używa
+2|SZYK|paryski, w pończochach
+2|TKWI|w trójkącie
+2|TRAF|chciał, że to żona szefa
+2|WIĄŻ|_ mocniej, panie Grey
+2|BLIK|„postawisz mi drinka?”
+2|DYBY|w lochu dominy
+2|FURA|na podryw, w leasingu
+2|FURA|kasa, komóra
+2|HULA|do rana
+2|KLEI|się do barmanki
+2|KRĘĆ|_ biodrami!
+2|KUSZ|_ mnie dalej
+2|LAĆ|_ do pełna
+2|MIŁE|_ złego początki
+2|MRÓZ|śpią przytuleni
+2|NIEŚ|_ mnie przez próg
+2|OPIŁ|_ się na weselu
+2|OPIĆ|_ rozwód
+2|PRYK|stary _ i młoda żona
+2|RUSZ|_ tyłek do łóżka
+2|SKÓR|w lochu pełno _
+2|STÓP|fetysz: masaż _
+2|STOP|_, mąż wraca!
+2|STOP|hasło bezpieczeństwa
+2|ŻĄDZA|pieniądza i ciała
+2|ŻĄDZA|silniejsza od rozsądku
+2|CNOTA|pas jej pilnował
+2|CNOTA|traci się ją raz
+2|BIUST|podnosi go push-up
+2|BIUST|wylewa się z gorsetu
+2|BIUST|wzrok sam tam ucieka
+2|BIUST|falował na parkiecie
+2|CYCKI|dekolt ledwo je trzyma
+2|CYCKI|podskakują w tańcu
+2|TYŁEK|w obcisłych dżinsach
+2|TYŁEK|rusza, gdy twerkuje
+2|TYŁEK|klepnęła go w niego
+2|TANGA|między pośladkami
+2|ŁÓŻKO|jedno, a was dwoje
+2|ŁÓŻKO|rozpadło się w Vegas
+2|ŁÓŻKO|tu godzą się po kłótni
+2|ŁÓŻKO|wodne, buja się samo
+2|KLAPS|w tyłek, za karę
+2|KLAPS|„należy mi się”, mruczy
+2|KLAPS|ślad dłoni na pośladku
+2|PEJCZ|poproszę mocniej
+2|PEJCZ|domina ma go w dłoni
+2|PEJCZ|trzaska w lochu
+2|ORGIA|tłok w łóżku
+2|ORGIA|u Kaliguli co wieczór
+2|ORGIA|cztery pary, jedno łóżko
+2|HAREM|sułtan i wybór na noc
+2|HAREM|pilnuje go eunuch
+2|HAREM|marzenie i ból głowy
+2|OGIER|kochanek z wigorem
+2|OGIER|klacze za nim szaleją
+2|KOTEK|„_, głowa mnie boli”
+2|KOTKA|pręży się i mruczy
+2|KOTKA|w marcu woła amanta
+2|KOTKA|na gorącym dachu, dramat
+2|KICIA|„chodź tu, _”, mruknął
+2|KICIA|pieszczotliwie o niej
+2|LASKA|z plakatu lub dziadka
+2|LASKA|niezła, z siłowni
+2|LASKA|wyrwał ją na gadkę
+2|CIZIA|wypindrzona w klubie
+2|CIZIA|szpilki, tipsy, solarium
+2|MODEL|w slipach na plakacie
+2|MACHO|klata, łańcuch, ego
+2|MACHO|„ja nie gotuję, kobieto”
+2|MACHO|włosy na klacie i sygnet
+2|KLATA|naga, pod nią kaloryfer
+2|KLATA|depilowana, z siłowni
+2|KLATA|w rozpiętej koszuli
+2|MASAŻ|zaczął się od karku
+2|MASAŻ|tajski z mrugnięciem
+2|MASAŻ|„tylko _, przysięgam”
+2|WANNA|piana, świece, dwoje
+2|WANNA|za ciasna dla trojga
+2|HOTEL|„na nazwisko Kowalscy”
+2|HOTEL|pan Nowak z panią Nowak
+2|HOTEL|wynajęty na dwie godziny
+2|MOTEL|przy szosie, na godzinę
+2|MOTEL|neon, klucz i nieznajoma
+2|SIANO|drapie w gołe plecy
+2|PLAŻA|nudystów
+2|PLAŻA|dla golasów, za wydmą
+2|PLAŻA|piasek nawet w majtkach
+2|PORNO|hydraulik i pizza
+2|PORNO|fabuły zero, jęków sto
+2|FLIRT|w windzie z sąsiadem
+2|FLIRT|niewinny do 3. kieliszka
+2|FLIRT|spojrzenia przy barze
+2|SAMBA|pióra, cekiny i pośladki
+2|SAMBA|goła prawie, w Rio
+2|RUMBA|taniec miłości
+2|RUMBA|biodra i spojrzenia
+2|TWERK|tyłek w ruchu
+2|TWERK|pośladki tańczą osobno
+2|BANAN|obiera go i patrzy
+2|BANAN|owoc, je go z uśmiechem
+2|MELON|jeden z pary w dekolcie
+2|MELON|soczysty, jak jej biust
+2|WZWÓD|problem bez wiagry
+2|WZWÓD|poranna niespodzianka
+2|WZWÓD|namiot pod kołdrą
+2|PENIS|członek po łacinie
+2|PENIS|ma go Dawid z Florencji
+2|SEKSU|zero _ od miesiąca
+2|SEKSU|wolą serial od _
+2|DRINK|z palemką i podrywem
+2|DRINK|„postawić ci _?”
+2|DRINK|barman stawia za uśmiech
+2|WÓDKA|zimna, a robi się gorąco
+2|WÓDKA|rozwiązuje języki
+2|WÓDKA|z nią każdy umie tańczyć
+2|SETKA|na odwagę
+2|SETKA|śledź i czysta
+2|SZOTY|wypite z pępka
+2|SZOTY|pięć na raz i na stół
+2|POKER|rozbierany
+2|POKER|przegrał w nim spodnie
+2|MASKA|na balu, reszta naga
+2|MASKA|i czarny gorset
+2|GUMKA|w portfelu na wszelki
+2|GUMKA|pękła w złym momencie
+2|GUMKA|od stringów strzeliła
+2|GUMKI|kupuje szeptem w aptece
+2|GUMKI|dwanaście w pudełku
+2|GUMKI|kasjerka na nie patrzy
+2|FIGLE|w sianie
+2|FIGLE|pod kołdrą
+2|AMORY|biurowe
+2|AMORY|w głowie, w maju
+2|CZUŁY|_ dotyk na karku
+2|CZUŁY|w nocy, rano go nie ma
+2|TULIĆ|_ się po wszystkim
+2|TULIĆ|_ się na łyżeczkę
+2|KUSIĆ|_ dekoltem
+2|KUSIĆ|_ barmana uśmiechem
+2|CAŁUS|z języczkiem
+2|CAŁUS|po bruderszafcie
+2|CAŁUS|skradziony w windzie
+2|ANIOŁ|„bolało, gdy spadłaś?”
+2|SKÓRA|czarna, obcisła, na niej
+2|SKÓRA|gęsia od dotyku
+2|SKÓRA|aksamitna, tu całuj
+2|DOTYK|elektryzuje na udzie
+2|DOTYK|po ciemku mówi wszystko
+2|CIAŁO|modelki: praca
+2|CIAŁO|„twoje _ mnie kręci”
+2|SZYJA|wampir ją lubi, on też
+2|SZYJA|malinka na niej
+2|STOPY|fetysz
+2|STOPY|zimne pod jego łydką
+2|STOPY|masuje je klęcząc
+2|STOPA|zaczepia go pod stołem
+2|STOPA|fetyszysta ją całuje
+2|WARGI|przygryzione z pożądania
+2|WARGI|czerwone, wilgotne
+2|JĘZYK|tańczy w ustach
+2|JĘZYK|w pocałunku francuskim
+2|SLIPY|„te w tygryski, proszę”
+2|SLIPY|ciasne, białe, jego
+2|SLIPY|na lampie po balandze
+2|HALKA|jedwabna, reszta naga
+2|HALKA|prześwitująca
+2|RÓŻKI|diablicy z sex shopu
+2|BAJER|„ale masz piękne oczy”
+2|BAJER|wciska go każdej
+2|TEKST|„często tu bywasz?”
+2|NUMER|zapisany szminką
+2|NUMER|szybki, w toalecie klubu
+2|NUMER|zmyślony, dla natręta
+2|MATCH|para na Tinderze
+2|EMOJI|bakłażan z kropelkami
+2|EMOJI|brzoskwinia zamiast pupy
+2|NUDES|„wyślij _”, prosi
+2|NUDES|wysłane nie temu
+2|FOTKA|bez ubrań, prosi o nią
+2|FOTKA|w bieliźnie, do lustra
+2|SZEPT|„chodź do łóżka”
+2|SZEPT|gorący, tuż przy uchu
+2|KRZYK|zza ściany, z rozkoszy
+2|KRZYK|„tak!” na całą klatkę
+2|FINAŁ|głośny, sąsiad nie śpi
+2|FINAŁ|masażu z mrugnięciem
+2|RUNDA|druga, po papierosie
+2|CISZA|po wszystkim
+2|CISZA|„u sąsiadów _? rozwód?”
+2|WDOWA|wesoła, z operetki
+2|WDOWA|wesoła i bogata
+2|WDOWA|czarna, zjada kochanka
+2|URLOP|od żony
+2|URLOP|w tropikach z kochanką
+2|WINDA|stoi między piętrami
+2|WINDA|numerek na siódmym
+2|SZAFA|kochanek marznie w niej
+2|SZAFA|„kto tam? nikt”
+2|SZAFA|wypadł z niej sąsiad
+2|AFTER|impreza po imprezie
+2|AFTER|świt i obce mieszkanie
+2|ROSÓŁ|rozbiera się do niego
+2|ROSÓŁ|na kaca, od teściowej
+2|KEFIR|na kaca, duszkiem
+2|ŻUREK|z jajkiem, po weselu
+2|SEDES|przytulany po imprezie
+2|SEDES|ratuje pijanego
+2|KIBEL|klubowy: pawie i numerki
+2|DILDO|wibrator bez baterii
+2|DILDO|zabawka z szuflady
+2|PUNKT|_ G, wciąż szukany
+2|PUNKT|_ G, mityczny
+2|SWING|taniec lub zamiana żon
+2|SATYR|goni nimfy po lesie
+2|SATYR|pół kozioł, pół świntuch
+2|NIMFY|satyr je goni
+2|NIMFY|nago w leśnym stawie
+2|WENUS|naga, w muszli
+2|WENUS|półnaga, z Milo
+2|OBCAS|stuka nad ranem
+2|OBCAS|wbity w plecy uległego
+2|JĄDRA|atomów i panów
+2|FACET|myśli o jednym
+2|FACET|w skarpetkach pod kołdrą
+2|KOGUT|jeden, a kur dwadzieścia
+2|KLACZ|ogier za nią szaleje
+2|BASEN|majtki na dnie
+2|BASEN|w nim golasy o północy
+2|SAUNA|bez ręcznika, bez wstydu
+2|SAUNA|golasy na deskach
+2|HAMAK|seks dla zaawansowanych
+2|HAMAK|dwoje i nagle na ziemi
+2|WYDMY|za nimi nudyści
+2|TOAST|za zdrowie pięknych pań
+2|TOAST|„za tych, co pod stołem”
+2|PIJAK|śpiewa eks pod oknem
+2|PIJAK|wraca zygzakiem
+2|WELON|na panieńskim, sprośny
+2|WELON|rano na lampie w hotelu
+2|ALIBI|„byłem u kolegi”
+2|ALIBI|kumpel je da żonie
+2|ZGODA|najlepsza w łóżku
+2|ZGODA|obu stron, zanim zaczną
+2|SCENA|zazdrości
+2|SCENA|łóżkowa w filmie
+2|SCENA|goła aktorka i brawa
+2|FILTR|piękna tylko na fotce
+2|HASŁO|„ananas”, czyli stop
+2|VEGAS|co było, tam zostaje
+2|VEGAS|ślub po pijaku
+2|VEGAS|kasyno, striptiz, ślub
+2|IBIZA|piana, DJ i golizna
+2|ROUGE|Moulin _
+2|KOŚCI|do gry: „całuj”, „szyja”
+2|HOJNY|napiwek za taniec
+2|CIĄŻA|pamiątka z wakacji
+2|CIĄŻA|pękła gumka
+2|KUFEL|po siódmym widzi dwa
+2|SŁUGA|pani z pejczem go ma
+2|NAGIE|ramiona, zdjęcia, prawdy
+2|NAGIE|_ kąpiele o północy
+2|NAGUS|na plaży w Chałupach
+2|GOLAS|w listku figowym
+2|GOLAS|przebiegł przez boisko
+2|GOLAS|w saunie to norma
+2|GOŁEJ|na _ skórze jedwab
+2|OBCEJ|budzi się w _ sypialni
+2|BOSKI|tors
+2|BOSKI|_ tyłek
+2|BOSKA|w tej bieliźnie jest _
+2|CHĘCI|na seks brak
+2|CIUCH|mój _ na twojej podłodze
+2|CUDZA|żona zawsze ładniejsza
+2|CUDZE|łóżko, własny wstyd
+2|CZUŁE|_ słówka
+2|CZUŁE|punkty: ucho, kark
+2|DZIKA|rozkosz
+2|DZIKA|w łóżku jak pantera
+2|DZIKI|seks na stole
+2|DZIKI|taniec na barze
+2|FUTRO|na gołe ciało
+2|FUTRO|pod nim tylko stringi
+2|GROZA|teściowa w sypialni
+2|JURNY|staropolski ogier
+2|JURNY|stary, ale jeszcze może
+2|KARNY|_ klaps od pani
+2|KOLAN|do _ tej kiecce daleko
+2|KROCZE|uwierają je dżinsy
+2|KUMPEL|kryje go przed żoną
+2|LALKA|dmuchana
+2|LALKA|z sex shopu
+2|LEDWO|mini _ zakrywa pupę
+2|LEŻAŁ|_ goły i czekał
+2|MIĘTA|czuć ją do kogoś
+2|MISIO|„_, chodź do łóżka”
+2|MOCNO|_ trzymaj mnie za biodra
+2|MOCNO|„jeszcze _!” sapie
+2|MŁODY|_ kochanek starszej pani
+2|MŁODA|_ para znika przed północą
+2|MUZYK|groupie czeka na niego
+2|NIŻEJ|„jeszcze _”, szepcze
+2|NIŻEJ|_, tam gdzie bikini
+2|NOCNA|_ zmiana w sypialni
+2|NOCNE|igraszki
+2|NOCNE|miasto: neony i szpilki
+2|NÓŻKA|zaczepia pod stołem
+2|NÓŻKA|w kabaretce
+2|NÓŻKI|w pończochach
+2|OCZKO|puszczone z baru
+2|OCZKO|w pończosze po randce
+2|ODLOT|orgazm
+2|ODLOT|po trzech tequilach
+2|OKRES|„spóźnia mi się”, panika
+2|OKRES|„mam _”, wymówka
+2|OSTRA|jazda w sypialni
+2|OSTRA|w łóżku, w pracy cicha
+2|OSTRE|zabawy w lochu
+2|OSTRO|w łóżku
+2|OSTRO|i bez trzymanki
+2|PANNA|młoda ucieka z drużbą
+2|PANNA|na wieczorze z welonem
+2|PASEK|rozpina go zębami
+2|PASEK|od spodni, w roli pejcza
+2|PARKA|całuje się w tramwaju
+2|PARTY|toga i winogrona
+2|PARTY|piżama _
+2|PĘPEK|wódka z niego
+2|PĘPEK|kropla tequili w nim
+2|PIANA|w wannie, pod nią nago
+2|PIANA|w klubie na Ibizie
+2|PIERŚ|wyskoczyła z bikini
+2|PIERŚ|w jego dłoni
+2|PIĘTA|drapie łydkę pod kołdrą
+2|PIŻMO|zapach żądzy
+2|PLECY|podrapane po nocy
+2|PLECY|olejek i jego dłonie
+2|PLECY|gołe aż do pośladków
+2|PRAWO|przesuń w _: podoba się
+2|PUDEL|podstarzały amant
+2|PUPKA|do klepania
+2|RANEK|„jak ty masz na imię?”
+2|RANEK|po upojnej nocy
+2|RAZEM|_ pod prysznicem
+2|RAZEM|dojść na szczyt
+2|RZĘSY|trzepocze nimi w barze
+2|RZĘSY|sztuczne na poduszce
+2|SKOKI|w bok
+2|SŁOMA|we włosach po stodole
+2|SMYCZ|w dłoni dominy
+2|SMYCZ|prowadzi na niej pana
+2|SPADŁ|_ ręcznik, ups
+2|SPADŁ|z łóżka w trakcie
+2|STARY|_ mąż, młody kochanek
+2|STARY|„mój _ wyjechał, wpadaj”
+2|SUTEK|kolczyk w nim
+2|SUTKI|sterczą na mrozie
+2|SUWAK|powoli w dół po plecach
+2|SUWAK|zaciął się w kroku
+2|SYPIA|_ z szefem
+2|SYPIA|ona _ nago
+2|SZAŁU|„nie było _”, mówi rano
+2|SZYBA|zaparowana w aucie
+2|SZYBA|odbita na niej dłoń
+2|ŚMIAŁ|_ się, gdy zdjęła mu slipy
+2|TALIA|obejmuje ją w tańcu
+2|TALIA|gorset ją ściska
+2|TALIA|osy
+2|TANIE|wino i drogie błędy
+2|TERAZ|„_, tutaj, na stole!”
+2|TERAZ|_ ty na górze
+2|TKNIJ|„_ mnie, a krzyknę”
+2|TRIKI|łóżkowe
+2|UCIEC|_ przez okno od kochanki
+2|UCIEC|_ rano na palcach
+2|UDAJE|_ orgazm
+2|UDAJE|_, że śpi
+2|UDAŁO|_ się go obudzić drugi raz
+2|UKŁAD|przyjaciele z bonusem
+2|UKŁAD|bez zobowiązań
+2|UPITY|_ szczęściem i winem
+2|UPITY|świadek na weselu
+2|UPIŁA|_ się i napisała do eks
+2|WCIĄŻ|_ mi mało!
+2|WIDOK|jego bez koszulki
+2|WIGOR|wraca po viagrze
+2|WOLNE|„jest tu _?” przy barze
+2|WOLNE|związki: każdy z każdym
+2|WOLNO|_ rozpina jej guziki
+2|WOLNO|„tu _ palić po seksie?”
+2|WOLNY|taniec, ręce coraz niżej
+2|WOLNY|„jestem _”, kłamie
+2|WPADA|_ do niej, gdy mąż w pracy
+2|WSTAŁ|z jej łóżka o świcie
+2|WSTAŁ|on nie, więc viagra
+2|WSTYD|_ się przyznać, z kim
+2|WSTYD|zostawiła go w szatni
+2|WSTYD|przeszedł po winie
+2|ZARAZ|„_ kończę”, mruknął
+2|ZIEWA|w trakcie, brak iskry
+2|ZMYSŁ|szósty: żona wie
+2|ZNAKI|malinki na szyi
+2|ŻONKA|„moja _ nic nie wie”
+2|ORGAZM|udawany, podwójny, żaden
+2|ORGAZM|finał, o który walczą
+2|ORGAZM|krzyk i drżące nogi
+2|ORGAZM|„mała śmierć” Francuzów
+2|KONDOM|w aptece kupiony szeptem
+2|KONDOM|gumka z apteki
+2|KONDOM|parasolka dla niego
+2|VIAGRA|niebieska pomoc pana
+2|VIAGRA|dziadek po niej szaleje
+2|VIAGRA|tabletka przed randką
+2|LATEKS|z talkiem się wciąga
+2|LATEKS|strój dominy, skrzypi
+2|DOMINA|rozkazuje w lateksie
+2|DOMINA|„na kolana!” i pejcz
+2|DOMINA|bije i jej płacą
+2|OBROŻA|nosi ją uległy
+2|OBROŻA|z ćwiekami, nie dla psa
+2|OPASKA|zasłania oczy w łóżku
+2|SZNURY|węzły na nagim ciele
+2|KNEBEL|w lochu ma być cicho
+2|FETYSZ|stopy, lateks, pończochy
+2|FETYSZ|kręcą go kozaki
+2|TANTRA|seks bez pośpiechu
+2|TANTRA|godzinami, z oddechem
+2|LIBIDO|apetyt na seks
+2|LIBIDO|rośnie po ostrygach
+2|LIBIDO|zero po nocnej zmianie
+2|ZDRADA|SMS odczytany przez żonę
+2|ZDRADA|„to nic nie znaczyło”
+2|ZDRADA|w delegacji, na boku
+2|ROMANS|z szefem, całe biuro wie
+2|ROMANS|sanatoryjny
+2|ROMANS|schadzki, SMS-y, wstyd
+2|ROGACZ|ostatni się dowie
+2|ROGACZ|żona ma kochanka
+2|ŻONATY|a na Tinderze singiel
+2|ŻONATY|„to skomplikowane”
+2|ŻONATY|chowa obrączkę w barze
+2|ROZWÓD|szminka na koszuli
+2|ROZWÓD|przez Tindera męża
+2|WESELE|disco polo i stodoła
+2|WESELE|świadek znika z druhną
+2|DRUHNA|świadek ją podrywa
+2|DRUHNA|znika ze świadkiem
+2|DRUŻBA|pijany, śpi pod stołem
+2|DRUŻBA|podrywa druhny
+2|BARMAN|zna wszystkie grzechy
+2|BARMAN|polewa i słucha o eks
+2|KELNER|dyskretny, zna kochanki
+2|TRENER|spocona klata i „dawaj!”
+2|TRENER|personalny, bardzo
+2|TURNUS|dwa tygodnie romansu
+2|KURORT|dancing i cudze żony
+2|MELANŻ|trzy dni bez snu
+2|MELANŻ|kac będzie do środy
+2|PIJANY|„kocham cię, stary!”
+2|PIJANY|dzwoni do eks
+2|PIJANY|całuje się z latarnią
+2|TRUNKI|po nich śmielej
+2|MOJITO|mięta, rum i amory
+2|WHISKY|samotnik przy barze
+2|WHISKY|szorstki facet i lód
+2|KONIAK|kominek i starszy pan
+2|BIMBER|z piwnicy, zwala z nóg
+2|BIMBER|ślepną po nim wujkowie
+2|GORZKO|krzyczą na weselu
+2|GORZKO|„_, _!” i całus młodych
+2|PIŻAMA|flanelowa, koniec uczuć
+2|PIŻAMA|w misie, zabija nastrój
+2|KOŁDRA|dwie głowy i chichot
+2|KOŁDRA|faluje rytmicznie
+2|ŚWIECE|nastrój, wosk, klapsy
+2|PŁATKI|róż na pościeli
+2|BUKIET|„przepraszam za Kasię”
+2|SCHODY|nie doszli do sypialni
+2|PRALKA|wibruje, siadła na niej
+2|KANAPA|śpi na niej za karę
+2|KANAPA|rozkładana, skrzypiąca
+2|NAMIOT|cienkie ścianki, jęki
+2|NAMIOT|pod kołdrą rano, u pana
+2|ŚPIWÓR|jeden na dwoje
+2|ŚPIWÓR|ciasno, nago, ciepło
+2|KAMERA|w sypialni, dla pary
+2|SELFIE|w bieliźnie
+2|TINDER|w prawo i randka
+2|TINDER|w lewo: łysy z rybą
+2|TINDER|fotki z siłowni i z psem
+2|SPRINT|trzy minuty i po
+2|SPRINT|w łóżku nie jest zaletą
+2|SZCZYT|wspólny, pod kołdrą
+2|SZCZYT|osiągają go razem
+2|SZCZYT|„jeszcze chwila i _”
+2|ORALNY|seks
+2|GRZECH|w szpilkach
+2|GRZECH|„z tobą każdy _ smakuje”
+2|GRZECH|nieczystości, szóste
+2|GRZECH|tyłek: _ nie spojrzeć
+2|POKUSA|w czerwonych szpilkach
+2|POKUSA|kolega bez koszuli
+2|POKUSA|szampan i pusty pokój
+2|DIABEŁ|szepcze: „zdejmij to”
+2|DIABEŁ|w spódnicy
+2|PIEKŁO|gorąco jak w sypialni
+2|ZAPACH|jego koszuli po nocy
+2|ZAPACH|obcych perfum na szyi
+2|BIODRO|w jego dłoni w tańcu
+2|BIODRO|podwiązka tuż pod nim
+2|BIODRA|kręcą się w salsie
+2|BIODRA|chwyta ją za nie
+2|KOLANO|na nim siada sekretarka
+2|KOLANO|ręka na nim w kinie
+2|POCHWA|na miecz, i nie tylko
+2|PRĄCIE|członek w podręczniku
+2|MAJTKI|w panterkę
+2|MAJTKI|koronkowe, na randkę
+2|MAJTKI|wypadły mu z kieszeni
+2|MAJTKI|babcine, zero romansu
+2|STANIK|zapomniała go u niego
+2|STANIK|rozpina go trzy minuty
+2|STANIK|fruwa po sypialni
+2|GORSET|ściśnięty, że brak tchu
+2|GORSET|fiszbiny i sznurki
+2|BIKINI|dwa skrawki na plaży
+2|BIKINI|zgubione w fali
+2|BIKINI|trójkąciki na sznurkach
+2|SZORTY|pół pośladka na wierzchu
+2|DŻINSY|leżąc je wciąga
+2|DŻINSY|obcisłe na tyłku
+2|PUSHUP|stanik, który oszukuje
+2|DEKOLT|gubi się w nim wzrok
+2|DEKOLT|do pępka, na galę
+2|DEKOLT|oczy są wyżej, kolego
+2|TATUAŻ|imię byłej na pośladku
+2|TATUAŻ|nad pośladkami, motyl
+2|TATUAŻ|po pijaku, w Vegas
+2|RANDKA|w ciemno, a on łysy
+2|RANDKA|kino, wino, taksówka
+2|RANDKA|„u mnie czy u ciebie?”
+2|PODRYW|„masz piękne oczy”
+2|PODRYW|na psa, na dziecko
+2|NUMERY|zmyślone na serwetkach
+2|CIACHO|do schrupania, z siłowni
+2|CIACHO|niezłe z tego ratownika
+2|SAMIEC|alfa
+2|SAMIEC|modliszki, ginie po
+2|SAMICA|modliszki: zjada go po
+2|BYCZEK|pieszczotliwie o nim
+2|MISIEK|„_, zgaś światło”
+2|MISIEK|włochaty, do tulenia
+2|KOCICA|dojrzała, na łowach
+2|KOCICA|wbija pazury w plecy
+2|KOCICA|„_ z bloku obok”
+2|MYSZKA|łóżkowe imię żony
+2|KRÓLIK|rekordzista w amorach
+2|BONOBO|małpa, seks na powitanie
+2|ŚLIMAK|sam sobie pan i pani
+2|TRUTEŃ|kochanek królowej ula
+2|TRUTEŃ|umiera po miłości
+2|EUNUCH|pilnuje haremu
+2|EUNUCH|bez jąder wśród stu żon
+2|SUŁTAN|„którą dziś wybrać?”
+2|SUŁTAN|sto żon i ból głowy
+2|GEJSZA|parzy herbatę w kimonie
+2|BACHUS|patron orgii i wina
+2|BACHUS|pijany bóg, winogrona
+2|SODOMA|miasto grzechu z Biblii
+2|GOMORA|druga po Sodomie
+2|ASCETA|zero seksu i wina
+2|FOTKI|„usuń te _ z Ibizy!”
+2|WPADKA|dziecko z przypadku
+2|WPADKA|„okres się spóźnia”
+2|UROLOG|pan bez spodni u niego
+2|UROLOG|facet się go boi
+2|HIPISI|wolna miłość i kwiaty
+2|KOMUNA|hipisi, wspólne łóżko
+2|KANKAN|nogi w górę, falbanki
+2|KANKAN|błyska bielizna w Paryżu
+2|MOULIN|_ Rouge, kankan
+2|NUDZI|się w łóżku z mężem
+2|DUBLER|pośladków aktora
+2|BUZIAK|w policzek? szkoda ust
+2|BUZIAK|na dobranoc i nie tylko
+2|MIZIAĆ|_ za uszkiem i niżej
+2|LIZAĆ|loda i patrzeć w oczy
+2|DRAPAĆ|_ po plecach z rozkoszy
+2|GRYŹĆ|w ucho, czule
+2|GRYŹĆ|_ poduszkę, by nie krzyczeć
+2|JĘCZEĆ|za ścianą, co noc
+2|KOCHAĆ|_ się na stole
+2|KOCHAĆ|_ się, dopóki dzieci śpią
+2|BZYKAĆ|jak komar, też w łóżku
+2|OCHOTA|w Warszawie i na seks
+2|WSTYDU|bez _ na plaży nudystów
+2|UPOJNA|noc
+2|UPOJNY|wieczór we dwoje
+2|GORĄCA|noc bez snu
+2|GORĄCA|linia, szept za opłatą
+2|GORĄCY|ale żonaty Latynos
+2|ROZKAZ|„klęknij!” w lochu
+2|SŁODKI|uśmiech i podwójne życie
+2|SŁODKA|zemsta: z jego bratem
+2|SZALEĆ|_ do rana
+2|SZALEĆ|_ w łóżku i na parkiecie
+2|TAŃCZY|_ na barze bez bluzki
+2|TAŃCZY|topless w klatce
+2|TANIEC|na kolanach klienta
+2|TANIEC|brzucha
+2|TANIEC|na rurze
+2|WIRUJE|stanik nad głową
+2|ZERWAĆ|_ z niej ubranie
+2|ZERWAĆ|_ guziki w pośpiechu
+2|ZABAWY|dla dorosłych, z batem
+2|OLEJEK|na plecy, potem niżej
+2|OLEJEK|śliska sprawa
+2|OLIWKA|na ciało, nie do martini
+2|OSTRYG|dwanaście _ i śniadanie
+2|RÓZGA|w dłoni surowej pani
+2|KLUCZE|do cudzego mieszkania
+2|KLUCZE|od kajdanek zginęły
+2|KRAWAT|wiąże nim jej dłonie
+2|KRAWAT|na klamce: „nie wchodź”
+2|SZELKI|na gołą klatę
+2|SZARFA|panny młodej, panieński
+2|WUJEK|tańczy z każdą druhną
+2|ZMYSŁY|szaleją przy niej
+2|ZMYSŁY|postradał je dla niej
+2|ŻIGOLO|płatny przystojniak
+2|ŻIGOLO|pachnący, za pieniądze
+2|GOLONE|nogi i nie tylko
+2|GOLIĆ|się tam na dole
+2|ZAROST|drapie przy całowaniu
+2|SMYRAĆ|piórkiem po brzuchu
+2|PIÓRKO|łaskocze nagie plecy
+2|BLUZKA|mokra, prześwituje
+2|BLUZKA|rozpięta o guzik za dużo
+2|GUZIKI|jej bluzki strzelają
+2|MOKRA|_ koszulka
+2|MOKRA|włoska pod prysznicem
+2|MOKRY|sen
+2|MOKRY|_ podkoszulek, konkurs
+2|MOKRO|i gorąco
+2|WSTĘP|tylko od 18 lat
+2|WSTĘP|panie gratis
+2|KLIENT|przy rurze, z banknotem
+2|BURDEL|dom z czerwoną lampą
+2|BURDEL|madame i jej panienki
+2|KARESY|dawne pieszczoty
+2|AMANTA|gra _, a w domu żona
+2|GACH|cudzej żony, w szafie
+2|ŁÓŻKU|dobry w _
+2|ŁÓŻKU|w _ się godzą
+2|SEKRET|sypialni
+2|SEKRET|zna go tylko kochanka
+2|SYPIAĆ|_ z szefem
+2|SYPIAĆ|_ osobno po kłótni
+2|ŚPIOCH|po seksie od razu
+2|ZEMSTA|seks z jego kumplem
+2|WZROK|zjeżdża na dekolt
+2|WZROK|rozbiera nim barmankę
+2|ZGADŁ|_, że bez majtek
+2|ŻYCIE|nocne
+2|ŻYCIE|podwójne, z kochanką
+2|ŻARTY|świńskie, przy wódce
+2|WIBRUJE|w szufladzie, wstyd
+2|STRINGI|nitka między pośladkami
+2|STRINGI|wystają znad dżinsów
+2|STRINGI|ze sznurka, na lampie
+2|SZPILKI|na sobie w łóżku
+2|SZPILKI|12 centymetrów, auć
+2|SZPILKI|w ręku o świcie
+2|TOPLESS|opala się bez góry
+2|TOPLESS|kelnerka w tym klubie
+2|SEKSBOMBA|kształty, że hej
+2|SEKSBOMBA|blond, czerwona szminka
+2|SEKSOWNA|w małej czarnej
+2|SEKSOWNA|w jego za dużej koszuli
+2|SEKSOWNY|strażak z kalendarza
+2|SEKSOWNY|głos w słuchawce
+2|SEKSOWNE|body z koronki
+2|SEKSAPIL|„to coś” w spojrzeniu
+2|EROTYKA|nocne pasmo z lat 90.
+2|EROTYKA|scena pod prysznicem
+2|EROTYCZNY|masaż z olejkiem
+2|EROTYCZNY|sen z szefem
+2|EROTOMAN|myśli o jednym
+2|EROTOMAN|zna każdy sex shop
+2|EREKCJA|poranna
+2|EREKCJA|po tabletce, na godziny
+2|EREKCJA|„to telefon w kieszeni”
+2|IMPOTENT|viagra mu pomaga
+2|STOSUNEK|przerywany
+2|PREZERWATYWA|parasolka dla pana
+2|PREZERWATYWA|w portfelu od 2009
+2|LUBRYKANT|poślizg w tubce
+2|LUBRYKANT|ułatwia wejście w temat
+2|WIBRATOR|przyjaciel na baterie
+2|WIBRATOR|brzęczy w szufladzie
+2|WIBRATOR|nie chrapie, nie zdradza
+2|SEXSHOP|sklep z wibratorami
+2|KAMASUTRA|akrobacje z Indii
+2|KAMASUTRA|zakwasy gwarantowane
+2|MISJONARSKA|klasyczna, pan na górze
+2|DOMINACJA|pani z pejczem rządzi
+2|ULEGŁOŚĆ|klęczy i prosi o więcej
+2|ULEGŁA|klęczy i czeka na rozkaz
+2|MASOCHISTA|„uderz mnie, błagam”
+2|SADYSTA|na prośbę o ból: „nie”
+2|NUDYŚCI|turyści bez walizek
+2|NUDYŚCI|golasy za wydmą
+2|NATURYSTA|opala wszystko
+2|GOLIZNA|wujek zgłaśnia telewizor
+2|GOLIZNA|po 23:00 w telewizji
+2|PŁCIOWY|popęd lub akt
+2|ZMYSŁOWY|szept, taniec, zapach
+2|ZMYSŁOWA|w czerwonej halce
+2|NAMIĘTNY|kochanek, żaden mąż
+2|NAMIĘTNE|tango i pocałunki
+2|NAMIĘTNIE|całują się w bramie
+2|ROZPUSTA|Sodoma i Gomora
+2|ROZPUSTA|wino, kobiety i śpiew
+2|ROZPUSTNICA|co noc inny
+2|ROZPUSTNIK|co noc inna
+2|BACHANALIA|orgie ku czci boga wina
+2|AFRODYTA|wyszła naga z piany
+2|AFRODYTA|bogini miłości, naga
+2|KLEOPATRA|kąpała się nago w mleku
+3|MESALINA|rozpustna cesarzowa
+3|DEKAMERON|frywolne nowele z Włoch
+2|LOWELAS|uwodziciel w apaszce
+2|ŻIGOLAK|tańczy z paniami za kasę
+2|KURTYZANA|dama z jedwabną pościelą
+2|KURTYZANA|droga przyjaciółka króla
+3|ODALISKA|leży naga u Ingresa
+3|OLIMPIA|naga u Maneta
+2|MODELKA|pozuje nago malarzowi
+2|MODELKA|bielizna, wiatrak, flesz
+2|TANCERKA|wije się na rurze
+2|TANCERKA|brzucha
+2|TANCERZ|muszka i nic więcej
+2|STRIPTIZERKA|rozbiera się zawodowo
+2|STRIPTIZER|strażak tylko z nazwy
+2|STRIPTIZER|wyskoczył z tortu
+2|STRIPTIZ|domowy, dla męża
+2|STRIPTIZ|rura, muzyka i napiwki
+2|CHIPPENDALE|mucha, mankiety i slipy
+2|MONOKINI|strój tylko z dołem
+2|KOLCZYK|w pępku lub… niżej
+2|KOLCZYK|w sutku
+2|PIERCING|metal w sutku
+2|DEPILACJA|wosk i łzy
+2|DEPILACJA|bikini, wosk, wrzask
+2|SOLARIUM|opala i pośladki
+2|OPALENIZNA|bez śladu po staniku
+2|SILIKON|w biuście i uszczelce
+2|IMPLANT|większy biust na raty
+2|MISECZKA|A, B, C lub pełne D
+2|FISZBIN|podtrzymuje biust
+2|FISZBIN|ze stanika, kłuje
+2|RAMIĄCZKO|opada i kusi
+2|RAMIĄCZKO|zsuwa się samo, akurat
+2|HAFTECZKA|ostatnia przeszkoda
+2|FARTUSZEK|jedyny strój w kuchni
+2|FARTUSZEK|pokojówki w sypialni
+2|KABARETKI|nogi w siatce
+2|RAJSTOPY|z oczkiem po randce
+2|RAJSTOPY|zdjął je zębami
+2|POŃCZOCHY|samonośne, na rocznicę
+2|SZPILKA|obcas na jego plecach
+2|KOZACZKI|do uda, skórzane
+2|MASAŻYSTA|zna ją od pleców
+2|MASAŻYSTA|dłonie, olejek, półmrok
+2|MASAŻYSTKA|„proszę się rozebrać”
+2|PRZYSTOJNIAK|ciacho z sąsiedztwa
+2|PRZYSTOJNIAK|ratownik, tłum pań
+2|PRZYSTOJNY|a obrączkę chowa
+2|MIĘŚNIAK|z siłowni, bez koszulki
+2|TYGRYSEK|warczy pod kołdrą
+2|TYGRYSEK|jej łóżkowy „drapieżnik”
+2|PTASZEK|w slipach albo w klatce
+2|KLEJNOTY|rodzinne, w bokserkach
+2|INTERES|w spodniach albo w banku
+2|PRZYRODZENIE|„skarb” pana, elegancko
+2|MĘSKOŚĆ|duma w spodniach
+2|ROZMIAR|podobno się nie liczy
+2|TECHNIKA|ważniejsza niż rozmiar
+2|CENTYMETR|jednostka przechwałek
+2|LINIJKA|„zmierz, zobaczysz”
+2|PRZECHWAŁKA|„mam dwadzieścia”
+2|DEBIUT|pierwszy raz
+2|PRAWICZEK|czterdziestoletni _
+2|DZIEWICTWO|traci się je raz
+2|DZIEWICA|pas cnoty i brak klucza
+2|KOKTAJL|Sex on the Beach
+2|TEQUILA|sól, cytryna i pępek
+2|TEQUILA|po niej tańczy na stole
+2|SZAMPAN|pity z pantofelka
+2|SZAMPAN|leje się po dekolcie
+2|PROSECCO|bąbelki na panieńskim
+2|NALEWKA|babcina, zwala z nóg
+2|KIELISZEK|o jeden za daleko
+2|KOLEJKA|barman nalewa wszystkim
+2|BRUDERSZAFT|pod rękę, do dna i całus
+2|OCZEPINY|północ, welon i wódka
+2|PODWIĄZKA|zdejmuje ją zębami
+2|PODWIĄZKA|pan młody szuka jej
+2|PROMILE|szumią po weselu
+2|ALKOMAT|dmucha rano po weselu
+2|TRZEŹWY|jedyny taki na weselu
+2|TRZEŹWY|kierowca wśród pijanych
+2|BARMANKA|dostaje numery telefonów
+2|BARMANKA|napiwki za uśmiech
+2|BRAMKARZ|„pan nie, panie tak”
+2|SELEKCJONER|dres u niego nie wejdzie
+2|DYSKOTEKA|macanki i stroboskop
+2|PARKIET|biodro w biodro
+2|KARAOKE|pijany chór
+2|PANIEŃSKI|welon, szarfa, strażak
+2|KAWALERSKI|striptiz i kac
+2|KOLACJA|ze śniadaniem w cenie
+2|ŚNIADANIE|po udanej randce
+2|ŚNIADANIE|ona w jego koszuli
+2|JAJECZNICA|rano, dla nieznajomej
+2|POŚCIEL|jedwabna, do zmięcia
+2|POŚCIEL|pachnie wczorajszą nocą
+2|PODUSZKA|gryziona, by było cicho
+2|PODUSZKA|szminka i tusz na niej
+2|MATERAC|pamięta więcej niż ty
+2|MATERAC|testują go we dwoje
+2|SPRĘŻYNA|skrzypi w rytmie
+2|SPRĘŻYNY|sąsiad słyszy je co noc
+2|WEZGŁOWIE|stuka w ścianę
+2|WEZGŁOWIE|przykuty do niego
+2|PARAPET|widok i dwoje na nim
+2|BLAT|kuchenny, nie do obiadu
+2|KUCHNIA|fartuszek i nic więcej
+2|KUCHNIA|stół zniósł wszystko
+2|SAMOCHÓD|kołysze się na parkingu
+2|PARKING|zaparowane szyby
+2|STODOŁA|po weselu, w sianie
+2|JEZIORO|kąpiel nago o północy
+2|JACUZZI|bąbelki i kolano obok
+2|RĘCZNIK|jedyne, co ma na sobie
+2|RĘCZNIK|spadł przy kurierze
+2|SZATNIA|męska: przechwałki
+2|PRYSZNIC|ciasno, mokro, we dwoje
+2|SYPIALNIA|dzieci śpią, wreszcie
+2|GARSONIERA|gniazdko na schadzki
+2|KŁAMSTWO|„mam dużo pracy”
+2|KŁAMSTWO|„jesteś moim pierwszym”
+2|DELEGACJA|obrączka w kieszeni
+2|DELEGACJA|dwa łóżka, używane jedno
+2|OBRĄCZKA|zdejmuje ją w barze
+2|SZMINKA|dowód na kołnierzu
+2|SZMINKA|na kieliszku i na szyi
+2|DETEKTYW|śledzi niewiernego męża
+2|WIERNOŚĆ|aż do drugiej wódki
+2|NIEWIERNA|żona, listonosz wie
+2|KOCHANKA|w czerwieni, zna hotele
+2|KOCHANEK|wieje przez balkon
+2|KOCHANEK|śpi, gdy mąż w pracy
+2|KOCHANICA|_ Francuza
+2|SĄSIADKA|chodzi w szlafroku
+2|SĄSIADKA|„pożyczy pan cukier?”
+2|SĄSIAD|puka w ścianę o drugiej
+2|SĄSIAD|zna jej wszystkie „och”
+2|HYDRAULIK|bohater starych pornosów
+2|LISTONOSZ|dzwoni zawsze dwa razy
+2|LISTONOSZ|dzieci podobne do niego
+2|GAJOWY|kochanek lady Chatterley
+2|CELIBAT|życie bez seksu
+2|ABSTYNENT|nudzi się na weselu
+2|POST|bez mięsa i bez figli
+2|ZAZDROŚĆ|czyta mu SMS-y
+2|MIGRENA|wymówka na wieczór
+2|WYMÓWKA|„boli mnie głowa”
+2|FOCH|karą jest sofa
+2|FOCH|„nic mi nie jest”
+2|SZLABAN|na seks po kłótni
+2|TEŚCIOWA|śpi za ścianą, ciszej!
+2|TEŚCIOWA|„kiedy wnuki?”
+2|TEŚCIOWA|wchodzi bez pukania
+2|SEKSTING|pikantne SMS-y
+2|SEKSTELEFON|szept, płatny za minutę
+2|KAMERKA|randka bez ubrań w sieci
+2|ZDJĘCIE|wysłała nie temu
+2|PROFIL|„wolny, 185, szczupły”
+2|GHOSTING|zniknął po randce
+2|SINGIEL|Tinder, pizza, kot
+2|SINGIELKA|wino, kot i Tinder
+2|ZGON|sen pod stołem po wódce
+2|FAZA|pijany ma dobrą
+2|OCIERANIE|reggaeton w klubie
+2|BAJERANT|„aniele, nie bolało?”
+2|KOMPLEMENT|„piękne oczy”, do biustu
+3|SHIBARI|sztuka wiązania ciał
+2|PEJCZYK|w torebce, na wszelki
+2|KAJDANKI|klucz zgubiony, wstyd
+2|KAJDANKI|z futerkiem, do sypialni
+2|WOSKOWANIE|bikini, auć
+3|EMMANUELLE|erotyk z 1974 roku
+2|PLAYBOY|królik z muszką
+2|PLAYBOY|„czytam dla wywiadów”
+3|PLAYMATE|rozkładówka miesiąca
+2|ROZKŁADÓWKA|naga w środku gazety
+3|HUSTLER|ostrzejszy od Playboya
+2|CASANOVA|kochanek z Wenecji
+3|PORNOGRAFIA|powieść Gombrowicza
+2|PORNOGRAFIA|na taśmach VHS taty
+3|NIENASYCENIE|powieść Witkacego
+2|ŚWIERSZCZYK|różowy, pod materacem
+2|ŚWIERSZCZYK|gazetka z golizną
+2|SEKSMISJA|Maks i Albert wśród pań
+2|NUMEREK|w szatni lub w windzie
+2|NUMEREK|szybki, przed pracą
+2|BZYKANIE|komara i sąsiadów
+2|FIKOŁKI|pod kołdrą
+2|IGRASZKI|przed właściwym
+2|MIZIANIE|za uchem i niżej
+2|MACANKI|w ostatnim rzędzie
+2|LIZANIE|loda i nie tylko
+2|DOGADZAĆ|spełniać zachcianki
+2|DMUCHAĆ|balonik po weselu
+2|DMUCHANA|lala bez humorów
+2|PIESZCZOTA|delikatna, za uchem
+2|PIESZCZOTY|gra wstępna
+2|PIESZCZOTY|opuszki, usta, szept
+2|MRUCZEĆ|jak kotka pod dłonią
+2|KRZYCZEĆ|z rozkoszy o trzeciej
+2|CAŁOWAĆ|z języczkiem
+2|CAŁOWAĆ|w kark, od tyłu
+2|POCAŁUNEK|francuski
+2|POCAŁUNEK|w szyję, miękną kolana
+2|ROZEBRAĆ|się do rosołu
+2|ROZBIERAĆ|wzrokiem
+2|ROZBIERANY|poker
+2|UWODZIĆ|spojrzeniem znad drinka
+2|UWODZICIEL|kwiaty, wino, hotel
+2|PODNIECAĆ|rozpalać zmysły
+2|PODNIECENIE|szybki oddech i dreszcz
+2|PODNIECONY|gotowy, dzieci nie śpią
+2|GRZESZYĆ|myślą, mową i w łóżku
+2|ŚWINTUSZYĆ|mówić brzydko do ucha
+2|ŚWINTUSZEK|puszcza oko do babć
+2|ŚWINTUCH|śle dziwne zdjęcia
+2|ŚWINTUCH|lubi sprośne kawały
+2|CHRAPANIE|zabójca romantyzmu
+2|SKARPETY|jedyny strój w łóżku
+2|SKARPETA|w slipach, dla efektu
+2|KALESONY|koniec romantyzmu
+2|WAŁKI|na głowie, seks odwołany
+2|WATA|w staniku przed randką
+2|FEROMONY|wabią nosem
+2|HORMONY|buzują na wiosnę
+2|TESTOSTERON|brody, klaty i awantury
+2|WIOSNA|hormony i golizna
+2|SYLWESTER|całus z nieznajomym
+2|APASZKA|zawiązuje jej oczy
+2|KALENDARZ|gołe panie u mechanika
+2|KALENDARZ|strażacy bez koszulek
+2|MECHANIK|gołe panie na ścianie
+2|LEGINSY|nic nie ukryją
+2|MĘŻCZYZNA|„wiem, gdzie punkt G”
+2|CHŁOPAK|na noc, nie na życie
+2|DZIADEK|viagra i młoda żona
+2|MILIONER|brzydki, a modelka kocha
+2|SPONSOR|płaci za jej torebki
+2|UTRZYMANKA|on płaci za mieszkanie
+2|UTRZYMANEK|bogata pani płaci
+2|GINEKOLOG|zagląda, gdzie mąż
+2|SEKSUOLOG|doktor od łóżka
+2|SEKSUOLOG|„co u was w sypialni?”
+2|SEKSUOLOGIA|nauka o sprawach łóżka
+2|TERAPEUTA|małżeństwo na kozetce
+2|PIGUŁKA|dzień po
+2|PLEMNIK|wyścig do jajeczka
+2|PLEMNIK|jeden z milionów wygrywa
+2|JAJECZKO|czeka na plemnika
+2|PIELUCHA|skutek tamtej nocy
+2|NIEMOWLĘ|finał upojnej nocy
+2|BLIŹNIAKI|podwójna wpadka
+2|ŚCIANA|słyszy wszystko
+2|REŻYSER|„teraz scena łóżkowa”
+2|KASKADER|łóżkowy, z szafy w okno
+2|SPOWIEDŹ|„grzeszyłam w sianie”
+2|GRZESZNICA|wraca o świcie bez butów
+2|GRZESZNIK|co noc inna
+2|GRZESZNE|myśli o trenerze
+2|ANIOŁEK|za dnia, nocą diablica
+2|DIABLICA|różki, ogon i lateks
+2|CZYŚCIEC|między kolacją a łóżkiem
+2|KRÓLICZEK|uszy, ogonek i Playboy
+2|KRÓLIKI|robią to bez przerwy
+2|MODLISZKA|zjada go po wszystkim
+2|MODLISZKA|kochanka, po niej koniec
+2|SZTUKA|kochania wg Wisłockiej
+3|WISŁOCKA|„Sztuka kochania”
+2|KABARET|gołe nogi i szampan
+3|PIGALLE|czerwone neony Paryża
+3|REEPERBAHN|grzeszna ulica Hamburga
+2|AMSTERDAM|panie w witrynach
+2|CHAŁUPY|golasy z przeboju
+2|WOODSTOCK|błoto, golizna, gitary
+2|BUTELKA|kręci się, potem całus
+2|TWISTER|splątane ciała na macie
+3|LIMERYK|sprośny wierszyk
+2|SPROŚNY|żart po wódce
+2|SPROŚNE|SMS-y do żony szefa
+2|ŚWIŃSKI|kawał przy wódce
+2|BRZYDKIE|słowa lub kaczątko
+2|WULGARNY|język spod budki z piwem
+2|KOSMATE|myśli
+2|LUBIEŻNY|uśmiech satyra
+2|LUBIEŻNIK|staruch zerka na nogi
+2|ZBOCZENIEC|„_!” krzyczy staruszka
+2|ZBOCZUCH|myśli tylko o tym
+2|NAPIWEK|za gumką stringów
+2|DZIEWIĘĆ|sześćdziesiąt _, pozycja
+2|BALDACHIM|nad łożem dla dwojga
+2|BIELIZNA|leży w drodze do łóżka
+2|BIELIZNA|prześwituje na rocznicę
+2|BOKSERKI|w serduszka, od niej
+2|BOKSERKI|jego, a ona w nich śpi
+2|BIUSTONOSZ|trzyma dwa skarby
+2|BUDUAR|perfumy i peniuar
+2|CHĘTNY|zawsze, mówi jego profil
+2|CHĘTNA|na drinka i na więcej
+2|CZERWONE|światło w Amsterdamie
+2|CZERWONE|szpilki i wino
+2|DOJRZAŁA|kobieta, młody kochanek
+2|DOROSŁY|zobaczy film po 23:00
+2|DRESZCZE|od szeptu w ucho
+2|DRESZCZYK|od palców na plecach
+2|DZIEWCZYNA|z rozkładówki
+2|DZIEWCZYNA|na telefon
+2|ESKORTA|dama na wieczór, płatna
+2|EKSTAZA|„tak, tak, tak!”
+2|ELEKTRYK|wpadł, gdy męża nie było
+2|FLIRCIARZ|mruga do każdej
+2|FRYWOLNY|żart o hrabinie i lokaju
+2|FRYWOLNA|bielizna i rozmowa
+2|GOLENIE|nóg przed randką
+2|GWIZDY|na jej minispódniczkę
+2|HOTELOWY|romans i szlafrok
+2|IMPREZA|po niej cudzy płaszcz
+2|INTYMNY|żel
+2|INTYMNE|zwierzenia i zdjęcia
+2|JEDWABNY|szlafrok na gołe ciało
+2|JEDWABNE|prześcieradła i szept
+2|JĘDRNE|pośladki
+2|JĘDRNY|tyłek po przysiadach
+2|JĘZYCZEK|tańczy w pocałunku
+2|KĄPIEL|w pianie, we dwoje
+2|KOBIETA|fatalna
+2|KOBIETA|na górze, on nie narzeka
+2|KOBIETY|wino, _ i śpiew
+2|KONKUBINA|bez ślubu, z materacem
+2|KOKIETKA|trzepocze rzęsami
+2|KOSTIUM|pokojówki, na rocznicę
+2|KRĄGŁOŚCI|sukienka je opina
+2|KUSZĄCA|propozycja o północy
+2|KUSZENIE|Adama jabłkiem
+2|KUZYNKA|tak przedstawił kochankę
+2|ŁAZIENKA|zajęta, dwa głosy
+2|ŁAZIENKI|w klubie: kolejka i jęki
+2|ŁOWCZYNI|młodszych kochanków
+2|LOTNISKO|ostatni całus kochanki
+2|MAKIJAŻ|rozmazany po nocy
+2|MANDAT|za igraszki w parku
+2|MIŁOSNY|liścik w kieszeni męża
+2|MIŁOSNE|zapasy na dywanie
+2|MIŁOSTKA|krótki romansik
+2|NAGUSKI|na plaży za wydmą
+2|NARZEKA|„trzy minuty?!”
+2|NIEGRZECZNA|dostaje klapsa
+2|NIEGRZECZNA|w nocy, w biurze święta
+2|NIEZNAJOMA|leży obok, kto to?
+2|NIEZNAJOMY|w jej łóżku o świcie
+2|NOCLEG|jeden pokój, jedno łóżko
+2|OBCISŁE|spodnie rockmana
+2|OBCISŁA|sukienka bez bielizny
+2|OBNAŻONY|na scenie, w kajdankach
+2|OBNAŻONA|pierś u Delacroix
+2|OCHOTY|nie ma _, głowa boli
+2|OGÓREK|na kanapkę, z chichotem
+2|OGRODNIK|kochanek znudzonej pani
+2|OKAZJA|puste mieszkanie
+2|OPALONA|bez paska od stanika
+2|OPALONY|ratownik z torsem
+2|OPIEKUNKA|romansuje z panem domu
+2|OSTRYGA|śliski afrodyzjak
+2|PANIENKA|lekkich obyczajów
+2|PANIENKI|na telefon
+2|PANTERKA|wzór na stringach
+2|PANTOFEL|mąż pod nim
+2|PANTOFELEK|szampan z niego
+2|PAPIEROSY|na balkonie, po
+2|PARAWAN|na nim pończochy
+2|PARTNERKA|na noc albo do tanga
+2|PERWERSJA|w lochu codzienność
+2|PERWERSYJNY|gość z biczem w szafie
+2|PIKANTNY|SMS, trafił do szefa
+2|PIKANTNE|plotki o szefie i Joli
+2|PIEŚCIĆ|opuszkami palców
+2|PIERWSZA|randka, czysta bielizna
+2|PIJAŃSTWO|weselny sport wujka
+2|PLOTKARA|wie, kto z kim sypia
+2|PŁOMIENNY|romans na Sycylii
+2|POCAŁUJ|_ mnie, głupku!
+2|POCAŁUJE|_ żabę, będzie książę
+2|PODGLĄDACZ|lornetka i sąsiadka
+2|PODKOSZULEK|mokry, konkurs miss
+2|PODRYWACZ|co wieczór inny bar
+2|POKOJÓWKA|„sprzątanie!”, oni nago
+2|POLIGAMIA|trzy żony, trzy teściowe
+2|PORANEK|obcy sufit i kac
+2|POŚLADKI|w za ciasnych szortach
+2|POŚLADKI|Dawida z Florencji
+2|POŚLADEK|z odciskiem dłoni
+2|POŻĄDANY|przez trzy sąsiadki
+2|POWRÓT|o piątej, buty w dłoni
+2|PRZEBRANIE|pielęgniarka na noc
+2|PRZERWA|między rundami
+2|PRZYGODA|na jedną noc
+2|PRZYJACIEL|z bonusem
+2|PRZYJEMNY|ból masochisty
+2|PUBLICZNY|dom z czerwoną lampą
+2|RATOWNIK|topią się na jego widok
+2|RATOWNIK|klata, gwizdek, pisk pań
+2|RECEPCJA|„pokój na godzinę?”
+2|ROGATY|mąż i jeleń
+2|ROMANSOWAĆ|_ z szefową
+2|ROZGRZANY|po trzech piosenkach
+2|ROZKOSZ|okrzyk za ścianą
+2|ROZKOSZ|grzeszna, ale warto
+2|ROZKOSZNY|ciężar na kolanach
+2|ROZPALONA|sypialnia i kominek
+2|ROZPIĘTY|guzik za daleko
+2|ROZPIĘTA|koszula i złoty łańcuch
+2|ROZPORKI|w ich sukniach do bioder
+2|ROZPOREK|w dół!
+2|ROZPOREK|_ otwarty, szepnij mu
+2|SAKSOFON|melodia do striptizu
+2|SAMOTNA|mama szuka hydraulika
+2|SAMOTNY|dziś, bo żona u mamy
+2|SANATORIUM|dancing, wody i romanse
+2|SCHADZKA|hotel i ciemne okulary
+2|SEKRETARKA|zostaje po godzinach
+2|SEKSOHOLIK|jemu zawsze mało
+2|SKACOWANY|szuka wody i spodni
+2|SKACOWANA|w okularach na mszy
+2|SKRZYPIENIE|„czy to łóżko sąsiadów?”
+2|SPOCENI|po drugiej rundzie
+2|SPOCONY|trener na bieżni obok
+2|SPÓDNICA|wiatr ją podwiał
+2|SPÓDNICZKA|cały autobus patrzy
+2|SPODNIE|opadły w złym momencie
+2|STRAŻACY|pozują bez koszulek
+2|STUDENCI|seks, piwo, sesja
+2|SUKIENKA|leży na podłodze
+2|SUKIENKA|„rozepniesz mi zamek?”
+2|ŚWIADEK|obudził się obok druhny
+2|ŚWIADKOWA|zaginęła z drużbą
+2|SZALONA|noc w Pradze
+2|SZEFOWA|klęka przed nią, w lochu
+2|TAJEMNY|romans z organistą
+2|TAKSÓWKARZ|widział to w lusterku
+2|TALERZE|latają, dowiedziała się
+2|TOALETA|w samolocie, dla dwojga
+2|TOREBKA|szminka, gumki, figi
+2|TRÓJKĄT|ona, on i jej koleżanka
+2|UKOCHANA|w telefonie jako „Marek”
+2|UPOJENIE|winem i nią
+2|UWODZENIE|kolacja, świece, hotel
+2|WIDOWNIA|piszczy, on zdjął slipy
+2|WINOGRONA|karmi go nimi na orgii
+2|WŁOCHATY|tors pana z siłowni
+2|WSPÓLNA|kąpiel oszczędza wodę
+2|WYUZDANA|domina po godzinach
+2|WYUZDANY|taniec na stole
+2|WYUZDANIE|w pałacu Kaliguli
+2|ZABAWKI|dla dorosłych, schowane
+2|ZABAWKA|zabrzęczała w walizce
+2|ZALOTNA|muszka markizy
+2|ZALOTNIK|pod balkonem z gitarą
+2|ZARĘCZYNY|po pijaku, z obcą
+2|ZASPOKOIĆ|_ żądze
+2|ZAWSTYDZONA|paczka otwarta w pracy
+2|ZBLIŻENIE|dwojga pod kołdrą
+2|ZDOBYCZ|łowcy z dyskoteki
+2|ZDRADLIWY|zapach perfum
+2|ZDRADZIĆ|_ męża z trenerem
+2|ZDRADZANY|ma rogi
+2|ZDRADZANA|sprawdza mu telefon
+2|ZŁUDZENIE|„zostawi dla mnie żonę”
+2|ZMYSŁOWE|usta
+2|ZMYSŁOWE|ruchy na parkiecie
+2|ZNAJOMY|z Tindera
+2|ZNUDZONA|żona i nowy ogrodnik
+2|ZWIERZĘ|budzi się w nim w łóżku
+2|ŻYWIOŁOWA|na parkiecie i w łóżku
+2|LEŻEĆ|_ nago i czekać
+2|LEŻEĆ|_ na nim i słuchać serca
+2|PENIUAR|koronkowy, opada
+2|PENIUAR|na gołe ciało, z koronką

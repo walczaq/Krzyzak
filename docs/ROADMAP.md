@@ -148,9 +148,8 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   Wycofane m.in. błędy faktów (UFO|NLO, WIEPRZ|knur, KORD|szabla, NALEŚNIK|plinc, TRUFLA|droga bulwa, ALE|jasne piwo),
   nieścisłości (LICZBA|cyfra, OKRĄG|koło, SZYJA|kark, PLAC|skwer, ITP|itd.), sporne (IZRAEL|Jerozolima, RADOM|miasto na Mazowszu),
   uzupełnianki bez `_` (ŚMIAĆ|się, UCZYĆ|się, DIETA|cud) i przekręcone powiedzenie (KOŁEM|życie toczy się _).
-  Zeszyt offline ma 3 z wycofanych par (ALE|piwo jasne, UCZYĆ|się, ITP|itd.): nowy zeszyt (`node tools/make_pack.js`) po B5 i B6.
-  Do decyzji Filipa przed pokazaniem gry publicznie: hasła z podtekstem (`11_podtekst`, `21_podtekst2`) mają poziom 3, więc trafiają do
-  zwykłej gry na poziomie trudnym i wyżej (np. CYCKI, NUDES, MISJONARZ|klasyczna pozycja); opcje: przełącznik w lobby albo poziom 5 (tylko kategoria).
+  Zeszyt offline z 3 wycofanymi parami zastąpiony nowym 2026-12-27 (bez haseł dla dorosłych).
+  Hasła z podtekstem (`11_podtekst`, `21_podtekst2`): decyzja Filipa z 2026-12-27, przełącznik „Hasła dla dorosłych” (niżej).
 - 2026-12-26 (2): dużo nowych haseł do gry ogólnej: `35_wiecej2.txt`, 5358 par (z poziomami), czyli ok. +52% (było 10 281).
   Najwięcej do odpowiedzi 4–7-literowych, których gra ogólna nie miała wcale. Fakty z wiedzy ogólnej, przeczytane raz pod kątem
   błędów, bez sprawdzania w źródłach. Nowe narzędzie `tools/import_pairs.py`: zwarte listy haseł → plik banku i poziomy.
@@ -173,6 +172,12 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   Olbrzymia na łatwym poziomie nigdy się nie układała (za mało łatwych haseł na jedną całość): teraz powstaje z dwóch połówek.
 - 2026-12-27: `41_nowe5.txt`: 2377 haseł do ok. 1750 nowych odpowiedzi 5–9-literowych (częste słowa, których gra nie miała wcale).
   Gra ogólna ma teraz 23 223 hasła i 13 237 odpowiedzi (przed 26 grudnia: 10 281 i 6651).
+- 2026-12-27 (2): „Hasła dla dorosłych (18+)”: przełącznik w lobby i przy nowej grze w pokoju, domyślnie wyłączony, tylko kategoria Ogólna
+  (`krzk3:ad`, pole `ad` w wyborze pokoju). `42_dorosli.txt`: 5201 nowych haseł, razem z dawnymi z podtekstem 5520 (`src/dorosli.txt`).
+  Wyłączony: żadne z nich nie wchodzi na planszę. Włączony: 45–85% haseł na planszy (najwięcej na łatwym), 120 gier z rzędu bez spadku poniżej 45%.
+  Gość widzi „18+” przed dołączeniem, a pod poziomami zamiast wieku stoi „18+”. Poza listą zostały: osoby niepełnoletnie, przemoc, brak zgody,
+  prawdziwe osoby w kontekście seksualnym, najmocniejsze wulgaryzmy. Test `test/adult_test.py`, kontrola w `test/engine_test.js`.
+  Przy okazji: Olbrzymia na średnim poziomie nie układała się w 3 z 4 prób (także w opublikowanej wersji); gdy całość się nie uda, powstaje z dwóch połówek.
   Drugie czytanie plików 35–40 (ok. 10 500 par): 19 par wycofanych i poprawionych na końcu pliku 40, m.in. błędne ÓW|s_ka mądra głowa,
   Ó|druga w słowie król (trzecia), IM|_ Memoriam (In memoriam), przekręcone cytaty (MIŚ, TRZA) i nieścisłości (TIR, WIJE, JURA, BRANDY, MARINE).
   Fakty nadal z wiedzy ogólnej, bez sprawdzania w źródłach po jednym.

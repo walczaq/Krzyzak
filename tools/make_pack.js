@@ -4,10 +4,11 @@
 //   node tools/make_pack.js
 const fs = require('fs'), path = require('path');
 const K = require('../src/core.js'), BT = require('./bank_text.js'), compile = require('./meta.js');
-const { meta } = compile();
+const { meta, adult } = compile();
 const bank = K.parseBank(BT(), BT.retired());
 const levels = new Uint8Array(bank.length).fill(3);
 for (let i = 0; i < bank.length && i < meta.lv.length; i++) levels[i] = +meta.lv[i] || 3;
+const ad = new Uint8Array(bank.length); for (const i of adult) ad[i] = 1; // clues for adults stay out of the booklet
 // giant boards eat answers fast: they may also use the category-only sections (level 5), counted as ultra
 const levelsG = levels.map(v => (v === 5 ? 4 : v));
 const root = path.join(__dirname, '..');
@@ -23,7 +24,7 @@ for (let i = 0; i < PLAN.length; i++) {
   let lay = null, mo = null, s = 0;
   for (let t = 0; t < 80 && !lay; t++) {
     s = (seed = (seed * 1103515245 + 12345) >>> 0);
-    const l = K.generate(bank, size, s, seen, { level: lv, levels: size === 'G' ? levelsG : levels, key: 'pk' + lv + size, exclude: usedAns, excludeTxt: usedTxt, exMin: 4 });
+    const l = K.generate(bank, size, s, seen, { level: lv, levels: size === 'G' ? levelsG : levels, key: 'pk' + lv + size, adult: ad, exclude: usedAns, excludeTxt: usedTxt, exMin: 4 });
     if (!l) continue;
     // the band filter skips repeated answers; check the whole board once more (and its own repeats)
     const ans = l.ents.map(e => bank[e.bi].s), txt = l.ents.map(e => bank[e.bi].c.toLowerCase());

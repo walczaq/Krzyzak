@@ -1,0 +1,209 @@
+# Hasła dla dorosłych: w grze tylko z przełącznikiem „Hasła dla dorosłych” (domyślnie wyłączony).
+# "= nagłówek" cała sekcja banku, "- ODPOWIEDŹ|hasło" wyjmuje jedną parę (zostaje w zwykłej grze), "ODPOWIEDŹ|hasło" dodaje parę z innej sekcji.
+= Hasła z podtekstem (dopisane 2026-11-30). Tylko dopisywać na końcu.
+= Hasła z podtekstem, część 2 (dopisane 2026-11-30)
+= Hasła dla dorosłych (dopisane 2026-12-27)
+# te są zwykłe
+- KOMINEK|romantyczny wieczór
+- ŚWIECA|nastrój na wieczór
+- UCHO|szepnąć do _
+- SZEPT|do ucha
+- WALENTYNKI|14 lutego
+- WALENTYNKA|kartka z sercem
+- RÓŻA|na pierwszą randkę
+- CZEKOLADKI|na walentynki
+- TRUSKAWKI|z bitą śmietaną
+- WISIENKA|na torcie
+- CZEREŚNIE|para na ogonku
+- OSTRO|pikantnie
+- PIEPRZYK|na policzku
+- RUMIENIEC|na policzkach
+- KAJDANKI|policyjne
+- STRZAŁA|Amora
+- AMOR|strzela w serce
+- KUPIDYN|amor
+- WENUS|bogini miłości
+- ADONIS|przystojniak z mitów
+- CASANOVA|uwodziciel
+- DONŻUAN|uwodziciel
+- BAJER|tekst na podryw
+- MRUGNIĘCIE|okiem
+- SPOJRZENIE|głębokie
+- ZALOTY|końskie _
+- SPOTKANIE|na szczycie
+- LAJK|na zdjęciu z wakacji
+- KĄPIELÓWKI|obcisłe
+- ZAMEK|błyskawiczny
+- PRZYTULAS|tulenie
+- TULENIE|przytulas
+- DOBRANOC|i całus
+- MIESIĄC|miodowy
+- MIODOWY|miesiąc
+- POKÓJ|nie przeszkadzać
+- KLAMKA|wywieszka na _
+- TABLICZKA|nie przeszkadzać
+- SAUNA|gorąco jak w _
+- GORĄCO|i duszno
+- WILGOTNO|w saunie
+- BĄBELKI|w szampanie
+- SZAMPAN|z truskawkami
+- DZIEWICA|orleańska
+- KAWALER|do wzięcia
+- PANNA|na wydaniu
+- STARA|panna
+- MASKA|wenecka
+- LATEKS|błyszczący
+- SKÓRA|kurtka lub kombinezon
+- ŁAŃCUSZEK|na szyi
+- SMYCZ|krótka
+- KOT|marcowy
+- MARZEC|koty miauczą
+- GODY|ptaków lub zwierząt
+- RUJA|jeleni
+- RYKOWISKO|jelenie wołają
+- TOKOWISKO|głuszce się popisują
+- BOCIAN|przynosi dzieci
+- KAPUSTA|dzieci z _
+- DZIECI|bocian je przynosi
+- CIĄŻA|za dziewięć miesięcy
+- TEST|dwie kreski
+- KRESKI|dwie na teście
+- NIANIA|dla dzieci
+- BRZUSZEK|z niespodzianką
+- PRZEDSZKOLE|za kilka lat
+- ROZWÓD|po latach
+- ALIMENTY|płacić
+- SĄSIEDZI|słyszą wszystko
+- WIERCENIE|sąsiad i wiertarka
+- WIERTARKA|sąsiad o 7 rano
+- DŁUBANIE|w nosie
+- WIBRACJA|telefonu
+- DRGANIE|wibracja
+- KLUCZ|i dziurka
+- DZIURKA|od klucza
+- LORNETKA|sąsiadka i _
+- ROLETA|opuszczona
+- LAMPKA|nocna
+- NOCNA|zmiana
+- ZMIANA|nocna
+- DYŻUR|nocny
+- NOCNY|marek
+- MAREK|nocny _
+- SYRENA|uwodzi śpiewem
+- NIMFA|leśna piękność
+- DOGRYWKA|po meczu w nocy
+- SIŃCE|pod oczami
+- ISKRA|między nimi
+- CHEMIA|między nimi
+- ZAUROCZENIE|motyle
+- ZAKOCHANY|po uszy
+- USZY|zakochany po _
+- GŁOWA|stracić _
+- ROZUM|stracić _
+- SERCE|złamane
+- ZŁAMANE|serce
+- LIST|miłosny
+- GONDOLA|romans w Wenecji
+- PARYŻ|miasto zakochanych
+- WENECJA|miasto zakochanych
+- MOST|kłódki zakochanych
+- KŁÓDKA|zakochanych
+- WIEŻA|Eiffla i pocałunek
+- PARÓWKA|w bułce
+- ŚLIWKA|soczysta
+- MORELA|meszek
+- MINI|spódniczka
+- SPÓDNICZKA|krótka
+- OBCASY|wysokie
+- SATYNA|pościel
+- SKÓRA|gęsia
+- ŚWIECE|zapachowe
+- KADZIDEŁKO|nastrój
+- NASTRÓJ|romantyczny
+- MUZYKA|nastrojowa
+- BOLERO|Ravela i rytm
+- TANGO|namiętne
+- SALSA|gorąca
+- LAMBADA|zakazany taniec
+- WDZIĘK|kobiecy
+- UROK|osobisty
+- ZAKAZANY|owoc
+- OWOC|zakazany
+- JABŁKO|z raju i grzech
+- RAJ|na ziemi
+- NIEBO|siódme
+- SIÓDME|niebo
+- PRALKA|wiruje
+- WIROWANIE|w pralce
+- SCHODY|na klatce
+- KLATKA|schodowa
+- KABINA|prysznicowa
+- DUCHOTA|w kabinie
+- NARTY|i grzane wino
+- OCZKO|puścić
+- RANEK|leniwy
+- FIGI|majtki
+- TRZEPOT|rzęs
+- RZĘSY|trzepot
+- DYWAN|przed kominkiem
+- SKÓRA|futro przed kominkiem
+- WINO|i świece
+- CZEKOLADA|roztopiona
+- ŚMIETANKA|bita
+- LIZAK|na patyku
+- GRUSZKA|kształtna
+- POMIDOR|czerwony ze wstydu
+- WSTYD|rumieniec
+- NAGRODA|za grzeczność
+- GRZECZNY|nudny
+- NUDNY|grzeczny
+- CENZURA|piknięcie
+- PIKNIĘCIE|cenzura
+- GWIAZDKI|zamiast brzydkich słów
+- KROPKI|zamiast słowa
+- DOMYSŁ|niedopowiedzenie
+- PODTEKST|ukryty sens
+- ALUZJA|przytyk
+- DWUZNACZNOŚĆ|podtekst
+- DWUZNACZNY|z podtekstem
+- FIGLARNY|psotny
+- PSOTNY|figlarny
+- PSOTA|figiel
+- FIGIEL|psota
+- NIEGRZECZNY|chłopiec
+- NIEGRZECZNA|dziewczynka
+# hasła dla dorosłych z innych sekcji
+NETFLIX|_ i chill
+WSPÓLNY|_ prysznic
+NOC|szalona _
+SZALEŃSTWO|_ nocy
+SIEDZENIE|tylne _
+PARKING|leśny _
+ZAPAROWANE|_ szyby
+SZYBY|zaparowane _
+TAJEMNICA|_ alkowy
+GRZECH|słodki _
+KOŁYSANIE|_ bioder
+DRAPANIE|_ pleców
+CZERWIEŃ|_ bielizny
+SKRZYPIENIE|_ łóżka
+SZPILKI|_ i pończochy
+NOC|_ poślubna
+WIECZÓR|_ kawalerski
+SKOK|_ w bok
+TRÓJKĄT|_ miłosny
+PIES|_ na baby
+ZAPIĘCIE|_ stanika
+SZAFIE|kochanek w _
+BO|_ we mnie jest seks
+PAS|startowy lub cnoty
+SEKS|_misja
+SEKS|_tet jazzowy
+SEX|_ Pistols
+SEX|_ appeal
+PUNK|Sex Pistols
+PLAYBOY|Hugh Hefner
+PLAYBOY|magazyn z króliczkiem
+TOPLESS|bez góry od bikini
+CZUŁOŚĆ|_ kochanka
+HAFTKA|zapięcie stanika

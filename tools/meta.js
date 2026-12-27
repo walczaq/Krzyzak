@@ -57,16 +57,36 @@ function compile() {
     const t = themes.find(x => x.id === m[1]);
     if (!t) warn.push('rozmiary_kategorii.txt: nie ma kategorii ' + m[1]); else t.cap = m[2];
   }
+  // clues for adults (src/dorosli.txt): "= nagłówek" a whole bank section, "- ODPOWIEDŹ|hasło" takes one pair out again,
+  // "ODPOWIEDŹ|hasło" adds one pair. The page uses them only with the switch „Hasła dla dorosłych” on.
+  const adult = new Set(), adFile = path.join(SRC, 'dorosli.txt');
+  if (fs.existsSync(adFile)) for (const raw of fs.readFileSync(adFile, 'utf8').split('\n')) {
+    const line = raw.trim();
+    if (!line || line[0] === '#') continue;
+    if (line[0] === '=') {
+      const h = line.slice(1).trim(); let n = 0;
+      for (const w of bank) if (w.h === h && !w.r) { adult.add(w.i); n++; }
+      if (!n) warn.push('dorosli.txt: pusta sekcja: ' + h);
+      continue;
+    }
+    const off = line[0] === '-', p = off ? line.slice(1).trim() : line, j = p.indexOf('|');
+    const i = j < 0 ? null : pairIdx.get(up(p.slice(0, j)) + '|' + p.slice(j + 1).trim());
+    if (i == null) warn.push('dorosli.txt: nie ma w banku: ' + line); else if (off) adult.delete(i); else if (!bank[i].r) adult.add(i);
+  }
+  const adIx = [...adult].sort((a, b) => a - b);
+  let prevAd = 0;
+  const ad = adIx.map(i => { const d = i - prevAd; prevAd = i; return d.toString(36); }).join('.');
   for (const i of only) if (!lv[i]) lv[i] = 5;
   const lvStr = Array.from(lv, (x, i) => (bank[i].r ? 0 : x || 3)).join('');
-  return { meta: { n: bank.length, lv: lvStr, th: themes }, warn, bank };
+  return { meta: { n: bank.length, lv: lvStr, th: themes, ad }, warn, bank, adult };
 }
 if (require.main === module) {
-  const { meta, warn, bank } = compile();
+  const { meta, warn, bank, adult } = compile();
   if (process.argv[2] === '--json') process.stdout.write(JSON.stringify(meta));
   else {
     const cnt = [0, 0, 0, 0, 0, 0]; for (const ch of meta.lv) cnt[+ch]++;
     console.log('bank', bank.length, 'levels 1-4:', cnt.slice(1, 5).join(' / '), 'only in a category:', cnt[5], 'retired', cnt[0]);
+    { const c = [0, 0, 0, 0, 0, 0], ans = new Set(); for (const i of adult) { c[+meta.lv[i]]++; ans.add(bank[i].s); } console.log('for adults', adult.size, 'answers', ans.size, 'levels 1-4:', c.slice(1, 5).join(' / ')); }
     for (const t of meta.th) console.log('theme', t.id, t.n, t.name);
     for (const w of warn) console.log('UWAGA', w);
     if (warn.length) process.exitCode = 1;

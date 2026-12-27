@@ -25,7 +25,7 @@ node test/engine_test.js             # generator, zasady, kody gier (rtFail: 0, 
 # testy w przeglądarce: najpierw serwery
 python3 -m http.server 8765 --bind 127.0.0.1 &  python3 test/mock_ntfy.py &
 python3 test/live_test.py; python3 test/clock_test.py; python3 test/coop_test.py; python3 test/ladder_test.py
-python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py; python3 test/motto_test.py; python3 test/update_test.py; python3 test/sync_test.py; python3 test/race_test.py; python3 test/rtc_test.py; python3 test/pack_test.py
+python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py; python3 test/motto_test.py; python3 test/update_test.py; python3 test/sync_test.py; python3 test/race_test.py; python3 test/rtc_test.py; python3 test/pack_test.py; python3 test/adult_test.py
 ```
 
 Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test.py` z flagą `--disable-features=WebRtcHideLocalIpsWithMdns`, żeby dwa konteksty połączyły się bezpośrednio). Błędy ładowania fontów Google (ERR_TUNNEL) są normalne w piaskownicy.
@@ -63,6 +63,13 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test
 - Nowe hasła kategorii dopisuj w nowym pliku banku (np. `src/bank/27_kuchnia.txt` z nagłówkiem `# Kuchnia`) i dodaj `=! Kuchnia` do pliku kategorii.
 - Sprawdzenie zapełniania: `node tools/theme_fill.js ID` (ile plansz S/M/L i drabinki da się ułożyć z samej kategorii).
 - Po dopisaniu haseł do kategorii (od 3000 par): `node tools/theme_caps.js --write` zapisuje `src/rozmiary_kategorii.txt`, czyli największy poziom Razem, jaki kategoria układa sama. Wyższe poziomy są w lobby wyłączone z opisem. Potem `python3 build.py`.
+
+## Hasła dla dorosłych
+
+- `src/dorosli.txt`: `= Nagłówek` (cała sekcja banku), `ODPOWIEDŹ|hasło` (jedna para z innej sekcji), `- ODPOWIEDŹ|hasło` (wyjmuje parę z listy, zostaje w zwykłej grze). `tools/meta.js` składa z tego listę `ad`.
+- Bez przełącznika „Hasła dla dorosłych” w lobby żadne z nich nie wchodzi na planszę ani do zeszytu offline. Z przełącznikiem mają pierwszeństwo.
+- Nowe hasła z podtekstem dopisuj w nowym pliku banku i dodaj jego nagłówek do `src/dorosli.txt`. Do zwykłej gry takich haseł nie dopisuj.
+- Bez wyjątków: żadnych osób niepełnoletnich, przemocy, braku zgody, prawdziwych osób w kontekście seksualnym. Bez opisów dosłownych i najmocniejszych wulgaryzmów.
 
 ## Kod gry (skrót)
 

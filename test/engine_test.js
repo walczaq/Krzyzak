@@ -118,6 +118,24 @@ for (const size of ['S', 'M', 'L']) {
     console.log('category boards', made, 'with outside words', bad);
     if (bad || made < 4) rtFail++;
   }
+  // clues for adults: with the switch off none on any board; with it on they lead the board; every size still fills
+  {
+    const { meta, adult } = require('../tools/meta.js')();
+    const ad = new Uint8Array(bank.length), lv = Uint8Array.from([...meta.lv].map(Number)); for (const i of adult) ad[i] = 1;
+    let leaked = 0; const empty = [], share = [];
+    for (const [size, level] of [['T3', 1], ['T4', 1], ['T5', 1], ['T6', 2], ['S', 1], ['S', 4], ['M', 2], ['M', 3], ['L', 1], ['L', 3], ['X2', 3], ['G', 2], ['G', 4]]) for (const adultOn of [false, true]) {
+      let made = 0, n = 0, a = 0;
+      for (let g = 0; g < 6 && made < 2; g++) {
+        const l = K.generate(bank, size, 7000 + g * 31, null, { level, levels: lv, key: 'lv', adult: ad, adultOn });
+        if (!l) continue; made++;
+        for (const e of l.ents) { n++; a += ad[e.bi]; if (!adultOn && ad[e.bi]) leaked++; }
+      }
+      if (made < 2) empty.push(size + '/' + level + (adultOn ? '+' : ''));
+      if (adultOn) share.push(size + '/' + level + ' ' + Math.round(100 * a / Math.max(1, n)) + '%');
+    }
+    console.log('for adults: clues', adult.size, '| shown with the switch off', leaked, '| boards not filled', empty.join(' ') || 'none', '| share with the switch on', share.join(', '));
+    if (leaked || empty.length || share.some(x => parseInt(x.split(' ')[1], 10) < 35)) rtFail++;
+  }
   let soloCoop = 0; try { const c1 = K.encodeGame(bank, { seed: 1, np: 1, first: 0, names: ['A', ''], lay: lay0, co: 1 }, []); soloCoop = K.decodeGame(bank, c1).def.co || 0; } catch (e) { soloCoop = -1; }
   if (soloCoop !== 0) { console.log('solo must ignore co-op', soloCoop); rtFail++; }
 }

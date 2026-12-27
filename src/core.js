@@ -124,8 +124,17 @@
   // so a general board takes only a few of them (a category may use as many as it needs)
   const PIECE = /_[A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]|[A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]_/;
   const isPiece = w => (w.pc == null ? (w.pc = PIECE.test(w.c)) : w.pc);
+  // One- and two-letter words: the least recently seen clue. When some clues lead the board (clues for adults), one of
+  // them goes first unless it was on a board in the last 12 games.
+  function glueClues(list, age, pref) {
+    if (pref && pref.lead) {
+      const a = list.filter(i => pref.lead(i) && !(age && age(i) >= 0 && age(i) > age.now - 12));
+      if (a.length) return freshest(a, age);
+    }
+    return prefer(freshest(list, age), pref);
+  }
   function pickClue(bank, list, rng, age, pref) {
-    list = list.length && bank[list[0]].s.length <= 2 ? prefer(freshest(list, age), pref) : freshest(prefer(list, pref), age);
+    list = list.length && bank[list[0]].s.length <= 2 ? glueClues(list, age, pref) : freshest(prefer(list, pref), age);
     if (list.length > 1) {
       const txt = list.filter(i => !bank[i].p);
       if (txt.length && txt.length < list.length && rng() < 0.75) return txt[Math.floor(rng() * txt.length)];
@@ -194,7 +203,7 @@
       if (L === 1) {
         if (ones >= cfg.max1) return null;
         const l = idx.single.get(g[r0][c0]);
-        const free = prefer(freshest(l ? l.filter(i => !usedSingle.has(i) && !usedTxt.has(lc(bank, i))) : [], age), pref);
+        const free = glueClues(l ? l.filter(i => !usedSingle.has(i) && !usedTxt.has(lc(bank, i))) : [], age, pref);
         ones++;
         if (!free.length) return () => { ones--; };
         const si = free[Math.floor(rng() * free.length)], tk = lc(bank, si);
@@ -334,7 +343,8 @@
   // run out first); then clues never seen; then clues not seen in the last 30 / 10 games; then anything.
   // opts (optional): { level: 1-4 (0 = everything), levels: Uint8Array with each entry's level
   // (1 = a 12-year-old knows it ... 4 = for erudites; 0 = unrated, counts as 3), theme: Uint8Array, 1 = entry
-  // belongs to the chosen theme, key: name for caching }. Entries above the level are never used; the
+  // belongs to the chosen theme, key: name for caching, adult: Uint8Array, 1 = clue for adults (never used unless
+  // adultOn; with adultOn these clues lead a general board) }. Entries above the level are never used; the
   // filler leans towards themed entries and towards the chosen level, and of the grids found it keeps the
   // one with the most themed and on-level words.
   function generate(bank, size, seed, seen, opts) {
@@ -342,36 +352,42 @@
     if (cfg.bands) return generateBands(bank, cfg, seed, seen, o);
     const L = Math.max(0, Math.min(4, o.level | 0)), lvs = L ? o.levels : null, th = o.theme || null;
     // the giant board on the easy level never filled in one piece (too few easy answers): two halves without the long answer
-    if (cfg.long && L === 1 && lvs && !th) return generateBands(bank, { R: cfg.R, C: cfg.C, bands: [cfg.R >> 1, cfg.R - (cfg.R >> 1)], plain: true }, seed, seen, o);
+    // (and from 2026-12-27 any giant board of the general category that does not fill in one piece: on the medium level 3 of 4 did not)
+    const halves = cfg.long && lvs && !th ? () => generateBands(bank, { R: cfg.R, C: cfg.C, bands: [cfg.R >> 1, cfg.R - (cfg.R >> 1)], plain: true }, seed, seen, o) : null;
+    if (halves && L === 1) return halves();
     const lvOf = i => (lvs && lvs[i]) || 3;
     const ex = o.exclude || null; // answers already used elsewhere on the same board (bands)
     const exT = o.excludeTxt || null; // and their clue texts (no clue twice on one board, short answers included)
-    const lvOk0 = lvs ? i => lvOf(i) <= L : null;
+    // clues for adults: out of every general board unless asked for; when asked for, they may be one level harder
+    const ad = !th && o.adult ? o.adult : null, adOn = !!(ad && o.adultOn);
+    const adult = adOn ? i => ad[i] === 1 : null;
+    const lvOk0 = lvs || ad ? i => (!ad || adOn || ad[i] !== 1) && (!lvs || lvOf(i) <= L || (adOn && ad[i] === 1 && lvOf(i) === L + 1 && lvOf(i) < 5)) : null;
     const exMin = o.exMin || 3; // answers from this length up never repeat (the offline booklet lets 3-letter ones repeat with another clue)
     const exOk = i => !(bank[i].s.length >= exMin && ex.has(bank[i].s)) && !(exT && exT.has(lc(bank, i)));
     const lvOk = ex ? (lvOk0 ? i => lvOk0(i) && exOk(i) : exOk) : lvOk0;
     const themed = th ? i => th[i] === 1 : null;
-    const lean = lvs && L > 1;
-    const mult = themed || lean ? i => (themed && themed(i) ? 12 : 1) * (lean ? [3, 1.6][L - lvOf(i)] || 1 : 1) : null;
-    const pref = themed || lvs ? i => (themed && themed(i) ? 10 : 0) - (lvs ? Math.abs(L - lvOf(i)) : 0) : null;
-    const scorer = themed || lean ? ents => {
+    const lean = lvs && L > 1, lead = themed || adult;
+    const mult = lead || lean ? i => (lead && lead(i) ? 12 : 1) * (lean ? [3, 1.6][L - lvOf(i)] || 1 : 1) : null;
+    const pref = lead || lvs ? i => (lead && lead(i) ? 10 : 0) - (lvs ? Math.abs(L - lvOf(i)) : 0) : null;
+    if (adult) pref.lead = adult;
+    const scorer = lead || lean ? ents => {
       let v = 0;
       for (const e of ents) {
         const n = bank[e.bi].s.length; if (n < 3) continue;
-        let k = themed && themed(e.bi) ? 2 : 0;
+        let k = lead && lead(e.bi) ? 2 : 0;
         if (lean) { const l = lvOf(e.bi); k += l === L ? 1 : l === L - 1 ? 0.4 : 0; }
         v += k * n;
       }
       return v;
     } : null;
-    const key = L + '|' + (o.key || '') + (ex ? '|x' + seed : '');
+    const key = L + '|' + (o.key || '') + (ad ? (adOn ? '|18' : '|0') : '') + (ex ? '|x' + seed : '');
     // a category (theme) board uses only the category's own clues, every word of it; nothing from outside
     const both = (a, b) => (a && b ? i => a(i) && b(i) : a || b);
     const base = themed ? both(themed, lvOk) : lvOk;
     // word pieces: up to 3 on a medium board, 4 on the easy level (it has fewer other short answers)
-    const maxPc = themed ? Infinity : Math.max(1, Math.round((cfg.R - 1) * (cfg.C - 1) / (L === 1 ? 15 : 20)));
+    const maxPc = themed ? Infinity : Math.max(1, Math.round((cfg.R - 1) * (cfg.C - 1) / (adOn ? 12 : L === 1 ? 15 : 20)));
     if (!seen || !seen.size) {
-      const lay = generateWith(bank, cfg, seed, bankIndex(bank, base, mult, key + (themed ? 'T' : '')), base, null, 240, pref, scorer, 0, maxPc);
+      const lay = generateWith(bank, cfg, seed, bankIndex(bank, base, mult, key + (themed ? 'T' : '')), base, null, halves ? 120 : 240, pref, scorer, 0, maxPc) || (halves ? halves() : null);
       if (lay && themed) Object.defineProperty(lay, 'strict', { value: 'all' });
       return lay;
     }
@@ -379,6 +395,7 @@
     const ansSeen = new Set();
     for (const [i, g] of seen) { if (g > now) now = g; if (bank[i]) ansSeen.add(bank[i].s); }
     const age = i => (seen.has(i) ? seen.get(i) : -1);
+    age.now = now;
     const glue = i => bank[i].s.length <= 2;
     const fresh = i => !ansSeen.has(bank[i].s), unseen = i => !seen.has(i);
     const tiers = [
@@ -406,6 +423,7 @@
       const allow = both(tierOk, base);
       const idx = tierOk ? bankIndex(bank, allow, mult) : bankIndex(bank, base, mult, key + (themed ? 'T' : ''));
       const lay = generateWith(bank, cfg, seed, idx, allow, age, tries, pref, tierOk ? scorer : lastScorer, tierOk ? 0 : 16, maxPc);
+      if (!lay && halves && tier === 2) return halves();
       if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); if (themed) Object.defineProperty(lay, 'strict', { value: 'all' }); return lay; }
     }
     return null;
