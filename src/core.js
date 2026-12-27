@@ -120,6 +120,10 @@
     return out;
   }
   const lc = (bank, i) => bank[i].lc || (bank[i].lc = bank[i].c.toLowerCase());
+  // a clue made of a word piece ("_losze na deszcz", "k_o"): good now and then, tiring when every fourth clue is one,
+  // so a general board takes only a few of them (a category may use as many as it needs)
+  const PIECE = /_[A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]|[A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]_/;
+  const isPiece = w => (w.pc == null ? (w.pc = PIECE.test(w.c)) : w.pc);
   function pickClue(bank, list, rng, age, pref) {
     list = list.length && bank[list[0]].s.length <= 2 ? prefer(freshest(list, age), pref) : freshest(prefer(list, pref), age);
     if (list.length > 1) {
@@ -156,7 +160,7 @@
     }
     return null;
   }
-  function fillGrid(bank, idx, cfg, rng, budget, age, pref) {
+  function fillGrid(bank, idx, cfg, rng, budget, age, pref, maxPc) {
     const R = cfg.R, C = cfg.C, root = idx.root;
     const g = Array.from({ length: R }, (_, r) => Array.from({ length: C }, (_, c) => (r === 0 || c === 0 ? '#' : null)));
     const usedNode = new Set(), usedSingle = new Set(), usedTxt = new Set();
@@ -166,7 +170,7 @@
     // the giant board starts with one long answer (from the frame), then fills around it
     const fixed = cfg.long ? placeLong(bank, idx, R, C, rng) : null;
     const vs = new Array(C).fill(1), vn = new Array(C).fill(null);
-    let steps = 0, qCount = 0, ones = 0, twos = 0;
+    let steps = 0, qCount = 0, ones = 0, twos = 0, pcs = 0;
 
     const open = !!cfg.open;
     const canCloseH = (r, pos) => (open || r !== 1) && (r === 1 || g[r - 1][pos] !== '#') && !(r === R - 1 && pos === C - 1);
@@ -201,11 +205,11 @@
       if (!node || !node.end || usedNode.has(node)) return null;
       usedNode.add(node); if (L === 2) twos++;
       // one clue text appears at most once on a board (e.g. „żeby” for both ABY and BY)
-      const ok = node.end.filter(i => !usedTxt.has(lc(bank, i)));
+      const ok = node.end.filter(i => !usedTxt.has(lc(bank, i)) && (pcs < maxPc || !isPiece(bank[i])));
       if (!ok.length) { usedNode.delete(node); if (L === 2) twos--; return null; }
-      const bi = pickClue(bank, ok, rng, age, pref), tk = lc(bank, bi);
-      usedTxt.add(tk); words.push({ r: r0, c: c0, dir, len: L, bi });
-      return () => { usedNode.delete(node); usedTxt.delete(tk); if (L === 2) twos--; words.pop(); };
+      const bi = pickClue(bank, ok, rng, age, pref), tk = lc(bank, bi), pc = isPiece(bank[bi]) ? 1 : 0;
+      usedTxt.add(tk); pcs += pc; words.push({ r: r0, c: c0, dir, len: L, bi });
+      return () => { usedNode.delete(node); usedTxt.delete(tk); pcs -= pc; if (L === 2) twos--; words.pop(); };
     }
     function closeH(r, cEnd, hs, hn) {
       const before = words.length;
@@ -337,6 +341,8 @@
     const cfg = SIZES[size] || SIZES.M, o = opts || {};
     if (cfg.bands) return generateBands(bank, cfg, seed, seen, o);
     const L = Math.max(0, Math.min(4, o.level | 0)), lvs = L ? o.levels : null, th = o.theme || null;
+    // the giant board on the easy level never filled in one piece (too few easy answers): two halves without the long answer
+    if (cfg.long && L === 1 && lvs && !th) return generateBands(bank, { R: cfg.R, C: cfg.C, bands: [cfg.R >> 1, cfg.R - (cfg.R >> 1)], plain: true }, seed, seen, o);
     const lvOf = i => (lvs && lvs[i]) || 3;
     const ex = o.exclude || null; // answers already used elsewhere on the same board (bands)
     const exT = o.excludeTxt || null; // and their clue texts (no clue twice on one board, short answers included)
@@ -362,8 +368,10 @@
     // a category (theme) board uses only the category's own clues, every word of it; nothing from outside
     const both = (a, b) => (a && b ? i => a(i) && b(i) : a || b);
     const base = themed ? both(themed, lvOk) : lvOk;
+    // word pieces: up to 3 on a medium board, 4 on the easy level (it has fewer other short answers)
+    const maxPc = themed ? Infinity : Math.max(1, Math.round((cfg.R - 1) * (cfg.C - 1) / (L === 1 ? 15 : 20)));
     if (!seen || !seen.size) {
-      const lay = generateWith(bank, cfg, seed, bankIndex(bank, base, mult, key + (themed ? 'T' : '')), base, null, 240, pref, scorer);
+      const lay = generateWith(bank, cfg, seed, bankIndex(bank, base, mult, key + (themed ? 'T' : '')), base, null, 240, pref, scorer, 0, maxPc);
       if (lay && themed) Object.defineProperty(lay, 'strict', { value: 'all' });
       return lay;
     }
@@ -397,7 +405,7 @@
     for (const [tierOk, tier, tries] of tiers) {
       const allow = both(tierOk, base);
       const idx = tierOk ? bankIndex(bank, allow, mult) : bankIndex(bank, base, mult, key + (themed ? 'T' : ''));
-      const lay = generateWith(bank, cfg, seed, idx, allow, age, tries, pref, tierOk ? scorer : lastScorer, tierOk ? 0 : 16);
+      const lay = generateWith(bank, cfg, seed, idx, allow, age, tries, pref, tierOk ? scorer : lastScorer, tierOk ? 0 : 16, maxPc);
       if (lay) { Object.defineProperty(lay, 'tier', { value: tier }); if (themed) Object.defineProperty(lay, 'strict', { value: 'all' }); return lay; }
     }
     return null;
@@ -408,8 +416,8 @@
       const ents = [], used = new Set(o.exclude || []), usedTxt = new Set(o.excludeTxt || []);
       let top = 0, ok = true;
       for (let b = 0; b < cfg.bands.length && ok; b++) {
-        const R = cfg.bands[b], key = 'band' + R + 'x' + cfg.C;
-        SIZES[key] = SIZES[key] || (cfg.C > 9 ? Object.assign({}, SIZES.G, { R, C: cfg.C, want: 1 }) : { R, C: cfg.C, max1: Math.round(R * cfg.C / 9), max2: Math.round(R * cfg.C / 7.5), q: 0.15, open: R > 10 });
+        const R = cfg.bands[b], key = 'band' + R + 'x' + cfg.C + (cfg.plain ? 'p' : '');
+        SIZES[key] = SIZES[key] || (cfg.C > 9 ? Object.assign({}, SIZES.G, { R, C: cfg.C, want: 1, long: !cfg.plain }) : { R, C: cfg.C, max1: Math.round(R * cfg.C / 9), max2: Math.round(R * cfg.C / 7.5), q: 0.15, open: R > 10 });
         const lay = generate(bank, key, (seed + Math.imul(b + 1, 0x85EBCA6B) + att * 7919) >>> 0, seen, Object.assign({}, o, { exclude: used, excludeTxt: usedTxt }));
         if (!lay) { ok = false; break; }
         for (const e of lay.ents) { ents.push({ bi: e.bi, r: e.r + top, c: e.c, dir: e.dir }); used.add(bank[e.bi].s); usedTxt.add(lc(bank, e.bi)); }
@@ -422,13 +430,13 @@
     }
     return null;
   }
-  function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer, want0) {
+  function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer, want0, maxPc) {
     let best = null, found = 0;
     const want = cfg.want || (cfg.long ? 2 : want0 || (scorer ? 8 : 5)); // giant boards are slow to fill: the better of two (bands: first)
     for (let att = 0; att < tries && found < want; att++) {
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
       // giant boards: a short step budget; a fill that gets stuck is dropped and the next one starts (5x faster overall)
-      const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80) * (cfg.long ? 0.2 : 1)), age, pref);
+      const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80) * (cfg.long ? 0.2 : 1)), age, pref, maxPc);
       if (!res) continue;
       const words = pruneSingles(res.words, cfg.C);
       // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
@@ -445,7 +453,7 @@
           if (allow) { const ok = alts.filter(allow); if (ok.length) alts = ok; }
           if (pref) { const p0 = pref(bi); const ok = alts.filter(i => pref(i) >= p0); if (ok.length) alts = ok; }
           if (age) alts = freshest(alts, age);
-          alts = alts.filter(i => i === bi || !onBoard.has(lc(bank, i)));
+          alts = alts.filter(i => i === bi || !onBoard.has(lc(bank, i)) && (maxPc === Infinity || !isPiece(bank[i])));
           const short = Math.min(...alts.map(i => clueLen(bank[i].c)));
           if (clueLen(bank[bi].c) > short) {
             const sh = alts.filter(i => clueLen(bank[i].c) === short), nb = sh[Math.floor(rng() * sh.length)];

@@ -20006,3 +20006,889 @@
 2|ŻÓŁĆ|wylewać _
 3|ŻÓŁĆ|wątroba ją robi
 1|ŻŁÓB|Dzieciątko w _ku
+1|JEST|_ super!
+1|JEST|raz _, raz go nie ma
+1|MNIE|lubisz _?
+1|MNIE|zostaw _!
+2|MNIE|_ to nie rusza
+1|ŻEBY|_ nie zapeszyć
+1|MAMY|Dzień _
+1|MAMY|_ czas
+1|DOMU|Kevin sam w _
+1|DOMU|praca z _
+1|BYŁA|_ żona
+1|BĘDĘ|_ za pięć minut
+1|BĘDĘ|zaraz _
+1|MOJE|_ imię to…
+1|TOBĄ|tęsknię za _
+1|TOBĄ|jestem z _
+1|PANA|Akademia _ Kleksa
+2|MOIM|_ zdaniem
+1|JAKO|_ś to będzie
+2|JAKO|_ dziecko byłem gruby
+1|MOJĄ|bądź _ żoną
+1|NICH|jeden z _
+1|NICH|patrz na _!
+1|MAJĄ|oni _ rację
+1|MAJĄ|_ dwoje dzieci
+2|NIEJ|listy od _
+2|NIEJ|piosenka o _
+1|JAKI|_ ojciec, taki syn
+1|JAKI|_ kolor lubisz?
+1|BĘDĄ|oni jutro tu _
+1|TAKA|_ ładna, a zła
+2|TAKA|_ gmina
+1|TATO|_, kup mi lody!
+1|DNIA|pewnego _…
+2|DNIA|danie _
+1|NAMI|chodź z _!
+2|NAMI|pies idzie z _ na spacer
+1|BYŁY|_ mąż
+2|BYŁY|eks
+1|SOBĄ|bądź _!
+2|SOBĄ|panuj nad _!
+1|KOGO|_ ja widzę!
+2|KOGO|_, czego: dopełniacz
+1|PARĘ|za _ dni
+1|SYNA|w imię Ojca i _
+1|JAKA|_ matka, taka córka
+2|JACK|_ Daniel's
+2|KIMŚ|być _ ważnym
+1|NOWE|jak _
+2|NOWE|_ szaty cesarza
+1|MAŁA|_ Syrenka
+2|MAŁA|_ czarna
+2|MAŁE|_ piwo
+2|MAŁE|_ jest piękne
+2|MAŁE|_ Kobietki
+1|WAMI|chcę iść z _!
+2|CHOĆ|_ raz mnie posłuchaj
+2|CHOĆ|mimo że
+1|RANY|_ boskie!
+2|RANY|kłute i cięte
+1|SAMI|zostaliśmy _
+1|SYNU|chodź, _!
+1|BOJĘ|_ się ciemności
+1|SAME|_ kłopoty
+3|MARY|Bloody _
+2|UŻYĆ|_ życia
+2|UŻYĆ|_ siły
+2|DALA|_jlama
+2|BILL|_ Gates
+2|BILL|_ Clinton
+3|BILL|Buffalo _
+1|NASI|strzelili gola!
+1|NASI|wasi i _
+1|SŁÓW|brak mi _
+2|SŁÓW|szkoda _
+2|SŁÓW|gra _
+1|MIŁA|sympatyczna
+1|MIŁA|_ niespodzianka
+2|WOLI|siła _
+2|WOLI|dobrej _
+1|OCZU|kolor _
+2|OCZU|zejdź mi z _!
+1|UDAĆ|musi się _
+2|UDAĆ|_ chorego
+2|PARU|od _ dni
+2|CITY|Manchester _
+3|CITY|_ break
+1|TYLU|_ ludzi!
+1|PYTA|kto _, nie błądzi
+1|PYTA|_ o drogę
+1|SPOD|_ łóżka wylazł kot
+3|SPOD|_ lady
+1|JEMU|daj to _
+1|RUSZ|_ się!
+2|RUSZ|_ głową
+2|GDYŻ|ponieważ
+1|LOVE|miłość po angielsku
+1|LOVE|I _ you
+2|LOVE|All You Need Is _
+2|WART|_ grzechu
+2|WART|_ Pac pałaca
+1|PALI|_ się!
+1|PALI|_ papierosy
+2|DANA|oj _, _
+3|DANA|_ Scully
+1|KINA|bilet do _
+2|KINA|repertuar _
+1|BOJĄ|_ się burzy
+2|LOTU|odwołanie _
+2|LOTU|godzina _
+2|ŚNIE|chodzić we _
+2|BABY|_ Shark
+2|BABY|wielkanocne ciasta
+1|GAZU|pedał _
+2|GAZU|licznik _
+1|SIAK|tak czy _
+2|EARL|_ Grey
+2|MASĘ|budować _ na siłowni
+1|STAŃ|_ prosto!
+2|STAŃ|_ na głowie
+1|ŚPIJ|_ dobrze!
+1|ŚPIĘ|cicho, _!
+1|KART|_ony po butach
+2|KART|talia _
+2|KART|domek z _
+2|LONG|_ Island
+4|KENT|hrabstwo z Canterbury
+2|KITU|do _
+1|SZŁO|jak ci _?
+2|SZŁO|wszystko _ nie tak
+2|RĘKU|robota pali mu się w _
+2|RĘKU|w jednym _
+1|BLUE|niebieski po angielsku
+3|BLUE|_ Monday
+3|TIME|tygodnik z USA
+1|LEWA|nie prawa
+4|LEWA|w brydżu ją bierzesz
+1|KOTY|_ i psy
+2|KOTY|_ za płoty
+3|KOTY|musical Webbera
+3|HALL|hotelowy przedpokój
+3|ANNO|_ Domini
+1|OJEJ|_, co za pech!
+2|KTÓŻ|_ to puka?
+1|NADE|_ mną
+2|NADE|_ wszystko
+2|NADE|_pnął mi na nogę
+1|WASI|nasi i _
+2|BELL|wynalazca telefonu
+3|BELL|dzwon po angielsku
+2|OWAK|tak czy _
+1|MIJA|czas szybko _
+1|USZU|patyczki do _
+2|USZU|puszczać mimo _
+2|COOL|fajne, luzackie
+1|LIFE|życie po angielsku
+2|WALK|_man na kasety
+3|WALK|_a o ogień
+2|HIGH|_ school
+1|GIRL|dziewczyna po angielsku
+2|OBYŚ|_ miał rację
+1|SZŁA|_ dzieweczka do laseczka
+2|BACK|I'll be _
+2|BACK|_street Boys
+3|BACK|_ to Black
+1|ZDAĆ|_ maturę
+2|ZDAĆ|_ prawko
+1|ZŁEM|walka dobra ze _
+2|GLIN|_iarz z Hollywood
+3|GLIN|w folii do pieczenia
+2|MAKE|_-up, pełny makijaż
+2|WUJA|chata _ Toma
+1|HOME|_ office
+2|HOME|Sweet _ Alabama
+2|TYŁY|ubezpieczać _
+2|TYŁY|mieć _ u szefa
+1|OBCE|_ języki
+1|ROLL|rock and _
+2|MOON|_walk Jacksona
+2|MOON|księżyc po angielsku
+1|WOŁA|mama _ na obiad
+2|WPÓŁ|_ do piątej
+2|WPÓŁ|_ zgięty z bólu
+2|RADĄ|służę _
+2|MOCZ|badanie: krew i _
+3|PALM|_ Beach
+3|SZLI|_ krzycząc: Polska!
+1|SIKU|chcę _!
+2|CALL|_ of Duty
+2|CALL|_ center
+3|TELL|Wilhelm _
+3|TELL|jabłko na głowie syna
+1|ALEŚ|_ ty urosła!
+1|WBIĆ|_ gwóźdź
+2|WBIĆ|_ na imprezę
+2|CZYŚ|_ ty zwariował?
+1|ZMYĆ|_ makijaż
+2|ZMYĆ|_ komuś głowę
+2|BOYS|Backstreet _
+3|BOYS|Beach _
+2|CAŁO|wyjść _ z wypadku
+1|SIAD|_! do psa
+3|KUPĄ|_, mości panowie!
+1|HEAD|głowa po angielsku
+3|HEAD|Radio_
+2|KEEP|_ calm
+2|OLAĆ|_ to!
+3|BORG|Björn _
+4|BORG|kosmici ze Star Treka
+2|BOBO|DJ _
+2|LIVE|na żywo po angielsku
+3|LIVE|_ Aid, 1985
+1|ZBIĆ|_ szklankę
+2|ZBIĆ|_ majątek
+1|PUKA|ktoś _ do drzwi
+2|LATY|przed _
+1|TYKA|zegar _
+3|TYKA|podpora dla fasoli
+1|LIZA|pies _ rękę
+1|LIZA|_k na patyku
+3|LIZA|_ Minnelli
+1|LAST|_ Christmas
+1|LAST|_ minute
+1|LINE|on_, w sieci
+1|PLAY|fioletowa sieć komórkowa
+2|PLAY|fair _
+2|PLAY|Cold_
+2|PLAY|trójkąt na pilocie
+3|DELL|laptopy z Teksasu
+1|FAST|_ food
+2|BULL|Red _
+2|BULL|pit_
+2|KIJE|nordic walking
+2|CASH|Johnny _
+2|CASH|gotówka po angielsku
+1|KICI|_, _, kotku!
+1|WITA|gospodarz _ gości
+1|WITA|_mina C
+1|ÓSMA|_ rano
+2|ÓSMA|klasa przed liceum
+3|BASS|drum and _
+3|CAMP|_ Nou
+3|CAMP|obóz sportowy (ang.)
+2|CAMP|_ing i kamper
+2|WIAĆ|_, gdzie pieprz rośnie
+2|FREE|za darmo po angielsku
+3|FREE|duty _
+2|HARD|_ rock
+2|HARD|trudny po angielsku
+3|HARD|Die _
+3|PAGE|Jimmy z Led Zeppelin
+3|SKIP|pomiń reklamę (ang.)
+3|SKIP|_per jachtu
+2|KLAS|gra w _y
+1|ROOM|pokój po angielsku
+2|ROOM|escape _
+3|ROOM|_ service
+2|ZNAD|mgła _ rzeki
+1|FACE|_book
+1|FACE|_t z wąsem
+2|FACE|Poker _
+2|SSAĆ|_ cukierka
+1|ZIEM|_niaki z wody
+3|COLT|rewolwer szeryfa
+3|PASO|El _
+2|TECH|_no do rana
+3|TECH|Big _
+3|NOVA|bossa _
+3|LOST|serial o rozbitkach
+3|LOST|zgubiony po angielsku
+2|EASY|łatwy po angielsku
+3|EASY|_ rider
+1|HAND|second _
+2|PUŁK|_ownik
+2|PUŁK|_ ułanów
+2|BARY|szerokie _
+2|BARY|mleczne i nocne
+2|MIRA|szczaw i _belki
+1|BEAT|The _les
+1|PĘKŁ|balonik _
+2|SZŁY|_ krasnale przez las
+2|ULEC|_ pokusie
+1|KOLA|_no stłuczone
+1|KOLA|_cja przy świecach
+2|KOLA|_rz zwycięża na finiszu
+2|RAMY|_ okienne
+2|BAND|_aż na kolano
+2|BAND|zespół po angielsku
+3|BAND|big-_
+2|BODY|_guard
+3|BODY|ubranko z napami
+2|ŚNIJ|_ kolorowo!
+2|MÓRZ|za siedem _
+1|TOPI|śnieg się _
+3|UJŚĆ|_ na sucho
+2|UBIĆ|_ pianę
+2|UBIĆ|_ interes
+1|HELP|ratunku po angielsku
+3|HELP|album Beatlesów, 1965
+2|FOOD|street _
+1|FOOD|fast _
+1|PODE|_szwa buta
+2|PODE|_ mną
+2|LŻEJ|mniej ciężko
+2|BATA|czeskie buty
+2|BATA|trzask _
+2|OIOM|intensywna terapia
+2|YARD|Scotland _
+2|PART|_ia szachów
+1|REMI|_s na stadionie
+2|MANU|_faktura w Łodzi
+3|MANU|_ Chao
+2|ALFY|od _ do omegi
+3|DRAG|_ queen
+2|SKUĆ|_ w kajdanki
+2|KOZI|_ ser
+2|KOZI|_a bródka
+3|ALBA|Jessica _
+3|ALBA|szata księdza
+4|MAKS|_ i Albert
+2|FOKI|na Helu
+3|ZIÓŁ|napar z _
+2|GOŁE|_ plecy
+4|TOKI|_ głuszców
+2|ILEŻ|_ można czekać!
+3|BABĘ|_ zesłał Bóg
+2|BITĄ|lody z _ śmietaną
+2|MDLI|_ mnie po karuzeli
+1|PONY|My Little _
+1|PONY|kucyk
+2|MEWY|kradną frytki w Gdyni
+2|RÓSŁ|_ jak na drożdżach
+1|BITA|_ śmietana
+2|HAKI|rzeźnickie
+1|WLAĆ|_ wodę do wazonu
+3|BIEN|très _
+2|PLUĆ|_ sobie w brodę
+3|TORO|Del _
+1|SPÓD|_nica w kratę
+2|SPÓD|_ pizzy
+2|ŻREĆ|jeść łapczywie
+2|DEAL|interes (ang.)
+2|GODZ|60 min (skrót)
+2|GOŁA|_ i wesoła
+2|LISI|_ kołnierz
+3|MULE|w białym winie
+3|MULE|owoce morza w muszlach
+2|TRZA|chłopem _ być
+1|SHOP|sklep po angielsku
+2|SHOP|_ping w galerii
+3|SHOP|barber_
+2|MIGA|kierunkowskaz _
+1|AQUA|_park ze zjeżdżalnią
+3|AQUA|śpiewali Barbie Girl
+3|IPOD|białe słuchawki Jobsa
+2|FLIP|_per z kulką
+1|TYLKO|_ nie to!
+1|TYLKO|_ spokojnie
+1|JEŚLI|_ nie ja, to kto?
+1|GDZIE|_ kucharek sześć…
+1|KIEDY|_ wracasz?
+1|SOBIE|był _ król
+1|SOBIE|zrób _ przerwę
+1|PRZEZ|_ żołądek do serca
+1|TUTAJ|chodź _!
+1|DOBRA|_ robota!
+1|DOBRA|_ wróżka
+2|NAWET|_ nie próbuj!
+1|CHYBA|_ żartujesz!
+1|CHYBA|_ śnię
+1|PANIE|_ Janie, _ Janie
+2|PANIE|_ kierowniku!
+1|KTÓRY|_ to autobus?
+1|CZEŚĆ|_ i czołem!
+1|CZEŚĆ|hej inaczej
+1|CZEMU|_ nie?
+1|DALEJ|im _ w las…
+2|DALEJ|Mam talent: jesteś _
+1|LUDZI|tłum _
+3|LUDZI|dwunastu gniewnych _
+1|NIECH|_ żyje!
+2|WIELE|_ hałasu o nic
+1|KILKA|mniej niż dziesięć
+1|POMÓC|w czym mogę _?
+1|MOŻNA|tu nie _ palić
+1|MOŻNA|czy _ wejść?
+1|KOGOŚ|szukasz _?
+2|ZANIM|pomyśl, _ powiesz
+1|ZANIM|_ zasnę
+1|TOBIE|wierzę _
+1|PEWNO|na _?
+1|WCIĄŻ|_ ją kocham
+2|KAŻDY|_ kij ma dwa końce
+2|KAŻDY|_ sobie rzepkę skrobie
+1|ZNOWU|jeszcze raz
+2|ZNOWU|_ w życiu mi nie wyszło
+1|GDYBY|_ kózka nie skakała
+1|NASZE|_ zdrowie!
+1|RAZIE|na _!
+2|RAZIE|w każdym _
+1|DOBRE|na _ i na złe
+2|ZABIĆ|_ drozda
+2|ZABIĆ|_ czas
+2|JAKBY|_ nigdy nic
+2|DWÓCH|gdzie _ się bije…
+1|IDZIE|_ zima
+2|IDZIE|_ jak burza
+1|OGÓLE|w _
+1|DOKĄD|_ idziesz?
+2|NASZA|_ klasa
+2|NASZA|_ szkapa
+1|TAKŻE|również
+1|CZYLI|to znaczy
+1|PÓŹNO|lepiej _ niż wcale
+1|PÓŹNO|wcześnie czy _?
+1|MNIEJ|_ więcej
+2|MNIEJ|_ znaczy więcej
+1|JAKOŚ|_ to będzie
+1|PRAWA|lewa i _
+2|PRAWA|_ ręka szefa
+2|PRAWA|_ człowieka
+2|WASZA|_ Wysokość
+1|PONAD|_ wszystko
+1|PONAD|_ chmurami
+1|BRATA|mam młodszego _
+1|ŻADEN|_ problem!
+2|ZATEM|więc (książkowo)
+2|ODKĄD|_ pamiętam
+1|WIDAĆ|nic nie _ we mgle
+1|ZAJĄĆ|_ miejsce
+2|ZAJĄĆ|_ się dzieckiem
+1|MOCNO|trzymaj się _!
+1|SENSU|bez _
+1|DOSYĆ|mam cię _!
+1|BOISZ|_ się?
+2|WOBEC|_ prawa równi
+1|WŚRÓD|_ nocnej ciszy
+2|WŚRÓD|pomiędzy
+1|DWOJE|we _ raźniej
+1|DWOJE|para
+2|GOTÓW|zawsze _!
+3|BOBBY|_ Fischer
+3|BOBBY|policjant w Londynie
+1|PODAĆ|_ rękę
+1|PODAĆ|_ sól
+2|PODAĆ|do stołu _!
+1|WARTO|_ było czekać
+1|KLASY|dziewczynki skaczą w _
+2|STAJE|_ na głowie
+2|STAJE|_ dęba
+1|WOLNE|dzień bez pracy
+1|WOLNE|_ miejsce
+1|ZADAĆ|_ pytanie
+2|ZADAĆ|_ cios
+1|NAPIĆ|_ się wody
+1|LESIE|zgubić się w _
+2|PEŁNO|wszędzie go _
+2|KURDE|_ balans!
+2|DOTĄD|odtąd _
+2|CUDEM|uniknąć śmierci _
+2|RANKA|od _ do nocy
+2|BIAŁE|szachy: _ zaczynają
+2|BIAŁE|_ wino
+1|DOJŚĆ|_ do celu
+2|WRĘCZ|walka _
+2|WRĘCZ|_ przeciwnie
+3|DONNA|prima_
+3|DONNA|_ Summer
+2|UCZUĆ|wyznanie _
+2|BROWN|James _
+3|BROWN|Dan od Kodu da Vinci
+3|HOUSE|muzyka z Chicago
+1|HELLO|_ Kitty
+1|HELLO|cześć po angielsku
+2|HELLO|hit Adele
+2|WHITE|Walter z Breaking Bad
+1|BLACK|_ Friday
+2|GREEN|_ Day
+2|GREEN|Rachel z Przyjaciół
+1|WSTAŃ|_, już ósma!
+1|SORRY|przepraszam (ang.)
+1|SIEDŹ|_ cicho!
+1|MŁODE|kociątka lub szczenięta
+3|MŁODE|_ wilki
+1|CIESZ|_ się życiem
+2|PONOĆ|podobno
+1|DOMEK|_ na drzewie
+1|PRECZ|idź _!
+2|PRECZ|wynocha!
+2|GRUBA|_ ryba
+3|GRUBA|_ Berta
+1|BIAŁA|_ dama
+1|BIAŁA|_ flaga
+2|BIAŁA|_ Podlaska
+2|TRWAĆ|_ przy swoim
+1|CZYJE|_ to buty?
+1|JEJKU|o _!
+3|VIDEO|_ Killed the Radio Star
+1|WALIĆ|_ głową w mur
+2|WALIĆ|_ prosto z mostu
+1|PADAĆ|zaczyna _
+1|PADAĆ|_ z nóg
+2|ZAJŚĆ|_ do sąsiada
+2|FELIX|_, karma dla kota
+2|UZNAĆ|_ swój błąd
+3|RIGHT|copy_
+1|GRAND|_ Prix
+2|GRAND|_ Canyon
+2|NARAZ|wszystko _
+2|NARAZ|jednocześnie
+2|BRAVO|czasopismo nastolatek
+2|BRAVO|Johnny _
+1|SŁOWY|innymi _
+2|WYJĄĆ|_ królika z kapelusza
+2|CZADU|dać _
+2|CZADU|czujnik _
+1|POBIĆ|_ rekord
+1|MĘSKI|fryzjer _
+1|MUCHY|łapie je pająk
+2|MUCHY|mieć _ w nosie
+2|GRUBE|_ miliony
+2|PISMA|charakter _
+2|POBYĆ|_ samemu
+1|KULKI|szklane do gry
+2|KULKI|mięsne z Ikei
+1|PARTY|impreza po angielsku
+3|PARTY|garden _
+2|PARZE|pierogi na _
+1|TRAWY|koszenie _
+1|SUGAR|cukier po angielsku
+2|GODNY|_ zaufania
+2|KOCIE|_ łby
+1|SKĄDŚ|znam cię _
+2|PIĄTA|_ klepka
+3|PIĄTA|_ kolumna
+2|NADAĆ|_ paczkę na poczcie
+1|BEKON|chrupiący na śniadanie
+1|BADAĆ|_ wzrok
+1|ODBIĆ|_ piłkę
+2|ODBIĆ|_ komuś dziewczynę
+1|UMIEĆ|_ pływać
+1|ARIEL|proszek do prania
+2|RÓWNE|_ szanse
+2|DRIVE|Google _
+2|WKŁAD|_ do długopisu
+3|WKŁAD|_ własny
+1|PUSTO|w lodówce _
+2|SERUM|_ prawdy
+3|SERUM|kosmetyk w kroplach
+3|MOŚCI|_ panie
+2|GRUNT|_ to zdrowie
+2|ŁAMAĆ|_ prawo
+2|ŁAMAĆ|_ sobie język
+2|FORCE|Air _ One
+2|ZIOŁA|melisa i mięta
+2|ZIOŁA|prowansalskie
+1|BŁYSK|_ i grzmot
+2|BŁYSK|_ geniuszu
+2|BŁYSK|_ flesza
+1|WYBIĆ|_ szybę
+2|WYBIĆ|_ sobie z głowy
+3|KOTKA|_ na gorącym dachu
+2|DREAM|American _
+2|DREAM|_ Team
+1|ZMYSŁ|wzrok lub słuch
+2|LIGHT|cola bez cukru
+1|ŻENIĆ|_ się z miłości
+1|SHAKE|mleczny koktajl
+2|OBJĄĆ|_ stanowisko
+1|POWER|_ bank do telefonu
+2|POWER|_ Rangers
+2|POWER|_Point i slajdy
+1|UPAŚĆ|_ na kolana
+2|UPAŚĆ|_ na głowę
+2|SWEET|_ focia
+3|SWEET|_ Dreams
+2|DANCE|You Can _
+2|DANCE|break_
+2|RUINY|zamek po latach
+2|SZMAT|_ czasu
+3|DEATH|_ metal
+2|DOLCE|_ vita
+2|DOLCE|_ & Gabbana
+3|SALEM|proces czarownic
+1|PASKI|zebra ma czarno-białe
+3|EXTRA|_ Vergine
+2|OCZOM|nie wierzyć własnym _
+1|APPLE|nadgryzione jabłko
+1|APPLE|iPhone i Mac
+2|WYPAS|full _
+3|WYPAS|owce na hali
+2|TOWER|_ Bridge
+3|TOWER|londyńska twierdza
+3|BLADE|łowca wampirów z Marvela
+1|OWIEC|stado _
+1|OWIEC|liczenie _ przed snem
+2|OWIEC|Milczenie _
+2|FIRST|_ Lady
+2|BIEGŁ|_ co sił w nogach
+2|SKOCZ|_ po chleb
+2|PERŁY|naszyjnik babci
+3|PERŁY|rzucone przed wieprze
+2|BREAK|_dance na ulicy
+3|DOBIĆ|_ targu
+1|OWADY|muchy i komary
+1|UPIEC|_ ciasto
+2|UCIĄĆ|_ sobie drzemkę
+2|MNISI|tybetańscy
+2|TRANS|_port towarów
+3|TRANS|hipnotyczny
+2|WYLAĆ|_ dziecko z kąpielą
+1|KŁAŚĆ|_ się spać
+2|NAŁÓG|papierosy lub hazard
+2|FUNTY|płacisz nimi w Londynie
+2|ŚWITA|_ mi myśl
+3|ŚWITA|orszak króla
+1|NALAĆ|_ zupy
+2|KOŁEK|osikowy na wampira
+2|KOŁEK|_ rozporowy
+2|MONEY|Abba: _, _, _
+1|MACHA|pies _ ogonem
+2|JESTEM|_ z miasta
+1|JESTEŚ|skąd _?
+1|CIEBIE|to dla _!
+2|CIEBIE|bez _ umrę
+1|ZROBIĆ|co _ na obiad?
+1|TROCHĘ|nie dużo
+1|TROCHĘ|jeszcze _
+1|PROSTU|po _
+1|SIEBIE|czuj się jak u _
+2|TRZEBA|_ było uważać!
+1|KIEDYŚ|dawno temu
+2|KIEDYŚ|_ to było…
+1|CHWILĘ|za _
+1|CHWILĘ|zaczekaj _
+1|ZOSTAĆ|_ w domu
+2|CZEGOŚ|_ mi brak
+1|SPÓJRZ|_ w lustro!
+2|PRAWIE|_ robi wielką różnicę
+1|GDZIEŚ|_ to schowałem
+2|JEDNAK|a _ się kręci
+2|PEWIEN|_ swego
+2|POZWÓL|_, że się przedstawię
+2|MIĘDZY|_ młotem a kowadłem
+3|MIĘDZY|_ ustami a brzegiem pucharu
+1|NIKOGO|_ nie ma w domu
+1|RACZEJ|_ nie
+1|NOWEGO|szczęśliwego _ Roku!
+1|ZABRAĆ|_ komuś zabawkę
+2|DIABŁA|co do _?!
+2|DIABŁA|malować _ na ścianie
+1|NIEŹLE|całkiem _
+2|NALEŻY|co się komu _
+1|ŚWIATA|ósmy cud _
+2|ŚWIATA|obywatel _
+2|MIASTA|prezydent _
+2|SAMEGO|do _ rana
+1|ZACZĄĆ|_ od nowa
+1|TRZECH|_ Króli
+1|TRZECH|do _ razy sztuka
+2|NICZYM|zajmuje się _
+1|NIKOMU|_ nie mów!
+2|LEPSZE|_ jest wrogiem dobrego
+2|RUSZAĆ|_ w drogę
+1|LEPSZY|kto pierwszy, ten _
+1|LEPSZY|_ wróbel w garści
+2|OWSZEM|tak, to prawda
+1|GORZEJ|coraz _
+2|ZŁAPAĆ|_ gumę
+2|POZBYĆ|_ się kłopotu
+1|POWOLI|jak ślimak
+1|OPRÓCZ|wszyscy _ mnie
+2|RAPORT|_ z wypadku
+4|RAPORT|_ Pelikana
+1|UDZIAŁ|weź _ w konkursie
+1|BLIŻEJ|podejdź _!
+2|AKURAT|właśnie teraz
+2|AKURAT|_! Nie wierzę
+1|ŚMIAŁO|odważnie
+2|WPROST|prosto z mostu
+3|WPROST|tygodnik z Warszawy
+2|PAŃSKI|_e oko konia tuczy
+2|WŁASNY|_ kąt
+2|CZASÓW|od _ króla Ćwieczka
+1|STUDIA|po maturze
+2|STUDIA|_ zaoczne
+2|CZYŻBY|naprawdę?
+1|OCALIĆ|_ świat
+3|OCALIĆ|_ od zapomnienia
+2|UŻYWAĆ|_ życia
+2|KAMERY|monitoring
+2|POWRÓT|_ króla
+1|TRZECI|brązowy medalista
+2|TRZECI|_ maja
+1|UWAŻAĆ|_ na siebie
+1|ZNIEŚĆ|kura potrafi _ jajko
+2|ZNIEŚĆ|nie mogę go _
+2|ZGINĄĆ|_ w tłumie
+2|POMIMO|_ deszczu
+1|NIEMAL|prawie
+2|SKUPIĆ|_ się na zadaniu
+2|ODBIÓR|_ osobisty
+2|ODBIÓR|_! przez krótkofalówkę
+1|ZŁOŻYĆ|_ życzenia
+2|ZŁOŻYĆ|_ meble z Ikei
+3|WINIEN|dłużny komuś
+2|CZYSTA|_ karta
+3|CZYSTA|wódka bez dodatków
+2|SŁUŻYĆ|_ w wojsku
+1|CHCIEĆ|_ to móc
+2|OCZAMI|jeść _
+2|OCZAMI|strzelać _
+1|WEZWAĆ|_ policję
+1|PODJĄĆ|_ decyzję
+2|POCZUĆ|_ motyle w brzuchu
+1|CZARNE|_ chmury
+2|CZARNE|_ złoto: ropa
+2|USUNĄĆ|skasować
+2|PARKER|Peter, czyli Spider-Man
+3|PARKER|pióro na prezent
+1|CZARNA|_ dziura
+2|CZARNA|_ owca
+2|ZEBRAĆ|_ się na odwagę
+2|STANĄĆ|_ na wysokości zadania
+2|PODDAĆ|_ się bez walki
+2|SPRZED|zdjęcie _ lat
+1|CIUCHY|używane ubrania
+2|CIUCHY|szafa pęka od nich
+2|CIĘCIE|_! krzyczy reżyser
+1|DZIEŁO|_ sztuki
+2|DZIEŁO|umowa o _
+2|WZDŁUŻ|_ i wszerz
+2|PLEMIĘ|wódz i szaman
+3|MADAME|_ Butterfly
+3|MADAME|_ Curie
+2|WŁOŻYĆ|_ kij w mrowisko
+3|JERSEY|New _
+1|WYRWAĆ|_ ząb
+3|KRYZYS|1929 rok w USA
+1|ZAŁOGA|kapitan i marynarze
+3|ZAŁOGA|_ G
+1|STATKI|gra: trafiony, zatopiony
+2|OKAZAĆ|_ dowód
+1|UMÓWIĆ|_ się na kawę
+2|SPALIĆ|_ za sobą mosty
+2|KŁÓCIĆ|_ się o drobiazgi
+3|ŻYWCEM|pogrzebany _
+2|STAWIĆ|_ czoła
+3|ZŁOTKO|folia po czekoladzie
+2|UCZCIĆ|_ minutą ciszy
+3|ZMYSŁY|postradać _
+2|NAPAŚĆ|_ z bronią w ręku
+2|POCISK|z armaty
+2|POCISK|balistyczny
+2|OMÓWIĆ|_ szczegóły
+3|PALANT|przodek bejsbola, gra
+1|SPADAĆ|liście zaczynają _
+1|ZERWAĆ|_ kwiatek
+2|ZERWAĆ|_ z nałogiem
+2|OPRZEĆ|_ się pokusie
+2|UNIKAĆ|_ kłopotów
+2|NABRAĆ|_ wody w usta
+2|NABRAĆ|dać się _
+3|KONTRA|za i przeciw: pro i _
+1|OBECNY|_! przy czytaniu listy
+2|TRACIĆ|_ głowę
+1|ODWRÓT|na _
+2|ODWRÓT|Napoleona spod Moskwy
+2|ODCIĄĆ|_ kupon
+2|ŚWIĘTE|_ słowa!
+3|ŚWIĘTE|_ oburzenie
+2|GLORIA|_ in excelsis Deo
+1|DZIKIE|_ zwierzęta
+1|SPODNI|para _
+2|SKĄDŻE|_ znowu!
+1|WYZNAĆ|_ miłość
+1|WYŻSZY|_ o głowę
+1|PIESEK|szczeniak
+2|PIESEK|_ preriowy
+2|RYTUAŁ|_ poranny: kawa
+2|UJĘCIE|filmowe
+2|PORWAĆ|_ dla okupu
+2|WŁAMAĆ|_ się do banku
+3|BRANDY|koniak po angielsku
+2|ZYSKAĆ|_ na czasie
+1|CZAPKĘ|załóż _!
+2|WNIEŚĆ|_ pannę młodą przez próg
+2|WYCZUĆ|_ pismo nosem
+3|PORTER|ciemne mocne piwo
+4|PORTER|Cole, kompozytor
+1|DALSZY|ciąg _ nastąpi
+3|UJRZEĆ|_ światło dzienne
+2|STAWKA|_ za godzinę
+1|WSIĄŚĆ|_ do pociągu
+2|OBEJŚĆ|_ się smakiem
+2|BOWIEM|ponieważ (książkowo)
+1|ONLINE|zakupy _
+1|ONLINE|w sieci
+1|ZDĄŻYĆ|_ na pociąg
+2|ZDĄŻYĆ|_ przed Panem Bogiem
+2|OMINĄĆ|_ korek
+1|BARBIE|lalka w różu
+1|BARBIE|narzeczona Kena
+1|DOMOWY|_ obiad
+1|UŁOŻYĆ|_ puzzle
+1|WŁADCA|król lub car
+3|WŁADCA|_ much
+1|ROZBIĆ|_ namiot
+2|ROZBIĆ|_ bank
+2|SĄDOWY|proces _
+2|ODDANY|wierny, lojalny
+2|CIENIE|pod oczami
+3|WYCIĄĆ|_ w pień
+1|CIEPŁY|nie zimny
+2|CIEPŁY|_ sweter
+2|OKRAŚĆ|_ bank
+1|RANCZO|Wilkowyje i ławeczka
+2|RANCZO|konie i kowboje
+3|MAJTEK|najniższy na pokładzie
+3|MARINE|amerykański komandos
+1|POSŁAĆ|_ łóżko
+2|CHANEL|_ No. 5
+1|WPISAĆ|_ hasło
+2|WĄTPIĆ|_ w sukces
+3|MILADY|agentka Richelieu
+1|TANIEJ|na wyprzedaży
+1|POPIÓŁ|z papierosa
+1|SIÓDMY|lipiec, _ miesiąc
+2|ODJAZD|_ pociągu
+2|ODJAZD|konduktor: _!
+3|GARDEN|_ party
+1|ZIOMEK|kumpel z osiedla
+1|KRAINA|_ Czarów
+2|SŁUCHY|chodzą _
+2|POKRYĆ|_ koszty
+3|OBCHÓD|lekarski rano
+1|HARLEY|_ Davidson
+2|WYPAŚĆ|_ z gry
+2|WYPAŚĆ|_ z roli
+2|PUSZEK|skup _
+1|UNIEŚĆ|_ sztangę
+2|SPISAĆ|_ na straty
+3|SPISAĆ|_ testament
+2|ZJAWIĆ|_ się w samą porę
+1|ZGASIĆ|_ światło
+2|DOCHÓD|podatek od niego
+1|GRATIS|za darmo
+1|SŁONIE|trąbią w zoo
+3|WIERNA|_ rzeka
+3|CZESNE|opłata za studia
+2|BIAŁKA|ubite na sztywno
+3|BIAŁKA|_ Tatrzańska
+1|CZOŁEM|cześć i _!
+1|ANGLIK|mieszkaniec Londynu
+2|ANGLIK|herbata o piątej
+1|KRÓCEJ|przeciwieństwo dłużej
+1|WYCIĄG|_ narciarski
+2|WYCIĄG|_ z konta
+2|JĘCZEĆ|_ z bólu
+2|KSIĘŻY|plebania: dom _
+3|DAKOTA|Północna w USA
+3|DAKOTA|_ Johnson
+2|LASSIE|_, wróć!
+1|UTKNĄĆ|_ w korku
+2|ZASTAW|_ się, a postaw się
+3|SINGER|maszyna do szycia babci
+4|SINGER|Isaac Bashevis
+2|ODPAŚĆ|_ w półfinale
+1|MASTER|_Chef
+2|MASTER|_Card
+3|MORRIS|Philip _
+3|SHERRY|wino z Jerezu
+2|AUGUST|_ II Mocny
+2|AUGUST|Zygmunt _
+2|EMPIRE|_ State Building
+2|AUSTIN|_ Powers
+3|AUSTIN|stolica Teksasu
+1|GRAHAM|_ka z masłem
+3|DALTON|Timothy jako Bond
+3|ORLEAN|Joanna d'Arc go ocaliła
+2|MAYDAY|sygnał z tonącego statku
+2|TEKA|dysko_
+2|PORT|trans_ publiczny
+2|MANIA|megalo_
+2|GŁÓG|kolczasty krzew
+2|BIES|czart

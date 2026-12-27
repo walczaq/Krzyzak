@@ -742,3 +742,9 @@ RYBY|i dzieci głosu nie mają
 HU|_ ha! Zima zła
 BĘC|na kogo wypadnie, _!
 KULAWY|_ kaczor
+TEKA|dyskot_
+PORT|lotni_
+MANIA|mega_
+OSA|talia _y
+GŁÓG|_ów nad Odrą
+BIES|_czady

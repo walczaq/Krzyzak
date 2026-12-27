@@ -165,3 +165,9 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 - 2026-12-26 (5): `39_cztery3.txt`: 1174 hasła do odpowiedzi czteroliterowych, które miały tylko jedno hasło.
   Pomiar (plansza Średnia, gra za grą z pamięcią telefonu): pierwsze powtórzone hasło (3+ litery) na poziomie średnim wracało
   w 81. grze, po częściach 2–4 dopiero w 182.; na trudnym w 119., teraz ani razu przez 200 gier.
+- 2026-12-26 (6): `40_nowe4.txt`: 881 haseł, głównie nowe odpowiedzi 4–6-literowe (częste słowa: JEST, MNIE, GDZIE, ZROBIĆ…).
+  Sprawdzanie słownikiem słów złożonych z hasła i odpowiedzi („dyskot_” + TEKA) znalazło 6 błędnych par (TEKA, PORT, MANIA, OSA, GŁÓG, BIES):
+  wycofane i poprawione na końcu pliku 40. `tools/import_pairs.py` robi teraz to sprawdzenie przy każdej nowej liście.
+  Po częściach 3–5 na łatwym poziomie co czwarte hasło było uzupełnianką z kawałkiem słowa (8 z 30, wcześniej 0). Teraz generator
+  bierze ich najwyżej 3 na planszę Średnią (4 na łatwym poziomie, na innych planszach proporcjonalnie; kategorie bez limitu).
+  Olbrzymia na łatwym poziomie nigdy się nie układała (za mało łatwych haseł na jedną całość): teraz powstaje z dwóch połówek.

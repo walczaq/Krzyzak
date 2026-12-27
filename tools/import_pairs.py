@@ -70,6 +70,11 @@ if ok:
         for w in re.findall(r'[A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]+', c):
             if len(w) >= 3 and w[0].islower() and not ok(w): unk.setdefault(w, a + '|' + c)
     print('unknown words in clues:', len(unk), ' ; '.join('%s [%s]' % x for x in unk.items()))
+    glued = []  # "lotni_" + SKO: the whole word must exist (catches "dyskot_" + TEKA, "bez _u" + ODBIÓR)
+    for _, a, c in rows:
+        for t in re.findall(r'[A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]*_[A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]*', c):
+            if t != '_' and not ok(t.replace('_', a.lower())): glued.append('%s|%s -> %s' % (a, c, t.replace('_', a.lower())))
+    print('CHECK (clue and answer make an unknown word):', len(glued), ' ; '.join(glued))
     ua = sorted({a for _, a, _ in rows if len(a) > 3 and not ok(a)})
     print('answers the dictionary does not know:', len(ua), ' '.join(ua))
 if write:
