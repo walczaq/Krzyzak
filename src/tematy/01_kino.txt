@@ -372,3 +372,4 @@ CROFT|Lara _
 RACHAEL|replikantka Tyrella
 MAT|pat i _
 PIKACHU|elektryczny Pokemon
+SMERFETKA|niebieska blondynka

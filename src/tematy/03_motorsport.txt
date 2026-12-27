@@ -20,3 +20,5 @@ KUB|Kubica w tabeli F1
 HUNT|James _, mistrz F1 1976
 HILL|Damon lub Graham _
 DRYF|kontrolowany poślizg
+DRS|klapa w F1 do 2025 r.
+MOTOGP|Valentino Rossi i nr 46

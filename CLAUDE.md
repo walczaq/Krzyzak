@@ -34,7 +34,7 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test
 
 - `src/bank/NN_nazwa.txt`, linie `ODPOWIEDŹ|hasło`. Linia `# Nagłówek` zaczyna sekcję (nagłówek = nazwa sekcji używana przez kategorie). Każdy `#` zaczyna nową sekcję, więc w środku pliku nie pisz innych komentarzy.
 - Kolejność wszystkich linii jest częścią kodu gry. **Dopisuj tylko na końcu ostatniego pliku albo w nowym pliku o wyższym numerze.** Nie zmieniaj i nie usuwaj istniejących linii.
-- Złe hasło wycofujesz: przepisz linię bez zmian do `src/retired.txt` (generator przestaje jej używać), a poprawioną wersję dopisz na końcu banku.
+- Złe hasło wycofujesz: przepisz linię bez zmian do `src/retired.txt` (generator przestaje jej używać), a poprawioną wersję dopisz na końcu banku. Strona dostaje wycofane hasła jako poziom 0 w `META.lv`, bez osobnej listy.
 - Odpowiedź: tylko wielkie litery polskiego alfabetu (A–Z i ĄĆĘŁŃÓŚŹŻ), bez cyfr, spacji i myślników. Odpowiedzi do 9 liter pasują na każdą planszę, 10–12 liter tylko na olbrzymie (13 × 14 i 13 × 28). Dłuższych niż 12 parser nie czyta (nie dopisuj ich: zmieniłoby to numerację starych linii).
 - Hasło: do 24 znaków (wyjątek: hasło zaczynające się od `_`). `_` w środku hasła oznacza brakujący fragment (uzupełnianka).
 
@@ -69,6 +69,9 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test
 - `src/dorosli.txt`: `= Nagłówek` (cała sekcja banku), `ODPOWIEDŹ|hasło` (jedna para z innej sekcji), `- ODPOWIEDŹ|hasło` (wyjmuje parę z listy, zostaje w zwykłej grze). `tools/meta.js` składa z tego listę `ad`.
 - Bez przełącznika „Hasła dla dorosłych” w lobby żadne z nich nie wchodzi na planszę ani do zeszytu offline. Z przełącznikiem mają pierwszeństwo.
 - Nowe hasła z podtekstem dopisuj w nowym pliku banku i dodaj jego nagłówek do `src/dorosli.txt`. Do zwykłej gry takich haseł nie dopisuj.
+- Jakość (Filip, 2026-12-27, o pierwszej wersji: „bardzo dziwne”). Dobre hasło to jedno z trzech: odpowiedź sama jest z tematu i ma zwykłą definicję (SPERMA|męskie nasienie), coś, co ludzie naprawdę mówią (zalany w _, skok w _), albo żart zrozumiały od razu (ALIBI|„byłem u kolegi”).
+  Nie dopisuj: pociętych słów („ko_a pozycja”), pytań o litery, zwykłych słów z doczepionym „goły” albo „w łóżku” (KRAB, OSET, YETI), żartów do tłumaczenia. Krótka odpowiedź bez naturalnego hasła dla dorosłych zostaje ze zwykłym hasłem.
+- Słowa, które nie mają zwykłego hasła (`adultWords` w `src/core.js`), generator wybiera chętniej niż zwykłe słowa z hasłem dla dorosłych.
 - Bez wyjątków: żadnych osób niepełnoletnich, przemocy, braku zgody, prawdziwych osób w kontekście seksualnym. Bez opisów dosłownych i najmocniejszych wulgaryzmów.
 
 ## Kod gry (skrót)

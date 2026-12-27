@@ -353,9 +353,6 @@ h4{margin:14px 0 6px;font-size:17px}
 <script type="text/plain" id="bank">
 @@BANK@@
 </script>
-<script type="text/plain" id="retired">
-@@RETIRED@@
-</script>
 <script type="application/json" id="meta">@@META@@</script>
 <script type="application/json" id="pack">@@PACK@@</script>
 <script type="text/plain" id="motta">
@@ -368,7 +365,7 @@ h4{margin:14px 0 6px;font-size:17px}
 {
 'use strict';
 const K = window.KrzCore;
-const BANK = K.parseBank(document.getElementById('bank').textContent, document.getElementById('retired').textContent);
+const BANK = K.parseBank(document.getElementById('bank').textContent, '');
 // difficulty of every clue (1 = a 12-year-old knows it ... 4 = for erudites) and the themes, compiled by tools/meta.js
 const META = (() => { try { return JSON.parse(document.getElementById('meta').textContent); } catch (e) { return null; } })();
 const LEVELS = new Uint8Array(BANK.length).fill(3);
@@ -392,7 +389,8 @@ const MOTTA_OFF = new Set(document.getElementById('motta').textContent.split('\n
 // the offline booklet (krzyzak-offline.html): 50 ready crosswords, null in the online page
 const PACK = (() => { try { const p = JSON.parse(document.getElementById('pack').textContent); return p && Array.isArray(p.games) && p.n <= BANK.length ? p.games : null; } catch (e) { return null; } })();
 const MOTTO_SIZES = new Set(['L', 'G', 'G2', 'X2', 'X3', 'X4']);
-if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < META.lv.length; i++) LEVELS[i] = +META.lv[i] || 3;
+// digit 0 = a withdrawn clue (src/retired.txt): old games still open with it, new boards never use it
+if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < META.lv.length; i++) { LEVELS[i] = +META.lv[i] || 3; if (META.lv[i] === '0') BANK[i].r = 1; }
 const THEMES = (META && Array.isArray(META.th) ? META.th : []).map(t => {
   const mask = new Uint8Array(BANK.length); let i = 0;
   for (const d of String(t.ix || '').split('.')) { if (!d) continue; i += parseInt(d, 36); if (i < mask.length) mask[i] = 1; }

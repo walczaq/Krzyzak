@@ -134,7 +134,7 @@ for (const size of ['S', 'M', 'L']) {
       if (adultOn) share.push(size + '/' + level + ' ' + Math.round(100 * a / Math.max(1, n)) + '%');
     }
     console.log('for adults: clues', adult.size, '| shown with the switch off', leaked, '| boards not filled', empty.join(' ') || 'none', '| share with the switch on', share.join(', '));
-    if (leaked || empty.length || share.some(x => parseInt(x.split(' ')[1], 10) < 35)) rtFail++;
+    if (leaked || empty.length || share.some(x => parseInt(x.split(' ')[1], 10) < 25)) rtFail++;
   }
   let soloCoop = 0; try { const c1 = K.encodeGame(bank, { seed: 1, np: 1, first: 0, names: ['A', ''], lay: lay0, co: 1 }, []); soloCoop = K.decodeGame(bank, c1).def.co || 0; } catch (e) { soloCoop = -1; }
   if (soloCoop !== 0) { console.log('solo must ignore co-op', soloCoop); rtFail++; }

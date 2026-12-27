@@ -3,6 +3,7 @@
 = Hasła z podtekstem (dopisane 2026-11-30). Tylko dopisywać na końcu.
 = Hasła z podtekstem, część 2 (dopisane 2026-11-30)
 = Hasła dla dorosłych (dopisane 2026-12-27)
+= Hasła dla dorosłych, część 2 (dopisane 2026-12-27)
 # te są zwykłe
 - KOMINEK|romantyczny wieczór
 - ŚWIECA|nastrój na wieczór
@@ -207,3 +208,5 @@ PLAYBOY|magazyn z króliczkiem
 TOPLESS|bez góry od bikini
 CZUŁOŚĆ|_ kochanka
 HAFTKA|zapięcie stanika
+GRA|_ wstępna
+JĘZYCZKIEM|całus z _

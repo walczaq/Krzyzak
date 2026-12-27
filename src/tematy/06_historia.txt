@@ -161,3 +161,6 @@ HERA|królowa Olimpu
 KARP|_ królewski
 EROS|bóg miłości
 KRAK|król z legendy o smoku
+BOROWY|leśny duch Słowian
+ZAMOYSKI|kanclerz Batorego
+KRZYŻAK|rycerz z Malborka

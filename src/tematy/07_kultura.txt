@@ -235,3 +235,4 @@ ARIA|popis śpiewaka w operze
 EPIK|autor eposów
 LARA|bohaterka Tomb Raidera
 TRIO|tercet jazzowy
+PAPKIN|samochwał z „Zemsty”

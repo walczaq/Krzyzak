@@ -767,3 +767,2286 @@ MARINE|amerykański komandos
 IM|_ Memoriam
 TUPET|mieć czelność
 DEPRESJA|chandra lub Żuławy
+B|_DSM, bicze i pejcze
+Q|_uickie, szybki numerek
+X|_XX na okładce filmu
+Ó|_smy drink, film się urwał
+Ó|n_żka pod stołem
+Ó|sp_dniczka mini
+Ą|poci_g do sąsiadki
+Ą|obci_gnij spódniczkę
+Ą|pi_ta rano, impreza trwa
+Ć|_wiartka wódki i ogórek
+Ć|chu_, dziki popęd
+Ę|ch_ć na sąsiada
+Ę|pi_kna i naga
+Ę|nami_tna noc
+Ę|wst_p tylko 18+
+Ł|ca_us z języczkiem
+Ł|go_a prawda
+Ł|go_y i wesoły
+Ł|cia_o do grzechu
+Ń|po_czochy i szpilki
+Ń|ko_ i jeździec (pozycja)
+Ń|ta_ce na rurze
+Ń|doko_czmy tę flaszkę
+Ś|_wintuch w sweterku
+Ś|go_ć w cudzym łóżku
+Ś|nago_ć na plaży
+Ś|pie_ć mnie powoli
+Ź|we_ mnie, tygrysie!
+Ź|je_dziec, pozycja
+Ź|jed_my do ciebie!
+Ź|wyobra_nia i szpilki
+Ż|_igolak i bogata pani
+Ż|_ona w delegacji
+Ż|_el intymny
+KA|_c po imprezie
+KA|_masutra na nocnej szafce
+KA|_napa, bo żona zła
+KA|_jdanki z futerkiem
+KA|_lesony, koniec nastroju
+KA|szu_ męża na Tinderze
+KA|las_ z plakatu
+KA|kiec_ ledwo za pupę
+KA|szmin_ na kołnierzyku
+KA|malin_ na szyi
+KA|sukien_ do zerwania
+KA|wód_ z colą
+AR|b_manka i jej dekolt
+AR|k_a za brak majtek
+AR|p_a w aucie na leśnej
+AR|st_y, ale jary
+AR|zeg_ek i nic więcej
+AR|mal_z i naga modelka
+AR|g_soniera na randki
+AR|b_, tam się podrywa
+AR|cz_na koronka
+AR|zap_owane szyby
+AR|cz_ nagich ramion
+AL|_kohol i złe decyzje
+AL|_kowa, miejsce figli
+AL|_imenty, pamiątka
+AL|m_inka na szyi
+AL|z_oty i komplementy
+AL|t_ia osy
+AL|p_ec na ustach
+AL|k_esony, koniec romansu
+AL|sypi_nia pełna jęków
+AN|st_ik na klamce
+AN|sp_ie na łyżeczkę
+AN|koch_ek w szafie
+AN|t_ga, mało materiału
+AN|r_dka w ciemno
+AN|r_o bez majtek
+AN|szamp_ i truskawki
+AN|b_an z podtekstem
+AN|k_apa po kłótni
+AN|rozbier_y poker
+AN|pij_y jak bela
+AN|_ioł w stringach
+AK|w_acje z kochankiem
+AK|m_ijaż po nocy
+AK|s_sofon i świece
+AK|sm_ ust
+AK|ł_omy kąsek z siłowni
+AK|zn_ na szyi
+AK|_robatyka w sypialni
+AK|_t i naga modelka
+AK|_tor filmów 18+
+AK|b_łażan, sprośne emoji
+TA|_lia osy
+TA|_niec na rurze
+TA|_nga, skąpe majtki
+TA|cno_ dawno stracona
+TA|os_tnie piwo? akurat!
+TA|ocho_ na więcej
+TA|kobie_ fatalna
+IN|_tymna bielizna
+IN|w_o i świece
+IN|mal_ka na szyi
+IN|T_der: w prawo!
+IN|_tercyza przed ślubem
+IN|k_o, ostatni rząd
+IN|g_ z tonikiem
+IN|dr_k z palemką
+IN|_spiracja z Kamasutry
+LA|_teks, ciasno i lśni
+LA|_ska w bikini
+LA|szk_nka na odwagę
+LA|czerwone _tarnie
+LA|go_s w saunie
+LA|u_la, ale kiecka!
+ZA|_bawki dla dorosłych
+KO|_chanka w czerwieni
+KO|_ndom w portfelu
+KO|_ronki i szpilki
+KO|_lana pod stołem
+KO|_niak po kolacji
+KO|fi_-miko w delegacji
+KO|al_hol dodaje odwagi
+KO|_kietka mruga
+KO|_ń i jeździec
+KO|_c i wino
+AS|m_aż z happy endem
+AS|l_ka z plakatu
+AS|b_en nago o północy
+AS|p_ek od stringów
+AS|p_ do pończoch
+AS|cz_ na figle
+AS|C_anova i jego podboje
+RO|_zwód po latach zdrad
+RO|_gacz, zdradzany mąż
+RO|_mans w biurze
+RO|_zporek w dół
+RO|_zbierany poker
+RO|_zkosz nie z tej ziemi
+RO|e_tyka po północy
+RO|e_tyczny sen
+RO|mok_ i gorąco
+RO|ost_ w sypialni
+RO|_zebrana do naga
+RO|_deo, kto dłużej usiedzi
+RA|_ndka z Tindera
+RA|_no w cudzym łóżku
+RA|_j dla singli
+RA|zd_da na boku
+RA|_jstopy w siatkę
+RA|_miona gladiatora
+RA|ma_ton w sypialni
+RA|Kamasut_, poradnik
+RA|_tuj, mąż wraca!
+RA|_z, dwa, stanik w górę
+PA|_ra w zaparowanym aucie
+PA|_sek od stringów
+PA|_nna młoda w podwiązce
+PA|s_nie na golasa
+PA|s_ć nago
+PA|chło_k na telefon
+PA|_pieros po wszystkim
+PA|_lce lizać, ta kelnerka
+MA|_saż z finałem
+MA|_linka na szyi
+MA|_jtki na żyrandolu
+MA|_cho z siłowni
+EN|podniec_ie rośnie
+EN|_ergia na drugą rundę
+EN|mokry s_
+EN|s_ erotyczny
+EN|zaprosz_ie do sypialni
+EN|spełni_ie pod kołdrą
+EN|westchni_ie z rozkoszy
+PO|_całuj mnie tu!
+PO|_liż, nie gryź
+PO|_dwiązka panny młodej
+PO|_żądanie od progu
+OB|_cisłe dżinsy
+OB|_jęcia w windzie
+OB|_rączka w kieszeni
+OB|_ciągnij tę mini!
+OB|s_ota w klubie
+OB|_sesja na punkcie stóp
+OB|_iecał zadzwonić rano
+OB|_lizuje usta
+OB|_nażona na plaży
+NO|_c poślubna
+NO|_gi do samej ziemi
+NO|_cny numerek
+NO|c_ta stracona
+OK|sm_ing i druhna
+OK|r_ bez seksu
+OK|sz_, żona wróciła!
+OK|_o puszczone barmance
+OK|sk_ w bok, do sąsiadki
+OK|kr_ w ciasnych dżinsach
+YT|prz_ulona do klaty
+YT|r_m bioder
+YT|wiz_a u kochanki
+YT|apet_ na więcej
+AM|_ant w garderobie
+AM|_orek strzela
+AM|r_iona gladiatora
+AM|s_ w wannie, szkoda
+AM|s_a w łóżku
+AM|kl_ka i wywieszka
+AM|k_asutra na wyrywki
+AM|w_p z papierosem
+AM|s_iec alfa
+AM|d_a lekkich obyczajów
+AM|k_era w sypialni
+SA|_una na golasa
+SA|_tyna na gołym ciele
+SA|_ksofon do striptizu
+SA|_dysta z pejczem
+SA|_do-maso, skóra i bicze
+SA|ma_ż na cztery ręce
+SA|_lsa biodro w biodro
+SA|_motny wieczór z winem
+SA|_natorium i romanse
+OD|_lot, czyli orgazm
+OD|m_elka bez ubrania
+OD|r_eo w sypialni
+OD|sp_nie w dół!
+OD|_waga po trzech piwach
+AU|s_na na golasa
+AU|_to i tylne siedzenie
+IS|m_iek do przytulania
+IS|_kra między nimi
+IS|p_ać do eks po pijaku
+IS|m_jonarz, klasyk
+IS|zw_ męski, krawat
+IS|m_s mokrego podkoszulka
+IS|b_, jeszcze raz w łóżku
+SI|_kanie w krzakach po piwie
+SI|_likon w biuście
+SI|mi_aczek w łóżku
+SI|_łownia i spocone ciała
+SI|_edem grzechów głównych
+KR|_ocze w dżinsach
+KR|_ągłe biodra
+KR|se_et alkowy
+KR|_oplówka po imprezie
+KR|_ęci ją mundur
+KR|mo_a koszulka
+KR|_zyk zza ściany
+KR|od_yte ramiona
+KR|za_apiany wieczór
+YO|_lo, raz się żyje, pijemy
+YO|_ni w tantrze
+RE|_zerwacja na godziny
+RE|_kord w łóżku: dwie minuty
+RE|G_y i pokój zabaw
+RE|_akcja na jej dekolt
+RE|ha_m, sto żon
+RE|p_zerwatywa
+RE|sek_tarka i szef
+RE|_ggaeton, biodro w biodro
+EL|hot_ na godziny
+EL|mot_ przy trasie
+EL|mod_ bez koszulki
+EL|burd_ w czerwieni
+EL|przyjaci_ z bonusem
+EL|kusici_ w garniturze
+EL|uwodzici_ z basenu
+EL|but_ka na odwagę
+EL|gra w but_kę
+AT|m_erac skrzypi
+AT|domin_or z pejczem
+AT|l_eks i pejcz
+AT|sz_nia na plaży nudystów
+AT|s_yna na łóżku
+AT|wibr_or na baterie
+AT|apar_ i naga modelka
+OS|wł_y na klacie
+OS|_tra jazda w sypialni
+OS|_tatni drink, a potem hotel
+OS|rozk_z pod kołdrą
+OS|d_yć, boli mnie głowa
+OS|b_o i nago
+OS|n_ w dekolcie
+PR|_ezerwatywa, gumka
+PR|_ysznic we dwoje
+PR|_osto w usta
+PR|_osecco i jacuzzi
+PR|prze_aszam, nie to łóżko
+PR|za_oszenie na śniadanie
+PR|_ześcieradło w kłębku
+IA|p_na w wannie
+IA|d_beł w spódnicy
+IA|c_ło bez ubrania
+IA|c_sna mini
+IA|c_rki na karku
+IA|m_ł tylko skarpetki
+IA|b_ła noc w klubie
+IA|w_dro obok łóżka na kacu
+AD|n_zy pod kołdrą
+AD|sch_zka o północy
+AD|zdr_a i rozwód
+AD|pośl_ek w koronce
+AD|g_ka na podryw
+AD|_res sąsiadki
+AD|r_a na kaca: klin
+AD|ukł_ bez zobowiązań
+AD|_orator z kwiatami
+PI|_ersi jak melony
+PI|_eszczoty do rana
+PI|_wo na odwagę
+PI|_gułka po wpadce
+PI|_eprzyk nad ustami
+PI|_lot w łóżku, seks nie
+PI|_j do dna!
+PI|_kantny SMS
+PI|_ękny i nagi
+PI|_ętro wyżej skrzypi łóżko
+ON|k_dom w portfelu
+ON|ż_a w delegacji, impreza
+ON|szal_a noc
+ON|zasł_a i podglądacz
+OT|_warty związek
+OT|_warta na propozycje
+OT|och_a na sąsiada
+OT|k_ka w łóżku
+OT|m_el na godzinę
+OT|d_yk pod stołem
+OT|cn_a do stracenia
+OT|idi_a z pięknym tyłkiem
+OP|_aska na oczy
+OP|_alanie bez stanika
+OP|_ętana żądzą
+OP|chł_ na jedną noc
+OP|st_a pod stołem
+OP|_erator filmu 18+
+OP|_is na Tinderze: 185 cm
+OP|k_ulacja królików
+OR|_gazm udawany na medal
+OR|_gia w Rzymie
+OR|g_set ściska biust
+OR|g_ąco pod kołdrą
+OR|am_y biurowe
+OR|k_onka na udzie
+OR|hum_ po seksie
+OR|rozp_ek sam się rozpiął
+OR|k_ek od szampana
+EA|stript_se, rozbieranka
+EA|r_lity show z jacuzzi
+EA|id_ł: łysy i bogaty
+EA|kr_tywna w łóżku
+EA|r_kcja na dekolt
+EA|t_tr, a nie orgazm
+EA|sun, s_ and sex
+EP|_izod z barmanem
+EP|skl_ z wibratorami
+EP|sz_t do ucha
+EP|sz_nij mi coś brzydkiego
+EP|l_kie od piwa stoły
+EP|z_suty materac po nocy
+NI|_c pod spodem
+NI|_mfomanka, wciąż jej mało
+NI|_e dziś, boli głowa
+NI|_e przestawaj!
+NI|_eprzyzwoita propozycja
+NI|sta_k na klamce
+NI|_e mów żonie!
+NI|pa_ w kusej spódnicy
+RU|_ja jeleni i w biurze
+RU|_ra i tancerka
+RU|_ch bioder
+RU|_miane lica po całusie
+RU|_szt i facet bez koszulki
+RU|_nda druga, tym razem na stole
+RU|b_net z kurortu
+TR|_ójkąt bez zazdrości
+TR|_zy razy w jedną noc
+TR|_unek na śmiałość
+TR|_zeźwy? od wczoraj nie
+TR|_zeszczy łóżko
+TR|_yska szampan
+TR|fu_o na gołe ciało
+TR|pa_zy na dekolt
+TR|_ener i spocone maty
+TR|tea_ zamiast orgazmu
+DO|_tknij mnie tu
+DO|_minatrix, pani z pejczem
+KU|_szenie na balkonie
+KU|_lki gejszy
+KU|_rtyzana na dworze
+KU|_lig i grzaniec
+KU|s_teczny na potencję
+IM|_preza bez majtek
+IM|_potencja, zmartwienie pana
+IM|k_ono i nic pod spodem
+IM|z_ny prysznic na chuć
+SP|_anie na golasa
+SP|_odnie na podłodze
+SP|_ódniczka ledwo co
+SP|_rośny dowcip
+SP|_ocona noc
+SP|_lecione ciała
+SP|_irytus na odwagę
+SP|_rężyny śpiewają nocą
+SP|wy_a singli i bikini
+ET|kobi_a fatalna
+ET|p_ting na kanapie
+ET|f_ysz stóp
+ET|s_ka czystej
+ET|m_resa lorda
+ET|koki_ka mruga okiem
+ET|sekr_ sąsiadki
+ET|brun_ z siłowni
+BA|_langa do białego rana
+BA|_rman dolewa za uśmiech
+BA|_lkon i naga sąsiadka
+BA|za_wa dla dorosłych
+BA|za_wka na baterie
+BA|_jerant i jego gadka
+BA|lam_da, udo przy udzie
+BA|_by i wóda
+ZN|_ak na szyi, nie komar
+ZN|_ajomy z pracy: romans
+ZN|_udzony mąż
+ZN|_ów boli ją głowa
+ZN|mężczy_a na telefon
+ZN|nie_ajomy w łóżku
+WA|_nna z bąbelkami
+WA|_rgi do całowania
+WA|śpimy na _leta
+WA|_mp w czerwieni
+WA|ka_ na do widzenia
+WA|zaba_ w pokojówkę, 18+
+WA|roz_lone łóżko
+WA|_chlarz i nic pod nim
+WA|_lizka z zabawkami 18+
+RZ|_ęsy i trzepot
+RZ|_uciła go na łóżko
+RZ|_eźba zamiast koszulki
+RZ|ma_enie o masażyście
+RZ|ma_ec, koty wariują
+RZ|mala_ i naga modelka
+RZ|leka_ od potencji
+RZ|dekolt _uca się w oczy
+RZ|g_ech pod kołdrą
+RZ|b_uch piwny
+RZ|dob_e, nie przestawaj!
+AI|m_l do kochanki
+WE|_sele i świadek z druhną
+WE|s_ter, a pod nim nic
+WE|_stchnienie za ścianą
+WE|_zwij hydraulika, kotku
+WE|_ź mnie do łóżka
+WE|_jdź, drzwi otwarte
+BO|_kserki i skarpetki
+BO|_ski w samych dżinsach
+BO|_so, nago i wesoło
+BO|_sko było, zadzwoń!
+BO|_li ją głowa? trudno
+BO|_ndage, sznurki i węzły
+TO|_rebka i gumki
+TO|_aleta w klubie we dwoje
+TO|au_ i tylne siedzenie
+TO|ero_man z wąsem
+TO|_pless na plaży
+TO|_rt i tancerka w środku
+TE|_quila, sól i cytryna
+TE|_ściowa za ścianą
+TE|_st ciążowy i panika
+TE|mo_l we dwoje
+TE|ho_l bez bagażu
+KI|_ecka ledwo za pupę
+KI|_ełbasa z podtekstem
+KI|_cia mruczy w łóżku
+KI|cyc_ w staniku
+KI|majt_ w kieszeni
+KI|szpil_ i nic więcej
+KI|kajdan_ i klucz
+KI|_no, ostatni rząd, buzi
+ST|_osunek przerywany
+ST|_ringi z koronki
+ST|_anik w zębach
+ST|_riptizer na stole
+ST|_ara miłość
+ST|_oi na baczność
+ST|biu_ w koronce
+ST|u_a do ust
+ST|czy_a na trzy palce
+ST|ko_ium pielęgniarki
+JA|_jecznica po wspólnej nocy
+JA|_dę, męża nie ma?
+JA|_cuzzi i szampan
+JA|_błko i golas w raju
+JA|_ja ze stali, twardziel
+DA|_j mi buzi
+DA|_ma bez majtek
+DA|_ch i kocie amory
+DA|_rmowe drinki dla pań
+DA|_lej, nie przestawaj!
+DA|zdra_ ze szwagierką
+IR|w_tualny seks
+IR|fl_t w windzie
+IR|_ytuje ją chrapanie
+IR|w_uje na rurze
+ID|w_ać jej wszystko
+ID|_ealny tyłek
+ID|_iota z siłowni
+ID|_źmy już do łóżka!
+ID|_zie do łóżka sama
+AC|m_ho w stringach
+AC|p_zka gumek
+AC|k_ morderca
+AC|kol_ja przy świecach
+AC|_zkolwiek żonaty, flirtuje
+AC|z_zepny dekolt
+AC|podryw_z z kurortu
+PE|_jcz i kajdanki
+PE|_ruka blond i szpilki
+PE|_rwersja pod muszką
+PE|_rfumy kochanki na szyi
+PE|_tting w kinie
+PE|_łne usta
+PE|_rły i nic więcej
+PE|su_rman w slipach
+ES|s_ja bez ubrań
+ES|_emes: „jesteś sama?”
+ES|_presso po nocy
+ES|d_sous z koronki
+ES|dr_zcz i pocałunek
+ES|dr_ i nic pod spodem
+ES|pi_ na baby
+ES|inter_ w spodniach
+AG|n_ość na plaży
+AG|n_a prawda
+AG|n_ie ramiona
+AG|n_usek w saunie
+AG|_onia po weselu
+AG|odw_a i trzy piwa
+AG|in fl_ranti z sąsiadem
+AG|w_on sypialny we dwoje
+CZ|_ułe słówka
+CZ|_arna koronka
+CZ|_erwona szminka
+CZ|_ysta na trzy palce
+CZ|_tery nogi pod kołdrą
+CZ|poń_ochy i pas
+CZ|li_ba z podtekstem: 69
+CZ|_yj to stanik?
+CZ|_erwone latarnie
+DR|_ink z palemką
+DR|_apie go po plecach
+DR|_eszcz od pocałunku
+DR|_uga runda
+DR|_uhna i świadek
+DR|_zwi na klucz, kotku
+DR|zaz_osna żona
+DR|koł_a i dwie głowy
+DR|bio_a w ruchu
+IT|k_el pokojówki
+IT|kob_ka z tramwaju
+IT|l_r wina na głowę
+IT|m_yng trzeźwych
+IT|b_a śmietana i brzuch
+IT|w_aj, przystojniaku
+SO|_czyste usta
+SO|_fa zamiast łóżka
+SO|_bota bez majtek
+SO|_lo w łóżku, bez pary
+SO|_ndaż: kto udaje orgazm
+UR|_ok osobisty
+UR|_lop od żony
+UR|_ologa boi się każdy
+UR|_odziny i tort z tancerką
+UR|_wany film po wódce
+UR|b_del w czerwieni
+UR|b_za w łóżku
+UR|fig_a klepsydry
+UR|k_tyzana królewska
+UR|n_kowanie pod kołdrę
+UR|r_a i szpilki
+UR|k_ort i romans
+UP|p_a w leginsach
+UP|gr_owy seks
+UP|d_a w stringach
+UP|z_a na kaca
+UP|gł_i, ale przystojny
+UP|gł_oty po pijaku
+UP|_ojna noc
+UP|_ał i nagie ramiona
+TI|_nder: w prawo
+TI|_ulowe stringi
+TI|strip_z na stole
+TI|bu_k z koronkami
+RN|cza_a koronka
+RN|wie_y? tylko do piątku
+RN|niewie_y mąż
+RN|po_o, film dla dorosłych
+RN|tu_us i animator
+RN|ho_y, napalony po ang.
+OZ|r_ebrana do naga
+OZ|r_porek w dół
+OZ|p_a na jeźdźca
+OZ|p_ycja z Kamasutry
+OZ|r_pusta do rana
+OZ|r_wód i wolność
+OZ|_iębły w łóżku
+SK|_ok w bok
+SK|_óra i bicz
+SK|_arpetki w łóżku
+SK|_rzypi łóżko
+SK|_onsumowane małżeństwo
+SK|_ąpe majteczki
+SK|_acowany szef
+SK|mę_i zapach
+SK|pa_i od pończoch
+SK|bo_i tors
+SK|_onana po weselu
+CA|_łus z języczkiem
+CA|_łuj mnie!
+CA|_ły w malinkach
+CA|_łowanie w windzie
+CA|chci_ w marcu
+CA|koci_ w łóżku
+CA|tygrysi_ w łóżku
+CA|łobuzi_ w szpilkach
+CA|_ła noc bez snu
+CI|_asna mini
+CI|_ało do grzechu
+CI|_arki na karku
+CI|_emno i przyjemnie
+CI|_cho, mąż śpi!
+LE|_żanki w spa
+LE|_niwy niedzielny seks
+LE|_karz od wstydliwych spraw
+LE|_ginsy i przysiady
+LE|_tni romans
+LE|o_jek do masażu
+LE|_piej na górze?
+LE|_pszy model: nowa żona
+CO|_lą popija wódkę
+DE|_likatnie gryzie w ucho
+DE|_kolt do pępka
+DE|_legacja, czyli romans
+DE|_ssous z koronki
+DE|_serem jest ona
+DE|mo_lka bez stroju
+DE|bur_l i jego madame
+DE|_tektyw śledzi męża
+DE|_monica w lateksie
+DE|_pilacja, auć
+MR|_uczy z rozkoszy
+MR|_uga do barmanki
+MR|_oczny kochanek
+MR|_ówki w majtkach
+PS|_oty pod kołdrą
+PS|kla_ w pupę
+PS|kie_ki seks
+KS|se_ na plaży
+KS|se_owna jak cholera
+KS|se_apil sąsiada
+KS|e_ dzwoni o trzeciej
+KS|late_ i bat
+KS|e_tra duże… oczy
+KS|bo_erki w serduszka
+KS|ma_ymalna rozkosz
+HA|_rem sułtana
+HA|_lka pod suknią
+HA|_rce pod kołdrą
+HA|_ftki i niecierpliwość
+HA|_mak dla dwojga
+HA|c_ta wolna, impreza
+HA|_lo, jesteś sama?
+HA|_ńba po tej nocy
+LO|_dy z podtekstem
+LO|_dowaty prysznic na chuć
+LO|_ki do pasa, nic więcej
+LO|_t i numerek w toalecie
+LO|_welas z kurortu
+LO|_rd i pokojówka
+LO|_gin: kocica69
+LO|_kal go-go
+EU|_foria po orgazmie
+EU|_nuch w haremie
+EU|Z_s i jego kochanki
+EU|_ro wetknięte za stringi
+EU|muz_m erotyki
+WY|_uzdana noc
+WY|_dekoltowana bluzka
+WY|_skakuje z tortu
+WY|_łącz światło!
+WY|_najęty pokój na godziny
+WY|_rywa na gitarę
+WY|_gięta na stole
+WY|no_ kochanek
+WY|zdro_ seks
+WY|domo_ striptiz
+WY|_smarowana olejkiem
+TU|_lą się pod kocem
+TU|_rlać się w sianie
+TU|_sz do rzęs spływa
+SZ|_pilki w łóżku
+SZ|_afa i kochanek
+SZ|_minka na kołnierzyku
+SZ|_lafrok spada
+SZ|_ampan leje się strumieniem
+SZ|_ef i sekretarka
+SZ|_ept do ucha
+SZ|_alona noc
+SZ|gej_a w kimonie
+SZ|my_ką pod kołdrę
+SZ|rozko_ne mruczenie
+ŁO|_że z baldachimem
+ŁO|_buz w skórzanej kurtce
+ŁO|_tr z plakatu
+ŁO|cia_ do schrupania
+ŁO|ciep_ pod kołdrą
+ŁO|by_ miło, nie dzwoń
+ŁO|ko_ łóżka leży stanik
+ŁO|go_ i wesoło
+ND|blo_ynka i szef
+ND|blo_yn z plaży
+ND|wi_a i szybki numerek
+ND|ra_ka z kacem
+ND|weeke_ w spa
+ND|lege_a łóżkowa
+ND|ko_om w portfelu
+ND|bo_age, węzły i sznur
+UL|k_ki gejszy
+UL|t_ mnie mocniej
+UL|przyt_anka nocą
+UL|cz_e gryzie w ucho
+UL|kosz_a na gołe ciało
+UL|_ica czerwonych latarni
+ER|_otyczny masaż
+ER|_ekcja o poranku
+ER|_otoman z wąsem
+ER|_a singli
+ER|_otyk w nocnej telewizji
+ER|num_ek w delegacji
+ER|kawal_ do wzięcia
+ER|p_fumy na szyi
+ER|ogi_ z biura
+ER|keln_ka i jej dekolt
+ER|mat_ac skrzypi
+EO|rod_ w sypialni
+EO|wid_ z dopiskiem 18+
+EO|n_n nad klubem go-go
+EO|Rom_ pod jej balkonem
+EO|n_fita w łóżku
+DZ|_woni eks po pijaku
+DZ|_iki seks
+DZ|_iurka w rajstopach
+DZ|_ień dobry, kim jesteś?
+DZ|_iwny sen o sąsiadce
+DZ|żą_a i żar
+DZ|na_y w saunie
+DZ|cu_a żona
+DZ|cu_e łóżko
+DZ|bar_o głośna sąsiadka
+CH|_cica sąsiada
+CH|_uć, popęd
+CH|_rapie po wszystkim
+CH|_ippendales w stringach
+CH|_łop jak dąb
+CH|ko_anka w szafie
+CH|ci_o, sąsiedzi śpią
+CH|wzdy_a do sąsiadki
+CH|w samych majtka_
+CH|w samych szpilka_
+CH|o_! jak dobrze!
+IG|_raszki łóżkowe
+IG|f_le w sianie
+IG|f_i z koronki
+IG|f_ura modelki
+IG|w_or w łóżku
+ME|_lony pod bluzką
+ME|_tresa lorda
+ME|nu_r na serwetce
+ME|nu_rek po godzinach
+ME|_ta na szczycie rozkoszy
+US|_ta pełne obietnic
+US|k_ić sąsiada
+US|bi_t w koronkach
+US|cał_ z języczkiem
+US|l_tro nad łóżkiem
+US|m_kuły i olejek
+US|k_a sukienka
+US|pok_a w szpilkach
+US|Wen_ bez majtek
+US|m_zę cię mieć
+AB|z_awa dla dorosłych
+AB|z_awka na baterie
+AB|_solutnie naga
+AB|_stynencja? od jutra
+AB|b_ka w bikini, petarda
+AB|k_ina prysznicowa
+AB|k_aret z tancerkami
+AB|s_at czarownic, nago
+ZW|_ierzę w łóżku
+ZW|_iązek bez zobowiązań
+ZW|_inny język
+ZW|_iązana jedwabiem
+ZW|_is męski, krawat
+ZW|_ilżone usta
+ZW|ro_ód i impreza
+ZW|ro_iąż mi gorset
+ZW|_ykły seks? nuda
+MY|_dło i dwa ciała
+MY|_śli tylko o jednym
+MY|z_słowe usta
+MY|z_sły szaleją
+MY|_cie pleców we dwoje
+OE|p_ta i jego muzy
+NN|wa_a dla dwojga
+NN|pa_a młoda w podwiązce
+NN|ra_e figle
+NN|ko_a pozycja
+EE|w_kend tylko we dwoje
+EE|w_kend i kac
+GA|_cie w dół!
+GA|_pić się w dekolt
+GA|_rsoniera kochanka
+GA|_dka na podryw
+GA|na_ prawda
+GA|_ś światło, zboczuchu
+EJ|g_sza w kimonie
+EJ|ol_ek na plecy
+EJ|p_cz w szafie
+EJ|w_ście dla pań gratis
+EJ|kol_ka wódki
+NE|_gliż o poranku
+NE|_gliż, skąpy strój
+NE|_tflix i chill
+NE|_on nad nocnym klubem
+NE|cud_ pośladki
+NE|noc_ harce
+NE|wspól_ śniadanie
+UA|seks_lny apetyt
+UA|wirt_lny seks
+RR|b_, zimno bez majtek
+RR|g_, tygrysico!
+RR|Fe_ari i blondynka
+LI|ma_nka na szyi
+LI|_zać lody
+LI|_zak z podtekstem
+LI|_st miłosny
+LI|b_ski kontakt
+LI|_bido jak wulkan
+LI|a_bi dla męża
+LI|bie_zna z koronki
+LI|_stonosz i samotna pani
+LU|_bieżny wzrok
+LU|_stro nad łóżkiem
+LU|_brykant w szufladzie
+LU|_źne obyczaje
+LU|k_b nocny
+LU|k_cz do jej sypialni
+JE|_st tylko jedno łóżko
+JE|_ździec bez konia
+JE|_szcze raz!
+JE|_dwab na ciele
+JE|_dna kołdra, dwie osoby
+JE|_leń z rogami, jak mąż
+SĄ|_siadka w bikini
+SĄ|_siedzi słyszą
+AŻ|_urowe rajstopy
+AŻ|mas_ stóp
+AŻ|mas_ysta i olejek
+AŻ|tatu_ nad pośladkiem
+ŻE|_l intymny
+ŻE|mo_ do mnie?
+ŻE|mo_my to zrobić cicho
+TY|_łek nie z tej ziemi
+TY|_grys w łóżku
+TY|_lko raz, obiecuję
+TY|do_k pod stołem
+TY|_łeczek w dżinsach
+WU|_lkan w sypialni
+WU|d_znaczny żart
+OJ|przyst_niak z siłowni
+OJ|up_na noc
+OJ|m_a czy twoja sypialnia?
+OH|alk_ol i śmiałość
+UF|s_it z lustrem
+AJ|b_er na podryw
+AJ|m_tki w kieszeni
+AJ|k_danki i pejcz
+AJ|r_stopy w siatkę
+AJ|t_emnice alkowy
+AJ|d_ mi buzi
+HO|_tel na godzinę
+HO|_rmony szaleją
+HO|c_dź do łóżka
+HO|c_dzi spać nago
+HI|_szpański kochanek
+HI|_pnoza nagich bioder
+HE|c_mia między nimi
+HE|_donista w łóżku
+HE|_llo, przystojniaku!
+FU|_tro na gołe ciało
+FU|_rtka i kochanek ucieka
+FU|per_my kochanki
+FE|_tysz stóp
+FE|_romony w powietrzu
+FE|_mme fatale
+FE|a_ra z pokojówką
+FE|seksa_ra w biurze
+FE|_ler: pękła gumka
+BI|_kini ze sznurków
+BI|_odra w ruchu
+BI|_ust wylewa się z gorsetu
+BI|_gamista, dwie żony
+BI|_ustonosz na klamce
+GO|_ły i wesoły
+GO|_ły w saunie
+GO|_rset i podwiązki
+GO|_rąca sąsiadka
+GO|_dziny szczytu w sypialni
+GO|_lnij się, drapiesz mnie
+GO|_lizna na scenie
+ZŁ|_ap mnie, jeśli umiesz
+ZŁ|_amane serce
+ZŁ|_y nawyk: eks o trzeciej
+ZŁ|_ote stringi na bal
+BE|_z majtek
+BE|_z stanika
+BE|_z zobowiązań
+BE|_zwstydna mini
+SE|_ks na plaży, drink
+SE|_ksowny sąsiad
+SE|_sja w bieliźnie
+SE|_ksi listonosz
+SE|_n o sąsiadce
+OŚ|_wiadczyny po pijaku
+OŚ|r_nie mu… pewność siebie
+OŚ|g_cinna sypialnia
+OŚ|dor_li tylko!
+OŚ|c_ pod kołdrą drgnęło
+OŚ|gł_ny seks za ścianą
+OŚ|mił_ć po wódce
+NĄ|z in_ w hotelu
+NĄ|z jed_ i z drugą
+MĄ|_ż wcześniej wrócił
+MĄ|_ż pod pantoflem
+MĄ|_dra, ale w łóżku szalona
+MĄ|_ka na gołych pośladkach
+MĘ|_ski striptiz
+MĘ|_żatka na podrywie
+MĘ|_ka depilacji
+MU|_skuły i olejek
+MU|_za malarza, nago
+MO|_delka bez stanika
+MO|_cny drink
+MO|_tel na godziny
+MO|_kra bluzka
+MO|_jito i maślane oczy
+BY|_k z siłowni
+BY|_ła żona dzwoni
+BY|_ło miło, pa
+MI|_łosny trójkąt
+MI|_kroskopijne bikini
+MI|_siaczek w slipach
+UD|_awany orgazm
+UD|_o w kabaretce
+ZE|_rwana podwiązka
+ZE|_psute łóżko po nocy
+ZE|_rwij mi tę kieckę
+IŻ|b_uteria i nic więcej
+IŻ|p_ama zabija nastrój
+SU|_kienka spada na podłogę
+SU|_rowy pan z pejczem
+SU|_nie się po rurze
+FA|_ntazje spod prysznica
+FA|_cet na telefon
+FA|_rtuszek i nic więcej
+FA|_uny gonią nimfy
+FA|_talna kobieta
+FI|_gle w stodole
+FI|_u, ale nogi!
+FI|_lm dla dorosłych
+FI|_rankę zasłoń, kotku
+GU|_mka w portfelu
+GU|_zik rozpięty zębami
+GU|_ma pękła
+NU|_mer na serwetce
+NU|_dysta na plaży
+NU|_merek w windzie
+NU|_da w sypialni
+NU|_rkuje pod kołdrę
+NU|ma_al uwodzenia
+DU|_żo pije, mało pamięta
+DU|_szno w śpiworze
+DU|_et pod kołdrą
+DU|_ży materac dla trojga
+RY|_tm bioder
+RY|_kowisko i dyskoteka
+RY|_wal w kalesonach
+BU|_rdel w czerwieni
+BU|_telka na odwagę
+BU|_dzik po upojnej nocy
+BU|_ziak w szyję
+BU|_duar damy
+CY|_cki w staniku
+CY|_lindry i goła klata
+CY|_nik w łóżku
+KOT|_łuje się na sianie
+LEM|_oniada z wkładką
+LEM|prob_ z rozporkiem
+GRA|_natowe body z koronki
+BAR|_manka i napiwki
+TOR|_s jak z plakatu
+TOR|_t z tancerką w środku
+TOR|_ebka z gumkami
+LAS|_ka nie z tej ziemi
+LAS|go_ w jeziorze
+BAL|_kon i nagi sąsiad
+BAL|_anga do rana
+BAL|_dachim nad łóżkiem
+NOS|_i tylko szpilki
+KOŃ|_czy przed nią, przeprasza
+LIS|_ty miłosne od eks
+LIS|_tek figowy i nic więcej
+SER|_ce jak dzwon
+SER|de_ na jej brzuchu
+BEZ|_wstydna propozycja
+BEZ|_senna noc we dwoje
+DOM|_ina z pejczem
+DOM|_owy striptiz dla męża
+DOM|_inacja w lateksie
+NOC|_na koszula do zdjęcia
+GAZ|_ela w szpilkach
+SEN|_sualne usta
+SEN|_na po całej nocy
+ERA|kam_ w sypialni
+KOS|_tium króliczka
+KOS|_zula jego, na niej
+KOS|_miczny orgazm
+KOS|_z od barmanki
+RAK|_ieta w sypialni
+RAK|pozycja na _a
+ŻAR|_liwy kochanek
+ŻAR|_ówka zgaszona, ręce…
+KAP|_tur i nic więcej
+MAT|_erac ledwo zipie
+NAD|_zy w jeziorze nocą
+RAJ|_stopy w oczka
+RAJ|_d po klubach go-go
+SAM|_iec alfa
+AKT|_ywna w łóżku
+AKT|_orka filmów 18+
+CEL|_nik sprawdza jej kabaretki
+MAJ|_tki na żyrandolu
+MAJ|_ówka i flaszka
+MAK|_ijaż do zmycia rano
+MAK|_symalna rozkosz
+MAK|s_ na ciebie
+MAN|ro_s biurowy
+MAN|_ekin w bikini
+MAN|_dat za igraszki w aucie
+MUR|_arz bez koszulki
+MUR|_owany podryw
+NEO|_n „Peep show”
+NEO|_n nad klubem go-go
+NIE|_wierna od piątku
+NIE|_znajoma w łóżku
+PAL|_ec na ustach
+PAL|_ą się po drugim numerku
+PAL|_ma, hamak i ich dwoje
+POT|_em papieros
+SAN|_atorium i romanse
+SAN|_dałki i nic więcej
+TOP|_less na plaży
+TOP|_i się w objęciach
+TOP|_modelka na ramieniu
+WAL|_c, potem łóżko
+WAL|_entynki i kac
+WAL|_ka na poduszki, nago
+WAR|_gi jak maliny
+WAR|_iatka w łóżku
+WAR|_kocz do pasa i nic więcej
+WAR|_ta grzechu
+WIR|_tualna randka
+WIR|_ujący stanik nad głową
+ŁAD|_ny tyłek
+ŁAD|_uje wibrator
+AUT|_o i tylne siedzenie
+AUT|_ograf na piersi
+BIS|_zkopt po wspólnej nocy
+BUT|_elka wina i już
+BUT|_onierka z różą
+DAR|_mowe drinki
+GAJ|_owy i harce w krzakach
+KIT|_el i pokojówka
+KOC|_ica w łóżku
+KOC|_ham cię, powiedz żonie
+LIT|_r wódki na łebka
+LIT|_ania jęków
+LIT|z_owała się i dała numer
+NÓŻ|_ka pod stołem
+NÓŻ|_ki do samej szyi
+RUM|_ieniec po propozycji
+SAD|_ystka w szpilkach
+SAD|_ysta i pejcz
+SPA|_ć nie dają sąsiedzi
+SPA|_dła jej halka
+SPA|_ł ze szwagierką
+SPA|_liła się ze wstydu
+ADA|w stroju _ma
+ADA|n_je się tylko do łóżka
+ADA|g_ świństwa przez sen
+BAS|_en i goła kąpiel
+BEN|_efity: seks z przyjacielem
+BIT|_a śmietana i jej brzuch
+BOK|_serki i nic więcej
+BOK|_iem do niej, na łyżeczkę
+DON|_żuan z remizy
+DWA|_dzieścia centymetrów
+FOX|_trot i ręka na pośladku
+HAK|_i i liny, lubi bondage
+KAR|_ta w rozbieranego
+KAR|_nawał bez stanika
+KAR|_eta kochanki
+KUR|_ort i romans
+KUR|_tyna w dół, bielizna też
+LED|_wo okrywa pośladki
+LOG|_in na portal dla dorosłych
+MOC|_ne uda
+MOC|_no mnie trzymaj
+MOC|noc pełna _nych wrażeń
+PAT|_rzy jej w dekolt
+PAT|za_rzony w jej nogi
+PRO|_szę mocniej
+PRO|_fesjonalistka w lateksie
+PRO|_cent w żyłach
+PRO|_secco na śniadanie
+PRO|_wokacja w mini
+RAM|_iona jak konary
+RAM|_iączko spada
+RAM|spadło jej _iączko
+REN|_ifer w slipach męża
+REN|t_er i spocone maty
+ROD|_eo w łóżku
+ROD|u_a na sprzedaż
+ROD|p_ukt z sex shopu
+RON|ko_ka na udzie
+RON|ko_kowe body
+STO|_sunek, nie do pracy
+STO|_lik dla dwojga
+STO|_nóżka lubi pończochy
+ALI|_menty w kopercie
+ALT|_anka, noc, ich dwoje
+BUK|_iet na przeprosiny
+BUK|_iet róż i majtki w pudełku
+CAR|_men kusi cygarem
+CAR|_yca i jej faworyci
+DAN|_cing w sanatorium
+KAT|_alog bielizny
+KIM|_ono i nic pod spodem
+KRA|_wat i nic więcej
+KRA|_dziony całus
+KRA|mo_ koszulka
+KRA|_ina rozkoszy
+LAT|_eksowe rękawiczki
+LAT|_arnia i pani pod nią
+LOK|_al ze striptizem
+MAG|_ia pierwszej nocy
+MAG|_iczna noc w hotelu
+MAR|_kiz de Sade
+MAR|_zenie senne o szefie
+MAR|_zec, koty szaleją
+PAD|_ł jak kłoda po drugim razie
+POP|_ęd nie sługa
+POP|_ielniczka po seksie
+POP|_rawiny bez majtek
+POP|_corn i ręka pod kocem
+PÓŁ|_nagi strażak
+PÓŁ|_naga na okładce
+PĘD|po_ płciowy
+TIK|bu_ z koronkami
+WAŁ|_ek czeka na męża
+WAŁ|_eczki do chwytania
+WAŁ|_konić się po seksie
+ŻAL|_uzje w dół!
+ABS|_olutnie naga
+ABS|_tynencja od piątku
+ANI|_oł w stringach
+DAL|_ej, _ej, nie przestawaj!
+DAL|_i się ponieść żądzy
+DNO|je_ łóżko, dwie osoby
+FRY|_zjerka i plotki o kochanku
+GOL|_as w saunie
+GOL|_izna po 23:00
+GOL|_i się tu i tam
+GOL|_onka, potem golizna
+GRU|_dzień i koc dla dwojga
+GUZ|_ik rozpięty zębami
+HAL|_ka i podwiązki
+HAL|_o, jesteś sama?
+ICH|c_o, mąż śpi
+JAD|_ę, męża nie ma?
+JAD|_alnia, łazienka, wszędzie
+JAD|_ą do hotelu na godziny
+KEN|wee_d w łóżku
+KĄT|trój_ miłosny
+LEK|_ko pijana
+LĄD|wy_ują w jednym łóżku
+LĄD|wy_owali w sypialni
+MAC|_ho w slipach
+MAC|_anka na parkiecie
+MAC|s_zny kąsek
+MUS|_kularny ogrodnik
+MUS|nie _isz iść do domu
+NIK|_t nie patrzy, całuj!
+NIK|_omu ani słowa!
+NIK|_t tak nie robi jak ty
+NIK|pik_ i nagie stopy
+NIŻ|_ej, jeszcze _ej!
+ODA|_liska z haremu
+OGR|_zej mnie
+OGR|_odnik i znudzona dama
+OGR|_omny… apetyt
+ONA|szal_ noc
+ONA|ż_ w delegacji
+ONA|s_ta na skrzypiące łóżko
+PER|_wersja pod muszką
+PER|_fumy innej na koszuli
+PER|_ły i nic więcej
+PER|su_ tyłek
+PET|_ting w ostatnim rzędzie
+PIK|_antna fotka
+PIK|_nik i nagie stopy
+POD|_wiązka w zębach
+POD|_ryw na litość
+POD|_niecona od rana
+POD|_glądacz zza firanki
+PSY|_choza na punkcie biustu
+PSY|_cholog od seksu
+RAD|zd_a i rozwód
+RAD|po_nik: Kamasutra
+ROM|_ans w pracy
+ROM|_antyk, a pije jak smok
+ROM|_eo pod jej balkonem
+RÓW|_ny gość, stawia kolejkę
+RÓŻ|_owe kajdanki
+TYŁ|_ek w dżinsach
+TYŁ|od _u na łyżeczki
+TŁO|_czno na parkiecie
+ULA|kosz_ i nic więcej
+ZŁO|_dziej damskiej bielizny
+ŁYK|_nij, będzie śmielej
+BAN|_an i bita śmietana
+BAN|_dażem oczy, resztę ustami
+CUD|_owne pośladki
+CUD|_za żona
+CUD|_owna noc
+DOK|_tor od potencji
+EMO|_ji bakłażana
+EMO|_ji brzoskwini
+EMO|_cje w alkowie
+FAN|_tazja spod prysznica
+GAD|_żet na baterie, brzęczy
+GAL|_ant z kwiatkiem
+HOT|_el na godziny
+HOT|_el, recepcja, pan Nowak
+KIL|_ka drinków i stanik w kąt
+KIL|_t i nic pod spodem
+KIL|_o w biuście
+KOP|_ertówka i gumka
+KUL|_ki gejszy
+KUL|_a u nogi: mąż
+LAN|_ie szampana na dekolt
+LEJ|_e się wino
+LEJ|o_ek na plecy
+LEJ|o_ki do masażu
+LUB|_ieżny uśmieszek
+LUB|_ię na jeźdźca
+LUB|_rykant
+LUB|ś_ po dwóch tygodniach
+LWI|_ca w łóżku
+LWI|_e pazury na plecach
+MOD|_elka bez bikini
+MOD|_ny kozaczek i mini
+NUR|dać _a pod kołdrę
+OBI|k_eta fatalna
+OBI|r_ą to w aucie
+OBI|r_ć dobrze
+OBI|_ecał, że się rozwiedzie
+OKA|_zja czyni kochanka
+PAR|_kiet i ocieranie
+PAR|s_ing bez koszulek
+POR|_anne igraszki
+POR|_no, film 18+
+POR|roz_ek w dół
+PSU|_je nastrój: mama dzwoni
+PĘK|_ła gumka
+RAP|d_ie ją po plecach
+ROS|rozebrać się do _ołu
+RYK|_owisko i dyskoteka
+SOL|_arium bez bikini
+SOL|_o w łóżku
+TEN|_isistka w mini
+TUR|_nus, animator i romans
+TUR|kul_ysta w slipach
+URL|_op bez żony
+ABY|b_ i wóda
+AIR|_bag, czyli silikon
+ANG|t_o, uda i róża
+ART|_ysta i naga muza
+ART|p_y? nie, seksu
+BAD|_aj, doktorze!
+BUD|_zik po upojnej nocy
+BUD|_owlaniec bez koszulki
+CAT|_woman w lateksie
+CAT|_fight w kisielu
+CIA|_ło bez ubrań
+CIA|_cho z siłowni
+CIA|_sna kiecka
+CIA|_rki na plecach
+DEL|_ikatny klaps
+DEL|_egacja i obrączka w kieszeni
+FON|tele_ od kochanki
+FON|sakso_ i striptiz
+GIN|_ekolog i nogi w górę
+GIN|_ie w jej dekolcie
+KOK|_ietka z loży
+KOK|_tajl na odwagę
+KUC|_harka i nagi fartuszek
+KWA|_drans i po wszystkim
+LEP|_szy w łóżku niż w kuchni
+LEP|_ki od miodu brzuch
+MEN|_talność macho
+MEN|_u: ostrygi i ona
+MIA|_ła na sobie tylko perfumy
+MIA|_ła być jedna noc
+MIA|_sto grzechu, Vegas
+MIN|_us: ma żonę
+MIN|_i ledwo za tyłek
+NAM|_iętny pocałunek
+NAM|_iętność od progu
+OBY|_czajów lekkich dama
+OLA|_boga, golas!
+OLA|g_sy na plaży
+POL|_iż mnie
+POL|_ewana szampanem
+POL|_icjant w stringach
+PRA|_gnę cię od zaraz
+PRA|_lka wiruje, oni też
+PUB|_liczny całus w ogródku
+ROB|co _i twoja ręka tam?
+ROB|_ię to z miłości
+SEK|_ret z sypialni
+SEK|_retarka prezesa
+SYK|_nęła, gdy kapał wosk
+TEL|_efon od kochanki
+TEL|ho_ na godziny
+TKA|ko_ mruczy
+TKA|za_ny nos na perfumy
+TUZ|_in gumek w paczce
+UDO|_wodnij, że to 20 cm
+WIN|_da, stój między piętrami!
+WIN|_o i rozpięty guzik
+WĄS|_aty kochanek
+ZAD|_owolona rano
+ZAD|_rapane plecy
+ZAŚ|_piewaj mi do ucha
+ZŁA|_pany na zdradzie
+AGA|_wa, z niej tequila
+AKA|_demik i nocne wizyty
+AKA|w_cje z kochankiem
+AKR|_obatyka w łóżku
+AKR|_obata z Kamasutry
+AND|_rzejki i trzy wina
+ANO|_nim na czacie dla dorosłych
+ANO|_nse towarzyskie
+ARS|_enał zabawek pod łóżkiem
+BRA|za_ła mu spodnie
+BRA|_tnia dusza na kacu
+BYŁ|_a żona dzwoni
+CHI|_chot pod kołdrą
+CHI|_ppendales
+CHI|_rurg od piersi
+CHI|_li, afrodyzjak
+CYT|_ryna do tequili
+DAM|_ska bielizna w aucie
+DES|_er z truskawek na brzuchu
+ELA|_styczne stringi
+END|week_ w sypialni
+END|kal_arz strażaków
+ENE|_rgia na drugą rundę
+ENE|_rgetyk z wódką
+FRA|_ncuski, z języczkiem
+FRA|_ncuz i szampan
+ILU|_zja, że miał 20 cm
+ISK|_rzy między nimi
+KAW|_aler do wzięcia
+KAW|_ka po wspólnej nocy
+KAW|_ał drania z obrączką
+KAW|_iarnia, pierwsza randka
+KUB|_ek wina i sofa
+KUB|_a, rum i salsa
+KUP|_a śmiechu w łóżku
+KUP|_idyn
+MIL|_a nieznajoma
+MON|_ogamia? nudzi go
+NOK|_aut po piątym kielichu
+OCH|_ota na coś ostrego
+OCH|k_anka prezesa
+ODE|_jdź, ty świntuchu!
+ODE|_rwij guzik zębami
+ODE|m_lka bez stroju
+OHO|alk_l dodaje urody
+OLE|_jek na plecy
+OLE|k_żanka i szef
+OSP|_ały ranek po nocy
+OWO|zakazany _c
+POZ|_a na pieska
+POZ|_a z Kamasutry
+POZ|_ycja 69
+RAN|_dka w ciemno
+RAN|_o po, kto to?
+RAN|_ne igraszki
+RAN|_ki na plecach po nocy
+REA|_kcja w spodniach
+REA|_lity show z jacuzzi
+REA|k_tywny w łóżku
+SIA|_no i dwoje golasów
+SIO|_dełko i jeździec
+SIŁ|_ownia i nagie klaty
+SIŁ|_a przyciągania
+SKA|la_ na jedną noc
+SKA|mę_ sauna
+SKA|_cowana druhna
+SKA|_rpetki zostaw!
+SUK|_ienka do zerwania
+SUK|_ces: dała mu numer
+SZA|_mpan z pępka
+SZA|_leństwo bez majtek
+SZA|gej_ w kimonie
+SZA|_fa i kochanek
+SZT|_uka kochania
+SZT|_ywny… kołnierzyk
+TUL|_ipany po kłótni
+TYS|_iąc i jedna noc
+UDA|_je orgazm
+ULE|_gła barmanowi
+ULE|_ganie pokusie
+ULE|cz_ dotyka
+WAM|_pirzyca z klubu
+WAN|_na we dwoje
+WIE|_czór panieński
+WIE|_rność? tylko w dni robocze
+ŁAP|_y precz!
+BAY|_watch, biust i ratownik
+BOM|_ba w bikini
+BOM|seks_ba
+CIĘ|_ta riposta na podryw
+COL|_a z wódką
+GAN|_ek i pocałunek na nim
+GÓR|_a od bikini
+GÓR|_ą ona!
+GÓR|_ka całusów
+HAS|_ło do sejfu z zabawkami
+JAZ|_da bez trzymanki
+KIC|_ia pod kołdrą
+KIP|_iący temperament
+LEG|_insy opinają pośladki
+LEG|_endarny kochanek
+LEG|_ł obok niej w ubraniu
+LEŻ|_ę i czekam na ciebie
+MAD|_ame z domu uciech
+MAS|_aż z finałem
+MAS|_ka na oczy, resztę zdejmij
+MAS|_ochista prosi o więcej
+PIJ|_any jak bela
+PIJ|_ę, więc kocham wszystkich
+PĄS|_owa ze wstydu
+PĄS|_owe policzki
+REJ|_s, majtek bez majtek
+RYB|_acy i syrena topless
+RYB|gruba _a i utrzymanka
+SEX|_y bielizna
+SKI|mę_ i spocony
+TEA|_tralny orgazm
+TYK|do_ pod stołem
+TYR|sa_ gonił nimfy
+TYR|_olski strój, dekolt i piwo
+WAŻ|_ne: gumka
+ZNA|_jomość z jednej nocy
+ZNA|_lazła szminkę na koszuli
+ZNA|_ki na szyi
+ŻON|_aty, a kręci
+ŻON|_koś na podrywie
+BAJ|_er na barmankę
+BAJ|_eczka o panu z kablówki
+BIO|_dra w ruchu
+BIO|_logia: pszczółki i kwiatki
+CYC|_ki jak balony
+EKS|_cytująca noc
+EKS|_taza
+FAW|_oryta króla
+GRO|_źna pani z pejczem
+GRO|_no pełne facetów wokół niej
+HAR|_em i eunuch
+HAR|_ce na sianie
+KOB|_ietka w czerwieni
+KOB|_ieta fatalna
+KOL|_acja ze śniadaniem
+KOL|_ana pod stołem
+KOL|_ejka dla wszystkich!
+LIM|_onka z tequilą
+LIM|_uzyna i panieński
+LIM|_it kieliszków? jaki _it?
+LIZ|_ać loda
+LIZ|_ak z podtekstem
+LIZ|_ak i dołeczki
+LIZ|ob_uje wargi
+LUC|_yfer w spódnicy
+MAL|_inka na szyi
+MAL|_arz i jego naga muza
+MAL|_utka mini
+MAP|_a jej pieprzyków
+MRU|_czy pod dotykiem
+MRU|_ga do sąsiada
+NAJ|_lepszy kochanek w bloku
+NAJ|_pierw całus, potem stanik
+NIM|_fomanka
+NOW|_a kochanka, stary numer
+NUM|_er na szybko
+NUM|_erek w windzie
+OPA|_lona bez paska od stanika
+OPA|_ska na oczy
+OPA|_nuj żądze!
+OPA|_dnij, sukienko!
+OPI|_łka po trzech drinkach
+OPI|_lstwo, zły doradca
+OPI|_nia: świetny w łóżku
+PAP|_ieros po
+PAP|_cie kochanka pod łóżkiem
+PAP|_ryka i ostrygi
+PIA|_na w wannie, dwa kieliszki
+PIE|_szczoty
+PIE|_prz i wanilia
+PIE|_rś w dłoni
+PIE|_s na baby
+POB|_udka o świcie
+PUP|_a w bikini
+PUP|_ilek księżnej
+PUP|klepanie po _ie
+RES|inte_ w spodniach
+RES|_tauracja, świece, hotel
+ROZ|_bierz mnie!
+ROZ|_porek w dół
+ROZ|_pusta
+ROZ|_kosz
+ROZ|_ebrana do naga
+ROZ|_wódka szuka
+ROZ|_puść włosy
+SAT|_ynowa pościel
+SAT|_yr i nimfy
+SAT|_ysfakcja łóżkowa
+SES|_ja w koronkach
+SES|_ja u seksuologa
+SHI|_t, mąż wrócił!
+SMA|_czny kąsek
+SMA|_ruj mi plecy
+STA|_nik na klamce
+STO|_łek i lap dance
+STR|_ingi
+STR|_iptiz
+STR|_ażak na panieńskim
+TAB|_letka na potencję
+TAB|_u: seks teściów
+TAB|_oret i taniec z krzesłem
+TUP|_et na randce
+TUP|_ot szpilek nad ranem
+TUP|_ie szpilką na barze
+UCH|szept do _a
+UCH|przygryzać w _o
+UCH|b_ na łóżko!
+UCH|w _u jej język
+VAL|_entino, amant kina
+WAD|_y męża: chrapie i żyje
+WIT|_aj w moim łożu
+WOJ|_ownik w sypialni
+WOJ|_na o kołdrę
+ZAC|_iąg do rozbierania
+ZAC|_hłanny kochanek
+ZAC|_iszna polana i koc
+ZIM|_ny prysznic na chcicę
+ZIM|_a i dwa ciała pod kocem
+ŻAB|_a czeka na całusa
+ŻAB|_ka, rzekł do kochanki
+ŻEŚ|gdzie_ był, w burdelu?
+ŻEŚ|kiedy_ ściągnął spodnie?
+ŻUL|_iki i piwko na ławce
+ŻYW|_iołowa w łóżku
+ŻYW|_a, gorąca i chętna
+SEKS|_oholik nie ma dość
+PASI|_e mi ten układ: bez ślubu
+PROM|_il do odwagi
+ANTY|_koncepcja w portfelu
+MASO|_chista lubi klapsy
+A|ostatnia w słowie pupa
+A|druga w słowie majtki
+B|początek biustu
+C|początek cnoty i cycków
+D|początek dekoltu
+E|druga w słowie seks
+F|początek flirtu i figli
+G|początek golizny
+H|początek haremu i harców
+H|trzecia w słowie ochota
+J|początek jęku i języczka
+J|ostatnia w słowie całuj
+J|pierwsza w słowie jędrna
+K|trzecia w słowie seks
+K|kończy stanik
+K|kończy numerek
+K|początek kaca i kajdanek
+L|początek lateksu
+L|kończy burdel
+L|kończy motel i hotel
+M|kończy orgazm
+M|początek malinki
+N|początek nagości
+N|kończy erotoman
+N|kończy Don Juan
+O|pierwsza w słowie orgazm
+P|początek pupy i piersi
+P|trzecia w słowie pupa
+R|początek rozporka
+R|początek rui i rozpusty
+R|kończy kawaler
+S|pierwsza w słowie seks
+S|kończy klaps
+T|początek tyłka
+T|kończy biust
+U|druga w słowie dupa
+U|druga w słowie pupa
+V|początek viagry
+Y|druga w słowie cycki
+Y|druga w słowie tyłek
+Z|kończy striptiz
+Ó|druga w słowie łóżko
+Ą|szósta w słowie trójkąt
+Ć|kończy uwieść
+Ć|kończy kochać i całować
+Ę|druga w słowie jęk
+Ę|kończy pragnę i pieszczę
+Ł|początek łóżka
+Ś|początek świntuszenia
+Ż|początek żądzy
+Ż|trzecia w słowie łóżko
+A|kochasz mnie, _ ją?
+C|pełna miseczka stanika
+E|_-randka przez kamerkę
+F|miseczka jak dwa melony
+L|gumki dla pewnych siebie
+O|wielkie _ na finał
+R|film _ w USA: golizna
+S|rozmiar kusej kiecki
+X|buziak na końcu SMS-a
+NA|ostro _ stole
+TA|_ blondynka od szefa
+ZA|_ tę noc dziękuję
+ZA|całus _ zasłoną
+AS|karta w rozbieranego
+PA|_ i nigdy nie zadzwonił
+PA|rzucił w progu i znikł
+MA|mąż _, kochanka bierze
+OK|zgoda przed igraszkami
+YT|goliznę stamtąd usuną
+YT|serwis, nie ten dla 18+
+YT|filmiki, ale w ubraniach
+AA|kluby dla trzeźwych
+AA|tam nikt nie stawia
+AA|klub byłych pijaków
+OD|szminka _ kochanki
+AU|ugryziony w ucho
+AU|wosk kapie na skórę
+YO|butelka rumu i _ ho ho!
+YO|siema, mała (raper)
+AT|małpka w mailu kochanki
+PR|gaszą seksaferę w firmie
+PR|ratuje posła po wpadce
+ON|_ dzwoni rano, ona zmyka
+NI|_ razu od ślubu
+DO|_ naga, panowie!
+DO|usta _ ust
+KU|_ rozkoszy, na szczyt
+AI|dziewczyna bez ciała
+AI|wirtualna kochanka
+AI|dopisze ci podryw
+AI|flirtuje, a ciała brak
+TO|kto _ zdjął mój stanik?
+TE|_ stringi to sznurek!
+TE|_ usta i oczy
+WC|szybki numerek w klubie
+WC|tam z głową po weselu
+ID|bramkarz mówi: pokaż _
+SO|_ hot, mała!
+CO|_ szafa kryje? kochanka
+CO|_ sąsiadka widziała?
+MR|_ Right na jedną noc
+PS|dopisek: „jestem naga”
+PS|„spal to, żona patrzy”
+PS|dopisek na liście do eks
+KS|celibat w skrócie
+HA|_, przyłapani!
+TU|kto _ jeszcze jest? mąż!
+IG|serduszka pod bikini
+IG|fotki byłej, lajk o 3:00
+LU|_ do gardła!
+SĄ|_ już na ty i bez ubrań
+TY|kręcisz mnie _!
+OJ|_, jak ciasno w śpiworze
+HI|cześć na Tinderze
+HI|_, mała! (na Tinderze)
+FU|_, skarpetki w łóżku!
+XL|jego koszula na niej
+XD|śmiech na widok slipów
+XD|śmiech w odpowiedzi eks
+XX|buziaki w SMS-ie
+GG|tam: „masz fotkę?”
+KG|silikon w niej: 2 _
+NP|_. klapsy lub wosk
+UV|solarium bez majtek
+TV|gra zamiast seksu
+TV|zabójca nocy małżeńskich
+BY|szkoda _ tego tyłka
+UD|nagość do połowy _
+KOT|mruczy, gdy go drapać
+BAR|opróżnił go i zasnął
+LEW|w łóżku, w pracy kotek
+PAN|_ i jego pejcz
+PAN|_ w stringach? czemu nie
+OKO|mruga do sąsiada
+LAS|koc, komary i dwoje
+LAS|auto z parą na szybach
+LAS|tu parkują zakochani
+BAL|_ w maskach i bez majtek
+NOS|utknął w jej dekolcie
+PAS|rozpina go pierwszy
+KOŃ|jeździec go lubi
+KOŃ|ona na nim jak Godiva
+LIS|rudy amant kury
+LIS|futro na gołe ramiona
+OSA|talia modelki
+OSA|talia, że dłonią objąć
+OSA|użądliła go w pośladek
+SER|wino, _ i do łóżka
+BEZ|_ przebaczenia w sypialni
+MIT|_ o podwójnym orgazmie
+DOM|wolny od dzieci: szał
+NOC|ta po weselu
+NOC|z nieznajomym
+NOC|ostatnia na wolności
+LOT|numerek na wysokości
+LOT|stewardesa ma go dziś
+RAK|czerwony po nagiej plaży
+SÓL|tequila, cytryna i ona
+ŻAR|w sypialni
+BYK|ma stado i nie narzeka
+BYK|ryczy zza ściany nocą
+KAP|_, _ i dwoje pod prysznicem
+KAP|wosk na skórę: _, _
+RAJ|w ramionach kochanka
+SAM|_ w łóżku, a było nas dwoje
+SAM|śpi i narzeka
+AKT|w nim pani bez majtek
+CEL|ona leci na kasę, to _
+EGO|podnosi je numerek
+EGO|faceta po koszu spada
+KOD|do sejfu z zabawkami
+KOD|żona zna, kasuj SMS-y
+KOD|w motelu zamiast klucza
+MAJ|hormony buzują
+MUR|randka pod nim, buzi
+MUR|oprzyj mnie o _ i całuj
+NIE|_ mój stanik, a czyj?
+POT|po upojnej nocy
+POT|miłość go wyciska
+POT|w sypialni jak w saunie
+ROK|_: 365 pozycji
+ROK|dwanaście miesięcy postu
+WĄŻ|boa na tancerce
+BIS|prosi o niego w łóżku
+BUT|zgubiony w jego sypialni
+HEL|biwak, wódka i golasy
+KAC|morderca po weselu
+KIT|„byłem w pracy”: to _
+LUZ|bez gorsetu
+MIŚ|pluszowy, czyli mąż
+MIŚ|„_, zrób herbatki”
+NIC|„z seksu nici”: dziś _
+RUM|w nim mojito i amory
+SAD|zakazane jabłko i Ewa
+ZĄB|na jej uchu, delikatnie
+ZĄB|przygryza jej wargę
+BIT|techno i spocone ciała
+BOK|skok do sąsiadki
+BOK|trzyma na nim kochankę
+BOK|śpi na nim, obrażona
+DON|_ Juan w podróży
+DWA|_ stringi na krzyż
+DYM|z klubu we włosach
+DYM|papieros po wszystkim
+LÓD|w drinku i po plecach
+MOL|zjadł mu slipy
+TYP|spod baru, z tekstem
+ZŁY|sen o teściowej
+ZŁY|mąż w drzwiach
+ZŁY|_ pies, dobry kochanek
+COŚ|_ ma pod płaszczem
+COŚ|„_ nas łączy”: łóżko
+COŚ|_ twardego na kaca
+HIT|z plaży: topless
+HIT|sylwestra: jego slipy
+JAK|_ mocno? na cały blok
+KAT|_ w skórze, amator pejcza
+KIJ|bejsbolowy męża
+KIJ|hokejowy… i nie tylko
+KIM|z _ ten całus na fotce?
+LĘK|przed drugą randką
+LĘK|przed porannym widokiem
+MEM|„Netflix i chill”
+PIN|zmienił po zdradzie
+PĘD|do sypialni
+PĘD|dodaj „po”, będzie chuć
+RAZ|szybki, w przebieralni
+RAZ|pierwszy, na wariata
+REX|z miłości szalał za suką
+REX|pies na baby, dosłownie
+SIR|_, czekam na klapsy
+SUM|z wąsami, a goły
+SĄD|tu kończą się romanse
+SĄD|boski za grzechy ciała
+TAG|#golizna to _
+TAG|#randka lub #pośladki
+TIK|nerwowy po randce
+VAN|zaparowany pod lasem
+WÓZ|z sianem, a w nim oni
+ŻAL|singla w walentynki
+ŻAL|po nieudanej randce
+ŻAL|rano, po szefie
+ALA|ma kota i kochanka
+ALA|_ i As pod jedną kołdrą
+ARA|wygadała żonie kochankę
+BIĆ|serce chce _ mocniej
+BÓG|stworzył go nagiego
+DNO|kieliszka, stały widok
+DÓŁ|bieliźniany, z koronki
+DĄB|pod nim całus i mrówki
+GPS|szuka drogi do kochanki
+GUZ|pamiątka z tyłu auta
+HOL|całus w hotelowym
+JAŚ|poduszka, świadek nocy
+KĄT|swój _ na schadzki
+NOE|każdemu dał do pary
+NOE|swatał zwierzęta
+OGR|Shrek w sypialni
+ONA|_ na nim, on w szoku
+ONO|on, ona i _: trójkąt
+ONO|_ za dziewięć miesięcy
+PIK|kolor w rozbieranym
+PSY|chłopy to _
+RYŚ|kot z pazurem w łóżku
+RÓŻ|jej usta i policzki
+TAM|_ i z powrotem, aż skrzypi
+TYŁ|ona ogląda, gdy on idzie
+ZŁO|kusi w szpilkach
+ĆMA|lata pod latarnią nocą
+ĆMA|nocna, krąży po klubach
+ŁYK|wina prosto z ust
+ŁYK|jeden i spał
+ŁZA|kapie na list od eks
+ŁZA|ze śmiechu na jego widok
+ABC|elementarz Kamasutry
+BAN|za golizną na FB
+BAĆ|_ się żony w kapciach
+BUM|_, i deska pękła
+BUM|zderzenie… bioder
+DAG|„20 _ szynki i gumki”
+JOD|na zadrapane plecy
+JĘK|mocny, a ściany cienkie
+KIA|na jej tylnej kanapie
+KĘS|smaczny, w stringach
+LUB|szybko _ dwa razy
+LWI|_ apetyt na seks
+MOP|po imprezie w łazience
+MOP|po mokrym panieńskim
+MÓL|w szafie obok kochanka
+NUR|w basenie bez majtek
+ONI|za ścianą znów _
+PĘK|nie kwiatów, a gumek
+RYK|zza ściany o północy
+RÓJ|kochanków wokół niej
+TAK|na wszystko, po winie
+TEN|_ wieczór i tamta noc
+ZOO|małpy bez wstydu
+ŻEL|chłodzący na klapsy
+ABY|_ do rana, byle mocno
+ASY|cztery w rozbieranym
+ASY|ona ma dwa pod bluzką
+DAJ|_ mi to na stole
+DĄĆ|_ w balonik po imprezie
+DĄĆ|_ w alkomat, nie w żagle
+EKG|skacze, gdy ona wchodzi
+GIN|z ogórkiem, a potem ona
+JEJ|szminka nie _: czyja?
+LWY|w łóżku, w pracy myszy
+MYĆ|pod prysznicem kochankę
+NAM|zrób _ zdjęcie w łóżku
+ONE|_ na wieczorze panieńskim
+OSY|mają talię jak modelki
+OUT|make-_, całowanie
+RUŃ|puszysta pod gołą pupą
+SĘK|w desce, nie w spodniach
+TUZ|_ w łóżku, dwójka w kuchni
+WIN|wygrana: numer barmanki
+WYĆ|jak kot w marcu
+WĄS|łaskocze w udo
+ZAD|w spandeksie
+ZAŚ|ona _ poszła z drugim
+ZIP|suwak sukienki po ang.
+ŚPI|obok, czyj to mąż?
+AKA|kochanek _ hydraulik
+BĘC|na łóżko, z kieliszkiem
+CDN|po drugiej rundzie _.
+CDN|„reszta po śniadaniu”
+HMM|„_, tam bliżej…”
+MÓW|szeptem, świntuchu
+NÓW|ciemna noc na schadzkę
+UDA|ściskają jeźdźca
+ŁAM|_ mi serce, byle w łóżku
+BIJ|_ mnie, kochaj mnie
+FUJ|zdjął buty i czar prysł
+KIC|_, _, do sypialni
+MOI|_ faceci: dwaj naraz
+PAF|jego urok: _!
+PAF|_, i leżą w łóżku
+SKI|_, a potem jacuzzi
+TEA|_ for two, potem łóżko
+TYK|_-tak, a on wciąż gotowy
+WSI|siano i dwoje na _
+ŁEZ|_ po rozwodzie nie było
+ŻON|klub cudzych _
+ŻYJ|pij, _, kochaj
+BAJ|opowieść męża o korku
+BIO|tam: „bez zobowiązań”
+FUN|_ w sypialni
+NIM|on w szafie, mąż pod _
+UNA|_ noche, señorita
+WAD|sto _, ale w łóżku ogień
+ZŁĄ|udaje _, lubi klapsy
+SEKS|przyjaciele z nim: układ
+GOŁY|król po striptizie
+GOŁE|_ ramiona i szampan
+PIWO|trunek na odwagę
+PIWO|zimne po gorącej nocy
+USTA|szminka je kusi
+USTA|przygryzione, gdy patrzy
+BODY|„ciało” po ang., gorące
+MINI|w niej na barowym stołku
+FIGI|na żyrandolu
+SLIP|obcisły, jego
+SLIP|_ z wypchaną skarpetką
+SLIP|chippendale ma tylko go
+SLIP|biały, ciasny, męski
+DUPY|obrabiać komuś
+MĘŻA|ma w domu, a w barze…
+CHUĆ|w marcu u kotów
+AMOR|jego strzała: motyle
+PARA|_ w łóżku obok, a ty sam
+PARY|dwie zamieniają się nocą
+PARY|swingersi to _
+PARY|cztery nogi, dwie _
+DAMY|_ dworu i ich tajemnice
+DAMY|od _ do tygrysicy
+WAMP|z papierosem
+MYSZ|w pracy, w łóżku lwica
+SUKA|dla niej pies zwariował
+BICZ|i lateks
+PASY|i liny do sypialni
+KLUB|migają tam gołe ramiona
+TRIO|nieparzysta w łóżku
+ŁOŻE|zdrady świadek
+SOFA|nie do spania, a jednak
+NOCĄ|sąsiad słyszy jęki
+NOCĄ|_ chodzą kochankowie i koty
+SMAK|malin i jej szminki
+OLEJ|rozgrzany na jej plecy
+KREM|do opalania, do podrywu
+MIÓD|słodki, w sypialni klei
+JAJO|męskie w liczbie poj.
+SWAT|łączy pary na weselu
+SZEF|zaprasza na kolację, sam
+AUTO|ciasno, ale bardzo chcą
+AUTA|_ na leśnym parkingu bujają się
+MUZA|leci w klubie do macanek
+POZA|69
+POZA|„na łyżeczkę” to taka
+POZY|zmieniają co minutę
+UROK|działa po dwóch winach
+KARA|za spóźnienie: zero buzi
+KARY|od pani w masce
+WALC|przytulany, potem hotel
+WALC|ręka coraz niżej
+WŁOS|nie w zupie: na poduszce
+OGON|kota sterczy w marcu
+LORD|i pokojówka
+JOGA|nago we dwoje
+JOGA|kobra, pies… i Kamasutra
+MATA|podłogowa zamiast łóżka
+OCHY|sąsiadka udaje je co noc
+SOBĄ|zerwali ze _ ubrania
+OBOK|łóżko _ znów skrzypi
+ZNÓW|dzwoni eks
+ZNÓW|_ się rozbiera
+LUBI|_, gdy ciągnąć za włosy
+RWIJ|„nie _ tych rajstop!”
+PĘKA|łóżko, sąsiad ze śmiechu
+BABA|chłop w kiecce dla jaj
+BABY|_, wino i śpiew
+GOŚĆ|w cudzych slipach
+PANA|panny uwodzą _ młodego
+PANA|_ hydraulika wezwała w halce
+PIWA|po sześciu _ kocha świat
+ZERO|procent to nie impreza
+CAŁA|_ sala patrzy na jej dekolt
+CAŁA|w pianie
+BZYK|komar i sąsiad to lubią
+MACA|ją wzrokiem
+LATO|krótkie kiecki, procenty
+ZIMA|idealna pora na koc
+ZIMA|zimne stopy na łydkach
+MAPA|punkt G? na niej brak
+KŁAM|„_ ładnie, że tęskniłeś”
+BIEG|przez płot od kochanki
+DACH|golas na nim po imprezie
+TORS|olejek, światło i on
+MODA|na majtki w panterkę
+MODA|stringi nad dżinsami
+INNA|_, gdy żona w pracy
+ATAK|bioder na parkiecie
+OBIE|piersi w jednej dłoni
+OBIE|bliźniaczki całował _
+IDEA|trójkąta: jej czy jego?
+NASZ|_ mały sekret
+KROK|szew spodni, a pod nim…
+WENA|poety po nocy z muzą
+AMOK|zmysłów
+KOMU|_ otworzysz w szlafroku?
+KEKS|seks z literówką
+KOSA|_ trafiła na kochankę męża
+KURA|domowa, z pejczem
+KUPA|śmiechu i dwoje w łóżku
+SZOK|pod sukienką zero majtek
+STOS|gumek na wszelki wypadek
+PASY|czerwone po gorsecie
+BOSO|_ i bez majtek po trawie
+SZYK|i sznyt w koronkach
+MRUŻ|_ oczy, zdejmuję ręcznik
+PSOT|noc pełna _
+PSIA|pozycja od tyłu
+SOLO|akcja na tapczanie
+KLIK|haftki i stanik w dół
+CZYN|_ chuligański: goły na meczu
+LEWA|noga w jej łóżku
+LEWA|„wstał z jej _ strony”
+LEWY|numer na boku
+SKOK|z tortu w bikini
+ŚNI|_ się mu naga szefowa
+TIPS|szpon na plecach
+TUSZ|po upojnej nocy: panda
+FALA|gorąca, przy orgazmie
+GINU|trzy _ i całuje każdego
+RUDY|chytrus podrywa druhny
+ŁYSA|depilacja totalna
+NAMI|zasuńcie za _ zasłony
+WADA|chrapie po seksie
+WADY|chrapie i nie dzwoni
+ZIEW|on gada o eks, ona…
+MOJE|_ miejsce czy twoje?
+JEMU|_ stoi… herbata na stole
+PIEC|żar w sypialni jak _
+FAKT|że żonaty, przemilczał
+KORT|i trener bez koszulki
+DUŻA|_ wódka i mała odwaga
+DUŻY|przechwałka na Tinderze
+DUŻY|„_, nie?” pyta w slipach
+MOWA|miłosna do barmanki
+NOWE|_ łóżko, stara żona? odwrotnie
+PION|sąsiedzi słyszą cały
+PLAN|upić, uwieść, uciec
+PLAN|kino, taniec, śniadanie
+SIEĆ|pończochy w rybacką
+UDAJ|_, że cię nie znam
+UDEM|_ przy udzie na parkiecie
+UNIK|przed teściową
+ZNAK|na szyi po nocy
+EDEN|raj nudystów
+OSET|kłuje golasa na łące
+AMEN|po spowiedzi z tej nocy
+KRAB|szczypie golasa w tyłek
+KASK|jedyny strój na motorze
+YETI|nagi, ale futro ma
+SYNA|robili _ w aucie
+ROSA|nagie stopy o świcie
+ETUI|na wibrator
+ETUI|na gumki, eleganckie
+OPOS|udaje śpiącego, jak mąż
+ALOE|żel na klapsy
+SEJF|na biżuterię kochanki
+JEDZ|ze mnie sushi
+SZYK|paryski, w pończochach
+BLIK|„postawisz mi drinka?”
+MRÓZ|śpią przytuleni
+SKÓR|w lochu pełno _
+ŁÓŻKO|rozpadło się w Vegas
+PEJCZ|poproszę mocniej
+KOTEK|„_, głowa mnie boli”
+SAMBA|goła prawie, w Rio
+BANAN|owoc, je go z uśmiechem
+MELON|soczysty, jak jej biust
+CIAŁO|modelki: praca
+CISZA|„u sąsiadów _? rozwód?”
+SCENA|goła aktorka i brawa
+CIUCH|mój _ na twojej podłodze
+MOCNO|„jeszcze _!” sapie
+PUPKA|do klepania
+TKNIJ|„_ mnie, a krzyknę”
+UDAŁO|_ się go obudzić drugi raz
+WOLNO|„tu _ palić po seksie?”
+ZNAKI|malinki na szyi
+PODRYW|na psa, na dziecko
+MYSZKA|łóżkowe imię żony
+SŁODKI|uśmiech i podwójne życie
+OSTRYG|dwanaście _ i śniadanie
+SZARFA|panny młodej, panieński
+MOKRA|włoska pod prysznicem
+ZGADŁ|_, że bez majtek
+TANCERZ|muszka i nic więcej
+OCIERANIE|reggaeton w klubie
+ŚWIERSZCZYK|różowy, pod materacem
+PODNIECONY|gotowy, dzieci nie śpią
+ŚWINTUSZEK|puszcza oko do babć
+MĘŻCZYZNA|„wiem, gdzie punkt G”
+NIEMOWLĘ|finał upojnej nocy
+KASKADER|łóżkowy, z szafy w okno
+CZYŚCIEC|między kolacją a łóżkiem
+CHĘTNY|zawsze, mówi jego profil
+KONKUBINA|bez ślubu, z materacem
+ŁAZIENKI|w klubie: kolejka i jęki
+OBNAŻONY|na scenie, w kajdankach
+OGÓREK|na kanapkę, z chichotem
+PERWERSYJNY|gość z biczem w szafie
+ROZGRZANY|po trzech piosenkach
+ROZPALONA|sypialnia i kominek
+ROZPORKI|w ich sukniach do bioder
+SZEFOWA|klęka przed nią, w lochu
+TAJEMNY|romans z organistą
+ZAWSTYDZONA|paczka otwarta w pracy
+ŁÓŻKO|tam się dzieje
+PEJCZ|pięćdziesiąt twarzy
+OGIER|z wąsem
+SIODŁO|na koniu i nie tylko
+SPODNIE|zsunięte
+OBOJCZYK|całowany
+SZYJA|całowana
+PLECY|drapane
+KOLANO|pod stołem
+STOPA|pod stołem
+NÓŻKA|pod stołem
+DOTYK|pod stołem
+RĘKA|na kolanie
+KOLANKO|w mini
+MARCHEWKA|warzywo z podtekstem
+SAKSOFON|w tle
+ŚRUBKA|wkręcić
+SKARPETKI|zostały na nogach
+JAGÓDKA|pieszczotliwie
+JABŁUSZKA|para małych
+RUMIEŃCE|po wszystkim
+SYPIALNIA|tajemnice
+SOFA|przytulanki
+WAKACJE|z kochankiem
+ZMĘCZENIE|po nocy
+KRZYK|w nocy
+SUFIT|lustro nad łóżkiem
+KAWA|w łóżku
+ŚNIADANIE|nago
+JĘZYK|w uchu
+SZLAFROK|rozchylony
+PAMIĄTKA|z nocy
+CUKINIA|większa od ogórka
+SZALONY|w łóżku
+TYGRYS|w łóżku
+TYGRYSICA|w sypialni
+PIŻAMA|zbędna tej nocy
+MOTEL|przydrożny romans
+WIADOMOŚĆ|jesteś sama?
+WINY|rozwód z orzekaniem o _
+PION|wódka go odbiera
+MROK|schadzki lubią go
+OPÓR|stawia zamek sukienki
+TROP|szminka na szklance
+IGLU|grzeją się w nim ciałami
+PIĘTA|drapie łydkę pod kołdrą
+GROZA|teściowa w sypialni
+BIEG|przez hotel w ręczniku
+KURA|domowa, a nocą wamp
+MYSZ|szara, pod nią koronki
+MARA|nocna: eks w progu
+ROLE|pani i sługi, w sypialni
+ROLA|kochanki: czekać na SMS
+STOS|majtek w kącie sypialni
+STÓŁ|sprawdzili nocą, mocny
+TKWI|w trójkącie
+PARAWAN|na nim pończochy
+PARAPET|widok i dwoje na nim
+LOS|zetknął ich w windzie
+PO|_ ciemku trafi wszędzie
+SYPIALNIA|dzieci śpią, wreszcie
+KOCHAĆ|_ się, dopóki dzieci śpią
+LIPA|seks? _, dzieci nie śpią
+HURA|_, dzieci śpią!
+UNIK|przed całusem wujka
+ZA|chwycił ją _ kolano
+DLAŃ|wnętrze ręki
+KWIT|jesteśmy _ (pot.)
+LASU|nie ma _
+TEMA|motyw muzyczny
+OHM|jednostka oporu
+NEWTON|jednostka siły
+LUX|jednostka oświetlenia
+PAPKIN|tchórz ze Zemsty
+BOB|ślizg w lodowej rynnie
+ZAJĄCA|jazda na _
+BY|_ się chciało
+ROZPORECZEK|niezapięty
+WY|_ i oni
+GENOM|cały DNA organizmu
+DRS|klapa skrzydła (F1)
+DRS|otwierana klapa (F1)
+A|klasa energetyczna _+++
+KRZYŻAK|pająk z krzyżem
+OB|rzeka z Zatoką Obską
+GON|pogoń psów za zwierzyną
+CUDO|cudeńko
+CÓRA|córka (podniośle)
+LWIĘ|lwiątko
+PAŚĆ|wypasać owce
+SUSZ|suche gałęzie
+SŁÓJ|duży słoik
+TKAĆ|robić tkaninę
+UFNY|ufający
+UKOS|skos
+SKOS|ukos
+WINA|przewinienie
+WZÓR|wzorzec
+WPIS|zapis
+WRAZ|razem
+ZWAĆ|nazywać
+ŁAWA|długa ławka
+VLOG|wideoblog
+MEJL|e-mail (pot.)
+SMERFETKA|jedyna wśród Smerfów
+ISKRA|skra
+DAL|daleka przestrzeń
+BOROWY|duch boru
+IDEALIZM|idee ponad materię
+LEWO|w lewą stronę
+PULT|pulpit dyrygenta
+CHÓD|sposób chodzenia
+FIN|mieszkaniec Finlandii
+LIT|dawna waluta Litwy
+ESPORT|sport elektroniczny
+MOTOGP|wyścigi motocykli
+ZAMOYSKI|hetman, Zamość
+ARA|papuga, co świntuszy
+ALI|_ Baba i 40 kochanek
+OLE|_, byczku! (w łóżku)
+CAP|śmierdzi, a kozy lecą
+DR|seksuolog z tytułem
+ONO|wpadka? to będzie _
+ZOO|małpie zaloty za kratą
+MOI|_ byli: dwunastu
+ZALOTNA|muszka markizy
+AA|paluszki do zabawki

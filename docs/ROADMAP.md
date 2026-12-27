@@ -46,7 +46,7 @@ powtórzone pary, obraźliwe treści.
 | B2 ✓ | `06_siedem` – `10_smieszne` (zrobione 2026-12-26) |
 | B3 ✓ | `11_podtekst` – `16_swiat` (zrobione 2026-12-26) |
 | B4 ✓ | `17_sport_szkola` – `21_podtekst2` (zrobione 2026-12-26) |
-| B5 | `22_poprawki` – `25_wiecej` |
+| B5 ✓ | `22_poprawki` – `25_wiecej` (zrobione 2026-12-27) |
 | B6 | `26_moto` i nowsze (nowe kategorie) |
 
 ## C. Wersja angielska (pełne angielskie krzyżówki)
@@ -181,3 +181,11 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   Drugie czytanie plików 35–40 (ok. 10 500 par): 19 par wycofanych i poprawionych na końcu pliku 40, m.in. błędne ÓW|s_ka mądra głowa,
   Ó|druga w słowie król (trzecia), IM|_ Memoriam (In memoriam), przekręcone cytaty (MIŚ, TRZA) i nieścisłości (TIR, WIJE, JURA, BRANDY, MARINE).
   Fakty nadal z wiedzy ogólnej, bez sprawdzania w źródłach po jednym.
+- 2026-12-27 (3): hasła dla dorosłych od nowa po uwadze Filipa („bardzo dziwne”). Wycofane 2232: wszystkie pocięte słowa i pytania o litery (1646)
+  oraz ok. 590 naciąganych żartów i zwykłych słów z doczepionym „goły” albo „w łóżku”. Zostało 3008 z pliku 42 i 282 z dawniejszych.
+  Dopisane `43_dorosli2.txt`: 1125 haseł, głównie słowa, których gra nie miała wcale (SPERMA, BURDEL, DUPA, ONANIZM, SUTENER, ZALANY), i prawdziwe powiedzenia.
+  Razem 4415. Udział na planszy spadł z 55–80% do 40–65% celowo: krótkie odpowiedzi bez naturalnego hasła mają zwykłe.
+  Generator woli słowa, które same są z tematu (`adultWords`), i ma ten sam limit uzupełnianek z kawałkiem słowa co zwykła gra.
+  Wycofane hasła idą na stronę jako poziom 0 w `META.lv` zamiast osobnej listy.
+- 2026-12-27 (4): przegląd B5 (pliki 22–25, 3727 par): 51 wycofanych, 26 poprawek w `44_poprawki3.txt`. Błędy m.in. DLAŃ|wnętrze ręki (to dłoń), TEMA|motyw muzyczny,
+  LUX, OHM i NEWTON jako jednostki (po polsku luks, om, niuton), nieaktualne DRS (w F1 do 2025) i klasa A+++, reszta to przecieki (CUDO|cudeńko, SŁÓJ|duży słoik).

@@ -262,3 +262,4 @@ LIT|pierwiastek Li
 NEON|gaz szlachetny Ne
 AZOT|gaz z powietrza
 IDOL|gwiazda dla fanów
+IDEALIZM|duch ponad materię

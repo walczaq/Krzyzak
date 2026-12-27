@@ -162,3 +162,5 @@ ALI|bokser Cassius Clay
 EURO|piłkarskie mistrzostwa
 ADAM|_ Małysz
 RING|_ bokserski
+ESPORT|zawody w CS-a i LoL-a
+BOB|sanie w lodowej rynnie

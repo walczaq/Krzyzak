@@ -586,3 +586,5 @@ NEMO|rybka z kreskówki Pixara
 OGAR|pies gończy
 LUPA|szkło powiększające
 TROP|_ zwierzyny
+KRZYŻAK|pająk z ogrodu
+LWIĘ|młode króla zwierząt
