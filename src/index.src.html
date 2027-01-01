@@ -44,6 +44,8 @@
 --qbg:light-dark(#dfe8ff,#233358);--qink:light-dark(#13245c,#dbe5ff);--arrow:light-dark(#13245c,#c9d7ff);
 --tile:#fbefc8;--tile2:#e2cf93;--tileink:#2a2110;
 --p0:light-dark(#1d4ed8,#8aa6ff);--p1:light-dark(#d1203a,#ff8092);--q0:#1d4ed8;--q1:#c41a33;
+--p2:light-dark(#15803d,#5ddb8a);--p3:light-dark(#7e22ce,#c58bff);--p4:light-dark(#b45309,#ffad5c);--p5:light-dark(#0e7490,#5fd3e6);
+--q2:#15803d;--q3:#7e22ce;--q4:#b45309;--q5:#0e7490;
 --ok:light-dark(#178a3a,#58d68d);--warn:light-dark(#b36b00,#ffb547);
 --bad:light-dark(#c4141f,#ff6b6b);--f:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
 --fc:'Archivo','Avenir Next Condensed','sans-serif-condensed','Roboto Condensed','Arial Narrow','Liberation Sans Narrow','DejaVu Sans Condensed',system-ui,sans-serif}
@@ -125,6 +127,19 @@ body.ingame{overflow:hidden}
 .pl .nm{flex:1;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pl b{font-variant-numeric:tabular-nums;font-size:20px;line-height:1}
 .pl.turn{border-color:var(--ink);background:var(--hl);color:#141414}
+.scores.many{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:4px 5px;padding:5px 8px 2px}
+.scores.many .pl{padding:3px 7px;gap:5px;border-radius:9px}.scores.many .pl .nm{font-size:13px}.scores.many .pl b{font-size:16px}.scores.many .pl .dot{width:10px;height:10px}
+.scores.many .pl .clk{font-size:11px;margin:0}.scores.many .pl.out{opacity:.45}.scores.many .pl.out .nm{text-decoration:line-through}
+.scores.many .side{grid-column:4;grid-row:1/span 2;display:flex;gap:4px;align-items:center}
+/* a group before the game: who is here, the link, the start button */
+.gwait{flex:1;overflow:auto;padding:14px max(4vw,14px) 30px}.gwait>div{max-width:520px;margin:0 auto}
+.gwait h2{margin:0 0 4px;font-size:24px;line-height:1.15}.gwait h3{margin:18px 0 4px;font-size:16px}
+.ppl,.sheetBody .ppl{list-style:none;margin:0;padding:0;display:grid}
+.ppl li{display:flex;align-items:center;gap:10px;min-height:48px;border-top:1px solid var(--soft2);font-weight:700}
+.ppl li:first-child{border-top:0}.ppl .dot{width:14px;height:14px;border-radius:50%;background:var(--pc);flex:none}
+.ppl .nm{flex:1;overflow-wrap:anywhere}.ppl .nm small{display:block;font-weight:500;color:var(--mut);font-size:13px;line-height:1.2}
+.ppl .btn{height:40px;padding:0 10px;font-size:13px}
+.gwait .stack{display:grid;gap:8px;margin-top:14px}.gwait .stack .btn{height:52px;font-size:17px}
 .bag{flex:none;display:grid;justify-items:center;line-height:1.1;font-size:11px;color:var(--mut);padding:0 2px}
 .bag b{font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums}
 .bag.team{color:var(--ink);font-weight:700;padding:0 6px}.bag.team b{font-size:20px}
@@ -197,6 +212,8 @@ body.ingame{overflow:hidden}
 .tl.mark{opacity:.75}
 .tl.lift{opacity:.35}
 .tray.wait .tl{filter:saturate(.6);opacity:.8}
+.rack.r8{gap:4px}.rack.r8 .tl{width:min(11vw,50px);height:min(11vw,50px);font-size:min(6.2vw,25px);border-radius:8px}
+.rack.r10{display:grid;grid-template-columns:repeat(5,auto);gap:5px 8px}.rack.r10 .tl{width:min(13vw,48px);height:min(11vw,44px);aspect-ratio:auto;font-size:min(6.2vw,25px);border-radius:8px}
 .rack.six{gap:6px}.rack.six .tl{width:min(13.6vw,54px);height:min(13.6vw,54px);font-size:min(7.4vw,28px)}
 .fly{position:fixed;z-index:45;display:grid;place-items:center;border-radius:10px;background:var(--tile);color:var(--tileink);font-weight:800;font-size:24px;box-shadow:inset 0 -4px 0 var(--tile2),0 8px 18px rgba(0,0,0,.35);pointer-events:none;transform-origin:0 0;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .25s}
 .ghost{position:fixed;left:0;top:0;width:52px;height:52px;border-radius:10px;background:var(--tile);color:var(--tileink);font-weight:800;font-size:28px;display:grid;place-items:center;box-shadow:inset 0 -5px 0 var(--tile2),0 10px 22px rgba(0,0,0,.35);pointer-events:none;z-index:50;transform:translate(-50%,-70%)}
@@ -240,7 +257,7 @@ h4{margin:14px 0 6px;font-size:17px}
 @media (min-width:700px){.sheet{align-items:center}.sheetIn{border-radius:18px;border:3px solid var(--ink)}}
 .upd{position:fixed;left:8px;right:8px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;background:#e7c94a;color:#141414;border-radius:12px;padding:10px 12px;display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;line-height:1.25;box-shadow:0 6px 24px rgba(0,0,0,.35)}
 .upd[hidden]{display:none}.upd button{flex:none;background:#141414;color:#fff;border:0;border-radius:10px;padding:9px 14px;font:inherit}
-.toast{position:fixed;left:50%;top:60px;transform:translate(-50%,-10px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:700;font-size:15px;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none;z-index:40;max-width:min(92vw,520px);text-align:center;line-height:1.3}
+.toast{position:fixed;left:50%;top:60px;transform:translate(-50%,-10px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:700;font-size:15px;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none;z-index:40;width:max-content;max-width:min(92vw,520px);text-align:center;line-height:1.3}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){.spider,.c.miss,.c.pop span{animation:none}.toast,.tl{transition:none}}
 </style>
@@ -270,6 +287,11 @@ h4{margin:14px 0 6px;font-size:17px}
     <section class="card" aria-labelledby="hNew">
       <h2 id="hNew">Nowa gra</h2>
       <label class="fld"><span>Twoje imię</span><input id="meName" maxlength="16" autocomplete="nickname" placeholder="np. Filip" enterkeyhint="done"></label>
+      <div class="lbl">Ile osób gra</div>
+      <div class="seg s2" id="grSeg">
+        <button type="button" data-v="0">We dwoje<small>zaczynasz od razu</small></button>
+        <button type="button" data-v="1">3 do 6 osób<small>grupa, każdy na swoim</small></button>
+      </div>
       <div class="lbl">Tempo</div>
       <div class="seg s2" id="rtSeg">
         <button type="button" data-v="0">Turowe<small>na zmianę</small></button>
@@ -328,7 +350,7 @@ h4{margin:14px 0 6px;font-size:17px}
       <p class="tag">Zmyłki: gdy worek się skończy, część kafelków nigdzie nie pasuje. Zostawiona +1, położona −1. <button class="link" type="button" data-zmhelp="1">Jak to działa?</button></p></div>
       <button class="primary" id="duoBtn" type="button">Zagraj z kimś</button>
       <button class="secondary" id="soloBtn" type="button">Rozwiązywanie solo</button>
-      <p class="note">Dostaniesz link do pokoju. Wyślij go raz, np. na Instagramie. Potem każdy ruch pojawia się u drugiej osoby od razu.</p>
+      <p class="note" id="duoNote">Dostaniesz link do pokoju. Wyślij go raz, np. na Instagramie. Potem każdy ruch pojawia się u drugiej osoby od razu.</p>
       <p class="note" id="offLink"><a href="krzyzak-offline.html" download="krzyzak-offline.html">Pobierz wersję offline: 50 krzyżówek bez internetu</a></p>
     </section>
     <section class="card" id="packCard" aria-labelledby="hPack" hidden>
@@ -352,6 +374,7 @@ h4{margin:14px 0 6px;font-size:17px}
   </header>
   <div class="scores" id="scores"></div>
   <div class="status" id="status"></div>
+  <div class="gwait" id="wait" hidden></div>
   <div class="boardwrap" id="boardWrap"><div class="board" id="board" aria-label="Plansza krzyżówki"></div></div>
   <div class="motto" id="motto" hidden></div>
   <div class="tray" id="tray">
@@ -464,7 +487,7 @@ const SIZEL = { S: 'mała', M: 'średnia', L: 'duża', G: 'olbrzymia', G2: '2× 
 const KEYRE = /^[a-ząćęłńóśźżqvx]$/i;
 const EMOJI_RE = (() => { try { return new RegExp('^(?:\\p{Extended_Pictographic}|\\uFE0F|\\u200D)+$', 'u'); } catch (e) { return new RegExp('^(?:' + K.PIC_SET + '|\\uFE0F|\\u200D)+$'); } })();
 const orv = (v, d) => (v != null ? v : d); // a ?? b for older iPhones
-const isSeat = s => s === 0 || s === 1;
+const isSeat = s => Number.isInteger(s) && s >= 0 && s < K.NP_MAX;
 const plural = (n, one, few, many) => n === 1 ? one : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? few : many;
 const cleanName = s => String(s || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, 16);
 const rid8 = n => { const a = crypto.getRandomValues(new Uint8Array(n)); return Array.from(a, b => 'abcdefghijkmnpqrstuvwxyz23456789'[b % 32]).join(''); };
@@ -483,6 +506,7 @@ const me = {
   cl: Math.max(1, Math.min(coTop(), +LS.get('krzk3:cl') || coTop())),
   zm: LS.get('krzk3:zm') === '1' ? 1 : 0,
   ad: LS.get('krzk3:ad') === '1' ? 1 : 0, // clues for adults
+  gr: LS.get('krzk3:gr') === '1' ? 1 : 0, // the next game is for a group (3 to 6 players)
   own: LS.get('krzk3:ownOn') === '1' ? 1 : 0 // the player's own clues on new boards
 };
 /* ---------- the player's own clues: kept on this phone, [{ s: answer, c: clue, u: number of the game it was last used in }] ---------- */
@@ -538,7 +562,7 @@ const MODE = c => (rtOf(c) ? 'na żywo' : 'turowe') + ', ' + (tmOf(c) ? 'razem' 
 // the rack this phone plays from in a live game: the shared team rack, or its own rack when racing each other
 const simRackOf = st => (st.vs ? st.prack[G && isSeat(G.seat) ? G.seat : 0] : st.rack);
 const simRack = () => simRackOf(G.st);
-const isCoop = () => !!(G && G.def && G.def.co === 1 && G.st && G.st.np === 2); // one team score (both co-op versions)
+const isCoop = () => !!(G && G.def && G.def.co === 1 && G.st && G.st.np >= 2); // one team score (both co-op versions)
 const isSim = () => !!(G && G.st && G.st.sim); // together at the same time: shared rack, no turns
 const simNow = () => Date.now() - G.def.t0 * 1000;
 const simLeft = () => (G.st.limit === Infinity ? G.def.tc * 1000 : G.st.limit - simNow());
@@ -547,7 +571,7 @@ const simLeft = () => (G.st.limit === Infinity ? G.def.tc * 1000 : G.st.limit - 
 let toastT = 0;
 function toast(msg, ms) {
   const t = $('toast'); t.textContent = msg;
-  t.style.top = !$('game').hidden ? Math.round($('scores').getBoundingClientRect().top + 2) + 'px' : '';
+  t.style.top = G && G.gr ? 'max(5px,env(safe-area-inset-top))' : !$('game').hidden ? Math.round($('scores').getBoundingClientRect().top + 2) + 'px' : '';
   t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), ms || 2600);
 }
 let sheetOnClose = null;
@@ -582,6 +606,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <h4>Gra na żywo</h4><ul>
 <li>Utwórz grę i wyślij link raz. Druga osoba otwiera go w przeglądarce telefonu, bez konta i instalacji.</li>
 <li>Ruchy przesyła własny serwer gry. Pokój pamięta grę przez około 12 godzin na serwerze, a Wasze telefony dłużej: gdy ktoś otworzy grę, telefon odświeży stan.</li>
+<li><b>3 do 6 osób:</b> wybierz to na ekranie startowym i załóż grupę. Wysyłasz jeden link, każdy wpisuje imię, a gdy są wszyscy, zaczynasz. Działają wszystkie tryby: turowe i na żywo, razem i przeciwko sobie. W Razem na żywo wspólnych kafelków jest 8 (3 i 4 osoby) albo 10 (5 i 6 osób). Gdy ktoś zniknie, w menu ⋯ <b>Ludzie w grupie</b> możesz pominąć jego ruch albo usunąć go z gry: punkty mu zostają, kafelki wracają do worka. W grze z zegarem, komu skończy się czas, ten odpada, a reszta gra dalej.</li>
 <li>W jednym pokoju możecie rozegrać dowolnie wiele gier: po końcu wybierz <b>Nowa gra</b>.</li>
 <li>Ruch drugiej osoby słychać i widać od razu (na Androidzie także wibracja). W menu ⋯ możesz wyłączyć dźwięk albo włączyć powiadomienia, gdy gra jest w tle (Android i komputer; na iPhonie tylko po dodaniu gry do ekranu początkowego).</li></ul>`;
 $('helpBtn').onclick = () => openSheet('Zasady', HELP);
@@ -763,6 +788,9 @@ function renderLobby() {
   for (const b of $('lvlSeg').children) { const v = +b.dataset.v; b.setAttribute('aria-pressed', String(thOn ? v === 4 : v === me.lv)); b.classList.toggle('dim', thOn && v !== 4); b.querySelector('small').textContent = LVAGE(v, !thOn && me.ad); }
   for (const b of $('tcSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.tc));
   for (const b of $('coSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.tm));
+  for (const b of $('grSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.gr));
+  $('duoBtn').textContent = me.gr ? 'Załóż grupę' : 'Zagraj z kimś';
+  $('duoNote').textContent = me.gr ? 'Dostaniesz jeden link dla wszystkich. Zaczynasz grę, gdy każdy dołączy. Te same osoby mogą potem grać kolejne gry bez nowego linku.' : 'Dostaniesz link do pokoju. Wyślij go raz, np. na Instagramie. Potem każdy ruch pojawia się u drugiej osoby od razu.';
   for (const b of $('rtSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.rt));
   $('tcLbl').textContent = me.rt ? 'Czas na całą grę (wspólny zegar)' : 'Czas na grę (każdy gracz)';
   if (document.activeElement !== $('meName')) $('meName').value = me.name;
@@ -782,18 +810,20 @@ function renderLobby() {
     const other = seat === 0 ? names[1] : seat === 1 ? names[0] : '';
     let st = 'Pokój czeka na grę', go = false;
     if (s) {
-      if (s.st.over) st = s.co ? `Koniec: razem ${s.st.scores[0] + s.st.scores[1]} pkt` : isSeat(seat) ? `Koniec: ${s.st.scores[seat]} : ${s.st.scores[1 - seat]}` : 'Koniec gry';
+      if (r.gr && s.st.over) { const pl = placeOf(s.st, seat); st = s.co ? `Koniec: razem ${s.st.scores.reduce((a, b) => a + b, 0)} pkt` : pl ? `Koniec: ${pl}. miejsce, ${s.st.scores[seat]} pkt` : 'Koniec gry'; }
+      else if (s.st.over) st = s.co ? `Koniec: razem ${s.st.scores[0] + s.st.scores[1]} pkt` : isSeat(seat) ? `Koniec: ${s.st.scores[seat]} : ${s.st.scores[1 - seat]}` : 'Koniec gry';
       else if (s.mine) { st = s.st.sim ? (s.st.vs ? 'Wyścig trwa' : 'Gracie razem') : 'Twój ruch'; go = true; }
       else st = `Ruch: ${names[K.toMove(s.st)] || (seat === 0 ? 'czeka na gościa' : 'rywal')}`;
     }
-    return `<li><div class="gi"><b>${other ? 'Z ' + esc(other) : seat === 0 ? 'Pokój (czeka na gościa)' : 'Pokój'}</b><span class="st${go ? ' go' : ''}">${esc(st)}</span><span>${s ? SIZEL[s.size] + ' · ' : ''}${r.c ? esc(choiceLabel(r.c)) + ' · ' : ''}${s && s.co ? 'razem · ' : ''}${s && s.tc ? s.tc / 60 + ' min · ' : ''}${ago(it.upd)}</span></div>
+    if (r.gr && !s) { st = 'Grupa czeka na start'; go = !!r.host; }
+    return `<li><div class="gi"><b>${r.gr ? 'Grupa: ' + esc((r.mem || []).filter(m => m[0] !== r.pid).map(m => m[1]).slice(0, 5).join(', ') || 'tylko Ty') : other ? 'Z ' + esc(other) : seat === 0 ? 'Pokój (czeka na gościa)' : 'Pokój'}</b><span class="st${go ? ' go' : ''}">${esc(st)}</span><span>${s ? SIZEL[s.size] + ' · ' : ''}${r.c ? esc(choiceLabel(r.c)) + ' · ' : ''}${s && s.co ? 'razem · ' : ''}${s && s.tc ? s.tc / 60 + ' min · ' : ''}${ago(it.upd)}</span></div>
       <button class="gbtn" data-open="${esc(it.rid)}" type="button">Otwórz</button><button class="del" data-del="${esc(it.rid)}" type="button" aria-label="Usuń grę z listy">×</button></li>`;
   }).join('');
 }
 $('packGrid').onclick = e => { const b = e.target.closest('[data-pk]'); if (b) location.hash = '#zeszyt-' + (+b.dataset.pk + 1); };
 $('gameList').addEventListener('click', async e => {
   const o = e.target.closest('[data-open]'), d = e.target.closest('[data-del]');
-  if (o) { if (o.dataset.open === 'solo') location.hash = '#solo'; else location.hash = '#pokoj-' + o.dataset.open; }
+  if (o) { if (o.dataset.open === 'solo') location.hash = '#solo'; else location.hash = ((store.room(o.dataset.open) || {}).gr ? '#grupa-' : '#pokoj-') + o.dataset.open; }
   if (d && await ask('Usunąć grę z listy?', d.dataset.del === 'solo' ? 'Krzyżówka solo zniknie z tego urządzenia.' : 'Zniknie tylko z tego urządzenia. Link do pokoju nadal działa.', 'Usuń')) {
     if (d.dataset.del === 'solo') LS.del('krzk3:solo'); else store.delRoom(d.dataset.del);
     renderLobby();
@@ -823,7 +853,8 @@ $('ownBtn').onclick = () => ownSheet(renderLobby);
 $('ownSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (+b.dataset.v && !ownList().length) { ownSheet(renderLobby); return; } setOwnOn(+b.dataset.v); renderLobby(); };
 $('ladSeg').onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; me.cl = +b.dataset.v; LS.set('krzk3:cl', String(me.cl)); renderLobby(); };
 $('meName').addEventListener('input', () => { me.name = cleanName($('meName').value); LS.set('krzk3:me', me.name); });
-$('duoBtn').onclick = () => createRoom();
+$('grSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.gr = +b.dataset.v; LS.set('krzk3:gr', String(me.gr)); renderLobby(); };
+$('duoBtn').onclick = () => (me.gr ? createGroup() : createRoom());
 $('soloBtn').onclick = () => createSolo();
 
 // c: { th: theme id ('' = general), lv: difficulty 1-4 (only for the general category), tc: minutes per player (0 = no clock),
@@ -860,10 +891,10 @@ async function makeDef(np, first, names, size, c) {
       if (lay.cw) ownUsed(lay.cw);
       const def = { seed, np, first, names, lay, sw2: 1 };
       if (mo != null) { def.mo = mo; def.mt = MOTTA[mo][0]; def.mf = 1; LS.set('krzk3:mo', JSON.stringify([mo, ...recentMotta()].slice(0, 60))); }
-      if (np === 2 && c && c.tc) { def.tc = c.tc * 60; def.t0 = Math.floor(Date.now() / 1000); }
+      if (np >= 2 && c && c.tc) { def.tc = c.tc * 60; def.t0 = Math.floor(Date.now() / 1000); }
       // live: both at once (together: shared rack and team score; against: own racks, a race); in turns: together = team score
-      if (np === 2 && c && rtOf(c)) { def.sim = 1; def.t0 = Math.floor(Date.now() / 1000); if (tmOf(c)) def.co = 1; else def.vs = 1; }
-      else { if (np === 2 && c && tmOf(c)) def.co = 1; if (c && c.zm) def.zm = 1; }
+      if (np >= 2 && c && rtOf(c)) { def.sim = 1; def.t0 = Math.floor(Date.now() / 1000); if (tmOf(c)) def.co = 1; else def.vs = 1; }
+      else { if (np >= 2 && c && tmOf(c)) def.co = 1; if (c && c.zm) def.zm = 1; }
       return def;
     }
   }
@@ -893,6 +924,142 @@ async function createRoom() {
   location.hash = '#pokoj-' + rid;
 }
 
+/* ---------- a group: 3 to 6 players, every one on their own phone ----------
+   The room keeps its people in r.mem [[id, name], ...] (the founder first); r.pid is this phone's own id in it. Somebody
+   joins with a 'hi' message (id, nm), leaves or is taken out with 'by' (id). A started game travels in the same 'st'
+   message as in a room for two, with pl: the ids in the order of the seats, so nobody has to claim a seat. Who joins while
+   a game is on watches it and plays in the next one. Groups talk through the relay only (no direct phone-to-phone links). */
+const grpId = () => rid8(8);
+const validId = x => typeof x === 'string' && /^[a-z0-9]{8}$/.test(x);
+const joined = r => !!(r && r.gr && r.pid && (r.mem || []).some(m => m[0] === r.pid));
+const choiceOf = c => ({ th: c.th, lv: c.th || c.co ? 0 : c.lv, tc: c.tc, co: c.co ? 1 : 0, cl: c.co ? c.cl : 0, zm: c.rt ? 0 : c.zm ? 1 : 0, rt: c.rt, tm: c.tm, ad: !c.th && c.ad ? 1 : 0 });
+const isGrp = () => !!(G && G.kind === 'room' && G.gr);
+// places: players who left go last; equal points share a place
+const ranking = st => [...Array(st.np).keys()].sort((a, b) => (st.out && st.out.has(a) ? 1 : 0) - (st.out && st.out.has(b) ? 1 : 0) || st.scores[b] - st.scores[a] || a - b);
+function placeOf(st, seat) { if (!isSeat(seat) || seat >= st.np) return 0; const o = ranking(st), i = o.indexOf(seat); let k = i; while (k > 0 && !st.out.has(o[k - 1]) === !st.out.has(seat) && st.scores[o[k - 1]] === st.scores[seat]) k--; return k + 1; }
+function createGroup() {
+  if (!me.name) { toast('Wpisz najpierw swoje imię.'); $('meName').focus(); return; }
+  const c = sel(), rid = rid8(10), pid = grpId();
+  store.saveRoom(rid, { gr: 1, host: 1, pid, mem: [[pid, me.name]], code: '', at: 0, n: -1, names: [], pl: [], seat: null, c: choiceOf(c), sz: me.size });
+  location.hash = '#grupa-' + rid;
+}
+const grpHi = r => ({ ...hiMsg(undefined, ((r.mem || []).find(m => m[0] === r.pid) || [])[1] || me.name), id: r.pid, ho: r.host ? 1 : undefined, c: r.host ? r.c : undefined });
+function joinGroup(nm, asId) {
+  const rid = G.rid, r = store.room(rid) || { gr: 1, code: '', at: 0, n: -1, names: [], pl: [], seat: null };
+  r.gr = 1; r.pid = asId || r.pid || grpId(); r.mem = r.mem || [];
+  const was = r.mem.find(m => m[0] === r.pid); if (was) was[1] = nm; else r.mem.push([r.pid, nm]);
+  r.gone = (r.gone || []).filter(x => x !== r.pid);
+  const at = (r.pl || []).indexOf(r.pid); r.seat = r.code ? at : null; r.lastHi = Date.now();
+  store.saveRoom(rid, r);
+  G.seat = r.seat; G.joined = true;
+  sheetOnClose = null; closeSheet();
+  if (NET) publish(NET, grpHi(r));
+  paint();
+  if (G.st && at < 0) toast(G.st.over ? 'Jesteś w grupie. Zagrasz w następnej grze.' : 'Ta gra już trwa. Możesz ją oglądać, a w następnej zagrasz z nimi.', 4500);
+}
+function grpOut(id) {
+  const r = store.room(G.rid); if (!r) return;
+  r.mem = (r.mem || []).filter(m => m[0] !== id); r.gone = [...(r.gone || []).filter(x => x !== id), id].slice(-40);
+  store.saveRoom(G.rid, r);
+  if (NET) publish(NET, { v: 1, t: 'by', id, cid: CID });
+  if (id === r.pid) G.joined = false;
+  paint();
+}
+// hi and by of a group; true: handled
+function grpMessage(rid, d, fromPoll) {
+  const r = store.room(rid) || { gr: 1, code: '', at: 0, n: -1, names: [], pl: [], seat: null, mem: [] };
+  if (!validId(d.id)) return;
+  r.gr = 1; r.mem = r.mem || []; r.gone = r.gone || [];
+  const here = G && G.kind === 'room' && G.rid === rid, nm = cleanName(d.nm), was = r.mem.find(m => m[0] === d.id);
+  if (d.id === r.pid && NET && NET.rid === rid) NET.sawMe = d.t === 'hi';
+  if (d.t === 'hi') {
+    if (!nm || (!was && r.mem.length >= 30)) return;
+    if (d.cid === CID && !fromPoll) return;
+    if (was) was[1] = nm; else if (d.ho) r.mem.unshift([d.id, nm]); else r.mem.push([d.id, nm]);
+    r.gone = r.gone.filter(x => x !== d.id);
+    if (d.ho) { r.hostId = d.id; if (d.c && !r.host) r.c = cleanChoice(d.c); }
+    if (d.hs) mergeSeenList(d.hs); else if (d.h) mergeSeenBits(d.h);
+  } else {
+    if (!was && r.gone.includes(d.id)) return;
+    r.mem = r.mem.filter(m => m[0] !== d.id); r.gone.push(d.id);
+  }
+  store.saveRoom(rid, r);
+  if (!here) return;
+  G.joined = joined(r);
+  if (!fromPoll && d.cid !== CID) {
+    if (d.t === 'hi' && !was) { toast(`${nm} dołącza do grupy!`, 3000); moveAlert(`${nm} dołącza do grupy!`, true); }
+    else if (d.t === 'by' && d.id === r.pid) toast('Nie jesteś już w tej grupie. Możesz dołączyć ponownie.', 5000);
+  }
+  paint();
+}
+// players that may start a game: a seat in the current one, or any member once it is over
+const canStart = () => !!(G && G.kind === 'room' && (!G.gr ? isSeat(G.seat) : G.joined && (G.st ? isSeat(G.seat) || G.st.over : (store.room(G.rid) || {}).host)));
+function paintWait() {
+  const w = $('wait'), r = store.room(G.rid) || {}, mem = r.mem || [], n = Math.min(mem.length, K.NP_MAX), host = mem.find(m => m[0] === (r.host ? r.pid : r.hostId)), link = roomLink();
+  $('gTitle').textContent = 'Grupa';
+  if (!G.readyDone && !mem.length) { w.innerHTML = '<div><p>Łączę z grupą…</p></div>'; return; }
+  w.innerHTML = `<div><h2>${r.host ? 'Zaproś znajomych' : host ? `Grupa: ${esc(host[1])} zaprasza` : 'Grupa'}</h2>
+    <p class="tag">${r.c ? esc(MODE(r.c)) + (r.c.co ? ', poziom ' + r.c.cl : '') + (r.c.tc ? `, ${r.c.tc} min` : '') + '. ' : ''}${r.c && r.c.ad && !themeOf(r.c.th) ? '<b>18+</b> W tej grze są hasła dla dorosłych. ' : ''}</p>
+    ${r.host ? `<span class="linkbox" id="lnk">${esc(link)}</span><div class="stack">${navigator.share ? '<button class="btn pri" data-act="share" type="button">Wyślij link</button>' : ''}<button class="btn" data-act="copy" type="button">Kopiuj link</button></div>` : ''}
+    <h3>Są już (${n} z ${K.NP_MAX})</h3>
+    <ul class="ppl">${mem.map((m, i) => `<li style="--pc:var(--p${i % 6})"><span class="dot"></span><span class="nm">${esc(m[1])}${m[0] === r.pid ? ' (Ty)' : ''}${host && m[0] === host[0] ? '<small>zakłada grupę</small>' : i >= K.NP_MAX ? '<small>czeka na wolne miejsce</small>' : ''}</span>${r.host && m[0] !== r.pid ? `<button class="del" type="button" data-kick="${esc(m[0])}" aria-label="Usuń z grupy: ${esc(m[1])}">×</button>` : ''}</li>`).join('')}</ul>
+    <div class="stack">${!joined(r) ? '<button class="btn pri" data-act="gjoin" type="button">Dołącz</button>' : r.host ? `<button class="btn pri" data-act="gstart" type="button"${n < 2 ? ' disabled' : ''}>${n < 2 ? 'Czekamy na resztę' : `Zaczynamy w ${n} ${n < 5 ? 'osoby' : 'osób'}`}</button>` : ''}</div>
+    <p class="note">${joined(r) && !r.host ? `Jesteś w grupie. Grę zaczyna ${esc(host ? host[1] : 'osoba, która ją założyła')}, plansza pojawi się tu sama.` : r.host ? 'Kto dołączy po starcie, najpierw ogląda, a gra od następnej gry.' : ''}</p></div>`;
+}
+$('wait').addEventListener('click', async e => {
+  const k = e.target.closest('[data-kick]'); if (!k || !G) return;
+  const r = store.room(G.rid) || {}, m = (r.mem || []).find(x => x[0] === k.dataset.kick); if (!m) return;
+  if (await ask(`Usunąć z grupy: ${m[1]}?`, 'Ta osoba może dołączyć ponownie z tego samego linku.', 'Usuń') && G && G.gr) grpOut(m[0]);
+});
+// the people of the group while a game is on: skip a silent player's turn, take somebody out, leave
+function peopleSheet() {
+  const r = store.room(G.rid) || {}, st = G.st, pl = r.pl || [], can = st && !st.over && isSeat(G.seat) && !st.out.has(G.seat) && st.np > 2;
+  const rows = st ? [...Array(st.np).keys()].map(p => {
+    const mv = !st.sim && !st.over && K.toMove(st) === p, me1 = p === G.seat, out = st.out && st.out.has(p);
+    return `<li style="--pc:var(--p${p})"><span class="dot"></span><span class="nm">${esc(nameOfP(p))}${me1 ? ' (Ty)' : ''}<small>${out ? (st.out.get(p) === 'time' ? 'skończył się czas' : 'poza tą grą') : mv ? 'teraz ma ruch' : 'w grze'}</small></span>${can && !out && !me1 ? `${mv ? `<button class="btn" type="button" data-pa="skip" data-p="${p}">Pomiń ruch</button>` : ''}<button class="btn" type="button" data-pa="drop" data-p="${p}">Usuń</button>` : ''}</li>`;
+  }) : [];
+  const later = (r.mem || []).filter(m => !pl.includes(m[0])).map(m => `<li style="--pc:var(--mut)"><span class="dot"></span><span class="nm">${esc(m[1])}${m[0] === r.pid ? ' (Ty)' : ''}<small>gra od następnej gry</small></span></li>`);
+  openSheet('Ludzie w grupie', `<ul class="ppl">${rows.join('')}${later.join('')}</ul><div class="stack">${can ? '<button class="btn" type="button" data-pa="leave">Wychodzę z tej gry</button>' : ''}<button class="btn" data-act="invite" type="button">Link do grupy</button></div>
+    ${can ? '<p class="small">Usunięta osoba zostaje przy swoich punktach, a jej kafelki wracają do worka. Może wrócić od następnej gry, z tego samego linku.</p>' : ''}`, () => { $('sheetBody').onclick = null; });
+  $('sheetBody').onclick = async e => {
+    const b = e.target.closest('[data-pa]'); if (!b) return;
+    const a = b.dataset.pa, q = a === 'leave' ? G.seat : +b.dataset.p, n = G.moves.length, nm = nameOfP(q);
+    $('sheetBody').onclick = null; closeSheet();
+    if (!await ask(a === 'skip' ? `Pominąć ruch: ${nm}?` : a === 'leave' ? 'Wyjść z tej gry?' : `Usunąć z gry: ${nm}?`, a === 'skip' ? 'Liczy się jak pas. Użyj tego, gdy ta osoba długo nie odpowiada.' : a === 'leave' ? 'Reszta gra dalej bez Ciebie. Do tej gry już nie wrócisz.' : 'Do tej gry już nie wróci. Reszta gra dalej.', a === 'skip' ? 'Pomiń' : a === 'leave' ? 'Wychodzę' : 'Usuń')) return;
+    if (!G || !G.gr || !G.st || G.st.over || G.st.out.has(q)) return;
+    if (a === 'skip') { if (G.moves.length !== n || K.toMove(G.st) !== q) { toast(`${nm} właśnie zrobił(a) ruch.`); return; } commit({ t: 2, h: 0 }); return; }
+    if (G.st.sim) commitSim({ t: 5, q }); else commit({ t: 5, q });
+    const id = ((store.room(G.rid) || {}).pl || [])[q]; if (id) grpOut(id);
+  };
+}
+function groupGame(c, size) { // a new game with everybody who is in the group now
+  const r = store.room(G.rid) || {}, mem = (r.mem || []).slice(0, K.NP_MAX), np = mem.length;
+  if (np < 2) { toast('Do gry trzeba co najmniej dwóch osób.'); return null; }
+  const min = np > 4 ? 'L' : np > 2 ? 'M' : 'S', ord = 'SMLG';
+  if (!c.co && ord.indexOf(size[0]) >= 0 && ord.indexOf(size[0]) < ord.indexOf(min)) { size = min; setTimeout(() => toast(`Dla ${np} osób plansza ${SIZEL[min]}: na mniejszej zabrakłoby kafelków.`, 4500), 1200); }
+  return { np, size, mem };
+}
+async function startGroupGame(c, size) {
+  const g0 = groupGame(c, size); if (!g0) return;
+  const rid = G.rid, prev = (store.room(rid) || {}).first, first = G.def ? (orv(prev, 0) + 1) % g0.np : 0;
+  const def = await makeDef(g0.np, first, g0.mem.map(m => m[1]), g0.size, c);
+  if (!def || !G || G.rid !== rid) return;
+  const r = store.room(rid) || {};
+  const pl = g0.mem.map(m => m[0]);
+  Object.assign(r, { code: K.encodeGame(BANK, def, []), at: Math.max(Date.now(), (r.at || 0) + 1), n: 0, names: def.names.slice(), pl, seat: pl.indexOf(r.pid), c: choiceOf(c), sz: g0.size, first });
+  store.saveRoom(rid, r);
+  G.def = null; G.empty = false; G.seat = r.seat; G.names = r.names.slice();
+  setGame(decodeSafe(r.code), { code: r.code, at: r.at, n: 0, seat: r.seat, names: r.names.slice() });
+  paint();
+  if (NET) publish(NET, stMsg(rid, r), true);
+  toast(G.st.sim ? (G.st.vs ? 'Start! Wyścig na żywo.' : 'Start! Gracie razem.') : myTurn() ? 'Start! Zaczynasz Ty.' : `Start! Zaczyna ${nameOfP(K.toMove(G.st))}.`, 3200);
+}
+// two phones wrote move n at once (e.g. a skipped turn and the late move itself): every phone keeps the same one
+function grpFirst(a, b) {
+  const rank = g => { const m = g.moves[g.moves.length - 1] || {}; return m.t === 3 ? 2 : m.t === 2 ? 1 : 0; }, x = rank(a.g), y = rank(b.g);
+  return x !== y ? x < y : a.code < b.code;
+}
+
 /* ---------- live room transport (ntfy.sh) ---------- */
 let NET = null;
 /* ---------- direct phone-to-phone link (WebRTC) ----------
@@ -903,7 +1070,7 @@ const RTC_SID = Math.random().toString(36).slice(2, 12); // this page load (a re
 const RTC_ICE = [{ urls: ['stun:stun.l.google.com:19302', 'stun:stun.cloudflare.com:3478'] }];
 const rtcOk = n => !!(n && n.dc && n.dc.readyState === 'open');
 function rtcClose(n) { try { if (n.dc) n.dc.close(); } catch (e) {} try { if (n.pc) n.pc.close(); } catch (e) {} n.dc = null; n.pc = null; n.oid = null; }
-function rtcWanted(n) { const r = store.room(n.rid); return !!(n.alive && r && isSeat(r.seat) && r.names && r.names[0] && r.names[1] && typeof RTCPeerConnection === 'function'); }
+function rtcWanted(n) { const r = store.room(n.rid); return !!(n.alive && r && !r.gr && isSeat(r.seat) && r.names && r.names[0] && r.names[1] && typeof RTCPeerConnection === 'function'); }
 function rtcHello(n) {
   if (!n || !rtcWanted(n) || rtcOk(n) || (n.rqAt && Date.now() - n.rqAt < 15000)) return;
   n.rqAt = Date.now();
@@ -934,7 +1101,7 @@ function rtcBind(n, dc) {
 }
 async function rtcSignal(n, d, age) {
   const r = store.room(n.rid);
-  if (!r || !isSeat(r.seat) || d.cid === CID || d.sid === RTC_SID || typeof RTCPeerConnection !== 'function' || age > 90) return; // old introductions stay on the server
+  if (!r || r.gr || !isSeat(r.seat) || d.cid === CID || d.sid === RTC_SID || typeof RTCPeerConnection !== 'function' || age > 90) return; // old introductions stay on the server
   try {
     if (d.t === 'rq') {
       if (rtcOk(n) && n.peer === d.sid) { rtcSync(n); return; } // the same page again; another page load is a new peer
@@ -1095,11 +1262,12 @@ async function flushPending(n) {
   }
   if (G && G.kind === 'room') paintSub();
 }
-function stMsg(rid, r) { return { v: 1, t: 'st', g: r.code, at: r.at, n: r.n, nm: r.names, s: r.seat, cid: CID, c: r.c || undefined }; }
+function stMsg(rid, r) { if (r.gr) return { v: 1, t: 'st', g: r.code, at: r.at, n: r.n, pl: r.pl, mem: r.mem, ho: r.host ? r.pid : r.hostId, f: r.first, cid: CID, c: r.c || undefined }; return { v: 1, t: 'st', g: r.code, at: r.at, n: r.n, nm: r.names, s: r.seat, cid: CID, c: r.c || undefined }; }
 const cleanChoice = c => (c && typeof c === 'object' ? { th: themeOf(c.th) ? c.th : '', lv: [1, 2, 3, 4].includes(c.lv) ? c.lv : 0, tc: TCS.includes(c.tc) ? c.tc : 0, co: c.co === 1 ? 1 : 0, cl: c.cl >= 1 && c.cl <= LTOP ? c.cl | 0 : 0, zm: c.zm === 1 ? 1 : 0,
   ...(c.rt === 0 || c.rt === 1 ? { rt: c.rt } : {}), ...(c.tm === 0 || c.tm === 1 ? { tm: c.tm } : {}), ...(c.ad === 1 ? { ad: 1 } : {}) } : null);
 function afterFirstPoll(n) {
   const r = store.room(n.rid);
+  if (r && r.gr && joined(r) && n.polled && (!n.sawMe || !r.lastHi || Date.now() - r.lastHi > 30 * 60000)) { publish(n, grpHi(r)); n.sawMe = true; r.lastHi = Date.now(); store.saveRoom(n.rid, r); }
   if (!r || !r.code) {
     // nothing here and nothing on the server: say so, and ask a phone that still has the game to send it again
     if (!n.polled) return;
@@ -1115,7 +1283,7 @@ function afterFirstPoll(n) {
     if (miss.length) { miss.forEach(m => n.sentKeys.add(K.coopKey(m))); publish(n, { v: 1, t: 'cm', at: r.at, m: K.encodeCoopMoves(gs.def.seed, miss), cid: CID }); }
   }
   if (sim) gs.moves.forEach(m => { if (m.p === r.seat && n.serverKeys.has(K.coopKey(m))) n.sentKeys.add(K.coopKey(m)); });
-  if (isSeat(r.seat) && r.names && r.names[r.seat] && (!r.lastHi || Date.now() - r.lastHi > 30 * 60000)) {
+  if (!r.gr && isSeat(r.seat) && r.names && r.names[r.seat] && (!r.lastHi || Date.now() - r.lastHi > 30 * 60000)) {
     publish(n, hiMsg(r.seat, r.names[r.seat]));
     r.lastHi = Date.now(); store.saveRoom(n.rid, r);
   }
@@ -1123,8 +1291,17 @@ function afterFirstPoll(n) {
   rtcHello(n);
 }
 function roomMessage(rid, d, fromPoll) {
+  const grp = !!((G && G.rid === rid && G.gr) || (store.room(rid) || {}).gr);
+  if (grp && (d.t === 'hi' || d.t === 'by')) { grpMessage(rid, d, fromPoll); return; }
   const r = store.room(rid) || { code: '', at: 0, n: -1, names: ['', ''], seat: null };
   if (!Array.isArray(r.names)) r.names = ['', ''];
+  if (grp) {
+    r.gr = 1; r.mem = r.mem || [];
+    if (d.t === 'st' && Array.isArray(d.mem)) for (const m of d.mem) if (Array.isArray(m) && validId(m[0]) && cleanName(m[1]) && r.mem.length < 30 && !r.mem.some(x => x[0] === m[0]) && !(r.gone || []).includes(m[0])) { if (m[0] === d.ho) r.mem.unshift([m[0], cleanName(m[1])]); else r.mem.push([m[0], cleanName(m[1])]); }
+    if (d.t === 'st' && validId(d.ho) && !r.hostId) r.hostId = d.ho;
+  }
+  // whose seat is whose comes with every new game
+  const seats = g => { if (!grp) return; r.names = g.def.names.slice(); r.pl = (Array.isArray(d.pl) ? d.pl : []).filter(validId).slice(0, K.NP_MAX); r.first = d.f | 0; r.seat = r.pid ? r.pl.indexOf(r.pid) : null; if (G && G.kind === 'room' && G.rid === rid) { G.seat = r.seat; G.names = r.names.slice(); G.joined = joined(r); } };
   let dirty = false, namesChanged = false, adopted = null, prev = null, simIn = null;
   const keysIn = ms => { if (NET && NET.rid === rid) ms.forEach(m => NET.serverKeys.add(K.coopKey(m))); };
   const setName = (s, nm) => { nm = cleanName(nm); if ((s === 0 || s === 1) && nm && r.names[s] !== nm) { r.names[s] = nm; namesChanged = dirty = true; } };
@@ -1146,12 +1323,12 @@ function roomMessage(rid, d, fromPoll) {
       const g = decodeSafe(d.g);
       if (!g || g.err) checkUpdate(true);
       if (g && g.err === 'bank') { if (!fromPoll || !r.code) toast('Ta gra jest z nowszej wersji Krzyżaka. Odśwież stronę.', 5000); }
-      else if (g && g.moves.length === d.n) { prev = { at: r.at, n: r.n }; r.code = d.g; r.at = d.at; r.n = d.n; adopted = g; dirty = true; if (d.c) r.c = cleanChoice(d.c); }
+      else if (g && g.moves.length === d.n) { prev = { at: r.at, n: r.n }; r.code = d.g; r.at = d.at; r.n = d.n; adopted = g; dirty = true; if (!prev.at || prev.at !== d.at || !(r.pl || []).length) seats(g); if (d.c) r.c = cleanChoice(d.c); }
     } else if (d.at === r.at && d.n === r.n && d.g !== r.code && r.code) {
       // timed game, both phones wrote move n at once (a late move and the other phone's "out of time"): the earlier one stands
       const g = decodeSafe(d.g), mine = decodeSafe(r.code);
       const tsOf = x => { const c = x && !x.err && K.clocks(x.def, x.moves, x.st.history); return c ? c.last : Infinity; };
-      if (g && !g.err && g.moves.length === d.n && tsOf(g) < tsOf(mine)) { prev = { at: r.at, n: r.n - 1 }; r.code = d.g; adopted = g; dirty = true; }
+      if (g && !g.err && g.moves.length === d.n && mine && !mine.err && (tsOf(g) < tsOf(mine) || (grp && !(tsOf(mine) < tsOf(g)) && grpFirst({ g, code: d.g }, { g: mine, code: r.code })))) { prev = { at: r.at, n: r.n - 1 }; r.code = d.g; adopted = g; dirty = true; }
     }
   } else if (d.t === 'cm' && typeof d.m === 'string' && d.at === r.at && r.code) {
     let pk = null; try { pk = K.decodeCoopMoves(d.m); } catch (e) { checkUpdate(true); }
@@ -1177,22 +1354,26 @@ let G = null;
 function show(view) { $('lobby').hidden = view !== 'lobby'; $('game').hidden = view !== 'game'; document.body.classList.toggle('ingame', view === 'game'); }
 function leaveGame() { closeNet(); G = null; closeSheet(); $('toast').classList.remove('on'); show('lobby'); if (location.hash) history.replaceState(null, '', location.pathname + location.search); renderLobby(); document.title = TITLE; }
 const TITLE = document.title;
+// the group's waiting page stands in for the board until a game is on
+function waitView(on) { $('wait').hidden = !on; for (const id of ['boardWrap', 'tray', 'scores', 'status']) $(id).hidden = on; if (on) $('motto').hidden = true; }
 
 function setGame(g, extra) {
+  waitView(false);
   noteSeen(g.def);
   const keep = G && G.def && g.def && G.def.seed === g.def.seed && G.puz && G.at === orv(extra.at, G.at);
   const base = { def: g.def, moves: g.moves, puz: g.puz, st: g.st, sel: null, dirPref: 'a', selCell: null, selTile: null,
     tent: new Map(), swap: false, swapSel: new Set(), hints: 0, hintK: null, flash: { pop: new Set(), miss: new Set(), last: new Set(), until: 0 } };
   if (keep) { Object.assign(G, { def: g.def, moves: g.moves, puz: g.puz, st: g.st }, extra); G.tent.clear(); G.swap = false; G.swapSel.clear(); G.hints = 0; G.hintK = null; G.selTile = null; return false; }
-  const carry = G ? { kind: G.kind, rid: G.rid, seat: G.seat, names: G.names, readyDone: G.readyDone } : {};
+  const carry = G ? { kind: G.kind, rid: G.rid, gr: G.gr, joined: G.joined, seat: G.seat, names: G.names, readyDone: G.readyDone } : {};
   G = Object.assign(base, carry, extra);
   buildBoard();
   return true;
 }
 const myP = () => (G.st.np === 1 ? 0 : G.seat);
-const myTurn = () => !G.st.over && (G.st.np === 1 || (isSeat(G.seat) && (G.st.sim ? true : K.toMove(G.st) === G.seat)));
+const myTurn = () => !G.st.over && !(G.st.out && G.st.out.has(G.seat)) && (G.st.np === 1 || (isSeat(G.seat) && (G.st.sim ? true : K.toMove(G.st) === G.seat)));
 const nameOfP = p => (G.kind === 'room' ? (G.names && G.names[p]) : '') || G.def.names[p] || (p ? 'Gość' : 'Gracz 1');
-const rivalName = () => nameOfP(1 - (isSeat(G.seat) ? G.seat : 0));
+const namesOf = rs => { const ps = [...new Set(rs.map(r => r.p))]; return ps.length < 3 ? ps.map(nameOfP).join(' i ') : ps.length + ' osoby'; };
+const rivalName = () => G.st && G.st.np > 2 ? 'Ktoś' : nameOfP(1 - (isSeat(G.seat) ? G.seat : 0));
 
 function openSolo(fresh) {
   closeNet();
@@ -1206,20 +1387,22 @@ function openSolo(fresh) {
   if (fresh) toast('Przeciągnij kafelek na pole albo dotknij pola, a potem kafelka.', 3600);
   if (G.st.over) setTimeout(() => G && G.kind === 'solo' && $('sheet').hidden && showResults(), 600);
 }
-function openRoom(rid) {
+function openRoom(rid, gr) {
   const r = store.room(rid);
+  if (r && r.gr) gr = true;
   closeSheet(); show('game');
   G = null;
   const g = r && r.code ? decodeSafe(r.code) : null;
   if (g && !g.err) {
-    setGame(g, { kind: 'room', rid, seat: orv(r.seat, null), names: r.names || ['', ''], code: r.code, at: r.at, n: r.n, openedN: r.n, openedAt: r.at });
+    setGame(g, { kind: 'room', rid, gr: !!gr, joined: joined(r), seat: orv(r.seat, null), names: r.names || ['', ''], code: r.code, at: r.at, n: r.n, openedN: r.n, openedAt: r.at });
     if (G.st.sim) G.st = K.replayCoop(G.puz, G.def, G.moves, simNow());
     paint();
   } else {
-    G = { kind: 'room', rid, seat: r ? r.seat : null, names: r ? r.names : ['', ''], def: null, puz: null, st: null, empty: true };
+    G = { kind: 'room', rid, gr: !!gr, joined: joined(r), seat: r ? r.seat : null, names: r ? r.names : ['', ''], def: null, puz: null, st: null, empty: true };
     $('board').innerHTML = ''; $('rack').innerHTML = ''; $('acts').innerHTML = ''; $('scores').innerHTML = '';
     $('gTitle').textContent = 'Pokój gry';
     $('status').innerHTML = '<p>Łączę z pokojem…</p>';
+    waitView(!!gr); if (gr) paintWait();
   }
   openNet(rid);
   paintSub();
@@ -1228,6 +1411,7 @@ function openRoom(rid) {
 // first poll finished: decide who this device is
 function roomReady() {
   G.readyDone = true;
+  if (G.gr && G.empty) { paint(); if (!G.joined && $('sheet').hidden) seatSheet(); return; }
   if (G.empty) { $('status').innerHTML = `<p>Ten pokój jest pusty albo wygasł. Jeśli druga osoba ma tę grę otwartą u siebie, plansza pojawi się tu sama. Jeśli nie, wróćcie strzałką i zacznijcie nową grę.</p>`; return; }
   if (G.seat == null) { seatSheet(); return; }
   // tell what happened while this device was away
@@ -1237,7 +1421,28 @@ function roomReady() {
   else if (G.n > orv(G.openedN, -1) && last && last.p !== G.seat) { flash(last.cells, last.missCells, last.cells); toast(summary(last), 4200); paint(); }
   if (G.st.over && G.n > orv(G.openedN, -1)) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1600);
 }
+function groupJoinSheet() {
+  const r = store.room(G.rid) || {}, mem = r.mem || [], h = mem.find(m => m[0] === r.hostId) || mem[0];
+  openSheet(h ? `${h[1]} zaprasza Cię do gry` : 'Dołącz do grupy', `
+    <p>To Krzyżak: skandynawka na kafelkach. Gra do 6 osób naraz, każda na swoim telefonie.</p>
+    ${r.c && r.c.ad && !themeOf(r.c.th) ? '<p class="tag" id="adNote"><b>18+</b> W tej grze są hasła dla dorosłych: flirt, seks, alkohol.</p>' : ''}
+    <label class="fld"><span>Twoje imię</span><input id="joinName" maxlength="16" autocomplete="nickname" value="${esc(me.name)}" placeholder="np. Angie"></label>
+    <div class="stack"><button class="btn pri" data-a="join" type="button">Dołącz</button><button class="btn" data-a="watch" type="button">Tylko oglądam</button></div>
+    ${mem.length ? `<p class="small">Grasz już w tej grupie na innym urządzeniu? Wybierz siebie:</p><div class="chips">${mem.map(m => `<button type="button" data-as="${esc(m[0])}">${esc(m[1])}</button>`).join('')}</div>` : ''}`, () => { if (G && G.gr && G.st && G.seat == null) { G.seat = -1; paint(); } });
+  const b = $('sheetBody');
+  b.querySelector('[data-a=join]').onclick = () => {
+    const nm = cleanName(b.querySelector('#joinName').value);
+    if (!nm) { toast('Wpisz swoje imię.'); return; }
+    const now = (store.room(G.rid) || {}).mem || [];
+    if (now.some(m => m[1].toLowerCase() === nm.toLowerCase() && m[0] !== r.pid)) { toast(`W grupie jest już ${nm}. Dopisz coś do imienia, żeby Was odróżnić.`, 4500); return; }
+    if (!me.name) { me.name = nm; LS.set('krzk3:me', nm); }
+    joinGroup(nm);
+  };
+  b.querySelector('[data-a=watch]').onclick = () => closeSheet();
+  b.querySelectorAll('[data-as]').forEach(x => { x.onclick = () => { const m = (((store.room(G.rid) || {}).mem) || []).find(y => y[0] === x.dataset.as); if (m) joinGroup(m[1], m[0]); }; });
+}
 function seatSheet() {
+  if (G.gr) { groupJoinSheet(); return; }
   const r = store.room(G.rid) || {}, names = r.names || ['', ''];
   if (!names[1]) {
     openSheet(names[0] ? `${names[0]} zaprasza Cię do gry` : 'Dołącz do gry', `
@@ -1281,11 +1486,13 @@ function remoteState(g, prev, d, fromPoll) {
   const mineSent = d.cid === CID;
   if (G.empty) {
     const rid = G.rid, r = store.room(rid) || {};
-    const ready = G.readyDone;
+    const ready = G.readyDone, gr = G.gr;
     G = null;
-    setGame(g, { kind: 'room', rid, seat: orv(r.seat, null), names: (r.names || ['', '']).slice(), code: d.g, at: d.at, n: d.n, readyDone: ready });
+    if (gr) closeSheet();
+    setGame(g, { kind: 'room', rid, gr, joined: joined(r), seat: orv(r.seat, null), names: (r.names || ['', '']).slice(), code: d.g, at: d.at, n: d.n, readyDone: ready });
     paint();
     if (ready && G.seat == null) seatSheet();
+    if (gr && ready && !mineSent && isSeat(G.seat)) { const t = `Start! ${G.st.sim ? (G.st.vs ? 'Wyścig na żywo.' : 'Gracie razem.') : myTurn() ? 'Zaczynasz Ty.' : 'Zaczyna: ' + nameOfP(K.toMove(G.st)) + '.'}`; toast(t, 3600); moveAlert(t, true); }
     return;
   }
   if (!sameGame) {
@@ -1296,7 +1503,7 @@ function remoteState(g, prev, d, fromPoll) {
     if (!firstLoad && !mineSent && !fromPoll) { closeSheet(); const t = `Nowa gra! ${G.st.sim ? (G.st.vs ? 'Wyścig na żywo.' : 'Gracie razem.') : myTurn() ? 'Zaczynasz Ty.' : 'Zaczyna: ' + nameOfP(K.toMove(G.st)) + '.'}`; toast(t, 3600); moveAlert(t, true); }
     return;
   }
-  if (d.n <= G.n) return;
+  if (d.n < G.n || (d.n === G.n && !(G.gr && d.g !== G.code && (store.room(G.rid) || {}).code === d.g))) return;
   const tent = new Map(G.tent);
   setGame(g, { code: d.g, at: d.at, n: d.n });
   // keep tiles the player was arranging if they still fit
@@ -1408,7 +1615,7 @@ function buildBoard() {
   G.cs = 0;
   sizeBoard();
 }
-function cornerLabel() { return G && G.st && G.st.np === 2 ? 'KRZY<br>ŻAK' : 'SO<br>LO'; }
+function cornerLabel() { return G && G.st && G.st.np >= 2 ? 'KRZY<br>ŻAK' : 'SO<br>LO'; }
 function sizeBoard() {
   if (!G || !G.puz) return;
   const w = $('boardWrap'), p = G.puz;
@@ -1651,7 +1858,7 @@ function celebrate(r) {
   if (!document.body.animate) return; // Safari before 13.1: sound only
   const box = document.createElement('div'), still = calm(), view = $('boardWrap').getBoundingClientRect(), col = `var(--q${r.p})`;
   box.className = 'cele'; box.setAttribute('aria-hidden', 'true'); document.body.appendChild(box);
-  const tints = [r.p ? '#d1203a' : '#1d4ed8', '#ffcf1f', '#ffcf1f', r.p ? '#ff8092' : '#8aa6ff'];
+  const tints = [['#1d4ed8', '#8aa6ff'], ['#d1203a', '#ff8092'], ['#15803d', '#5ddb8a'], ['#7e22ce', '#c58bff'], ['#b45309', '#ffad5c'], ['#0e7490', '#5fd3e6']][r.p].concat('#ffcf1f', '#ffcf1f');
   r.words.slice(0, 6).forEach((id, j) => {
     const e = G.puz.byId.get(id), delay = j * 260, step = 55;
     const rects = e.cells.map((k, i) => {
@@ -1688,7 +1895,7 @@ function paintMotto() {
   const whole = mo.solved >= 0 || G.st.over;
   m.classList.toggle('done', whole);
   if (whole) {
-    const who = mo.solved < 0 || G.st.np !== 2 ? '' : mo.solved === (G.st.sim ? G.seat : myP()) ? ' · odgadłeś' : ' · odgadł(a): ' + esc(G.st.sim ? G.names[mo.solved] || '' : nameOfP(mo.solved));
+    const who = mo.solved < 0 || G.st.np < 2 ? '' : mo.solved === (G.st.sim ? G.seat : myP()) ? ' · odgadłeś' : ' · odgadł(a): ' + esc(nameOfP(mo.solved));
     m.innerHTML = `<div class="mw">„${esc(mo.text)}”<small>${esc(src)}${who}</small></div>`;
     return;
   }
@@ -1718,6 +1925,8 @@ function guessMotto() {
 }
 function summary(r) {
   const who = G.st.np === 1 ? 'Ruch' : r.p === myP() ? 'Twój ruch' : nameOfP(r.p);
+  if (r.q != null) return r.q === r.p || r.q === G.seat ? `${nameOfP(r.q)} wychodzi z gry` : `${nameOfP(r.q)}: poza grą, reszta gra dalej`;
+  if (r.flag) return `${nameOfP(r.p)}: koniec czasu, reszta gra dalej`;
   if (r.t === 4) return r.motto != null ? `${who}: motto odgadnięte! +${r.motto}${r.filled && r.filled.length ? ' (litery wskoczyły na planszę)' : ''}` : `${who}: pudło w motcie −2`;
   if (r.t === 1) return `${who}: wymiana ${r.swapped} ${plural(r.swapped, 'kafelka', 'kafelków', 'kafelków')}${r.h ? `, podpowiedź −${r.h * K.HINT_COST}` : ''}`;
   if (r.t === 2) return `${who}: pas${r.h ? `, podpowiedź −${r.h * K.HINT_COST}` : ''}`;
@@ -1744,7 +1953,7 @@ function commit(mv) {
     store.saveRoom(G.rid, r);
     if (NET) publish(NET, stMsg(G.rid, r), true);
   }
-  if (res.flag) { paint(); setTimeout(() => G && G.st && G.st.over && showResults(), 600); return; }
+  if (res.flag && G.st.over) { paint(); setTimeout(() => G && G.st && G.st.over && showResults(), 600); return; }
   flash(res.cells.concat(res.filled || []), res.missCells, []);
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
@@ -1773,6 +1982,7 @@ function commitSim(mv) {
     else if (res.miss) toast(`Nie pasuje: −${K.WRONG_COST}`, 1500);
   } else if (res && res.t === 1) toast(`Wymiana: ${res.swapped} ${plural(res.swapped, 'kafelek', 'kafelki', 'kafelków')}`, 1800);
   else if (res && res.t === 4) { if (res.filled) flash(res.filled, [], res.filled); toast(res.motto != null ? `Motto odgadnięte! +${res.motto}${res.filled && res.filled.length ? ', litery na planszy' : ''}` : 'Pudło w motcie: −2', 2600); }
+  else if (res && res.t === 5) toast(summary(res), 3000);
   else if (!res && mv.t === 4) toast('Motto już odgadnięte.', 2000);
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
@@ -1815,14 +2025,16 @@ function simMerge(moves, fromPoll) {
   if (!fromPoll) {
     for (const r of fresh) if (r.p !== G.seat && r.t === 0) flyTile(r);
     { const th = fresh.filter(r => r.p !== G.seat), m = th.find(r => r.motto != null), ws = [...new Set(th.flatMap(r => r.words))];
-      if (m || ws.length) celebrate({ p: 1 - G.seat, words: ws, motto: m ? m.motto : undefined }); }
+      if (m || ws.length) for (const p of new Set(th.map(r => r.p))) celebrate({ p, words: ws.filter(w => th.some(r => r.p === p && r.words.includes(w))), motto: m && m.p === p ? m.motto : undefined }); }
     const theirs = fresh.filter(r => r.p !== G.seat && r.t === 0);
-    if (theirs.length) moveAlert(`${rivalName()}: ${theirs.filter(r => r.tiles).length} ${plural(theirs.filter(r => r.tiles).length, 'kafelek', 'kafelki', 'kafelków')} na planszy`, false, true);
+    if (theirs.length) moveAlert(`${namesOf(theirs)}: ${theirs.filter(r => r.tiles).length} ${plural(theirs.filter(r => r.tiles).length, 'kafelek', 'kafelki', 'kafelków')} na planszy`, false, true);
     const words = fresh.filter(r => r.p !== G.seat).flatMap(r => r.words);
     const solved = fresh.find(r => r.p !== G.seat && r.t === 4 && r.motto != null);
-    if (solved) { toast(`${rivalName()} odgadł(a) motto! +${solved.motto}`, 3000); moveAlert(`${rivalName()} odgadł(a) motto`, false, true); }
+    const left = fresh.find(r => r.t === 5 && r.p !== G.seat);
+    if (left) { toast(summary(left), 3500); moveAlert(summary(left), false, true); }
+    else if (solved) { toast(`${nameOfP(solved.p)} odgadł(a) motto! +${solved.motto}`, 3000); moveAlert(`${nameOfP(solved.p)} odgadł(a) motto`, false, true); }
     else if (lost.length) toast(G.st.vs ? `${rivalName()} był(a) szybszy(-a) na tym polu.` : `Ten kafelek wziął już ${rivalName()}.`, 2200);
-    else if (words.length) toast(`${rivalName()}: ${words.map(id => G.puz.byId.get(id).ans).join(', ')}!`, 2200);
+    else if (words.length) toast(`${namesOf(fresh.filter(r => r.p !== G.seat && r.words.length))}: ${words.map(id => G.puz.byId.get(id).ans).join(', ')}!`, 2200);
   }
   if (G.st.over && !oldSt.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 2000);
 }
@@ -1846,7 +2058,7 @@ function queueCoop() {
   const n = NET; if (!n || G.kind !== 'room') return;
   if (rtcOk(n)) { clearTimeout(n.coopT); n.coopT = 0; sendCoop(); return; } // the direct link: every move at once
   if (n.coopT) return;
-  n.coopT = setTimeout(sendCoop, Math.max(120, (n.coopLast || 0) + 4000 - Date.now()));
+  n.coopT = setTimeout(sendCoop, Math.max(G.gr ? 60 : 120, (n.coopLast || 0) + (G.gr ? 700 : 4000) - Date.now())); // a group has no direct links: our own relay carries it
 }
 function sendCoop() {
   const n = NET; if (!n) return;
@@ -1859,6 +2071,7 @@ function sendCoop() {
   out.forEach(m => n.sentKeys.add(K.coopKey(m)));
   n.coopLast = Date.now();
   publish(n, msg, false, true);
+  if (G.gr) snapLater(n); // now and then the whole game, for a phone that joins or reloads later
 }
 function submit() {
   if (!G || !G.st || !myTurn() || G.st.sim) return;
@@ -1938,7 +2151,7 @@ function clockNow() {
   if (!G || !G.def || !(G.def.tc > 0) || !G.st) return null;
   const c = K.clocks(G.def, G.moves, G.st.history), p = K.toMove(G.st);
   const run = !G.st.over && c.made[p] ? Math.max(0, Date.now() / 1000 - c.last) : 0;
-  return { c, p, run: !G.st.over && c.made[p], left: [0, 1].map(q => c.tc - c.used[q] - (q === p ? run : 0)) };
+  return { c, p, run: !G.st.over && c.made[p], left: c.used.map((_, q) => c.tc - c.used[q] - (q === p ? run : 0)) };
 }
 const fmtClock = x => { x = Math.max(0, Math.ceil(x)); return Math.floor(x / 60) + ':' + String(x % 60).padStart(2, '0'); };
 setInterval(() => {
@@ -1955,8 +2168,17 @@ setInterval(() => {
   // my time is up: I lose; the other player's time is long up and their phone is silent: record it for them
   if (ck.left[ck.p] <= (ck.p === G.seat ? 0 : -15)) commit({ t: 3, h: 0, dt: Math.max(0, ck.c.tc - ck.c.used[ck.p]) });
 }, 1000);
+function manyScores() {
+  const st = G.st, ck = st.sim ? null : clockNow(), co = isCoop(), left = st.sim && G.def.tc > 0 ? simLeft() : 0;
+  const clk = st.sim && G.def.tc > 0 ? `<span class="clk${left < 30000 ? ' low' : ''}" data-clk="t">${fmtClock(left / 1000)}</span>` : '';
+  return [...Array(st.np).keys()].map(p => {
+    const out = st.out.has(p), turn = !st.sim && !st.over && K.toMove(st) === p;
+    return `<div class="pl${turn ? ' turn' : ''}${out ? ' out' : ''}" style="--pc:var(--${turn ? 'q' : 'p'}${p})"><span class="dot"></span><span class="nm">${p === G.seat ? 'Ty' : esc(nameOfP(p))}</span>${ck && !out ? `<span class="clk${ck.left[p] < 30 ? ' low' : ''}" data-clk="${p}">${fmtClock(ck.left[p])}</span>` : ''}${co ? '' : `<b>${st.scores[p]}</b>`}</div>`;
+  }).join('') + `<div class="side">${co ? `<div class="bag team">razem<b>${st.scores.reduce((a, b) => a + b, 0)}</b>${clk}</div>` : clk ? `<div class="bag team">czas${clk}</div>` : ''}<div class="bag">worek<b>${st.deck.length}</b></div></div>`;
+}
 function scoresHTML() {
   const st = G.st;
+  if (st.np > 2) return manyScores();
   if (st.sim) {
     const left = G.def.tc > 0 ? simLeft() : 0;
     const clk = G.def.tc > 0 ? `<span class="clk${left < 30000 ? ' low' : ''}" data-clk="t">${fmtClock(left / 1000)}</span>` : '';
@@ -1995,7 +2217,9 @@ function clueBar() {
 }
 function statusCore() {
   const st = G.st;
-  if (st.over) return `<p>${st.end === 'time' ? (st.sim ? 'Koniec czasu gry.' : `Koniec czasu: ${esc(nameOfP(st.flag))}.`) : st.end === 'full' ? 'Plansza pełna, koniec gry.' : st.end === 'quit' ? 'Gra zakończona.' : 'Koniec gry: od 6 tur nikt nie położył kafelka.'}</p><button class="btn pri" data-act="res" type="button">Wyniki</button>`;
+  if (st.over) return `<p>${st.end === 'time' ? (st.sim ? 'Koniec czasu gry.' : `Koniec czasu: ${esc(nameOfP(st.flag))}.`) : st.end === 'full' ? 'Plansza pełna, koniec gry.' : st.end === 'quit' || st.end === 'left' ? 'Gra zakończona.' : `Koniec gry: od ${st.np > 2 ? '3 kolejek' : '6 tur'} nikt nie położył kafelka.`}</p><button class="btn pri" data-act="res" type="button">Wyniki</button>`;
+  if (G.gr && G.seat == null) return '<p>Oglądasz grę.</p><button class="btn pri" data-act="gjoin" type="button">Dołącz</button>';
+  if (G.gr && (G.seat === -1 || (st.out && st.out.has(G.seat)))) return `<p>${st.sim ? '' : `Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>. `}Oglądasz${G.joined ? ', zagrasz od następnej gry' : ' grę'}.</p>${G.joined ? '' : '<button class="btn" data-act="gjoin" type="button">Dołącz</button>'}`;
   if (G.swap) return `<p>Zaznacz kafelki do wymiany. W worku: ${st.deck.length}.</p>`;
   if (st.sim) {
     if (G.seat === -1) return '<p>Oglądasz grę.</p><button class="btn" data-act="seat" type="button">Dołącz</button>';
@@ -2009,12 +2233,14 @@ function statusCore() {
   if (G.seat == null) return '<p>Wybierz, kim jesteś w tej grze.</p><button class="btn pri" data-act="seat" type="button">Wybierz</button>';
   if (myTurn()) return G.tent.size || G.sel ? '' : `<p><b>Twój ruch.</b>${G.moves.length > 1 ? '' : ' Przeciągnij kafelek na pole, gdzie pasuje.'}</p>`;
   const waitingGuest = G.seat === 0 && !(G.names && G.names[1]);
-  return `<p>Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>. ${waitingGuest ? 'Gość jeszcze nie dołączył.' : isCoop() ? 'Zobaczysz go od razu, gdy partner zatwierdzi ruch.' : 'Zobaczysz go od razu po zatwierdzeniu ruchu przez przeciwnika.'}</p>${waitingGuest ? '<button class="btn" data-act="invite" type="button">Link</button>' : ''}`;
+  return `<p>Ruch: <b>${esc(nameOfP(K.toMove(st)))}</b>. ${waitingGuest ? 'Gość jeszcze nie dołączył.' : st.np > 2 ? (G.seat === ((K.toMove(st) + 1) % st.np) ? 'Potem Ty.' : '') : isCoop() ? 'Zobaczysz go od razu, gdy partner zatwierdzi ruch.' : 'Zobaczysz go od razu po zatwierdzeniu ruchu przez przeciwnika.'}</p>${waitingGuest ? '<button class="btn" data-act="invite" type="button">Link</button>' : ''}`;
 }
 function paint() {
+  if (G && G.gr && !G.puz) { waitView(true); paintWait(); paintSub(); return; }
   if (!G || !G.puz) { paintSub(); return; }
   const st = G.st, puz = G.puz, now = Date.now(), fl = G.flash;
-  $('gTitle').textContent = st.np === 1 ? 'Rozwiązywanie solo' : `${nameOfP(0)} i ${nameOfP(1)}`;
+  $('gTitle').textContent = st.np === 1 ? 'Rozwiązywanie solo' : st.np > 2 ? (isCoop() ? 'Razem w ' : 'Gra w ') + st.np + (st.np < 5 ? ' osoby' : ' osób') : `${nameOfP(0)} i ${nameOfP(1)}`;
+  $('scores').classList.toggle('many', st.np > 2);
   paintSub();
   const e = G.sel ? puz.byId.get(G.sel) : null, selCells = new Set(e ? e.cells : []);
   for (const [k, { el, sp }] of G.els) {
@@ -2037,10 +2263,11 @@ function paint() {
   $('scores').innerHTML = scoresHTML();
   $('status').innerHTML = statusHTML();
   paintMotto();
-  const sim = !!st.sim, rack = sim ? simRack().map(id => st.tiles[id]) : st.racks[isSeat(myP()) ? myP() : 0], mine = myTurn(), hide = st.np === 2 && !sim && !isSeat(G.seat);
-  $('rack').classList.toggle('six', sim);
+  const sim = !!st.sim, slots = sim && !st.vs ? K.coRack(st.np) : sim ? (st.np > 2 ? K.RACK : K.RACK_CO) : K.RACK;
+  const rack = sim ? simRack().map(id => st.tiles[id]) : st.racks[isSeat(myP()) ? myP() : 0], mine = myTurn(), hide = st.np >= 2 && !isSeat(G.seat) && (!sim || (st.vs && st.np > 2));
+  $('rack').classList.toggle('six', slots === 6); $('rack').classList.toggle('r8', slots === 8); $('rack').classList.toggle('r10', slots === 10);
   let rh = '';
-  for (let i = 0; i < (sim ? K.RACK_CO : K.RACK); i++) {
+  for (let i = 0; i < slots; i++) {
     if (hide || i >= rack.length) { rh += '<button class="tl gone" type="button" disabled aria-hidden="true"></button>'; continue; }
     const gone = G.tent.has(i), cls = ['tl'];
     if (gone) cls.push('gone');
@@ -2064,16 +2291,16 @@ function paint() {
 }
 
 /* ---------- sheets in game ---------- */
-function roomLink() { return location.href.split('#')[0] + '#pokoj-' + G.rid; }
+function roomLink() { return location.href.split('#')[0] + (G.gr ? '#grupa-' : '#pokoj-') + G.rid; }
 function inviteSheet(fresh) {
   const link = roomLink(), canShare = !!navigator.share;
   openSheet(fresh ? 'Pokój gotowy! Zaproś drugą osobę' : 'Link do pokoju', `
-    <p>Wyślij ten link osobie, z którą grasz. Otworzy grę w przeglądarce telefonu, bez konta i instalacji. Wysyłasz go tylko raz.</p>
+    <p>${G.gr ? 'Wyślij ten link wszystkim, z którymi grasz. Otwiera się w przeglądarce telefonu, bez konta i instalacji.' : 'Wyślij ten link osobie, z którą grasz. Otworzy grę w przeglądarce telefonu, bez konta i instalacji. Wysyłasz go tylko raz.'}</p>
     <span class="linkbox" id="lnk">${esc(link)}</span>
     <div class="stack">${canShare ? '<button class="btn pri" data-act="share" type="button">Udostępnij link</button>' : ''}
     <button class="btn${canShare ? '' : ' pri'}" data-act="copy" type="button">Kopiuj link</button>
     <button class="btn" data-act="close" type="button">${fresh ? 'Zaczynam grę' : 'Gotowe'}</button></div>
-    <p class="small">${isSim() ? 'Gracie razem, wspólnymi kafelkami. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo.' : fresh ? 'Zaczynasz Ty: możesz od razu zrobić pierwszy ruch. Druga osoba zobaczy go po dołączeniu.' : 'Ten sam link działa przez cały czas: kolejne gry rozgrywacie w tym samym pokoju.'}</p>`);
+    <p class="small">${G.gr ? 'Jeden link dla wszystkich. Kto dołączy teraz, ogląda tę grę i gra od następnej.' : isSim() ? 'Gracie razem, wspólnymi kafelkami. Polecamy grać obok siebie albo przy rozmowie głosowej lub wideo.' : fresh ? 'Zaczynasz Ty: możesz od razu zrobić pierwszy ruch. Druga osoba zobaczy go po dołączeniu.' : 'Ten sam link działa przez cały czas: kolejne gry rozgrywacie w tym samym pokoju.'}</p>`);
 }
 async function copyLink() {
   const text = roomLink();
@@ -2091,46 +2318,50 @@ async function syncLink() {
   openSheet('Stan gry', `<p>Skopiuj ten link i wyślij drugiej osobie:</p><textarea readonly style="width:100%;height:9em;font-size:12px">${esc(url)}</textarea>`);
 }
 async function shareLink() {
-  try { await navigator.share({ title: 'Krzyżak', text: `${nameOfP(0)} zaprasza Cię do gry w Krzyżaka!`, url: roomLink() }); } catch (e) {}
+  try { await navigator.share({ title: 'Krzyżak', text: `${G.gr ? me.name || 'Ktoś' : nameOfP(0)} zaprasza Cię do gry w Krzyżaka!`, url: roomLink() }); } catch (e) {}
 }
 function showResults() {
   if (!G || !G.st) return;
-  const st = G.st, ps = [...Array(st.np).keys()].sort((a, b) => st.scores[b] - st.scores[a]);
+  const st = G.st, ps = st.np > 2 ? ranking(st) : [...Array(st.np).keys()].sort((a, b) => st.scores[b] - st.scores[a]);
+  const outTxt = p => (st.out && st.out.has(p) ? ` <small>(${st.out.get(p) === 'time' ? 'koniec czasu' : 'poza grą'})</small>` : '');
   let title;
   if (isCoop()) {
-    const sum = st.scores[0] + st.scores[1], all = G.puz.entries.length;
+    const sum = st.scores.reduce((a, b) => a + b, 0), all = G.puz.entries.length;
     const done = G.puz.entries.filter(e => e.cells.every(k => st.owner.has(k))).length;
     const rc0 = (store.room(G.rid) || {}).c || {};
     const lvNow = rc0.cl || ladderOf(G.def.lay), lvCap = capOf(rc0.th);
     if (st.end === 'full' && lvNow && lvNow >= coTop() && lvNow < LTOP) { LS.set('krzk3:coTop', String(lvNow + 1)); me.cl = lvNow + 1; LS.set('krzk3:cl', String(me.cl)); }
-    const nextBtn = st.end === 'full' && lvNow && lvNow < LTOP && lvNow < lvCap && isSeat(G.seat) ? `<button class="btn pri" data-act="next" data-v="${lvNow + 1}" type="button">Poziom ${lvNow + 1}: ${LADDER[lvNow + 1].name}</button>` : '';
+    const nextBtn = st.end === 'full' && lvNow && lvNow < LTOP && lvNow < lvCap && canStart() ? `<button class="btn pri" data-act="next" data-v="${lvNow + 1}" type="button">Poziom ${lvNow + 1}: ${LADDER[lvNow + 1].name}</button>` : '';
     openSheet('Wyniki', `${st.end === 'full' && lvNow ? `<p class="big">Poziom ${lvNow} ukończony!</p>` : ''}<p class="big">${st.end === 'full' && !lvNow ? 'Ułożone! ' : ''}Razem ${sum} pkt</p>
-      <p>${st.end === 'time' ? `${st.sim ? 'Skończył się wspólny czas' : `Czas minął: ${esc(nameOfP(st.flag))}`}. Ułożyliście ${done} z ${all} haseł.` : st.end === 'full' ? `Cała plansza ułożona: ${all} haseł.` : st.end === 'quit' ? `Zakończyliście grę. Ułożone hasła: ${done} z ${all}.` : `Przez 6 tur nikt nie położył kafelka. Ułożyliście ${done} z ${all} haseł.`}</p>
-      <ol class="res">${[0, 1].map(p => `<li style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${p === G.seat ? ' (Ty)' : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
-      <div class="stack">${nextBtn}${isSeat(G.seat) ? `<button class="btn${nextBtn ? '' : ' pri'}" data-act="again" type="button">Nowa gra w tym pokoju</button>` : ''}
+      <p>${st.end === 'time' ? `${st.sim ? 'Skończył się wspólny czas' : st.np > 2 ? 'Wszystkim skończył się czas' : `Czas minął: ${esc(nameOfP(st.flag))}`}. Ułożyliście ${done} z ${all} haseł.` : st.end === 'full' ? `Cała plansza ułożona: ${all} haseł.` : st.end === 'quit' || st.end === 'left' ? `Zakończyliście grę. Ułożone hasła: ${done} z ${all}.` : `Przez ${st.np > 2 ? '3 kolejki' : '6 tur'} nikt nie położył kafelka. Ułożyliście ${done} z ${all} haseł.`}</p>
+      <ol class="res">${[...Array(st.np).keys()].map(p => `<li style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${p === G.seat ? ' (Ty)' : ''}${outTxt(p)}<b>${st.scores[p]}</b></li>`).join('')}</ol>
+      <div class="stack">${nextBtn}${canStart() ? `<button class="btn${nextBtn ? '' : ' pri'}" data-act="again" type="button">${G.gr ? 'Nowa gra w tej grupie' : 'Nowa gra w tym pokoju'}</button>` : ''}
       <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
     return;
   }
   if (st.np === 1) title = `${st.end === 'full' ? 'Rozwiązane! ' : 'Koniec: '}${st.scores[0]} pkt`;
-  else if (st.end === 'time' && !st.sim) title = 1 - st.flag === G.seat ? 'Wygrywasz na czas!' : `Wygrywa ${nameOfP(1 - st.flag)}!`;
-  else if (st.scores[0] === st.scores[1]) title = 'Remis!';
+  else if (st.end === 'time' && !st.sim && st.np === 2) title = 1 - st.flag === G.seat ? 'Wygrywasz na czas!' : `Wygrywa ${nameOfP(1 - st.flag)}!`;
+  else if (st.np > 2 && placeOf(st, ps[1]) === 1) title = 'Remis na pierwszym miejscu!';
+  else if (st.np === 2 && st.scores[0] === st.scores[1]) title = 'Remis!';
   else title = ps[0] === G.seat ? 'Wygrywasz!' : `Wygrywa ${nameOfP(ps[0])}!`;
+  const myPl = st.np > 2 && isSeat(G.seat) ? placeOf(st, G.seat) : 0;
   openSheet('Wyniki', `<p class="big">${esc(title)}</p>
-    <p>${st.end === 'time' && st.sim ? 'Skończył się czas gry.' : st.end === 'time' ? `Czas minął: ${esc(nameOfP(st.flag))}. Przegrywa niezależnie od punktów.` : st.end === 'quit' ? 'Gra zakończona.' : st.end === 'full' ? 'Plansza jest pełna.' : 'Przez 6 tur nikt nie położył kafelka.'}</p>
-    <ol class="res">${ps.map((p, i) => `<li class="${i === 0 && (st.np === 1 || st.scores[0] !== st.scores[1]) ? 'top' : ''}" style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${st.np === 2 && p === G.seat ? ' (Ty)' : ''}${st.zbonus && st.zbonus[p] ? ` <small>(w tym zmyłki +${st.zbonus[p]})</small>` : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
-    <div class="stack">${G.pk != null ? (PACK[G.pk + 1] ? `<button class="btn pri" data-act="pknext" type="button">Następna krzyżówka (${G.pk + 2} z ${PACK.length})</button>` : '<p><b>Cały zeszyt rozwiązany!</b></p>') : G.kind === 'solo' || isSeat(G.seat) ? `<button class="btn pri" data-act="again" type="button">${st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowa krzyżówka solo'}</button>` : ''}
+    <p>${myPl > 1 ? `Masz ${myPl}. miejsce. ` : ''}${st.end === 'left' ? 'Zostało za mało osób, żeby grać dalej.' : st.end === 'time' && !st.sim && st.np > 2 ? 'Reszcie skończył się czas.' : st.end === 'time' && st.sim ? 'Skończył się czas gry.' : st.end === 'time' ? `Czas minął: ${esc(nameOfP(st.flag))}. Przegrywa niezależnie od punktów.` : st.end === 'quit' ? 'Gra zakończona.' : st.end === 'full' ? 'Plansza jest pełna.' : `Przez ${st.np > 2 ? '3 kolejki' : '6 tur'} nikt nie położył kafelka.`}</p>
+    <ol class="res">${ps.map((p, i) => `<li class="${(st.np > 2 ? placeOf(st, p) === 1 : i === 0 && (st.np === 1 || st.scores[0] !== st.scores[1])) ? 'top' : ''}" style="--pc:var(--p${p})"><span class="dot"></span>${esc(nameOfP(p))}${st.np >= 2 && p === G.seat ? ' (Ty)' : ''}${outTxt(p)}${st.zbonus && st.zbonus[p] ? ` <small>(w tym zmyłki +${st.zbonus[p]})</small>` : ''}<b>${st.scores[p]}</b></li>`).join('')}</ol>
+    <div class="stack">${G.pk != null ? (PACK[G.pk + 1] ? `<button class="btn pri" data-act="pknext" type="button">Następna krzyżówka (${G.pk + 2} z ${PACK.length})</button>` : '<p><b>Cały zeszyt rozwiązany!</b></p>') : G.kind === 'solo' || canStart() ? `<button class="btn pri" data-act="again" type="button">${G.gr ? 'Nowa gra w tej grupie' : st.np === 2 ? 'Nowa gra w tym pokoju' : 'Nowa krzyżówka solo'}</button>` : ''}
     <button class="btn" data-act="close" type="button">Pokaż planszę</button><button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
 }
 function newRoomSheet() {
-  if (!G || G.kind !== 'room' || !isSeat(G.seat)) return;
+  if (!canStart()) return;
   const rc = (store.room(G.rid) || {}).c || {};
   const rt0 = G.def ? (G.def.sim ? 1 : 0) : rtOf(rc), tm0 = G.def ? (G.def.co === 1 ? 1 : 0) : tmOf(rc);
   const c = { th: themeOf(rc.th) ? rc.th : '', lv: rc.lv || me.lv, tc: TCS.includes(rc.tc) ? rc.tc : 0, co: rt0 && tm0 ? 1 : 0, rt: rt0, tm: tm0,
     cl: Math.max(1, Math.min(coTop(), rc.cl || (G.def ? ladderOf(G.def.lay) : 0) || me.cl)), zm: G.def && G.def.zm ? 1 : rc.zm ? 1 : 0, ad: rc.ad ? 1 : 0 };
   { const s0 = G.def && !(G.def.sim && G.def.co === 1) ? K.sizeOf(G.def.lay) : me.size; c.sz = ['S', 'M', 'L', 'G', 'G2'].includes(s0) ? s0 : 'M'; }
+  const who = () => ((store.room(G.rid) || {}).mem || []).slice(0, K.NP_MAX).map(m => m[1]);
   const draw = () => {
     c.cl = Math.max(1, Math.min(c.cl, capOf(c.th) || 1));
-    $('sheetBody').innerHTML = `<div class="lbl">Kategoria</div><div class="chips" data-k="th">${choiceButtons(c)}</div>
+    $('sheetBody').innerHTML = `${G.gr ? `<p class="tag">Zagrają (${who().length}): <b>${esc(who().join(', '))}</b></p>` : ''}<div class="lbl">Kategoria</div><div class="chips" data-k="th">${choiceButtons(c)}</div>
       ${c.co ? `<div class="lbl">Poziom drużyny</div><div class="seg s5 lad" data-k="cl">${ladderButtons(c.cl, coTop(), capOf(c.th))}</div>${capNote(c.th) ? `<p class="tag">${esc(capNote(c.th))}</p>` : ''}` : ''}
       ${c.co ? (themeOf(c.th) ? '<p class="tag">W kategorii wszystkie hasła są na poziomie ultra.</p>' : '') : `<div class="lbl">${themeOf(c.th) ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom'}</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${themeOf(c.th) ? v === 4 : c.lv === v}"${themeOf(c.th) && v !== 4 ? ' class="dim"' : ''}>${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>${LVAGE(v, !themeOf(c.th) && c.ad)}</small></button>`).join('')}</div>`}
       ${themeOf(c.th) ? '' : `<div class="lbl">Hasła dla dorosłych (18+)</div><div class="seg s2" data-k="ad"><button type="button" data-v="0" aria-pressed="${!c.ad}">Wyłączone<small>zwykłe hasła</small></button><button type="button" data-v="1" aria-pressed="${!!c.ad}">Włączone<small>flirt, seks, alkohol</small></button></div>`}
@@ -2143,7 +2374,7 @@ function newRoomSheet() {
       <p class="tag">Zmyłki: gdy worek się skończy, część kafelków nigdzie nie pasuje. Zostawiona +1, położona −1. Szczegóły w Zasadach.</p>`}
       <div class="stack"><button class="btn pri" data-a="go" type="button">Zacznij nową grę</button></div>`;
   };
-  openSheet('Nowa gra w tym pokoju', '', () => { $('sheetBody').onclick = null; });
+  openSheet(G.gr ? 'Nowa gra w tej grupie' : 'Nowa gra w tym pokoju', '', () => { $('sheetBody').onclick = null; });
   draw();
   $('sheetBody').onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
@@ -2158,9 +2389,10 @@ function newRoomSheet() {
   };
 }
 async function newRoomGame(c) {
-  if (!G || G.kind !== 'room' || !isSeat(G.seat)) return;
+  if (!canStart()) return;
   closeSheet();
   const size = !c.co && c.sz ? c.sz : G.def ? K.sizeOf(G.def.lay) : me.size;
+  if (G.gr) { await startGroupGame(c, size); return; }
   const first = G.def ? 1 - (G.def.first || 0) : 0;
   const def = await makeDef(2, first, [G.names[0] || '', G.names[1] || ''], size, c);
   if (!def || !G || G.kind !== 'room') return;
@@ -2179,13 +2411,14 @@ $('menuBtn').onclick = () => {
   if (!G) return;
   const room = G.kind === 'room', playing = G.st && !G.st.over;
   openSheet('Więcej', `<div class="stack">
-    ${room ? '<button class="btn" data-act="invite" type="button">Link do pokoju</button>' : ''}
+    ${G.gr ? (G.st ? '<button class="btn" data-act="people" type="button">Ludzie w grupie</button>' : '') : ''}
+    ${room ? `<button class="btn" data-act="invite" type="button">${G.gr ? 'Link do grupy' : 'Link do pokoju'}</button>` : ''}
     ${G.st && myTurn() && !G.st.sim ? '<button class="btn" data-act="pass" type="button">Pas (oddaj ruch)</button>' : ''}
     ${room && G.st && G.st.sim && playing && isSeat(G.seat) ? '<button class="btn" data-act="quit" type="button">Zakończ grę (pokaż wynik)</button>' : ''}
-    ${room && isSeat(G.seat) && G.st ? `<button class="btn" data-act="again" type="button">${playing ? 'Zakończ i zacznij nową grę' : 'Nowa gra w tym pokoju'}</button>` : ''}
+    ${room && canStart() && G.st ? `<button class="btn" data-act="again" type="button">${playing ? 'Zakończ i zacznij nową grę' : G.gr ? 'Nowa gra w tej grupie' : 'Nowa gra w tym pokoju'}</button>` : ''}
     ${!room ? '<button class="btn" data-act="again" type="button">Nowa krzyżówka solo</button>' : ''}
-    ${room && G.st ? '<button class="btn" data-act="seat" type="button">Zmień gracza na tym urządzeniu</button>' : ''}
-    ${room && G.code ? '<button class="btn" data-act="sync" type="button">Wyślij stan gry linkiem (gdy się rozjechało)</button>' : ''}
+    ${room && G.st && !G.gr ? '<button class="btn" data-act="seat" type="button">Zmień gracza na tym urządzeniu</button>' : ''}
+    ${room && G.code && !G.gr ? '<button class="btn" data-act="sync" type="button">Wyślij stan gry linkiem (gdy się rozjechało)</button>' : ''}
     ${G.pk == null ? '<button class="btn" data-act="own" type="button">Własne hasła (do następnej gry)</button>' : ''}
     <button class="btn" data-act="snd" type="button">Dźwięki: ${soundOn() ? 'włączone' : 'wyłączone'}</button>
     ${room ? `<button class="btn" data-act="ntf" type="button">${notifOn() ? 'Powiadomienia w tle: włączone' : 'Włącz powiadomienia w tle'}</button>` : ''}
@@ -2203,11 +2436,14 @@ document.addEventListener('click', async e => {
   else if (act === 'motto') guessMotto();
   else if (act === 'pass') { closeSheet(); pass(); }
   else if (act === 'next') { const rc = (store.room(G.rid) || {}).c || {}; closeSheet(); newRoomGame({ th: rc.th || '', lv: 0, tc: rc.tc || 0, co: 1, cl: +a.dataset.v, ad: rc.ad ? 1 : 0 }); }
-  else if (act === 'quit') { closeSheet(); if (await ask('Zakończyć grę?', 'Oboje zobaczycie wynik drużyny.', 'Zakończ')) commitSim({ t: 3 }); }
+  else if (act === 'quit') { closeSheet(); if (await ask('Zakończyć grę?', G.gr ? 'Gra skończy się dla wszystkich.' : 'Oboje zobaczycie wynik drużyny.', 'Zakończ')) commitSim({ t: 3 }); }
   else if (act === 'res') showResults();
   else if (act === 'snd') { LS.set('krzk3:snd', soundOn() ? '0' : '1'); closeSheet(); toast(soundOn() ? 'Dźwięki włączone.' : 'Dźwięki wyłączone.'); if (soundOn()) ding(true); }
   else if (act === 'ntf') { closeSheet(); if (notifOn()) { LS.set('krzk3:ntf', '0'); toast('Powiadomienia w tle wyłączone.'); } else askNotify(); }
   else if (act === 'own') ownSheet();
+  else if (act === 'people') peopleSheet();
+  else if (act === 'gjoin') seatSheet();
+  else if (act === 'gstart') { const r = store.room(G.rid) || {}; a.disabled = true; await startGroupGame({ ...sel(), ...(r.c || {}), lv: (r.c && r.c.lv) || me.lv }, r.sz || me.size); if (G && !G.st) paint(); }
   else if (act === 'invite') inviteSheet(false);
   else if (act === 'sync') { closeSheet(); syncLink(); }
   else if (act === 'copy') copyLink();
@@ -2219,7 +2455,7 @@ document.addEventListener('click', async e => {
   else if (act === 'seat') { closeSheet(); G.seat = null; seatSheet(); }
   else if (act === 'again') {
     if (G.kind === 'solo') { closeSheet(); me.size = K.sizeOf(G.def.lay); createSolo(); }
-    else if (G.st && !G.st.over) { closeSheet(); if (await ask('Nowa gra?', 'Ta gra się zakończy, a obie osoby dostaną nową planszę.', 'Dalej')) newRoomSheet(); }
+    else if (G.st && !G.st.over) { closeSheet(); if (await ask('Nowa gra?', G.gr ? 'Ta gra się zakończy, a wszyscy dostaną nową planszę.' : 'Ta gra się zakończy, a obie osoby dostaną nową planszę.', 'Dalej')) newRoomSheet(); }
     else newRoomSheet();
   }
 });
@@ -2269,6 +2505,8 @@ function route() {
   }
   const m = h.match(/^#pokoj-([a-z0-9]{6,16})$/);
   if (m) { if (!G || G.rid !== m[1]) openRoom(m[1]); return; }
+  const mg = h.match(/^#grupa-([a-z0-9]{6,16})$/);
+  if (mg) { if (!G || G.rid !== mg[1]) openRoom(mg[1], true); return; }
   if (h === '#solo' || h === '#trening') { if (!G || G.kind !== 'solo' || G.pk != null) openSolo(false); return; }
   const zk = h.match(/^#zeszyt-(\d{1,3})$/);
   if (zk) { if (!G || G.pk !== +zk[1] - 1) openPack(+zk[1] - 1); return; }

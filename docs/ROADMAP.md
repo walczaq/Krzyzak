@@ -192,3 +192,5 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
 - 2027-01-01: celebracja uzupełnionego hasła i odgadniętego motta (`celebrate` w `src/index.src.html`) oraz własne hasła gracza (`placeOwn`, `opts.own` i format 17 w `src/core.js`).
   Własne odpowiedzi generator kładzie na pustej planszy i układa resztę dookoła: 1–4 na planszę, na Dużej łatwej tylko mniej więcej co drugi raz (za mało łatwych haseł dookoła),
   na 3 × 3 prawie nigdy. Testy `test/own_test.py`, `test/own_engine_test.js`.
+- 2027-01-01 (2): gra dla 3–6 osób (grupa): format 18, poczekalnia, pomijanie i usuwanie graczy. Testy `test/group_test.py`, `test/many_engine_test.js`.
+  Możliwe dalej: bezpośrednie połączenia w grupie (teraz przekaźnik, opóźnienie do ok. 1 s na żywo).

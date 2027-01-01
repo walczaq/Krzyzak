@@ -25,7 +25,8 @@ node test/engine_test.js             # generator, zasady, kody gier (rtFail: 0, 
 # testy w przeglądarce: najpierw serwery
 python3 -m http.server 8765 --bind 127.0.0.1 &  python3 test/mock_ntfy.py &
 python3 test/live_test.py; python3 test/clock_test.py; python3 test/coop_test.py; python3 test/ladder_test.py
-python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py; python3 test/motto_test.py; python3 test/update_test.py; python3 test/sync_test.py; python3 test/race_test.py; python3 test/rtc_test.py; python3 test/pack_test.py; python3 test/adult_test.py; python3 test/own_test.py
+python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py; python3 test/motto_test.py; python3 test/update_test.py; python3 test/sync_test.py; python3 test/race_test.py; python3 test/rtc_test.py; python3 test/pack_test.py; python3 test/adult_test.py; python3 test/own_test.py; python3 test/group_test.py
+node test/many_engine_test.js        # gry 3–6 osób: całe partie we wszystkich trybach, kafelki, wychodzenie, kod gry
 node test/own_engine_test.js [S,M,L]  # własne hasła: ile wchodzi na planszę, czas układania, kod gry
 ```
 
@@ -77,13 +78,19 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test
 
 ## Kod gry (skrót)
 
-`src/core.js`: bank, generator, zasady, kody gier (formaty 3–11, opis przy `encodeGame`). Formaty: 3/4 zwykła/z zegarem (stare), 5/6 Razem na zmianę (stare), 7/8 Razem jednocześnie, 11 z bajtem flag (zegar, nowa wymiana, zmyłki, motto, 16: odgadnięte motto wykłada litery), 12/13 = 7/8 z mottem, 14/15 = 12/13 z wykładaniem liter, 16 = na żywo przeciwko sobie (wyścig, własne stojaki; bajt flag), flaga 32 w 11 = turowe razem, 17 = gra z własnymi hasłami gracza (najpierw te hasła, potem zwykły kod z własnym bajtem formatu; w układzie mają numery od `OWN` i siedzą w `lay.cw`). Zmiany zasad wprowadzaj tak, by stare kody grały po staremu (flaga albo nowy format).
+`src/core.js`: bank, generator, zasady, kody gier (formaty 3–11, opis przy `encodeGame`). Formaty: 3/4 zwykła/z zegarem (stare), 5/6 Razem na zmianę (stare), 7/8 Razem jednocześnie, 11 z bajtem flag (zegar, nowa wymiana, zmyłki, motto, 16: odgadnięte motto wykłada litery), 12/13 = 7/8 z mottem, 14/15 = 12/13 z wykładaniem liter, 16 = na żywo przeciwko sobie (wyścig, własne stojaki; bajt flag), flaga 32 w 11 = turowe razem, 17 = gra z własnymi hasłami gracza (najpierw te hasła, potem zwykły kod z własnym bajtem formatu; w układzie mają numery od `OWN` i siedzą w `lay.cw`), 18 = gra dla 3–6 osób (`encodeMany`, wszystkie tryby w jednym bajcie flag; ruch 5 = ktoś wychodzi z gry). Zmiany zasad wprowadzaj tak, by stare kody grały po staremu (flaga albo nowy format).
 
 ## Serwer przekaźnika
 
 - Gra na żywo idzie przez serwer z protokołem ntfy (`SRV` w `src/index.src.html`): strumień WebSocket (`/ws`), a gdy serwer go nie ma, SSE; do tego bezpośrednie połączenie telefonów (WebRTC).
 - `relay/`: własny serwer (Cloudflare Workers + Durable Objects, darmowy plan), opis w `relay/README.md`. 2026-12-25 ntfy.sh zaczął odrzucać wiadomości ze stron (403), stąd własny serwer.
 - `test/mock_ntfy.py` ma WebSocket; `--no-ws` udaje serwer tylko z SSE. Nowy test: `python3 test/empty_room_test.py`.
+
+## Grupy (3–6 osób)
+
+- Pokój z `r.gr`: `r.mem` = ludzie `[[id, imię], …]` (założyciel pierwszy), `r.pid` = id tego telefonu, `r.pl` = id według miejsc w trwającej grze. Wiadomości: `hi` (dołącza), `by` (wychodzi albo usunięty), `st` z `pl` i `mem`. Miejsca przydziela ten, kto zaczyna grę, więc nikt się o nie nie ściga.
+- Bez WebRTC: wszystko przez przekaźnik, ruchy na żywo paczkami co 0,7 s, cała gra co najwyżej raz na minutę. Dwa ruchy o tym samym numerze rozstrzyga `grpFirst` (ruch przed pominięciem), na każdym telefonie tak samo.
+- Gdy w grupie są tylko dwie osoby, gra używa zwykłych formatów dla dwojga.
 
 ## Zeszyt offline
 
