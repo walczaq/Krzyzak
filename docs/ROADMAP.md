@@ -194,3 +194,5 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   na 3 × 3 prawie nigdy. Testy `test/own_test.py`, `test/own_engine_test.js`.
 - 2027-01-01 (2): gra dla 3–6 osób (grupa): format 18, poczekalnia, pomijanie i usuwanie graczy. Testy `test/group_test.py`, `test/many_engine_test.js`.
   Możliwe dalej: bezpośrednie połączenia w grupie (teraz przekaźnik, opóźnienie do ok. 1 s na żywo).
+- 2027-01-01 (3): kategoria mieszana „Młodzieżowe słowa i memy”: `45_mlodziez.txt`, 915 nowych haseł i 23 z banku. Zwycięzcy i finaliści Młodzieżowego Słowa Roku 2016–2026 sprawdzeni w sieci
+  (2026: kukiriniarz, płakał, larpować), reszta slangu i memów z wiedzy ogólnej.

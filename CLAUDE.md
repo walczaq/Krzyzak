@@ -61,6 +61,7 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test
 - Pliki `src/tematy/NN_id.txt`: `@ Nazwa`, potem `ODPOWIEDŹ|hasło` (para z banku), `= Nagłówek` (cała sekcja banku) albo `=! Nagłówek` (sekcja tylko dla tej kategorii: jej hasła nie trafiają do gry ogólnej, poziom 5).
 - W grze z kategorią **cała plansza składa się wyłącznie z haseł tej kategorii** (`generate` w `src/core.js`). Hasło w kategorii musi dotyczyć tematu, ogólne łączniki się nie liczą.
 - Kategoria pojawia się w lobby dopiero, gdy ma co najmniej 3000 par (`THEME_MIN` w `src/index.src.html`); niepełnej nie widać wcale.
+- **Kategoria mieszana** (linia `~` w pliku kategorii, na razie tylko `15_mlodziez.txt`): bez progu 3000 par. Jej hasła wchodzą pierwsze (`opts.lead` w `generate`), resztę planszy wypełniają zwykłe hasła do poziomu 2. To wyjątek od reguły „cała plansza z kategorii”: tylu prawdziwych słów ze slangu nie ma. Udział tematu: ok. 1/3 słów od 3 liter; rośnie z liczbą haseł. Kontrola: `node test/mix_engine_test.js`, `python3 test/mix_test.py`.
 - Do zapełnienia plansz kategoria potrzebuje dużo krótkich odpowiedzi (1–4 litery) z hasłami z tematu: skróty, symbole, uzupełnianki, kody.
 - Nowe hasła kategorii dopisuj w nowym pliku banku (np. `src/bank/27_kuchnia.txt` z nagłówkiem `# Kuchnia`) i dodaj `=! Kuchnia` do pliku kategorii.
 - Sprawdzenie zapełniania: `node tools/theme_fill.js ID` (ile plansz S/M/L i drabinki da się ułożyć z samej kategorii).

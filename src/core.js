@@ -213,12 +213,13 @@
   function fillGrid(bank, idx, cfg, rng, budget, age, pref, maxPc, own, ownWant) {
     const R = cfg.R, C = cfg.C, root = idx.root;
     const g = Array.from({ length: R }, (_, r) => Array.from({ length: C }, (_, c) => (r === 0 || c === 0 ? '#' : null)));
+    const sharp = pref && pref.sharp || 1; // above 1: letters that lead to the leading clues are tried first more often
     const usedNode = new Set(), usedSingle = new Set(), usedTxt = new Set();
     const hClued = Array.from({ length: R }, () => new Array(C).fill(false));
     const qRight = Array.from({ length: R }, () => new Array(C).fill(null));
     const words = [];
     // the giant board starts with one long answer (from the frame), then fills around it
-    const fixed = ownWant > 0 ? placeOwn(shuffle(own.slice(0, Math.max(8, ownWant * 3)), rng), cfg, rng, ownWant, null) : cfg.long ? placeLong(bank, idx, R, C, rng) : null;
+    const fixed = ownWant > 0 ? placeOwn(shuffle(own.slice(0, Math.max(own[0].own ? 8 : 60, ownWant * 3)), rng), cfg, rng, ownWant, null) : cfg.long ? placeLong(bank, idx, R, C, rng) : null;
     if (ownWant > 0 && !fixed) return null;
     const vs = new Array(C).fill(1), vn = new Array(C).fill(null);
     let steps = 0, qCount = 0, ones = 0, twos = 0, pcs = 0;
@@ -303,7 +304,7 @@
           if (!vRoot && !nv) continue;
           if (!feasible(nh, hs, L + 1, C, p => canCloseH(r, p))) continue;
           if (!feasible(nv, vs[c], vL + 1, R, p => canCloseV(c, p))) continue;
-          const w = (nh ? Math.log2(2 + nh.n) : 1) * (nv ? Math.log2(2 + nv.n) : 1);
+          const w = Math.pow((nh ? Math.log2(2 + nh.n) : 1) * (nv ? Math.log2(2 + nv.n) : 1), sharp);
           letters.push({ ch, nh, nv, key: w * (0.35 + rng()) });
         }
         letters.sort((a, b) => b.key - a.key);
@@ -406,6 +407,7 @@
   // on the board on purpose, others may come in while filling. They are not in the bank: in the layout they get the numbers
   // OWN, OWN + 1, ... and travel with it in lay.cw (and so in the game code), so the other phone needs nothing but the code.
   const OWN = 1000000;
+  const LEAD_W = 5000, LEAD_N = 12; // a mixed category: how strongly its clues pull the filler, how many boards to choose from
   const entryOf = (bank, lay, bi) => (bi >= OWN ? (lay.cw || [])[bi - OWN] : bank[bi]);
   function cleanOwn(s, c) {
     s = String(s || '').toLocaleUpperCase('pl').replace(/[\s\-–—.,'’]/g, ''); c = String(c || '').replace(/[\u0000-\u001f<>]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -435,29 +437,33 @@
     const exT = o.excludeTxt || null; // and their clue texts (no clue twice on one board, short answers included)
     // clues for adults: out of every general board unless asked for; when asked for, they may be one level harder
     const ad = !th && o.adult ? o.adult : null, adOn = !!(ad && o.adultOn);
-    const adult = adOn ? i => ad[i] === 1 : null, adW = adOn ? adultWords(bank, ad, lvs) : null;
-    const ow = o.ownList && o.ownList.length ? i => !!bank[i].own : null;
+    // opts.lead: a mixed category (slang and memes): too few clues of its own for a whole board, so they lead a general one
+    const led = !th && o.lead ? o.lead : null;
+    const adult = led ? i => led[i] === 1 : adOn ? i => ad[i] === 1 : null, adW = led ? adultWords(bank, led, lvs) : adOn ? adultWords(bank, ad, lvs) : null;
+    const ow0 = o.ownList && o.ownList.length ? i => !!bank[i].own : null, ow = led ? i => led[i] === 1 || !!(ow0 && ow0(i)) : ow0;
     const lvOk0 = lvs || ad ? i => (ow && ow(i)) || (!ad || adOn || ad[i] !== 1) && (!lvs || lvOf(i) <= L || (adOn && ad[i] === 1 && lvOf(i) === L + 1 && lvOf(i) < 5)) : null;
     const exMin = o.exMin || 3; // answers from this length up never repeat (the offline booklet lets 3-letter ones repeat with another clue)
     const exOk = i => !(bank[i].s.length >= exMin && ex.has(bank[i].s)) && !(exT && exT.has(lc(bank, i)));
     const lvOk = ex ? (lvOk0 ? i => lvOk0(i) && exOk(i) : exOk) : lvOk0;
     const themed = th ? i => th[i] === 1 : null;
     const lean = lvs && L > 1, lead = themed || adult;
-    const mult = lead || lean || ow ? i => (ow && ow(i) ? 30 : 1) * (lead && lead(i) ? (adW && adW[i] ? 30 : 12) : 1) * (lean ? [3, 1.6][L - lvOf(i)] || 1 : 1) : null;
+    const mult = lead || lean || ow ? i => (ow && !(led && led[i] === 1) && ow(i) ? 30 : 1) * (lead && lead(i) ? (led ? LEAD_W : adW && adW[i] ? 30 : 12) : 1) * (lean ? [3, 1.6][L - lvOf(i)] || 1 : 1) : null;
     const pref = lead || lvs ? i => (lead && lead(i) ? 10 : 0) - (lvs ? Math.abs(L - lvOf(i)) : 0) : null;
     if (adult) pref.lead = adult;
+    if (led) pref.sharp = 2;
     const scorer = lead || lean ? ents => {
       let v = 0;
       for (const e of ents) {
         const n = bank[e.bi].s.length; if (n < 3) continue;
-        let k = lead && lead(e.bi) ? (adW && adW[e.bi] ? 3 : 2) : 0;
+        let k = lead && lead(e.bi) ? (led ? 8 : adW && adW[e.bi] ? 3 : 2) : 0;
         if (lean) { const l = lvOf(e.bi); k += l === L ? 1 : l === L - 1 ? 0.4 : 0; }
         v += k * n;
       }
       return v;
     } : null;
     const key = L + '|' + (o.key || '') + (ad ? (adOn ? '|18' : '|0') : '') + (ex ? '|x' + seed : '');
-    const ownList = ow ? (ex ? o.ownList.filter(w => exOk(w.i)) : o.ownList) : null;
+    const pool = led ? [...(o.ownList || []), ...shuffle(bank.filter(w => led[w.i] === 1 && !w.r && w.s.length >= 3), mulberry32((seed ^ 0x5bd1e995) >>> 0))] : o.ownList;
+    const ownList = ow ? (ex ? pool.filter(w => exOk(w.i)) : pool) : null;
     // a category (theme) board uses only the category's own clues, every word of it; nothing from outside
     const both = (a, b) => (a && b ? i => a(i) && b(i) : a || b);
     const base = themed ? both(themed, lvOk) : lvOk;
@@ -466,7 +472,7 @@
     // own clues: first look for a board with several of their answers set on it, then with fewer, in many quick tries
     const withOwn = (idx, allow, age) => {
       for (let k = Math.max(1, Math.min(4, Math.round((cfg.R - 1) * (cfg.C - 1) / 22))); k > 0; k--) {
-        const lay = generateWith(bank, cfg, (seed + k * 104729) >>> 0, idx, allow, age, k === 1 ? 500 : 220, pref, scorer, 0, maxPc, ownList, k);
+        const lay = generateWith(bank, cfg, (seed + k * 104729) >>> 0, idx, allow, age, k === 1 ? 500 : 220, pref, scorer, 0, maxPc, led && allow ? ownList.filter(w => allow(w.i)) : ownList, k);
         if (lay) return lay;
       }
       return null;
@@ -543,7 +549,7 @@
   function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer, want0, maxPc, own, ownWant) {
     let best = null, found = 0;
     const own0 = ownWant > 0 ? 1 : 0;
-    const want = own0 ? 3 : cfg.want || (cfg.long ? 2 : want0 || (scorer ? 8 : 5)); // giant boards are slow to fill: the better of two (bands: first)
+    const want = own0 ? (own[0].own ? 3 : LEAD_N) : cfg.want || (cfg.long ? 2 : want0 || (scorer ? 8 : 5)); // giant boards are slow to fill: the better of two (bands: first)
     for (let att = 0; att < tries && found < want; att++) {
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
       // giant boards: a short step budget; a fill that gets stuck is dropped and the next one starts (5x faster overall)

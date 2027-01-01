@@ -436,14 +436,16 @@ if (META && typeof META.lv === 'string') for (let i = 0; i < BANK.length && i < 
 const THEMES = (META && Array.isArray(META.th) ? META.th : []).map(t => {
   const mask = new Uint8Array(BANK.length); let i = 0;
   for (const d of String(t.ix || '').split('.')) { if (!d) continue; i += parseInt(d, 36); if (i < mask.length) mask[i] = 1; }
-  return { id: String(t.id), name: String(t.name), mask, n: +t.n || 0, cap: String(t.cap || '') };
+  return { id: String(t.id), name: String(t.name), mix: t.mix ? 1 : 0, mask, n: +t.n || 0, cap: String(t.cap || '') };
 });
 // clues for adults (src/dorosli.txt): 1 = only with the switch „Hasła dla dorosłych” on (general category)
 const ADULT = (() => { const m = new Uint8Array(BANK.length); let i = 0; for (const d of String((META && META.ad) || '').split('.')) { if (!d) continue; i += parseInt(d, 36); if (i < m.length) m[i] = 1; } return m; })();
 // a category is playable once it has enough clues of its own to fill whole boards with them alone
 const THEME_MIN = 3000;
 const themeAny = id => THEMES.find(t => t.id === id) || null;
-const themeOf = id => { const t = themeAny(id); return t && t.n >= THEME_MIN ? t : null; };
+const themeOf = id => { const t = themeAny(id); return t && (t.mix || t.n >= THEME_MIN) ? t : null; };
+const isMix = id => !!(themeOf(id) || {}).mix; // a mixed category: its clues lead the board, ordinary ones fill the rest
+const thTxt = id => themeOf(id).name + (isMix(id) ? '' : ', ultra');
 const LVL = { 1: 'łatwy', 2: 'średni', 3: 'trudny', 4: 'ultra' };
 // under each level button: the age it is made for; with clues for adults on, 18+ everywhere (nobody should take them for a child's level)
 const LVAGE = (v, ad) => (ad ? '18+' : ['', 'do 12 lat', 'do 18', 'do 30', 'do 50'][v]);
@@ -465,12 +467,13 @@ const ladderButtons = (cl, top, cap = LTOP) => LADDER.slice(1).map((x, j) => {
 }).join('');
 const capNote = th => { const cap = capOf(th), t = th ? themeOf(th) : null; return t && cap < LTOP ? `W kategorii ${t.name} plansze Razem do poziomu ${cap} (${LADDER[cap].name}). Większe ułożymy, gdy dopiszemy hasła.` : ''; };
 const TCS = [0, 29, 13, 7, 5];
+const MIX_TXT = 'Slang, memy i internet wchodzą na planszę pierwsze, resztę wypełniają zwykłe hasła.';
 const ULTRA_MSG = 'Kategorie są na poziomie ultra. Łatwiejsze hasła są w kategorii Ogólna.';
 const choiceLabel = c => {
   const th = c && c.th && themeOf(c.th) ? themeOf(c.th).name : '', ad = !th && c && c.ad ? ' · 18+' : '';
   if (c && c.co && c.cl) return 'poziom ' + c.cl + (th ? ' · ' + th : '') + ad;
-  if (c && (c.rt || c.tm)) return MODE(c) + ' · ' + (th ? th + ', ultra' : 'ogólna, ' + LVL[(c && c.lv) || 3]) + ad;
-  return (th ? th + ', ultra' : 'ogólna, ' + LVL[(c && c.lv) || 3]) + ad;
+  if (c && (c.rt || c.tm)) return MODE(c) + ' · ' + (th ? thTxt(c.th) : 'ogólna, ' + LVL[(c && c.lv) || 3]) + ad;
+  return (th ? thTxt(c.th) : 'ogólna, ' + LVL[(c && c.lv) || 3]) + ad;
 };
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
@@ -597,6 +600,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Olbrzymia plansza</b> (13 × 14) i <b>2× Olbrzymia</b> (13 × 28, przewijana w dół) mają długie odpowiedzi, do 12 liter. Przybliżasz je dwoma palcami albo przyciskiem ⊕ u góry.</li>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
 <li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria pojawia się na liście, gdy ma co najmniej 3000 haseł. Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). Kategorie są zawsze na poziomie ultra: to hasła dla znawców tematu.</li>
+<li><b>Młodzieżowe słowa i memy</b> to kategoria mieszana: slang i memy wchodzą na planszę pierwsze, resztę wypełniają zwykłe hasła.</li>
 <li><b>Hasła dla dorosłych (18+)</b>: przełącznik w kategorii Ogólna, domyślnie wyłączony. Włączony dodaje hasła o flircie, seksie i alkoholu, zwykle ponad połowę planszy. Wyłączony nie pokaże żadnego z nich.</li>
 <li><b>Własne hasła:</b> dopisujesz je na ekranie startowym albo w menu ⋯. Trafiają na nowe plansze, które zaczynasz Ty (kategoria Ogólna), na złote pola. Druga osoba nie musi niczego dodawać, hasła jadą razem z grą.</li>
 <li><b>Tempo:</b> <b>Turowe</b> to ruch na zmianę. <b>Na żywo</b> to bez tur: kładziecie kafelki jednocześnie, każdy kafelek sprawdza się od razu (dobry zostaje, zły wraca, −1), a zegar, jeśli jest, liczy czas całej gry. Na żywo polecamy grać obok siebie albo przy rozmowie głosowej lub wideo.</li>
@@ -732,7 +736,7 @@ function roomSummary(r) {
 }
 function choiceButtons(c) {
   // a category shows up only once it has enough clues to fill a board by itself
-  return `<button type="button" data-th="" aria-pressed="${!c.th}">Ogólna</button>` + THEMES.filter(t => t.n >= THEME_MIN)
+  return `<button type="button" data-th="" aria-pressed="${!c.th}">Ogólna</button>` + THEMES.filter(t => themeOf(t.id))
     .map(t => `<button type="button" data-th="${esc(t.id)}" aria-pressed="${c.th === t.id}">${esc(t.name)}</button>`).join('');
 }
 // the offline booklet: progress of each crossword is kept on this phone (krzk3:pk:N)
@@ -771,7 +775,9 @@ function renderLobby() {
   $('sizeNote').hidden = !(thSel && me.size[0] === 'G'); $('sizeNote').textContent = G_MSG;
   $('themeSeg').innerHTML = choiceButtons(me);
   const thOn = !!themeOf(me.th);
-  $('lvlBox').hidden = !!me.co; $('thNote').hidden = !(thOn && me.co);
+  const mix = isMix(me.th);
+  $('lvlBox').hidden = !!me.co || mix; $('thNote').hidden = !(thOn && me.co) && !mix;
+  $('thNote').textContent = mix ? MIX_TXT : 'W kategorii wszystkie hasła są na poziomie ultra.';
   $('lvlLbl').textContent = thOn ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom';
   me.co = me.rt && me.tm ? 1 : 0;
   $('sizeBox').hidden = !!me.co; $('ladBox').hidden = !me.co; $('zmBox').hidden = !!me.rt;
@@ -881,7 +887,7 @@ async function makeDef(np, first, names, size, c) {
   for (let i = 0; i < 6; i++) {
     const seed = crypto.getRandomValues(new Uint32Array(1))[0];
     const t = c && c.th ? themeOf(c.th) : null;
-    const opts = t ? { theme: t.mask, key: t.id } : { level: lad ? lad.lv : (c && c.lv) || 3, levels: LEVELS, key: 'lv', adult: ADULT, adultOn: !!(c && c.ad), own: me.own ? ownForBoard() : null };
+    const opts = t && t.mix ? { lead: t.mask, level: lad ? Math.min(3, lad.lv) : 2, levels: LEVELS, key: t.id, adult: ADULT } : t ? { theme: t.mask, key: t.id } : { level: lad ? lad.lv : (c && c.lv) || 3, levels: LEVELS, key: 'lv', adult: ADULT, adultOn: !!(c && c.ad), own: me.own ? ownForBoard() : null };
     const lay = K.generate(BANK, size, seed, seen, opts);
     if (lay) {
       // a motto on large boards: some board lacks the letters of every motto; try a few
@@ -2363,7 +2369,7 @@ function newRoomSheet() {
     c.cl = Math.max(1, Math.min(c.cl, capOf(c.th) || 1));
     $('sheetBody').innerHTML = `${G.gr ? `<p class="tag">Zagrają (${who().length}): <b>${esc(who().join(', '))}</b></p>` : ''}<div class="lbl">Kategoria</div><div class="chips" data-k="th">${choiceButtons(c)}</div>
       ${c.co ? `<div class="lbl">Poziom drużyny</div><div class="seg s5 lad" data-k="cl">${ladderButtons(c.cl, coTop(), capOf(c.th))}</div>${capNote(c.th) ? `<p class="tag">${esc(capNote(c.th))}</p>` : ''}` : ''}
-      ${c.co ? (themeOf(c.th) ? '<p class="tag">W kategorii wszystkie hasła są na poziomie ultra.</p>' : '') : `<div class="lbl">${themeOf(c.th) ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom'}</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${themeOf(c.th) ? v === 4 : c.lv === v}"${themeOf(c.th) && v !== 4 ? ' class="dim"' : ''}>${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>${LVAGE(v, !themeOf(c.th) && c.ad)}</small></button>`).join('')}</div>`}
+      ${isMix(c.th) ? `<p class="tag">${MIX_TXT}</p>` : c.co ? (themeOf(c.th) ? '<p class="tag">W kategorii wszystkie hasła są na poziomie ultra.</p>' : '') : `<div class="lbl">${themeOf(c.th) ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom'}</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${themeOf(c.th) ? v === 4 : c.lv === v}"${themeOf(c.th) && v !== 4 ? ' class="dim"' : ''}>${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>${LVAGE(v, !themeOf(c.th) && c.ad)}</small></button>`).join('')}</div>`}
       ${themeOf(c.th) ? '' : `<div class="lbl">Hasła dla dorosłych (18+)</div><div class="seg s2" data-k="ad"><button type="button" data-v="0" aria-pressed="${!c.ad}">Wyłączone<small>zwykłe hasła</small></button><button type="button" data-v="1" aria-pressed="${!!c.ad}">Włączone<small>flirt, seks, alkohol</small></button></div>`}
       ${themeOf(c.th) || !ownList().length ? '' : `<div class="lbl">Twoje własne hasła</div><div class="seg s2" data-k="own"><button type="button" data-v="0" aria-pressed="${!me.own}">Bez nich<small>tylko hasła z gry</small></button><button type="button" data-v="1" aria-pressed="${!!me.own}">Dorzucaj<small>masz ${ownCount(ownList().length)}</small></button></div>`}
       <div class="lbl">Tempo</div><div class="seg s2" data-k="rt"><button type="button" data-v="0" aria-pressed="${!c.rt}">Turowe<small>na zmianę</small></button><button type="button" data-v="1" aria-pressed="${!!c.rt}">Na żywo<small>jednocześnie</small></button></div>

@@ -23,10 +23,11 @@ function compile() {
   for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.txt')).sort()) {
     const id = f.replace(/^\d+_/, '').replace(/\.txt$/, '');
     let name = id;
-    const set = new Set();
+    const set = new Set(); let mix = 0;
     for (const raw of fs.readFileSync(path.join(dir, f), 'utf8').split('\n')) {
       const line = raw.trim();
       if (!line || line[0] === '#') continue;
+      if (line === '~') { mix = 1; continue; } // a mixed category: its clues lead, ordinary ones fill the rest
       if (line[0] === '@') { name = line.slice(1).trim(); continue; }
       if (line[0] === '=') {
         // "= nagłówek" adds a whole bank section; "=! nagłówek" also keeps it out of the general category (level 5)
@@ -47,7 +48,7 @@ function compile() {
     }
     const ix = [...set].sort((a, b) => a - b);
     let prev = 0;
-    themes.push({ id, name, n: ix.length, ix: ix.map(i => { const d = i - prev; prev = i; return d.toString(36); }).join('.') });
+    themes.push({ id, name, n: ix.length, ...(mix ? { mix } : {}), ix: ix.map(i => { const d = i - prev; prev = i; return d.toString(36); }).join('.') });
   }
   // largest "Razem" board a category fills alone (tools/theme_caps.js --write); bigger ladder levels are switched off
   const capFile = path.join(SRC, 'rozmiary_kategorii.txt');

@@ -29639,3 +29639,918 @@
 4|ZAMOYSKI|kanclerz Batorego
 2|KRZYŻAK|rycerz z Malborka
 3|PAPKIN|samochwał z „Zemsty”
+2|KUKIRINIARZ|postrach na hulajnodze
+2|KUKIRINIARZ|Słowo Roku 2026
+2|PŁAKAŁ|szydera z przegranego
+2|PŁAKAŁ|„i _” – beka z kogoś
+2|LARP|udawanie kogoś innego
+2|LARP|poza, ściema
+2|LARPOWAĆ|udawać eksperta
+2|LARPOWAĆ|zgrywać kogoś
+2|AURA|punkty za bycie cool
+2|AURA|+1000 za klasę
+2|AURA|charyzma nastolatka
+2|AURA|_ farming
+2|AURA|minus tysiąc za wtopę
+2|BROKUŁ|fryz nastolatka
+2|BROKUŁ|warzywo na głowie Z
+2|UNC|dziadek według zetek
+2|UNC|stary, nie czai trendów
+2|UNC|od ang. uncle
+2|SLOP|śmieci z generatora AI
+2|SLOP|AI _ zalewa sieć
+2|SLOP|masowy chłam w sieci
+2|SON|kręcenie głową, po ang.
+2|SON|reakcja na absurd
+2|SON|ironicznie: synu
+2|SPŁYWKA|koniec gadki, nara
+2|SPŁYWKA|zbycie rozmówcy
+2|PEAK|szczyt szczytów
+2|PEAK|coś najlepszego
+2|PEAK|absolute _
+2|TUFF|mega stylowe
+2|TUFF|robi wrażenie, przez FF
+2|BRO|ziomek
+2|BRO|do kumpla
+2|BRO|„_, serio?”
+2|BRO|_ code
+2|SZPONT|akcja, numer
+2|SZPONT|robić _
+2|SZPONT|zwycięzca z 2025
+2|SZPONCIĆ|kombinować, rozrabiać
+2|SZPONCIĆ|Słowo Roku 2025
+2|OKPA|OK i pa w jednym
+2|OKPA|szybkie pożegnanie
+2|OKPA|zgoda i nara
+2|KLASA|odpowiedź na wszystko
+2|KLASA|pełna _, szacun
+2|LOWKEY|trochę, po cichu
+2|LOWKEY|w sekrecie lubię
+2|TWIN|bratnia dusza, po ang.
+2|SZACUN|wielki respekt
+2|SZACUN|_ na dzielni
+2|SZACUN|brawo, podziwiam
+2|FREAKY|dziwaczny, po ang.
+2|GOAT|najlepszy w historii
+2|GOAT|koza, czyli mistrz
+2|GOAT|Messi albo Ronaldo
+2|SLAY|robisz to świetnie
+2|SLAY|wymiatasz, królowo
+2|SLAY|zabójczy wygląd
+2|SKIBIDI|_ toilet
+2|SKIBIDI|głowa w kiblu
+2|SKIBIDI|nic nie znaczy, a bawi
+2|BRAINROT|gnicie mózgu
+2|BRAINROT|efekt tysiąca rolek
+2|BRAINROT|włoski _
+2|FR|serio, skrót
+2|FR|na serio, w czacie
+2|FR|_ _ no cap
+2|SIGMA|samotny wilk
+2|SIGMA|Słowo Roku 2024
+2|SIGMA|„what the _”
+2|SIGMA|ponad alfą
+2|AZBEST|drugi w plebiscycie 2024
+2|CZEMÓ|pytanie z kreską nad o
+2|CZEMÓ|po co, memicznie
+2|BAMBIK|słaby w Fortnite
+2|BAMBIK|nie ma V-dolców
+2|BAMBIK|cienki gracz
+2|BAMBIK|noob po polsku
+2|DELULU|żyje w urojeniach
+2|DELULU|_ is the solulu
+2|DELULU|wierzy, że crush wróci
+2|GLAMUR|szyk i blask
+2|GLAMUR|elegancko, z ironią
+2|OPOROWO|na maksa
+2|OPOROWO|bardzo, mega
+2|RIZZ|talent do podrywu
+2|RIZZ|on ma _
+2|RIZZ|bajera zoomera
+2|RIZZ|urok osobisty
+2|RIZZLER|król podrywu
+2|WOMP|_ _ (smutna trąbka)
+2|YAPPING|gadanie bez końca
+2|YAPPING|paplanie, po ang.
+2|YAP|nawijać bez sensu
+2|FEIN|hit Travisa Scotta
+2|BAKA|głupek z anime
+2|BAKA|„oi oi oi _”
+2|REL|mam tak samo
+2|REL|też tak mam
+2|REL|Słowo Roku 2023
+2|REL|zgadzam się z memem
+2|BAZA|racja, szacun za odwagę
+2|BAZA|odważna opinia
+2|BAZA|przeciwieństwo cringe'u
+2|BAZOWANY|mówi, co myśli
+2|BRUH|załamka po ang.
+2|BRUH|brak mi słów
+2|DRILLOWIEC|słucha drillu
+2|DRILLOWIEC|dres Tech Fleece
+2|DRILL|mroczny rap z Chicago
+2|DRILL|nowsza siostra trapu
+2|GIT|spoko
+2|GIT|„_ majonez”
+2|IMO|moim zdaniem
+2|IMO|skrót przed opinią
+2|NPC|nudziarz z tłumu
+2|NPC|postać z tła
+2|ODKLEJKA|brak kontaktu z realem
+2|ODKLEJKA|ale masz _
+2|ODKLEJONY|żyje w swoim świecie
+2|ZGERYPAŁA|dziwna, pokręcona
+2|ESSA|okrzyk triumfu
+2|ESSA|Słowo Roku 2022
+2|ESSA|łatwizna i radość
+2|ESSA|„i _”
+2|ŚPIULKOLOT|wyrko
+2|ŚPIULKOLOT|Słowo Roku 2021
+2|ŚPIULKOLOT|tam kimasz
+2|TOZALEŻYZM|unikanie odpowiedzi
+2|TOZALEŻYZM|nagroda jury 2020
+2|ALTERNATYWKA|glany i kolorowe włosy
+2|ALTERNATYWKA|Słowo Roku 2019
+2|JESIENIARA|sweter, koc i herbata
+2|JESIENIARA|kocha październik
+2|JESIENIARA|fanka dyniowej latte
+2|ELUWINA|cześć
+2|ELUWINA|siema na wesoło
+2|DZBAN|głupek
+2|DZBAN|Słowo Roku 2018
+2|DZBAN|ale z ciebie _
+2|DZBANIARA|niemądra dziewczyna
+2|MASNY|nieźle, czyli tłuszczem
+2|PRESTIŻ|szpan, trzeci w 2018
+2|SZTOS|petarda
+2|SZTOS|Słowo Roku 2016
+2|SZTOS|mega dobre
+2|DWUDZIONEK|weekend
+2|DWUDZIONEK|sobota i niedziela
+2|XD|Słowo Roku 2017
+2|XD|iks de
+2|XD|śmiech z dwóch liter
+2|XD|kończy każde zdanie
+2|BEKA|niezła _
+2|BEKA|śmiechawa
+2|BEKA|kręcić _ z kogoś
+2|MASAKRA|o rany, tragedia
+2|OGARNĄĆ|_ się, zrozumieć
+2|LOL|rechot w trzech literach
+2|LOL|głośny śmiech, skrót
+2|CRINGE|żenada, po ang.
+2|CRINGE|ciarki wstydu
+2|KRINDŻ|żenua po polsku
+2|KRINDŻ|wstyd, aż skręca
+2|ŻENUA|wstyd i obciach
+2|ŻENUA|nawet nie żenada
+2|ŻAL|„_.pl”
+2|OBCIACH|siara, wiocha
+2|SIARA|wstyd na całego
+2|WIOCHA|obciach
+2|PRZYPAŁ|wpadka, kłopoty
+2|PRZYPAŁ|ale _, mama dzwoni
+2|WTOPA|kompromitacja
+2|FAIL|epicka porażka
+2|FAIL|epic _
+2|SUS|podejrzany
+2|SUS|jak impostor
+2|SUS|coś tu nie gra
+2|AMOGUS|memiczny kosmonauta
+2|IMPOSTOR|sabotuje w Among Us
+2|IMPOSTOR|jeden z załogi
+2|VENT|impostor w nim znika
+2|RED|zawsze podejrzany kolor
+2|CRUSH|obiekt westchnień
+2|CRUSH|ktoś, kto ci się podoba
+2|CRUSH|tajna sympatia
+2|SHIP|kibicować parze
+2|SHIPOWAĆ|życzyć im związku
+2|SIMP|lata za dziewczyną
+2|SIMP|zrobi dla niej wszystko
+2|SIMPOWAĆ|nadskakiwać
+2|FRIENDZONE|„lubię cię jak brata”
+2|GHOST|nie odpisuje
+2|GHOSTOWAĆ|milczeć na Messengerze
+2|FLEX|popisywanie się
+2|FLEX|szpan
+2|FLEX|weird _ but ok
+2|FLEXOWAĆ|chwalić się
+2|DRIP|drogie ciuchy, styl
+2|DRIP|ma _, markowy zestaw
+2|SWAG|styl sprzed ery dripu
+2|SWAG|Bieber w 2012
+2|OUTFIT|zestaw ciuchów
+2|FIT|ciuchy na dziś, skrót
+2|OOTD|dzisiejszy strój, skrót
+2|COOL|fajny
+2|LUZ|bez spiny
+2|LUZ|na _
+2|SPINA|nerwy, kłótnia
+2|SPINA|po co ta _
+2|CHILL|luz po ang.
+2|CHILL|_ guy
+2|CHILLOWAĆ|leżeć i nic nie robić
+2|RELAKS|pełen chill
+2|VIBE|klimat, nastrój
+2|VIBES|good _
+2|MOOD|ja dzisiaj
+2|MOOD|nastrój, po ang.
+2|FOMO|boję się, że mnie omija
+2|FOMO|scrolluję, bo coś stracę
+2|YOLO|żyje się raz
+2|SWEET|słit _ focia
+2|SŁIT|_ focia
+2|FOCIA|słit _
+2|SELFIE|zdjęcie z ręki
+2|SELFIE|samemu sobie, telefonem
+2|FOTA|wrzuć na insta
+2|INSTA|apka ze stories
+2|INSTA|tam wrzucasz foty
+2|IG|apka z rolkami, skrót
+2|FB|boomerska sieć
+2|FB|portal mamy, skrót
+2|TT|taneczna apka, skrót
+2|TIKTOK|krótkie filmiki
+2|TIKTOK|złodziej czasu z Chin
+2|TIKTOK|dom brainrotu
+2|SNAP|znika po sekundzie
+2|SNAP|żółty duszek
+2|SNAPCHAT|apka z duszkiem
+2|DISCORD|tam gadają gracze
+2|YT|filmiki, skrót
+2|YT|łapka w górę i sub
+2|YOUTUBER|nagrywa i żyje z reklam
+2|TIKTOKER|gwiazda krótkich filmów
+2|STREAMER|gada do czatu
+2|STREAMER|siedzi na Twitchu
+2|STREAM|nadawanie na żywo
+2|STREAM|leci na Twitchu
+2|STREAMOWAĆ|grać przed widzami
+2|LIVE|na żywo w apce
+2|TWITCH|fioletowa platforma
+2|KICK|zielony rywal Twitcha
+2|KAPPA|sarkazm z Twitcha
+2|KAPPA|szara twarz na czacie
+2|POG|zachwyt na czacie
+2|POGGERS|żaba w zachwycie
+2|KEKW|śmiejący się Hiszpan
+2|DONATE|kasa dla streamera
+2|DONEJT|wpłata dla streamera
+2|SUB|łapka i _
+2|SUBSKRYBUJ|„i kliknij dzwoneczek”
+2|DZWONECZEK|kliknij, po filmie
+2|LAJK|serduszko pod fotą
+2|LAJK|kciuk w górę
+2|LAJK|żebrać o _
+2|LAJKI|waluta Instagrama
+2|LAJKOWAĆ|dawać serduszka
+2|HEJTER|psuje humor w necie
+2|HEJTOWAĆ|jechać po kimś w sieci
+2|TROLL|prowokuje w komentarzach
+2|TROLL|nie karmić!
+2|TROLLING|wkręcanie ludzi dla beki
+2|TROLLFACE|uśmiech z memów 2010
+2|KOMENT|zostaw pod filmem
+2|KOM|wpis pod fotą, skrót
+2|POST|wrzuta na profil
+2|SPAM|sto razy to samo
+2|ROLKA|filmik na insta
+2|ROLKI|scrollujesz je nocą
+2|ROLKI|jeszcze jedna i śpię
+2|SCROLL|kciuk w dół ekranu
+2|SCROLL|doom _
+2|SCROLLOWAĆ|przewijać bez końca
+2|STORY|znika po 24 godzinach
+2|STORKA|relacja na insta
+2|RELACJA|na 24 godziny
+2|FILTR|psie uszy na twarzy
+2|HASZTAG|płotek
+2|HASHTAG|znaczek #
+2|TAG|oznaczenie znajomego
+2|PROFIL|twoja strona w apce
+2|KONTO|ma je każdy na insta
+2|FAKE|ściema, podróba
+2|FAKE|_ news
+2|FEJK|lipne konto
+2|LIPA|słabizna, ściema
+2|VIRAL|udostępniają go miliony
+2|CHALLENGE|Ice Bucket _
+2|INBA|drama w necie
+2|INBA|awantura o nic
+2|DRAMA|kłótnia influencerów
+2|DRAMA|weź popcorn i czytaj
+2|DRAMY|żyje z nich Pudelek
+2|DISS|nawijka przeciw komuś
+2|BEEF|konflikt raperów
+2|INFLUENCER|reklamuje wszystko
+2|INFLU|z kodem rabatowym
+2|COLLAB|wspólny film, po ang.
+2|UNBOXING|rozpakowywanie na filmie
+2|VLOG|dzień z życia, film
+2|STAN|superfan z hitu Eminema
+2|IDOL|plakat nad łóżkiem
+2|BAN|blokada na serwerze
+2|BAN|za toksyka
+2|BAN|permanentny _
+2|MUTE|wyciszenie na czacie
+2|BLOK|za głupi komentarz
+2|ADMIN|daje bany
+2|MOD|pilnuje czatu
+2|BOT|sztuczny gracz
+2|BOT|gra tak źle, że chyba _
+2|GRUPKA|klasa na Messengerze
+2|PV|napisz na _
+2|DM|slide into the _s
+2|PRIV|na _, nie przy ludziach
+2|MSG|wiadomość, skrót
+2|SMS|boomer go wysyła
+2|EMOTKA|buźka
+2|EMOTKA|dwukropek i nawias
+2|EMOJI|płacze ze śmiechu
+2|EMOJI|bakłażan, brzoskwinia
+2|GIF|ruszający się mem
+2|GIF|kłótnia o wymowę: _
+2|NAKLEJKA|wysyłana zamiast słów
+2|MEM|kot z podpisem
+2|MEM|czarny humor w JPG
+2|MEMY|kolekcja w telefonie
+2|MEMY|wysyłasz je o trzeciej
+2|MEMIARZ|robi śmieszne obrazki
+2|MEMICZNY|aż prosi się o podpis
+2|DANK|_ memes
+2|KOTEŁ|Mruczek po memowemu
+2|PIESEŁ|Doge po polsku
+2|PIESEŁ|wow, such dog
+2|DOGE|shiba z memów
+2|DOGE|much wow
+2|DOGE|wow i Comic Sans
+2|DOGE|memowa kryptowaluta
+2|SHIBA|rasa Doge'a
+2|SHIBA|_ inu
+2|CHEEMS|shiba od „bonk”
+2|BONK|pałką, do paki za żart
+2|PEPE|smutna zielona żaba
+2|PEPE|żaba z memów
+2|ŻABA|Pepe
+2|WOJAK|łysa twarz z memów
+2|WOJAK|„feels guy”
+2|GIGACHAD|szczęka jak z marmuru
+2|ALFA|samiec, lider stada
+2|BETA|niżej niż alfa
+2|KAREN|„proszę z kierownikiem!”
+2|KAREN|roszczeniowa z grzywką
+2|BOOMER|„OK, _”
+2|BOOMER|nie rozumie memów
+2|BOOMER|drukuje maile
+2|ZOOMER|pokolenie Z
+2|ZETKA|po milenialsie
+2|MILENIALS|memy z 2012, rurki
+2|DOOMER|wojak z papierosem
+2|INCEL|nienawidzi, bo samotny
+2|JANUSZ|mąż Grażyny
+2|JANUSZ|_ biznesu
+2|JANUSZ|wąsy i reklamówka
+2|GRAŻYNA|żona Janusza
+2|GRAŻYNA|poluje na promocje
+2|HALYNA|„_, wracaj do auta!”
+2|SEBA|ortalion i łańcuch
+2|SEBA|chłopak Karyny
+2|SEBIX|dres spod bloku
+2|KARYNA|dziewczyna Seby
+2|KARYNA|solara i tipsy
+2|BRAJANEK|syn Karyny
+2|DŻESIKA|siostra Brajanka
+2|MIREK|„Niemiec płakał”
+2|NOSACZ|małpa jak typowy Polak
+2|NOSACZ|_ sundajski
+2|NOSACZ|Janusz wśród małp
+2|PASEK|biały z czarnym napisem
+2|PASSAT|marzenie Janusza
+2|PASSAT|„igła, Niemiec jeździł”
+2|SOMSIAD|zza płota, memicznie
+2|GUROM|Polska _
+2|POLSKA|_ gurom
+2|MADKA|„dej, mam horom curke”
+2|MADKA|roszczeniowa z internetu
+2|BOMBELEK|synek madki
+2|BOMBELKI|dzieci madki
+2|HORY|„dej, mam _ dziecko”
+2|DEJ|madka: „_ za darmo”
+2|KASZOJAD|dziecko, złośliwie
+2|JANUSZEX|firma bez umów
+2|KIEROWNIK|„_, daj dwa złote”
+2|ŻUBR|_ stoi, las się kłania
+2|BÓBR|hit sieci z 2023
+2|BÓBR|„ja go widzę!”
+2|KAPIBARA|najbardziej chill gryzoń
+2|KAPIBARA|„OK I pull up”
+2|SZOP|miejska panda z memów
+2|OPOS|krzyczy w memach
+2|GĘŚ|psoci w grze Untitled
+2|KOT|król internetu
+2|KOT|stoi na lodówce
+2|KOTY|rządzą internetem
+2|GRUMPY|_ Cat
+2|NYAN|_ Cat z tęczą
+2|KEYBOARD|_ Cat, gra na klawiszach
+2|CHUNGUS|Big _
+2|HARAMBE|goryl z memów 2016
+2|SHREK|ogr i memiczny bóg
+2|SHREK|„to moje bagno!”
+2|OGR|ma warstwy
+2|BAGNO|„precz z mojego _!”
+2|OSIOŁ|„daleko jeszcze?”
+2|MINIONEK|mem ulubiony cioć
+2|MINIONEK|żółty, gada bananowo
+2|SPONGEBOB|mem dRwIąCy z kOgOś
+2|PATRYK|rozgwiazda z memów
+2|SKALMAR|każdy z nas w pracy
+2|DRAKE|mem: nie chcę – chcę
+2|DRAKE|to nie, ale to tak
+2|RICKROLL|link do Astleya
+2|RICK|_ Astley, kawał z linkiem
+2|ASTLEY|Never Gonna Give You Up
+2|STONKS|akcje rosną, mem
+2|STONKS|garnitur i strzałka
+2|HERBATKA|Kermit popija
+2|PIES|pije kawę w pożarze
+2|OHIO|only in _
+2|OHIO|dziwny stan z memów
+2|FANUM|_ tax, kradzież frytek
+2|LABUBU|zębaty potworek na torbę
+2|LABUBU|breloczek z uszami
+2|POPMART|firma od Labubu
+2|DUBAJ|czekolada z pistacją
+2|PISTACJA|w dubajskiej czekoladzie
+2|KUNAFA|chrupie w czekoladzie
+2|MATCHA|zielona latte zetek
+2|LATTE|dyniowa na jesień
+2|BUBBLE|_ tea
+2|MONSTER|energetyk z pazurem
+2|ENERGOL|śniadanie gracza
+2|ENERGOL|od 18 lat w sklepie
+2|EKIPA|lody z kolejkami w 2021
+2|SAHUR|tung tung tung _
+2|TUNG|trzy razy i sahur
+2|TRALALERO|rekin w sneakersach
+2|TRALALERO|_ tralala
+2|BOMBARDIRO|krokodyl samolot
+2|CROCODILO|Bombardiro _
+2|BALLERINA|_ Cappuccina
+2|CAPPUCCINA|Ballerina z głową kawy
+2|REKIN|Tralalero w butach Nike
+2|SNEAKERSY|ma je rekin z memów
+2|MOO|_ Deng, hipcio z Tajlandii
+2|DENG|hipopotamka Moo _
+2|HIPCIO|Moo Deng
+2|SIX|_ seven
+2|SEVEN|six _
+2|SZEŚĆ|pierwsza cyfra mema 67
+2|SIEDEM|druga cyfra mema 67
+2|NOOB|zielony w grze
+2|NOOB|żółtodziób
+2|PRO|gracz zawodowy
+2|GG|dobra gra, na czacie
+2|GG|pisze się po meczu
+2|EZ|łatwizna, na czacie
+2|EZ|wredne po wygranej
+2|AFK|odszedł od klawiatury
+2|AFK|poszedł po pizzę
+2|GLHF|powodzenia i miłej gry
+2|WP|dobrze zagrane, skrót
+2|GGWP|uprzejmie po meczu
+2|HP|ile życia zostało
+2|EXP|nabijasz go w grze
+2|LVL|poziom, skrót
+2|LEVEL|wyższy po expieniu
+2|LAG|„to nie ja, to _”
+2|LAG|przez słaby internet
+2|LAGI|wymówka gracza
+2|PING|im niższy, tym lepiej
+2|RAGE|_ quit
+2|QUIT|rage _
+2|TOKSYK|wyzywa drużynę
+2|TRYHARD|za bardzo się stara
+2|SWEAT|gra, jakby o życie
+2|CAMPER|siedzi w krzaku
+2|KAMPIĆ|czaić się w kącie
+2|LOOT|fanty z gry
+2|LOOT|ze skrzyni
+2|SKIN|wygląd postaci
+2|SKIN|płacisz, a nic nie daje
+2|SKINY|kupowane za V-dolce
+2|NERF|osłabienie postaci
+2|OP|za mocny, skrót
+2|BOSS|ostatni w lochu
+2|QUEST|zadanie w grze
+2|SPEEDRUN|przejść grę na czas
+2|SAVE|zanim wejdziesz do bossa
+2|RESPAWN|powrót po śmierci
+2|RESP|miejsce odrodzenia
+2|SQUAD|czwórka w Fortnite
+2|DUO|dwójka w rankedach
+2|SOLO|bez drużyny
+2|CARRY|ciągnie drużynę
+2|FEEDER|daje się zabijać
+2|MINECRAFT|klocki i creepery
+2|STEVE|bohater Minecrafta
+2|DIAXY|cenne w Minecrafcie
+2|KILOF|narzędzie Steve'a
+2|OBBY|parkour w Robloxie
+2|ROBUXY|waluta z Robloxa
+2|VDOLCE|waluta z Fortnite
+2|CS|bomba na B, skrót
+2|RUSH|_ B, no stop
+2|CAP|no _, serio
+2|CAP|kłamstwo, po ang.
+2|NOCAP|bez ściemy
+2|IDK|nie wiem, skrót
+2|IDC|wisi mi to, skrót
+2|NVM|nieważne, skrót
+2|TBH|szczerze mówiąc, skrót
+2|NGL|nie będę kłamać, skrót
+2|OMG|o mój Boże, skrót
+2|WTF|co do licha, skrót
+2|BTW|przy okazji, skrót
+2|LMAO|mocniej niż lol
+2|ROFL|tarzam się ze śmiechu
+2|THX|dzięki, skrót
+2|PLS|proszę, skrót
+2|PLIS|proszę, po polskiemu
+2|SORKI|przepraszam na luzie
+2|SRY|przepraszam, skrót
+2|ILY|kocham cię, skrót
+2|BESTIE|najlepsza psiapsi
+2|PSIAPSI|najlepsza koleżanka
+2|PSIAPSIÓŁA|najlepsza kumpela
+2|BAE|ukochana osoba, po ang.
+2|BBY|kochanie, skrót
+2|SMH|kręcę głową, skrót
+2|IRL|w realu, skrót
+2|REAL|spotkać się w _u
+2|FYP|strona „dla ciebie”
+2|POV|z czyjej perspektywy
+2|POV|początek opisu TikToka
+2|GRWM|maluję się i gadam
+2|ASMR|szeptanie do mikrofonu
+2|AMA|pytajcie o wszystko
+2|RIP|ktoś poległ, skrót
+2|F|wciśnij, by oddać hołd
+2|F|na czacie po porażce
+2|L|porażka jedną literą
+2|L|take the _
+2|W|wygrana jedną literą
+2|W|_ rizz
+2|K|chłodna zgoda w czacie
+2|NO|„_ cap”
+2|OG|stary wyjadacz, skrót
+2|MID|takie sobie, przeciętne
+2|MEH|ani grzeje, ani ziębi
+2|BASED|odważny pogląd, po ang.
+2|FIRE|ogień, czyli super
+2|OGIEŃ|sztos
+2|OGIEŃ|ale _!
+2|LIT|super impreza, po ang.
+2|DOPE|super, po ang.
+2|SICK|chory, czyli super
+2|SAVAGE|brutalnie szczery
+2|SASSY|pyskata z klasą
+2|QUEEN|slay, _!
+2|KRÓLOWA|„slay, _!”
+2|KING|podnieś koronę, _
+2|DIVA|gwiazdorzy
+2|BESTIA|niezły kozak
+2|KOZAK|wymiatacz
+2|KOZAK|ale _!
+2|KOZACKI|super
+2|PRZEKOZAK|mistrz nad mistrzami
+2|WYMIATAĆ|być najlepszym
+2|MISTRZ|szacun, jesteś _
+2|MEGA|bardzo
+2|MEGA|_ dobre
+2|GIGA|bardziej niż mega
+2|ULTRA|bardziej niż giga
+2|ZAJAWKA|pasja
+2|ZAJAWKA|łapać _ę
+2|ZAJARANY|mega nakręcony
+2|HYPE|szum wokół premiery
+2|HAJP|wszyscy o tym gadają
+2|ZIOM|brat z osiedla
+2|ZIOMEK|kumpel spod bloku
+2|MORDO|„siema, _”
+2|MORDECZKA|kumpel, czule
+2|BYKU|„siema, _!”
+2|WARIAT|„co tam, _?”
+2|WARIACIE|do kumpla na luzie
+2|KOLEŻKA|ziomek
+2|TYP|jakiś koleś
+2|TYPIARA|jakaś dziewczyna
+2|TYPEK|podejrzany koleś
+2|LASKA|ładna dziewczyna
+2|ŚWIR|ale z ciebie _
+2|LAMUS|cienias
+2|CIENIAS|słabeusz
+2|FRAJER|dał się naciąć
+2|LESZCZ|lamus
+2|LESZCZ|nie bądź _
+2|PRZEGRYW|nic mu nie wychodzi
+2|WYGRYW|wszystko mu się udaje
+2|PIWNICZAK|nie wychodzi z domu
+2|NOLIFE|tylko komputer
+2|NOLIFIĆ|grać całą dobę
+2|NERD|kujon, po ang.
+2|KUJON|szóstka z kartkówki
+2|RYJEK|uczy się na blachę
+2|WKUWAĆ|noc przed sprawdzianem
+2|SPRAWDZIAN|„zapomniałem, że dziś _”
+2|LUFA|jedynka
+2|GAŁA|jedynka
+2|BANIA|jedynka
+2|BANIA|mocna _, zabawa
+2|KAPA|jedynka, dawniej
+2|LACZEK|laska, po śląsku
+2|UWAGA|wpis w Librusie
+2|LIBRUS|rodzice widzą oceny
+2|SZKOŁA|buda
+2|WAGARY|zamiast lekcji
+2|ZWOLNIENIE|z wuefu
+2|WF|strój w domu
+2|WUEFISTA|„macie piłkę, grajcie”
+2|MATMA|delta i pierwiastki
+2|MATEMATYKA|królowa nauk i dramat
+2|BIOLA|lekcja o pantofelku
+2|HISTA|lekcja z datami
+2|CHEMA|lekcja z probówką
+2|GEGRA|lekcja z mapą
+2|INFA|lekcja przy kompie
+2|ANGOL|lekcja z present perfect
+2|NIEMIEC|lekcja z der, die, das
+2|RELA|lekcja z księdzem
+2|FIZA|lekcja o sile
+2|DYRO|rządzi w szkole
+2|PSORKA|nauczycielka
+2|PSOR|nauczyciel
+2|WYCHA|uczy i prowadzi klasę
+2|ŚCIĄGA|w rękawie na klasówce
+2|ŚCIĄGAĆ|zerkać do kolegi
+2|MATURA|piszesz ją w maju
+2|OSIEMNASTKA|impreza z dowodem
+2|DOMÓWKA|starzy wyjechali
+2|MELANŻ|gruba impreza
+2|BALET|całonocna impreza
+2|BALETY|nocne imprezy
+2|KAC|dzień po melanżu
+2|ZGON|odpadł z imprezy
+2|BIFOR|przed klubem
+2|STARZY|rodzice
+2|STARA|matka
+2|STARY|ojciec
+2|STARY|„_, nie uwierzysz”
+2|MŁODY|brat, lat dziesięć
+2|SIORA|rodzeństwo płci żeńskiej
+2|BRACHU|do kumpla
+2|CHATA|wolna _
+2|KWADRAT|mieszkanie
+2|MIASTO|idziemy na _
+2|GALERIA|tam siedzi młodzież
+2|ŻABKA|hot dog i energol
+2|HOTDOG|z Żabki po imprezie
+2|KEBS|po imprezie, na ostro
+2|KEBAB|mieszany z ostrym
+2|MAK|nuggetsy i cola
+2|FRYTKI|do tego?
+2|SZAMA|jedzenie
+2|SZAMAĆ|jeść
+2|WSZAMAĆ|zjeść
+2|PAPU|jedzonko
+2|PIZZA|z ananasem: wojna
+2|ANANAS|kłótnia o pizzę
+2|KIMAĆ|spać
+2|KOJO|wyrko
+2|WYRKO|śpiulkolot
+2|DRZEMKA|jeszcze pięć minut
+2|BUDZIK|dziesięć, co minutę
+2|HAJS|kasa
+2|SIANO|kasa
+2|KASA|hajs
+2|KWIT|pieniądze
+2|FLOTA|pieniądze
+2|PLN|hajs, oficjalnie
+2|DYCHA|pożycz _
+2|STÓWA|od babci
+2|BLIK|sześć cyfr od starych
+2|BLIK|„wyślij mi _a”
+2|FURY|i hajs
+2|BEMKA|driftuje na rondzie
+2|HULAJKA|e-_, pojazd
+2|HULAJNOGA|leży w poprzek chodnika
+2|DESKA|robisz na niej kickflipa
+2|ROWER|nie Kukirin
+2|DRES|trzy paski
+2|ORTALION|szeleści na osiedlu
+2|OSIEDLE|bloki i ławka
+2|ŁAWKA|przed blokiem
+2|BLUZA|oversize z kapturem
+2|BAGGY|szerokie jeansy
+2|CROCSY|dziurawe chodaki
+2|JORDANY|buty na drip
+2|AIRMAXY|buty z bąblem
+2|TRAP|rap z 808
+2|RAP|gatunek Maty
+2|RAP|rymy na bicie
+2|RAPER|nawija
+2|BIT|podkład
+2|BARSY|linijki rapera
+2|FEAT|gościnny utwór
+2|NUTA|ale _, puść głośniej
+2|NUTKA|kawałek
+2|BANGER|hit, który kopie
+2|BENGER|hit, po polsku
+2|HIT|leci wszędzie
+2|PLAYLISTA|na Spotify
+2|SPOTIFY|podsumowuje twój rok
+2|WRAPPED|grudniowe Spotify
+2|KPOP|BTS i Blackpink
+2|BTS|siedmiu z Korei
+2|ANIME|Naruto
+2|ANIME|ogląda je otaku
+2|MANGA|od tyłu do przodu
+2|OTAKU|mangozjeb grzeczniej
+2|WAIFU|żona z anime
+2|NARUTO|biegnie z rękami w tył
+2|SENPAI|notice me, _
+2|UWU|słodka minka liter
+2|OWO|zdziwiona minka liter
+2|KAWAII|słodkie po japońsku
+2|COSPLAY|przebranie za postać
+2|EMO|grzywka na oko
+2|GOTKA|cała na czarno
+2|DARK|_ academia
+2|COTTAGECORE|chatka i lniana sukienka
+2|COQUETTE|kokardki wszędzie
+2|ESTHETIC|pinterestowy look
+2|BRAT|zielone lato 2024
+2|CHARLI|_ XCX od brata
+2|DEMURE|very mindful, very _
+2|MINDFUL|very _, very demure
+2|GIRLBOSS|szefowa z TikToka
+2|SOLARA|brąz Karyny
+2|TIPSY|długie na paznokciach
+2|PAZNY|robione na czwartek
+2|GLOW|_ up, przemiana
+2|GLOWUP|ładniejszy po latach
+2|UP|glow _
+2|LOOK|daj _
+2|LOOKSMAXXING|walka o szczękę
+2|MEWING|język na podniebienie
+2|MOGGING|przebija cię wyglądem
+2|MAXXING|robienie czegoś na maksa
+2|SIŁKA|tam robisz klatę
+2|GAINS|przyrost mięśni
+2|KOKS|wielki z siłki
+2|BARK|dzień na klacie
+2|BICEPS|napina na fotce
+2|REDFLAG|ucieczka z randki
+2|FLAG|red _
+2|GREEN|_ flag
+2|TOXIC|związek do ucieczki
+2|EX|„napisać? nie pisz!”
+2|TINDER|w prawo, w lewo
+2|SWIPE|palcem w prawo
+2|BADOO|dziadek Tindera
+2|TALKING|_ stage
+2|CUTE|słodkie
+2|SŁODZIAK|uroczy
+2|UROCZY|cute
+2|AWKWARD|niezręcznie
+2|RANDOM|przypadkowy typ
+2|RANDOMOWY|przypadkowy
+2|LEGIT|prawdziwe, nie podróba
+2|LEGITNY|uczciwy
+2|SERIO|naprawdę
+2|SPK|spoko, skrót
+2|NMZC|nie ma za co
+2|NWM|nie wiem, po polsku
+2|NP|nie ma problemu, skrót
+2|ZW|zaraz wracam, z GG
+2|JJ|już jestem, z GG
+2|NARA|i tyle mnie widzieli
+2|NARKA|pa
+2|SIEMA|hej
+2|SIEMANO|cześć, ziomki
+2|SIEMKA|hejka
+2|ELO|siema
+2|ELO|trzy dwa zero
+2|ELKO|cześć
+2|JOŁ|cześć rapera
+2|YO|cześć rapera
+2|POZDRO|pa, wszystkiego dobrego
+2|POZDRO|_ z fartem
+2|FART|pozdro z _em
+2|WBIJAĆ|na chatę
+2|WBIJAJ|przychodź!
+2|SPADAĆ|idź stąd
+2|SPADAJ|idź stąd
+2|SPADÓWA|idź stąd
+2|SPIERNICZAĆ|wiać
+2|NAWIJKA|gadka rapera
+2|KMINIĆ|myśleć, rozumieć
+2|CZAIĆ|rozumieć
+2|CZAISZ|rozumiesz?
+2|KUMAĆ|rozumieć
+2|KUMASZ|rozumiesz?
+2|JARAĆ|_ się czymś
+2|WKRĘTKA|żart z kogoś
+2|WKRĘCAĆ|robić w konia
+2|ŚCIEMA|lipa
+2|BAJERA|gadka na podryw
+2|BAJER|fajna rzecz
+2|PODBIJAĆ|podrywać
+2|SPAMOWAĆ|zasypać czat
+2|PROPSY|brawa i uznanie
+2|PROPSOWAĆ|chwalić
+2|GZ|gratki, skrót
+2|GRATKI|brawo
+2|SKILL|umiejętność
+2|SKILLE|ma je pro
+2|EPICKI|niesamowity
+2|EPIC|_ fail
+2|CRAZY|szalone
+2|WTOPIĆ|dać plamę
+2|ODPAŁ|dziwna akcja
+2|ODPAŁY|głupie akcje
+2|FAZA|mieć _ę na coś
+2|BANAN|bogate dziecko
+2|BANAN|przyklejony taśmą
+2|BANANOWIEC|bogaty dzieciak
+2|SNOB|patrzy z góry
+2|GNIĆ|leżeć cały dzień
+2|GNIJE|cały dzień w łóżku
+2|NUDA|na lekcji
+2|SEN|idę w _, nie na lekcje
+2|FON|telefon
+2|TEL|komórka
+2|ROZKMINIAĆ|myśleć nocą
+2|ODJANIEPAWLA|co się tu _
+2|LATAĆ|_ za kimś
+2|GROW|_ a garden w Robloxie
+2|BRAINROTY|kradniesz je w Robloxie
+2|STEAL|_ a Brainrot
+2|FFS|ileż można, skrót
+2|SUSSY|_ baka
+2|KEK|lol z WoW-a
+2|COPE|nie umie przegrać
+2|SEETHE|cope and _
+2|RATIO|więcej lajków niż ty
+2|TEA|ploteczki, po ang.
+2|SPILL|_ the tea
+2|TYPOWY|_ Janusz
+2|AI|wymyśliło Tralalero
+2|GPT|odrobi zadanie
+2|CZAT|_ GPT
+2|CHAT|_ is this real?
+2|PROMPT|wpisz, a AI zrobi
+2|DEEPFAKE|podrobiona twarz
+2|NET|bez niego nuda
+2|WIFI|„jakie jest hasło do _?”
+2|NEO|internet w 2004
+2|GIMB|uczeń sprzed 2017
+2|GIMBAZA|memy 2012, gimnazjum
+2|KWEJK|memy z 2010
+2|DEMOTYWATOR|czarna ramka z tekstem
+2|DEMOTY|czarne ramki z tekstem
+2|JOEMONSTER|stary serwis z żartami
+2|WYKOP|mirko i heheszki
+2|MIREK|użytkownik Wykopu
+2|HEHESZKI|dla beki
+2|HEHE|śmiech bez śmiechu
+2|HAHA|śmiech wujka
+2|PASTA|„Mój stary to fanatyk”
+2|FANATYK|wędkarstwa, stary
+2|COPYPASTA|tekst do wklejania
+2|WUJEK|dowcip na weselu
+2|KORPO|memy o asapie
+2|ASAP|na wczoraj, skrót
+2|MAMBA|w plecaku podstawówki
+2|BROKUŁ|loki nad gołymi bokami
+2|WOMP|dwa razy: „no i co?”
+2|NPC|nie myśli samodzielnie
+2|CRINGE|tata tańczy na TikToku
+2|DC|serwery graczy, skrót
+2|HEJTER|nic mu się nie podoba
+2|TREND|wszyscy to teraz tańczą
+2|CHAD|kwadratowa szczęka
+2|KERMIT|pije herbatkę w memie
+2|FINE|„This is _”, pożar
+2|CREEPER|zielony, syczy i wybucha
+2|ROBLOX|kanciaste ludki i gry
+2|ASMR|chrupanie do mikrofonu
+2|STUDNIÓWKA|polonez przed maturą
+2|KAPTUR|na głowie całą lekcję
+2|JPRDL|załamka z pięciu liter
+2|ROZKMINA|o sensie życia w nocy
+2|SRAJFON|jabłko, złośliwie
+2|AZBEST|rakotwórczy, z memów
+2|WARZYWNIAK|brokuły na ławce
+2|VIBE|łapać dobry _

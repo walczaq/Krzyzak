@@ -1,0 +1,27 @@
+@ Młodzieżowe słowa i memy
+# Kategoria mieszana (linia „~”): hasła z tematu wchodzą na planszę pierwsze, resztę wypełniają zwykłe hasła. Nie obowiązuje jej próg 3000 par.
+~
+=! Młodzieżowe słowa i memy
+DAR|_ Młodzieży
+SLANG|mowa młodzieży
+GIT|w porządku (slang)
+HAJS|kasa (slang)
+KIMA|drzemka (slang)
+ZIOM|kumpel (slang)
+NARA|cześć, na razie (slang)
+BRO|brat w slangu
+ELO|młodzieżowe cześć
+BEKA|śmiech (slang)
+CZAD|super (slang)
+XD|haha w SMS-ie
+XD|śmiech nastolatka
+XD|śmiech w czacie
+NPC|postać niezależna (gry)
+FOMO|lęk, że coś nas omija
+LOL|haha
+LOL|beka w internecie
+LOL|śmiech w sieci
+SUS|podejrzany w Among Us
+CRINGE|zażenowanie
+SZTOS|rewelacja
+NPC|zleca ci misję w grze
