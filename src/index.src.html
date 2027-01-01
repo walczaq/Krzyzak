@@ -290,13 +290,13 @@ h4{margin:14px 0 6px;font-size:17px}
       <div class="lbl">Ile osób gra</div>
       <div class="seg s2" id="grSeg">
         <button type="button" data-v="0">We dwoje<small>zaczynasz od razu</small></button>
-        <button type="button" data-v="1">3 do 6 osób<small>grupa, każdy na swoim</small></button>
+        <button type="button" data-v="1">3 do 6 osób<small>grupa, na żywo</small></button>
       </div>
-      <div class="lbl">Tempo</div>
+      <div id="rtBox"><div class="lbl">Tempo</div>
       <div class="seg s2" id="rtSeg">
         <button type="button" data-v="0">Turowe<small>na zmianę</small></button>
         <button type="button" data-v="1">Na żywo<small>jednocześnie</small></button>
-      </div>
+      </div></div>
       <div class="lbl">Gra</div>
       <div class="seg s2" id="coSeg">
         <button type="button" data-v="0">Przeciwko sobie<small>wygrywa lepszy</small></button>
@@ -557,7 +557,8 @@ function ownSheet(after) {
   };
   list();
 }
-const sel = () => ({ th: me.th, lv: me.lv, tc: me.tc, co: me.rt && me.tm ? 1 : 0, cl: me.cl, zm: me.zm, rt: me.rt, tm: me.tm, ad: me.ad });
+const rtOn = () => (me.gr ? 1 : me.rt); // a group always plays live: with 3 to 6 people turns take too long (Filip, 2027-01-01)
+const sel = () => ({ th: me.th, lv: me.lv, tc: me.tc, co: rtOn() && me.tm ? 1 : 0, cl: me.cl, zm: me.zm, rt: rtOn(), tm: me.tm, ad: me.ad });
 // a stored choice from before the split into tempo and team: co meant live and together
 const rtOf = c => (c && c.rt != null ? (c.rt ? 1 : 0) : c && c.co ? 1 : 0);
 const tmOf = c => (c && c.tm != null ? (c.tm ? 1 : 0) : c && c.co ? 1 : 0);
@@ -610,7 +611,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <h4>Gra na żywo</h4><ul>
 <li>Utwórz grę i wyślij link raz. Druga osoba otwiera go w przeglądarce telefonu, bez konta i instalacji.</li>
 <li>Ruchy przesyła własny serwer gry. Pokój pamięta grę przez około 12 godzin na serwerze, a Wasze telefony dłużej: gdy ktoś otworzy grę, telefon odświeży stan.</li>
-<li><b>3 do 6 osób:</b> wybierz to na ekranie startowym i załóż grupę. Wysyłasz jeden link, każdy wpisuje imię, a gdy są wszyscy, zaczynasz. Działają wszystkie tryby: turowe i na żywo, razem i przeciwko sobie. W Razem na żywo wspólnych kafelków jest 8 (3 i 4 osoby) albo 10 (5 i 6 osób). Gdy ktoś zniknie, w menu ⋯ <b>Ludzie w grupie</b> możesz pominąć jego ruch albo usunąć go z gry: punkty mu zostają, kafelki wracają do worka. W grze z zegarem, komu skończy się czas, ten odpada, a reszta gra dalej.</li>
+<li><b>3 do 6 osób:</b> wybierz to na ekranie startowym i załóż grupę. Wysyłasz jeden link, każdy wpisuje imię, a gdy są wszyscy, zaczynasz. Grupa gra tylko na żywo: razem albo przeciwko sobie. W Razem wspólnych kafelków jest 8 (3 i 4 osoby) albo 10 (5 i 6 osób). Gdy ktoś zniknie, w menu ⋯ <b>Ludzie w grupie</b> możesz usunąć go z gry: punkty mu zostają, a jego kafelki wracają do worka.</li>
 <li>W jednym pokoju możecie rozegrać dowolnie wiele gier: po końcu wybierz <b>Nowa gra</b>.</li>
 <li>Ruch drugiej osoby słychać i widać od razu (na Androidzie także wibracja). W menu ⋯ możesz wyłączyć dźwięk albo włączyć powiadomienia, gdy gra jest w tle (Android i komputer; na iPhonie tylko po dodaniu gry do ekranu początkowego).</li></ul>`;
 $('helpBtn').onclick = () => openSheet('Zasady', HELP);
@@ -775,12 +776,13 @@ function renderLobby() {
   $('sizeNote').hidden = !(thSel && me.size[0] === 'G'); $('sizeNote').textContent = G_MSG;
   $('themeSeg').innerHTML = choiceButtons(me);
   const thOn = !!themeOf(me.th);
+  me.co = rtOn() && me.tm ? 1 : 0;
   const mix = isMix(me.th);
   $('lvlBox').hidden = !!me.co || mix; $('thNote').hidden = !(thOn && me.co) && !mix;
   $('thNote').textContent = mix ? MIX_TXT : 'W kategorii wszystkie hasła są na poziomie ultra.';
   $('lvlLbl').textContent = thOn ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom';
-  me.co = me.rt && me.tm ? 1 : 0;
-  $('sizeBox').hidden = !!me.co; $('ladBox').hidden = !me.co; $('zmBox').hidden = !!me.rt;
+  $('rtBox').hidden = !!me.gr;
+  $('sizeBox').hidden = !!me.co; $('ladBox').hidden = !me.co; $('zmBox').hidden = !!rtOn();
   for (const b of $('zmSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.zm));
   $('ownBox').hidden = thOn;
   { const n = ownList().length; for (const b of $('ownSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === (n ? me.own : 0)));
@@ -798,7 +800,7 @@ function renderLobby() {
   $('duoBtn').textContent = me.gr ? 'Załóż grupę' : 'Zagraj z kimś';
   $('duoNote').textContent = me.gr ? 'Dostaniesz jeden link dla wszystkich. Zaczynasz grę, gdy każdy dołączy. Te same osoby mogą potem grać kolejne gry bez nowego linku.' : 'Dostaniesz link do pokoju. Wyślij go raz, np. na Instagramie. Potem każdy ruch pojawia się u drugiej osoby od razu.';
   for (const b of $('rtSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.rt));
-  $('tcLbl').textContent = me.rt ? 'Czas na całą grę (wspólny zegar)' : 'Czas na grę (każdy gracz)';
+  $('tcLbl').textContent = rtOn() ? 'Czas na całą grę (wspólny zegar)' : 'Czas na grę (każdy gracz)';
   if (document.activeElement !== $('meName')) $('meName').value = me.name;
   const items = [];
   const solo = store.solo();
@@ -849,7 +851,7 @@ $('lvlSeg').onclick = e => {
   me.lv = v; LS.set('krzk3:lv', String(me.lv)); renderLobby();
 };
 $('tcSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.tc = +b.dataset.v; LS.set('krzk3:tc', String(me.tc)); renderLobby(); };
-const setMode = () => { me.co = me.rt && me.tm ? 1 : 0; LS.set('krzk3:co', String(me.co)); LS.set('krzk3:rt', String(me.rt)); LS.set('krzk3:tm', String(me.tm)); renderLobby(); };
+const setMode = () => { me.co = rtOn() && me.tm ? 1 : 0; LS.set('krzk3:co', String(me.co)); LS.set('krzk3:rt', String(me.rt)); LS.set('krzk3:tm', String(me.tm)); renderLobby(); };
 $('coSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.tm = +b.dataset.v ? 1 : 0; setMode(); };
 $('rtSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.rt = +b.dataset.v ? 1 : 0; setMode(); };
 $('zmBox').addEventListener('click', e => { if (e.target.closest('[data-zmhelp]')) openSheet('Końcówka ze zmyłkami', ZM_HELP); });
@@ -1046,6 +1048,7 @@ function groupGame(c, size) { // a new game with everybody who is in the group n
   return { np, size, mem };
 }
 async function startGroupGame(c, size) {
+  c = { ...c, rt: 1, tm: tmOf(c), co: tmOf(c), cl: c.cl || me.cl, zm: 0 }; // always live
   const g0 = groupGame(c, size); if (!g0) return;
   const rid = G.rid, prev = (store.room(rid) || {}).first, first = G.def ? (orv(prev, 0) + 1) % g0.np : 0;
   const def = await makeDef(g0.np, first, g0.mem.map(m => m[1]), g0.size, c);
@@ -2360,7 +2363,7 @@ function showResults() {
 function newRoomSheet() {
   if (!canStart()) return;
   const rc = (store.room(G.rid) || {}).c || {};
-  const rt0 = G.def ? (G.def.sim ? 1 : 0) : rtOf(rc), tm0 = G.def ? (G.def.co === 1 ? 1 : 0) : tmOf(rc);
+  const rt0 = G.gr ? 1 : G.def ? (G.def.sim ? 1 : 0) : rtOf(rc), tm0 = G.def ? (G.def.co === 1 ? 1 : 0) : tmOf(rc);
   const c = { th: themeOf(rc.th) ? rc.th : '', lv: rc.lv || me.lv, tc: TCS.includes(rc.tc) ? rc.tc : 0, co: rt0 && tm0 ? 1 : 0, rt: rt0, tm: tm0,
     cl: Math.max(1, Math.min(coTop(), rc.cl || (G.def ? ladderOf(G.def.lay) : 0) || me.cl)), zm: G.def && G.def.zm ? 1 : rc.zm ? 1 : 0, ad: rc.ad ? 1 : 0 };
   { const s0 = G.def && !(G.def.sim && G.def.co === 1) ? K.sizeOf(G.def.lay) : me.size; c.sz = ['S', 'M', 'L', 'G', 'G2'].includes(s0) ? s0 : 'M'; }
@@ -2372,7 +2375,7 @@ function newRoomSheet() {
       ${isMix(c.th) ? `<p class="tag">${MIX_TXT}</p>` : c.co ? (themeOf(c.th) ? '<p class="tag">W kategorii wszystkie hasła są na poziomie ultra.</p>' : '') : `<div class="lbl">${themeOf(c.th) ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom'}</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${themeOf(c.th) ? v === 4 : c.lv === v}"${themeOf(c.th) && v !== 4 ? ' class="dim"' : ''}>${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>${LVAGE(v, !themeOf(c.th) && c.ad)}</small></button>`).join('')}</div>`}
       ${themeOf(c.th) ? '' : `<div class="lbl">Hasła dla dorosłych (18+)</div><div class="seg s2" data-k="ad"><button type="button" data-v="0" aria-pressed="${!c.ad}">Wyłączone<small>zwykłe hasła</small></button><button type="button" data-v="1" aria-pressed="${!!c.ad}">Włączone<small>flirt, seks, alkohol</small></button></div>`}
       ${themeOf(c.th) || !ownList().length ? '' : `<div class="lbl">Twoje własne hasła</div><div class="seg s2" data-k="own"><button type="button" data-v="0" aria-pressed="${!me.own}">Bez nich<small>tylko hasła z gry</small></button><button type="button" data-v="1" aria-pressed="${!!me.own}">Dorzucaj<small>masz ${ownCount(ownList().length)}</small></button></div>`}
-      <div class="lbl">Tempo</div><div class="seg s2" data-k="rt"><button type="button" data-v="0" aria-pressed="${!c.rt}">Turowe<small>na zmianę</small></button><button type="button" data-v="1" aria-pressed="${!!c.rt}">Na żywo<small>jednocześnie</small></button></div>
+      ${G.gr ? '' : `<div class="lbl">Tempo</div><div class="seg s2" data-k="rt"><button type="button" data-v="0" aria-pressed="${!c.rt}">Turowe<small>na zmianę</small></button><button type="button" data-v="1" aria-pressed="${!!c.rt}">Na żywo<small>jednocześnie</small></button></div>`}
       <div class="lbl">Gra</div><div class="seg s2" data-k="tm"><button type="button" data-v="0" aria-pressed="${!c.tm}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.tm}">Razem<small>wspólny wynik</small></button></div>
       ${c.co ? '' : `<div class="lbl">Plansza</div><div class="seg s5" data-k="sz">${[['S', 'Mała', '7 × 8'], ['M', 'Średnia', '8 × 10'], ['L', 'Duża', '9 × 10'], ['G', 'Olbrz.', '13 × 14'], ['G2', '2× Olbrz.', '13 × 28']].map(([v, n, d]) => `<button type="button" data-v="${v}" aria-pressed="${c.sz === v && !(themeOf(c.th) && v[0] === 'G')}"${themeOf(c.th) && v[0] === 'G' ? ' class="dim"' : ''}>${n}<small>${d}</small></button>`).join('')}</div>`}
       <div class="lbl">${c.rt ? 'Czas (wspólny zegar)' : 'Czas (każdy gracz)'}</div><div class="seg s5" data-k="tc">${TCS.map(v => `<button type="button" data-v="${v}" aria-pressed="${c.tc === v}">${v ? v : 'Bez'}<small>${v ? 'min' : 'limitu'}</small></button>`).join('')}</div>

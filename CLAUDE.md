@@ -91,6 +91,7 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test
 
 - Pokój z `r.gr`: `r.mem` = ludzie `[[id, imię], …]` (założyciel pierwszy), `r.pid` = id tego telefonu, `r.pl` = id według miejsc w trwającej grze. Wiadomości: `hi` (dołącza), `by` (wychodzi albo usunięty), `st` z `pl` i `mem`. Miejsca przydziela ten, kto zaczyna grę, więc nikt się o nie nie ściga.
 - Bez WebRTC: wszystko przez przekaźnik, ruchy na żywo paczkami co 0,7 s, cała gra co najwyżej raz na minutę. Dwa ruchy o tym samym numerze rozstrzyga `grpFirst` (ruch przed pominięciem), na każdym telefonie tak samo.
+- Grupa gra tylko na żywo (decyzja Filipa, 2027-01-01). Silnik dalej zna gry turowe dla 3–6 osób, żeby zaczęte wcześniej dały się dokończyć.
 - Gdy w grupie są tylko dwie osoby, gra używa zwykłych formatów dla dwojga.
 
 ## Zeszyt offline

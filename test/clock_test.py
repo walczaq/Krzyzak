@@ -24,8 +24,8 @@ async def main():
         # only categories with at least 3000 clues of their own are listed; smaller ones are hidden
         await A.goto(BASE); await A.wait_for_timeout(300)
         chips = await A.evaluate("() => [...document.querySelectorAll('#themeSeg button')].map(b => b.dataset.th)")
-        full = await A.evaluate("() => window.__krz.THEMES.filter(t => t.n >= 3000).map(t => t.id)")
-        small = await A.evaluate("() => window.__krz.THEMES.filter(t => t.n < 3000).map(t => t.id)")
+        full = await A.evaluate("() => window.__krz.THEMES.filter(t => (t.mix || t.n >= 3000)).map(t => t.id)")
+        small = await A.evaluate("() => window.__krz.THEMES.filter(t => !t.mix && t.n < 3000).map(t => t.id)")
         print('listed categories', chips, '| hidden', small); ok &= chips == [''] + full and not set(small) & set(chips)
         await A.click('#tcSeg [data-v="5"]')
         await A.click('#duoBtn')
