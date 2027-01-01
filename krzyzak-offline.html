@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="krz-build" content="5f124ff9b905">
+<meta name="krz-build" content="26aa3857c2c9">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f0f10">
 <meta name="description" content="Krzyżak: skandynawka na kafelkach dla dwojga. Gracie na żywo, każdy na swoim telefonie.">
@@ -165,6 +165,7 @@ body.ingame{overflow:hidden}
 .bl{display:inline-block;width:.95em;height:.75em;border-bottom:.13em solid currentColor;margin:0 .06em;vertical-align:baseline}
 .h.em .t{font-size:calc(var(--cs)*.56);line-height:1;text-transform:none;font-stretch:100%;overflow:visible}
 .q.two .h.em .t{font-size:calc(var(--cs)*.34)}
+.h.own{background:color-mix(in srgb,var(--qbg) 62%,#ffb000)}
 .h.on{background:var(--hl);color:#141414}
 .h::after{content:'';position:absolute;width:0;height:0;border:calc(var(--cs)*.085 + 1px) solid transparent;z-index:3;pointer-events:none}
 .h.a::after{left:100%;top:50%;transform:translate(1px,-50%);border-left-color:var(--arrow);border-right-width:0}
@@ -204,6 +205,18 @@ body.ingame{overflow:hidden}
 .acts .btn{height:46px;padding:0 4px;font-size:13.5px;line-height:1.05;display:grid;place-content:center}
 .acts .btn small{font-size:11px;font-weight:600;opacity:.8}
 @media (max-height:700px){.tl{width:min(14vw,50px);font-size:25px}.acts .btn{height:40px}.tray{gap:8px;padding-top:8px}}
+/* a guessed answer: the letters jump one after another, points fly up, confetti; a guessed motto gets a banner */
+.cele{position:fixed;inset:0;z-index:38;pointer-events:none;overflow:hidden}
+.cele i{position:absolute;left:0;top:0;border-radius:2px;will-change:transform}
+.cele b{position:absolute;transform:translate(-50%,-50%);padding:4px 11px;border-radius:999px;color:#fff;font-weight:800;font-size:19px;line-height:1.2;white-space:nowrap;box-shadow:0 3px 12px rgba(0,0,0,.35)}
+.cele .ban{position:absolute;left:50%;top:40%;width:min(86vw,420px);transform:translate(-50%,-50%);background:#fff27a;color:#141414;border:3px solid #141414;border-radius:16px;padding:14px 16px;text-align:center;font-weight:800;font-size:20px;line-height:1.25;box-shadow:0 10px 34px rgba(0,0,0,.4)}
+.cele .ban small{display:block;font-size:14px;font-weight:700;margin-bottom:3px}.cele .ban em{display:block;font-style:normal;font-size:28px;margin-top:3px}
+/* the player's own clues */
+.ownl{list-style:none;margin:10px 0 0!important;padding:0!important;display:grid}
+.ownl li{display:flex;align-items:center;gap:8px;border-top:1px solid var(--soft2);padding:4px 0}
+.ownl .e{flex:1;border:0;background:none;text-align:left;padding:8px 0;display:grid;line-height:1.25;min-height:44px}
+.ownl .e b{font-size:16px;overflow-wrap:anywhere}.ownl .e span{font-size:14px;color:var(--mut);overflow-wrap:anywhere}
+.sheetBody .err{color:var(--bad);font-weight:700;font-size:14px;margin:0 0 8px}.sheetBody .err:empty{display:none}
 /* sheets */
 .sheet{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center;z-index:20}
 .sheetIn{background:var(--bg);width:min(640px,100%);max-height:88vh;max-height:88dvh;border-radius:18px 18px 0 0;display:flex;flex-direction:column;border-top:3px solid var(--ink)}
@@ -293,6 +306,12 @@ h4{margin:14px 0 6px;font-size:17px}
         <button type="button" data-v="0">Wyłączone<small>zwykłe hasła</small></button>
         <button type="button" data-v="1">Włączone<small>flirt, seks, alkohol</small></button>
       </div></div>
+      <div id="ownBox"><div class="lbl">Własne hasła</div>
+      <div class="seg s2" id="ownSeg">
+        <button type="button" data-v="0">Bez nich<small>tylko hasła z gry</small></button>
+        <button type="button" data-v="1">Dorzucaj<small id="ownCnt"></small></button>
+      </div>
+      <p class="tag"><button class="link" type="button" id="ownBtn">Dodaj własne hasło</button></p></div>
       <div class="lbl" id="tcLbl">Czas na grę na żywo (każdy gracz)</div>
       <div class="seg s5" id="tcSeg">
         <button type="button" data-v="0">Bez<small>limitu</small></button>
@@ -46531,7 +46550,10 @@ Kto ma uszy, niechaj słucha|Ewangelia
     }
     return prefer(freshest(list, age), pref);
   }
+  // the player's own clues (generate: opts.own) always win over the bank's clues for the same answer
+  const ownFirst = (bank, list) => { const o = list.filter(i => bank[i].own); return o.length ? o : list; };
   function pickClue(bank, list, rng, age, pref) {
+    list = ownFirst(bank, list);
     list = list.length && bank[list[0]].s.length <= 2 ? glueClues(list, age, pref) : freshest(prefer(list, pref), age);
     if (list.length > 1) {
       const txt = list.filter(i => !bank[i].p);
@@ -46567,7 +46589,45 @@ Kto ma uszy, niechaj słucha|Ewangelia
     }
     return null;
   }
-  function fillGrid(bank, idx, cfg, rng, budget, age, pref, maxPc) {
+  // the player's own answers, set on the empty board before the filler starts: across or down, each with its clue cell (the
+  // frame or a forced clue cell) and a forced clue cell after it; they may cross on a shared letter but never touch side by side.
+  // Returns the template with up to `want` of them (f0: a template to start from), or f0 when none fits.
+  function placeOwn(own, cfg, rng, want, f0) {
+    const R = cfg.R, C = cfg.C, open = !!cfg.open;
+    let f = f0 ? f0.map(r => r.slice()) : Array.from({ length: R }, () => new Array(C).fill(null)), n = 0;
+    const isL = x => x != null && x !== '#';
+    const at = (r, c) => (r < 1 || c < 1 || r >= R || c >= C ? undefined : f[r][c]);
+    const canQ = (r, c) => (f[r][c] === '#') || (f[r][c] === null && (open ? r + c > 2 : r > 1 && c > 1) && !(r === R - 1 && c === C - 1)
+      && at(r - 1, c) !== '#' && at(r + 1, c) !== '#' && at(r, c - 1) !== '#' && at(r, c + 1) !== '#');
+    for (const w of own) {
+      if (n >= want) break;
+      const s = w.s, spots = [];
+      for (const across of [true, false]) {
+        const N = across ? C : R, M = across ? R : C;
+        for (let line = 1; line < M; line++) for (let st = 1; st + s.length <= N; st++) {
+          const rc = i => (across ? [line, st + i] : [st + i, line]);
+          const pre = st > 1 ? rc(-1) : null, post = st + s.length < N ? rc(s.length) : null;
+          if ((pre && !canQ(...pre)) || (post && !canQ(...post))) continue;
+          let ok = true;
+          for (let i = 0; i < s.length && ok; i++) {
+            const [r, c] = rc(i), x = f[r][c];
+            if (x === s[i]) continue;
+            if (x !== null) { ok = false; break; }
+            if (isL(across ? at(r - 1, c) : at(r, c - 1)) || isL(across ? at(r + 1, c) : at(r, c + 1))) ok = false;
+          }
+          if (ok) spots.push({ rc, pre, post, w: pre ? 1 : 2 });
+        }
+      }
+      if (!spots.length) continue;
+      const best = spots.filter(x => x.w === 2), from = best.length && rng() < 0.7 ? best : spots;
+      const o = from[Math.floor(rng() * from.length)];
+      for (let i = 0; i < s.length; i++) { const [r, c] = o.rc(i); f[r][c] = s[i]; }
+      for (const q of [o.pre, o.post]) if (q) f[q[0]][q[1]] = '#';
+      n++;
+    }
+    return n ? f : f0;
+  }
+  function fillGrid(bank, idx, cfg, rng, budget, age, pref, maxPc, own, ownWant) {
     const R = cfg.R, C = cfg.C, root = idx.root;
     const g = Array.from({ length: R }, (_, r) => Array.from({ length: C }, (_, c) => (r === 0 || c === 0 ? '#' : null)));
     const usedNode = new Set(), usedSingle = new Set(), usedTxt = new Set();
@@ -46575,7 +46635,8 @@ Kto ma uszy, niechaj słucha|Ewangelia
     const qRight = Array.from({ length: R }, () => new Array(C).fill(null));
     const words = [];
     // the giant board starts with one long answer (from the frame), then fills around it
-    const fixed = cfg.long ? placeLong(bank, idx, R, C, rng) : null;
+    const fixed = ownWant > 0 ? placeOwn(shuffle(own.slice(0, Math.max(8, ownWant * 3)), rng), cfg, rng, ownWant, null) : cfg.long ? placeLong(bank, idx, R, C, rng) : null;
+    if (ownWant > 0 && !fixed) return null;
     const vs = new Array(C).fill(1), vn = new Array(C).fill(null);
     let steps = 0, qCount = 0, ones = 0, twos = 0, pcs = 0;
 
@@ -46758,7 +46819,27 @@ Kto ma uszy, niechaj słucha|Ewangelia
     }
     return m;
   }
+  // opts.own: the player's own clues [{ s: answer, c: clue }], least recently used first (general category only). Some are set
+  // on the board on purpose, others may come in while filling. They are not in the bank: in the layout they get the numbers
+  // OWN, OWN + 1, ... and travel with it in lay.cw (and so in the game code), so the other phone needs nothing but the code.
+  const OWN = 1000000;
+  const entryOf = (bank, lay, bi) => (bi >= OWN ? (lay.cw || [])[bi - OWN] : bank[bi]);
+  function cleanOwn(s, c) {
+    s = String(s || '').toLocaleUpperCase('pl').replace(/[\s\-–—.,'’]/g, ''); c = String(c || '').replace(/[\u0000-\u001f<>]/g, ' ').replace(/\s+/g, ' ').trim();
+    return ANS_RE.test(s) && s.length >= 2 && c && [...c].length <= 40 ? { s, c } : null;
+  }
   function generate(bank, size, seed, seen, opts) {
+    const own = opts && !opts.theme && Array.isArray(opts.own) ? opts.own.map(w => cleanOwn(w.s, w.c)).filter(Boolean) : [];
+    if (!own.length) return generateIn(bank, size, seed, seen, opts);
+    const n = bank.length, ext = bank.concat(own.map((w, j) => ({ s: w.s, c: w.c, h: '', i: n + j, w: 3, own: 1, pc: false })));
+    const lay = generateIn(ext, size, seed, seen, Object.assign({}, opts, { ownList: ext.slice(n) }));
+    if (!lay) return null;
+    const cw = [];
+    for (const e of lay.ents) if (e.bi >= n) { cw.push({ s: ext[e.bi].s, c: ext[e.bi].c }); e.bi = OWN + cw.length - 1; }
+    if (cw.length) lay.cw = cw;
+    return lay;
+  }
+  function generateIn(bank, size, seed, seen, opts) {
     const cfg = SIZES[size] || SIZES.M, o = opts || {};
     if (cfg.bands) return generateBands(bank, cfg, seed, seen, o);
     const L = Math.max(0, Math.min(4, o.level | 0)), lvs = L ? o.levels : null, th = o.theme || null;
@@ -46772,13 +46853,14 @@ Kto ma uszy, niechaj słucha|Ewangelia
     // clues for adults: out of every general board unless asked for; when asked for, they may be one level harder
     const ad = !th && o.adult ? o.adult : null, adOn = !!(ad && o.adultOn);
     const adult = adOn ? i => ad[i] === 1 : null, adW = adOn ? adultWords(bank, ad, lvs) : null;
-    const lvOk0 = lvs || ad ? i => (!ad || adOn || ad[i] !== 1) && (!lvs || lvOf(i) <= L || (adOn && ad[i] === 1 && lvOf(i) === L + 1 && lvOf(i) < 5)) : null;
+    const ow = o.ownList && o.ownList.length ? i => !!bank[i].own : null;
+    const lvOk0 = lvs || ad ? i => (ow && ow(i)) || (!ad || adOn || ad[i] !== 1) && (!lvs || lvOf(i) <= L || (adOn && ad[i] === 1 && lvOf(i) === L + 1 && lvOf(i) < 5)) : null;
     const exMin = o.exMin || 3; // answers from this length up never repeat (the offline booklet lets 3-letter ones repeat with another clue)
     const exOk = i => !(bank[i].s.length >= exMin && ex.has(bank[i].s)) && !(exT && exT.has(lc(bank, i)));
     const lvOk = ex ? (lvOk0 ? i => lvOk0(i) && exOk(i) : exOk) : lvOk0;
     const themed = th ? i => th[i] === 1 : null;
     const lean = lvs && L > 1, lead = themed || adult;
-    const mult = lead || lean ? i => (lead && lead(i) ? (adW && adW[i] ? 30 : 12) : 1) * (lean ? [3, 1.6][L - lvOf(i)] || 1 : 1) : null;
+    const mult = lead || lean || ow ? i => (ow && ow(i) ? 30 : 1) * (lead && lead(i) ? (adW && adW[i] ? 30 : 12) : 1) * (lean ? [3, 1.6][L - lvOf(i)] || 1 : 1) : null;
     const pref = lead || lvs ? i => (lead && lead(i) ? 10 : 0) - (lvs ? Math.abs(L - lvOf(i)) : 0) : null;
     if (adult) pref.lead = adult;
     const scorer = lead || lean ? ents => {
@@ -46792,12 +46874,24 @@ Kto ma uszy, niechaj słucha|Ewangelia
       return v;
     } : null;
     const key = L + '|' + (o.key || '') + (ad ? (adOn ? '|18' : '|0') : '') + (ex ? '|x' + seed : '');
+    const ownList = ow ? (ex ? o.ownList.filter(w => exOk(w.i)) : o.ownList) : null;
     // a category (theme) board uses only the category's own clues, every word of it; nothing from outside
     const both = (a, b) => (a && b ? i => a(i) && b(i) : a || b);
     const base = themed ? both(themed, lvOk) : lvOk;
     // word pieces: up to 3 on a medium board, 4 on the easy level (it has fewer other short answers)
     const maxPc = themed ? Infinity : Math.max(1, Math.round((cfg.R - 1) * (cfg.C - 1) / (L === 1 ? 15 : 20)));
+    // own clues: first look for a board with several of their answers set on it, then with fewer, in many quick tries
+    const withOwn = (idx, allow, age) => {
+      for (let k = Math.max(1, Math.min(4, Math.round((cfg.R - 1) * (cfg.C - 1) / 22))); k > 0; k--) {
+        const lay = generateWith(bank, cfg, (seed + k * 104729) >>> 0, idx, allow, age, k === 1 ? 500 : 220, pref, scorer, 0, maxPc, ownList, k);
+        if (lay) return lay;
+      }
+      return null;
+    };
+    const hasOwn = ownList && ownList.length;
     if (!seen || !seen.size) {
+      const mine = hasOwn && withOwn(bankIndex(bank, base, mult, null), base, null);
+      if (mine) return mine;
       const lay = generateWith(bank, cfg, seed, bankIndex(bank, base, mult, key + (themed ? 'T' : '')), base, null, halves ? 120 : 240, pref, scorer, 0, maxPc) || (halves ? halves() : null);
       if (lay && themed) Object.defineProperty(lay, 'strict', { value: 'all' });
       return lay;
@@ -46807,7 +46901,7 @@ Kto ma uszy, niechaj słucha|Ewangelia
     for (const [i, g] of seen) { if (g > now) now = g; if (bank[i]) ansSeen.add(bank[i].s); }
     const age = i => (seen.has(i) ? seen.get(i) : -1);
     age.now = now;
-    const glue = i => bank[i].s.length <= 2;
+    const glue = i => bank[i].s.length <= 2 || !!bank[i].own; // own clues are rotated by the page, not by this memory
     const fresh = i => !ansSeen.has(bank[i].s), unseen = i => !seen.has(i);
     const tiers = [
       [i => glue(i) || fresh(i), 0, 60],
@@ -46830,6 +46924,10 @@ Kto ma uszy, niechaj słucha|Ewangelia
       return v;
     };
     const lastScorer = ents => (scorer ? scorer(ents) : 0) - repeats(ents);
+    if (hasOwn) for (const [tierOk] of [tiers[0], tiers[2], tiers[4]]) {
+      const allow = both(tierOk, base), lay = withOwn(bankIndex(bank, allow, mult, null), allow, age);
+      if (lay) return lay;
+    }
     for (const [tierOk, tier, tries] of tiers) {
       const allow = both(tierOk, base);
       const idx = tierOk ? bankIndex(bank, allow, mult) : bankIndex(bank, base, mult, key + (themed ? 'T' : ''));
@@ -46847,7 +46945,7 @@ Kto ma uszy, niechaj słucha|Ewangelia
       for (let b = 0; b < cfg.bands.length && ok; b++) {
         const R = cfg.bands[b], key = 'band' + R + 'x' + cfg.C + (cfg.plain ? 'p' : '');
         SIZES[key] = SIZES[key] || (cfg.C > 9 ? Object.assign({}, SIZES.G, { R, C: cfg.C, want: 1, long: !cfg.plain }) : { R, C: cfg.C, max1: Math.round(R * cfg.C / 9), max2: Math.round(R * cfg.C / 7.5), q: 0.15, open: R > 10 });
-        const lay = generate(bank, key, (seed + Math.imul(b + 1, 0x85EBCA6B) + att * 7919) >>> 0, seen, Object.assign({}, o, { exclude: used, excludeTxt: usedTxt }));
+        const lay = generateIn(bank, key, (seed + Math.imul(b + 1, 0x85EBCA6B) + att * 7919) >>> 0, seen, Object.assign({}, o, { exclude: used, excludeTxt: usedTxt }));
         if (!lay) { ok = false; break; }
         for (const e of lay.ents) { ents.push({ bi: e.bi, r: e.r + top, c: e.c, dir: e.dir }); used.add(bank[e.bi].s); usedTxt.add(lc(bank, e.bi)); }
         top += R;
@@ -46859,13 +46957,14 @@ Kto ma uszy, niechaj słucha|Ewangelia
     }
     return null;
   }
-  function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer, want0, maxPc) {
+  function generateWith(bank, cfg, seed, idx, allow, age, tries, pref, scorer, want0, maxPc, own, ownWant) {
     let best = null, found = 0;
-    const want = cfg.want || (cfg.long ? 2 : want0 || (scorer ? 8 : 5)); // giant boards are slow to fill: the better of two (bands: first)
+    const own0 = ownWant > 0 ? 1 : 0;
+    const want = own0 ? 3 : cfg.want || (cfg.long ? 2 : want0 || (scorer ? 8 : 5)); // giant boards are slow to fill: the better of two (bands: first)
     for (let att = 0; att < tries && found < want; att++) {
       const rng = mulberry32((seed + Math.imul(att, 0x9E3779B1)) >>> 0);
       // giant boards: a short step budget; a fill that gets stuck is dropped and the next one starts (5x faster overall)
-      const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80) * (cfg.long ? 0.2 : 1)), age, pref, maxPc);
+      const res = fillGrid(bank, idx, cfg, rng, Math.round(6000 * Math.max(1, cfg.R * cfg.C / 80) * (own0 ? (ownWant === 1 ? 0.2 : 0.08) : cfg.long ? 0.2 : 1)), age, pref, maxPc, own, ownWant);
       if (!res) continue;
       const words = pruneSingles(res.words, cfg.C);
       // a clue cell holding two clues has half the room: use the shortest clue the bank has for those answers
@@ -46877,7 +46976,7 @@ Kto ma uszy, niechaj słucha|Ewangelia
       const onBoard = new Set(words.map(w => lc(bank, w.bi)));
       const ents = words.map(w => {
         let bi = w.bi;
-        if (perQ.get(qOf(w)) > 1) {
+        if (perQ.get(qOf(w)) > 1 && !bank[bi].own) {
           let alts = byAns.get(bank[bi].s) || [bi];
           if (allow) { const ok = alts.filter(allow); if (ok.length) alts = ok; }
           if (pref) { const p0 = pref(bi); const ok = alts.filter(i => pref(i) >= p0); if (ok.length) alts = ok; }
@@ -46899,9 +46998,9 @@ Kto ma uszy, niechaj słucha|Ewangelia
       let pen = 0;
       for (const q of puz.clues.values()) if (q.a && q.d) for (const id of [q.a, q.d]) { const n = clueLen(puz.byId.get(id).clue); if (n > 12) pen += n - 12; }
       pen += 8 * puz.entries.filter(e => e.ans.length === 1).length + Math.max(0, puz.entries.filter(e => e.ans.length === 2).length - 6);
-      const val = (scorer ? scorer(ents) : 0) - pen + (cfg.long ? 6 * puz.entries.filter(e => e.ans.length >= 10).length : 0);
+      const val = (scorer ? scorer(ents) : 0) + (own0 ? 25 * ents.filter(e => bank[e.bi].own).length : 0) - pen + (cfg.long ? 6 * puz.entries.filter(e => e.ans.length >= 10).length : 0);
       if (!best || val > best.val) best = { val, lay };
-      if (!scorer && pen <= 3) break;
+      if (!scorer && !own0 && pen <= 3) break;
     }
     return best ? best.lay : null;
   }
@@ -46912,7 +47011,7 @@ Kto ma uszy, niechaj słucha|Ewangelia
     if (!(rows >= 3 && cols >= 3 && rows <= 48 && cols <= 24)) return null;
     const letters = new Map(), clues = new Map(), entries = [], byId = new Map();
     for (const en of lay.ents) {
-      const w = bank[en.bi];
+      const w = entryOf(bank, lay, en.bi);
       if (!w) return null;
       const dr = en.dir === 'd' ? 1 : 0, dc = en.dir === 'a' ? 1 : 0;
       const qr = en.r - dr, qc = en.c - dc;
@@ -46923,6 +47022,7 @@ Kto ma uszy, niechaj słucha|Ewangelia
       if (byId.has(id)) return null;
       const q = qr * cols + qc;
       const e = { id, dir: en.dir, r: en.r, c: en.c, ans: w.s, clue: w.c, cells, bi: en.bi, q };
+      if (en.bi >= OWN || w.own) e.own = 1;
       for (let i = 0; i < cells.length; i++) {
         const k = cells[i], x = letters.get(k) || { ch: w.s[i], a: null, d: null };
         if (x.ch !== w.s[i] || x[en.dir]) return null;
@@ -47334,6 +47434,10 @@ Kto ma uszy, niechaj słucha|Ewangelia
     // and cells as varints; a motto guess is a move whose head byte has bit 7 set (bit 0: the guess was right)
     const coop = !sim && def.co === 1 && def.np === 2 && !def.sw2, f11 = !sim && !coop, f16 = sim && !!def.vs;
     const smo = sim && def.mo != null;
+    // 17: a game with the player's own clues: their number, then answer and clue of each; the usual code (its own format byte
+    // first) follows, where entries n, n + 1, ... are these clues
+    const cw = def.lay.cw || [];
+    if (cw.length) { w.u8(17); w.uv(cw.length); for (const x of cw) { w.str(x.s); w.str(x.c); } }
     w.u8(f16 ? 16 : sim ? (smo ? (def.mf ? (timed ? 15 : 14) : timed ? 13 : 12) : timed ? 8 : 7) : coop ? (timed ? 6 : 5) : 11); w.uv(n); w.u8(sig >> 8); w.u8(sig);
     if (f16) { w.u8((timed ? 1 : 0) | (smo ? 2 : 0) | (smo && def.mf ? 4 : 0) | 8); if (smo) w.uv(def.mo); }
     else if (smo) w.uv(def.mo);
@@ -47343,7 +47447,7 @@ Kto ma uszy, niechaj słucha|Ewangelia
     w.str(def.names[0]); if (def.np === 2) w.str(def.names[1]);
     if (timed) { w.uv(def.tc); w.uv(def.t0 || 0); } else if (sim) w.uv(def.t0 || 0);
     w.u8(def.lay.rows); w.u8(def.lay.cols); w.uv(def.lay.ents.length);
-    for (const e of def.lay.ents) { w.uv(e.bi); w.u8(e.r); w.u8(e.c); w.u8(e.dir === 'd' ? 1 : 0); }
+    for (const e of def.lay.ents) { w.uv(e.bi >= OWN ? n + e.bi - OWN : e.bi); w.u8(e.r); w.u8(e.c); w.u8(e.dir === 'd' ? 1 : 0); }
     if (sim) { writeCoopMoves(w, moves); const sum = fnv16(w.b); w.u8(sum >> 8); w.u8(sum); return toB62(w.b); }
     w.uv(moves.length);
     for (const m of moves) {
@@ -47362,8 +47466,14 @@ Kto ma uszy, niechaj słucha|Ewangelia
     const body = bytes.slice(0, -2), sum = (bytes[bytes.length - 2] << 8) | bytes[bytes.length - 1];
     if (fnv16(body) !== sum) throw bad('checksum');
     const r = reader(body);
-    const fmt = r.u8();
-    if (fmt < FMT || fmt > 16) { const e = bad('format'); if (fmt > 16 && fmt < 24) e.bankMismatch = true; throw e; }
+    let fmt = r.u8();
+    const cw = [];
+    if (fmt === 17) {
+      const k = r.uv(); if (!k || k > 200) throw bad('own');
+      for (let i = 0; i < k; i++) { const s = r.str(), x = cleanOwn(s, r.str()); if (!x || x.s !== s) throw bad('own'); cw.push(x); }
+      fmt = r.u8(); if (fmt === 17) throw bad('format');
+    }
+    if (fmt < FMT || fmt > 16) { const e = bad('format'); if (fmt > 17 && fmt < 24) e.bankMismatch = true; throw e; }
     const n = r.uv(), sig = (r.u8() << 8) | r.u8();
     const sfl = fmt === 16 ? r.u8() : 0;
     if (sfl > 15 || (fmt === 16 && !(sfl & 8)) || (sfl & 4 && !(sfl & 2))) throw bad('flags');
@@ -47386,12 +47496,13 @@ Kto ma uszy, niechaj słucha|Ewangelia
     const rows = r.u8(), cols = r.u8(), ne = r.uv();
     if (ne > 400) throw bad('entries');
     const ents = [];
-    for (let i = 0; i < ne; i++) { const bi = r.uv(); if (bi >= n) throw bad('bi'); ents.push({ bi, r: r.u8(), c: r.u8(), dir: r.u8() ? 'd' : 'a' }); }
+    for (let i = 0; i < ne; i++) { let bi = r.uv(); if (bi >= n + cw.length) throw bad('bi'); if (bi >= n) bi = OWN + bi - n; ents.push({ bi, r: r.u8(), c: r.u8(), dir: r.u8() ? 'd' : 'a' }); }
+    const lay = { rows, cols, ents }; if (cw.length) lay.cw = cw;
     if (sim) {
       const moves = readCoopMoves(r);
       if (r.left() !== 0) throw bad('trailing');
       if (mo == null && moves.some(m => m.t === 4)) throw bad('type');
-      const def = { seed, np, first, names, lay: { rows, cols, ents }, sim: 1, co: 1, t0 };
+      const def = { seed, np, first, names, lay, sim: 1, co: 1, t0 };
       if (tc) def.tc = tc;
       if (mo != null) def.mo = mo;
       if (fmt === 14 || fmt === 15 || sfl & 4) def.mf = 1;
@@ -47411,7 +47522,7 @@ Kto ma uszy, niechaj słucha|Ewangelia
       if (tc) moves[moves.length - 1].dt = r.uv();
     }
     if (r.left() !== 0) throw bad('trailing');
-    const def = { seed, np, first, names, lay: { rows, cols, ents } };
+    const def = { seed, np, first, names, lay };
     if (tc) { def.tc = tc; def.t0 = t0; }
     if (coop || flags & 32) def.co = 1;
     if (sw2) def.sw2 = 1;
@@ -47422,7 +47533,7 @@ Kto ma uszy, niechaj słucha|Ewangelia
   }
   function sizeOf(lay) { for (const k of Object.keys(SIZES)) if (SIZES[k].R === lay.rows && SIZES[k].C === lay.cols) return k; return 'M'; }
 
-  const api = { parseBank, bankSig, mulberry32, generate, buildPuzzle, SIZES, RACK, ALL_BONUS, HINT_COST, WRONG_COST,
+  const api = { parseBank, bankSig, mulberry32, generate, OWN, cleanOwn, buildPuzzle, SIZES, RACK, ALL_BONUS, HINT_COST, WRONG_COST,
     newState, applyMove, replay, findHint, mottoCells, mottoLetters, encodeGame, decodeGame, toMove, sizeOf, clocks, PIC_SET, toB62, fromB62,
     RACK_CO, coopKey, coopSort, applyCoop, replayCoop, findCoopHint, encodeCoopMoves, decodeCoopMoves, mergeCoop };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
@@ -47532,8 +47643,54 @@ const me = {
   tm: LS.get('krzk3:tm') != null ? (LS.get('krzk3:tm') === '1' ? 1 : 0) : LS.get('krzk3:co') === '1' ? 1 : 0, // 1 together (team score), 0 against
   cl: Math.max(1, Math.min(coTop(), +LS.get('krzk3:cl') || coTop())),
   zm: LS.get('krzk3:zm') === '1' ? 1 : 0,
-  ad: LS.get('krzk3:ad') === '1' ? 1 : 0 // clues for adults
+  ad: LS.get('krzk3:ad') === '1' ? 1 : 0, // clues for adults
+  own: LS.get('krzk3:ownOn') === '1' ? 1 : 0 // the player's own clues on new boards
 };
+/* ---------- the player's own clues: kept on this phone, [{ s: answer, c: clue, u: number of the game it was last used in }] ---------- */
+const OWN_MAX = 300, OWN_CLUE = 24;
+const ownList = () => { const a = LS.json('krzk3:own', []); return (Array.isArray(a) ? a : []).map(w => { const x = w && K.cleanOwn(w.s, w.c); return x && { s: x.s, c: x.c, u: +w.u || 0 }; }).filter(Boolean); };
+const saveOwn = a => LS.set('krzk3:own', JSON.stringify(a));
+const setOwnOn = v => { me.own = v ? 1 : 0; LS.set('krzk3:ownOn', String(me.own)); };
+const ownCount = n => `${n} ${plural(n, 'hasło', 'hasła', 'haseł')}`;
+// for a new board: the ones used longest ago first, in random order among equals
+const ownForBoard = () => ownList().map(w => [w.u, Math.random(), w]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 40).map(x => x[2]);
+function ownUsed(cw) { const k = new Set(cw.map(w => w.s + '|' + w.c)), a = ownList(), g = Math.max(0, ...a.map(w => w.u)) + 1; a.forEach(w => { if (k.has(w.s + '|' + w.c)) w.u = g; }); saveOwn(a); }
+function ownSheet(after) {
+  let edit = null; // the clue being corrected, as "ANSWER|clue"
+  openSheet('Własne hasła', `<p class="tag">Hasła trafiają na nowe plansze w kategorii Ogólna, zwykle 1 do 4 na planszę, na złotym polu. Druga osoba zobaczy je w grze, więc dopiszcie coś tylko dla Was.</p>
+    <label class="fld"><span>Odpowiedź (jedno słowo, 2 do 12 liter)</span><input id="owS" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="np. GEJZER" enterkeyhint="next"></label>
+    <label class="fld"><span>Hasło w krzyżówce (do ${OWN_CLUE} znaków)</span><input id="owC" maxlength="${OWN_CLUE}" autocomplete="off" placeholder="np. bucha co kilka minut" enterkeyhint="done"></label>
+    <p class="err" id="owE" role="alert"></p>
+    <button class="btn pri" type="button" id="owGo" style="width:100%;height:48px">Dodaj</button>
+    <ul class="ownl" id="owL"></ul>`, () => { $('sheetBody').onclick = null; if (after) after(); });
+  const list = () => {
+    $('owL').innerHTML = ownList().map((w, i) => `<li><button class="e" type="button" data-oe="${i}" aria-label="Popraw ${esc(w.s)}"><b>${esc(w.s)}</b><span>${esc(w.c)}</span></button><button class="del" type="button" data-od="${i}" aria-label="Usuń ${esc(w.s)}">×</button></li>`).join('');
+    $('owGo').textContent = edit ? 'Zapisz poprawkę' : 'Dodaj';
+  };
+  const add = () => {
+    const err = t => { $('owE').textContent = t; };
+    const raw = $('owS').value.trim(), x = K.cleanOwn(raw, $('owC').value), a = ownList();
+    if (!raw) { err('Wpisz odpowiedź.'); $('owS').focus(); return; }
+    if (!$('owC').value.trim()) { err('Wpisz hasło, czyli wskazówkę do odpowiedzi.'); $('owC').focus(); return; }
+    if (!x) { err('Odpowiedź musi mieć od 2 do 12 liter, bez cyfr i liter spoza polskiego alfabetu.'); $('owS').focus(); return; }
+    if (x.c.toLocaleUpperCase('pl').split(/[^A-ZĄĆĘŁŃÓŚŹŻ]+/).includes(x.s)) { err('W haśle jest gotowa odpowiedź. Opisz ją inaczej.'); $('owC').focus(); return; }
+    const key = w => w.s + '|' + w.c, at = edit ? a.findIndex(w => key(w) === edit) : -1;
+    if (a.some((w, i) => i !== at && key(w).toLowerCase() === key(x).toLowerCase())) { err('To hasło już masz na liście.'); return; }
+    if (at >= 0) a[at] = { s: x.s, c: x.c, u: a[at].u };
+    else { if (a.length >= OWN_MAX) { err(`Limit to ${OWN_MAX} haseł. Usuń któreś, żeby dodać nowe.`); return; } a.unshift({ s: x.s, c: x.c, u: 0 }); if (a.length === 1) setOwnOn(1); }
+    saveOwn(a); edit = null; err(''); $('owS').value = $('owC').value = ''; list(); $('owS').focus();
+  };
+  $('owS').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); $('owC').focus(); } };
+  $('owC').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); add(); } };
+  $('sheetBody').onclick = e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.id === 'owGo') { add(); return; }
+    const a = ownList();
+    if (b.dataset.od != null) { const [w] = a.splice(+b.dataset.od, 1); if (w && edit === w.s + '|' + w.c) { edit = null; $('owS').value = $('owC').value = ''; } saveOwn(a); list(); }
+    else if (b.dataset.oe != null) { const w = a[+b.dataset.oe]; if (!w) return; edit = w.s + '|' + w.c; $('owS').value = w.s; $('owC').value = w.c; $('owE').textContent = ''; list(); $('sheetBody').scrollTop = 0; $('owC').focus(); }
+  };
+  list();
+}
 const sel = () => ({ th: me.th, lv: me.lv, tc: me.tc, co: me.rt && me.tm ? 1 : 0, cl: me.cl, zm: me.zm, rt: me.rt, tm: me.tm, ad: me.ad });
 // a stored choice from before the split into tempo and team: co meant live and together
 const rtOf = c => (c && c.rt != null ? (c.rt ? 1 : 0) : c && c.co ? 1 : 0);
@@ -47578,6 +47735,7 @@ const HELP = `<h4>Jak grać</h4><ul>
 <li><b>Końcówka ze zmyłkami</b> (do wyboru przy starcie): gdy worek się skończy, stojaki dalej mają po 5 kafelków, ale część to zmyłki, litery, które nigdzie nie pasują. Położona zmyłka to pudło (−1). Każda zmyłka, która zostanie na stojaku do końca gry, daje +1 i znika. W tej końcówce komplet to wszystkie prawdziwe kafelki ze stojaka (co najmniej 2) położone dobrze w jednym ruchu.</li>
 <li><b>Kategoria</b>: „Ogólna” albo temat (np. Motorsport). W kategorii cała plansza składa się wyłącznie z haseł z tego tematu, dlatego kategoria pojawia się na liście, gdy ma co najmniej 3000 haseł. Poziom trudności wybierasz w ogólnej: łatwy (dla 12-latka), średni (do 18 lat), trudny (do 30), ultra (do 50). Kategorie są zawsze na poziomie ultra: to hasła dla znawców tematu.</li>
 <li><b>Hasła dla dorosłych (18+)</b>: przełącznik w kategorii Ogólna, domyślnie wyłączony. Włączony dodaje hasła o flircie, seksie i alkoholu, zwykle ponad połowę planszy. Wyłączony nie pokaże żadnego z nich.</li>
+<li><b>Własne hasła:</b> dopisujesz je na ekranie startowym albo w menu ⋯. Trafiają na nowe plansze, które zaczynasz Ty (kategoria Ogólna), na złote pola. Druga osoba nie musi niczego dodawać, hasła jadą razem z grą.</li>
 <li><b>Tempo:</b> <b>Turowe</b> to ruch na zmianę. <b>Na żywo</b> to bez tur: kładziecie kafelki jednocześnie, każdy kafelek sprawdza się od razu (dobry zostaje, zły wraca, −1), a zegar, jeśli jest, liczy czas całej gry. Na żywo polecamy grać obok siebie albo przy rozmowie głosowej lub wideo.</li>
 <li><b>Gra:</b> <b>Razem</b> to wspólny wynik (na żywo także wspólny stojak z 6 kafelkami i drabinka poziomów). <b>Przeciwko sobie</b> wygrywa ten, kto ma więcej punktów; na żywo każdy ma swoje 5 kafelków i to wyścig: kto pierwszy zajmie pole, ten ma punkty.</li>
 <li><b>Czas</b> w grze na żywo działa jak zegar szachowy: każdy ma swoje minuty na całą grę, a odlicza się tylko w jego turze (pierwszy ruch każdego gracza jest za darmo). Komu skończy się czas, ten przegrywa, niezależnie od punktów.</li>
@@ -47754,6 +47912,9 @@ function renderLobby() {
   me.co = me.rt && me.tm ? 1 : 0;
   $('sizeBox').hidden = !!me.co; $('ladBox').hidden = !me.co; $('zmBox').hidden = !!me.rt;
   for (const b of $('zmSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.zm));
+  $('ownBox').hidden = thOn;
+  { const n = ownList().length; for (const b of $('ownSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === (n ? me.own : 0)));
+    $('ownCnt').textContent = n ? 'masz ' + ownCount(n) : 'jeszcze żadnych'; $('ownBtn').textContent = n ? 'Dodaj lub popraw hasła' : 'Dodaj własne hasło'; }
   $('adBox').hidden = thOn; // a category uses its own clues only
   for (const b of $('adSeg').children) b.setAttribute('aria-pressed', String(+b.dataset.v === me.ad));
   const cap = capOf(me.th);
@@ -47819,6 +47980,8 @@ $('rtSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return
 $('zmBox').addEventListener('click', e => { if (e.target.closest('[data-zmhelp]')) openSheet('Końcówka ze zmyłkami', ZM_HELP); });
 $('zmSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.zm = +b.dataset.v ? 1 : 0; LS.set('krzk3:zm', String(me.zm)); renderLobby(); };
 $('adSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; me.ad = +b.dataset.v ? 1 : 0; LS.set('krzk3:ad', String(me.ad)); renderLobby(); };
+$('ownBtn').onclick = () => ownSheet(renderLobby);
+$('ownSeg').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (+b.dataset.v && !ownList().length) { ownSheet(renderLobby); return; } setOwnOn(+b.dataset.v); renderLobby(); };
 $('ladSeg').onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; me.cl = +b.dataset.v; LS.set('krzk3:cl', String(me.cl)); renderLobby(); };
 $('meName').addEventListener('input', () => { me.name = cleanName($('meName').value); LS.set('krzk3:me', me.name); });
 $('duoBtn').onclick = () => createRoom();
@@ -47848,13 +48011,14 @@ async function makeDef(np, first, names, size, c) {
   for (let i = 0; i < 6; i++) {
     const seed = crypto.getRandomValues(new Uint32Array(1))[0];
     const t = c && c.th ? themeOf(c.th) : null;
-    const opts = t ? { theme: t.mask, key: t.id } : { level: lad ? lad.lv : (c && c.lv) || 3, levels: LEVELS, key: 'lv', adult: ADULT, adultOn: !!(c && c.ad) };
+    const opts = t ? { theme: t.mask, key: t.id } : { level: lad ? lad.lv : (c && c.lv) || 3, levels: LEVELS, key: 'lv', adult: ADULT, adultOn: !!(c && c.ad), own: me.own ? ownForBoard() : null };
     const lay = K.generate(BANK, size, seed, seen, opts);
     if (lay) {
       // a motto on large boards: some board lacks the letters of every motto; try a few
       const mo = !MOTTO_SIZES.has(size) ? null : pickMotto(lay, seed);
       if (MOTTO_SIZES.has(size) && mo == null && i < 3) continue;
       $('toast').classList.remove('on');
+      if (lay.cw) ownUsed(lay.cw);
       const def = { seed, np, first, names, lay, sw2: 1 };
       if (mo != null) { def.mo = mo; def.mt = MOTTA[mo][0]; def.mf = 1; LS.set('krzk3:mo', JSON.stringify([mo, ...recentMotta()].slice(0, 60))); }
       if (np === 2 && c && c.tc) { def.tc = c.tc * 60; def.t0 = Math.floor(Date.now() / 1000); }
@@ -48308,7 +48472,8 @@ function remoteState(g, prev, d, fromPoll) {
   }
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
-  if (G.st.over && !mineSent && !fromPoll) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1600);
+  if (!mineSent && !fromPoll) celebrate(r);
+  if (G.st.over && !mineSent && !fromPoll) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), r && r.motto != null ? 2700 : 1900);
 }
 /* ---------- telling the player about the other player's move: sound, vibration, notification in the background ---------- */
 let actx = null, swReg = null;
@@ -48383,7 +48548,7 @@ function boardHTML(puz, letterCell, cornerTxt) {
         const id = q[dir]; if (!id) continue;
         const e = puz.byId.get(id), em = EMOJI_RE.test(e.clue);
         const txt = em ? esc(e.clue.includes('️') ? e.clue : e.clue + '️') : esc(e.clue).replace(/_/g, '<span class="bl"></span>');
-        parts.push(`<div class="h ${dir}${em ? ' em' : ''}" data-id="${id}"><span class="t">${txt}</span></div>`);
+        parts.push(`<div class="h ${dir}${em ? ' em' : ''}${e.own ? ' own' : ''}" data-id="${id}"><span class="t">${txt}</span></div>`);
       }
       h += `<div class="q${parts.length > 1 ? ' two' : ''}" data-q="${k}">${parts.join('')}</div>`;
     } else if (k === 0) h += `<div class="corner">${cornerTxt || ''}</div>`;
@@ -48611,6 +48776,70 @@ function flash(pop, miss, last) {
   const mine = G;
   setTimeout(() => G === mine && paint(), 950); setTimeout(() => G === mine && paint(), 6100);
 }
+/* ---------- a guessed answer or motto is celebrated on both phones ---------- */
+const CONF = ['#ffcf1f', '#1d4ed8', '#d1203a', '#3fd27a', '#ff8a1f', '#a855f7'];
+const calm = () => { try { return matchMedia('(prefers-reduced-motion:reduce)').matches; } catch (e) { return false; } };
+function chime(big, quiet) {
+  if (!soundOn() || !actx) return;
+  try {
+    const t = actx.currentTime, notes = big ? [523, 659, 784, 1047, 1319] : [659, 784, 1047];
+    notes.forEach((f, i) => {
+      const o = actx.createOscillator(), g = actx.createGain(), at = t + i * 0.085;
+      o.type = 'triangle'; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(quiet ? 0.07 : 0.16, at + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, at + (i === notes.length - 1 ? 0.5 : 0.22));
+      o.connect(g); g.connect(actx.destination); o.start(at); o.stop(at + 0.55);
+    });
+  } catch (e) {}
+}
+function confetti(box, x, y, n, spread, delay, tints) {
+  for (let i = 0; i < n; i++) {
+    const p = document.createElement('i'), a = Math.random() * Math.PI * 2, d = spread * (0.35 + Math.random() * 0.65), w = 5 + Math.random() * 5;
+    p.style.width = w + 'px'; p.style.height = w * (0.5 + Math.random() * 0.8) + 'px'; p.style.background = tints[i % tints.length];
+    box.appendChild(p);
+    const dx = Math.cos(a) * d, dy = Math.sin(a) * d - spread * 0.5, rot = (Math.random() - 0.5) * 900;
+    p.animate([{ transform: `translate(${x}px,${y}px) scale(.4)`, opacity: 1 },
+      { transform: `translate(${x + dx}px,${y + dy}px) rotate(${rot / 2}deg)`, opacity: 1, offset: 0.45, easing: 'ease-in' },
+      { transform: `translate(${x + dx * 1.25}px,${y + dy + spread * 1.5}px) rotate(${rot}deg)`, opacity: 0 }],
+    { duration: 950 + Math.random() * 500, delay, easing: 'cubic-bezier(.15,.8,.4,1)', fill: 'both' });
+  }
+}
+// r: a move result; its finished words and a guessed motto are celebrated in the colour of the player who made it
+function celebrate(r) {
+  if (!r || !G || !G.els || !(r.words.length || r.motto != null)) return;
+  const mine = G.st.np === 1 || r.p === G.seat, big = r.motto != null;
+  chime(big, !mine);
+  if (mine && navigator.vibrate) try { navigator.vibrate(big ? [40, 50, 40, 50, 120] : [30, 40, 50]); } catch (e) {}
+  if (!document.body.animate) return; // Safari before 13.1: sound only
+  const box = document.createElement('div'), still = calm(), view = $('boardWrap').getBoundingClientRect(), col = `var(--q${r.p})`;
+  box.className = 'cele'; box.setAttribute('aria-hidden', 'true'); document.body.appendChild(box);
+  const tints = [r.p ? '#d1203a' : '#1d4ed8', '#ffcf1f', '#ffcf1f', r.p ? '#ff8092' : '#8aa6ff'];
+  r.words.slice(0, 6).forEach((id, j) => {
+    const e = G.puz.byId.get(id), delay = j * 260, step = 55;
+    const rects = e.cells.map((k, i) => {
+      const { el, sp } = G.els.get(k);
+      if (!still) {
+        sp.animate([{ transform: 'none' }, { transform: 'translateY(-32%) scale(1.35)', offset: 0.4 }, { transform: 'translateY(6%) scale(.95)', offset: 0.75 }, { transform: 'none' }], { duration: 460, delay: delay + i * step, easing: 'ease-out' });
+      }
+      el.animate([{ boxShadow: 'inset 0 0 0 99px rgba(255,207,31,0)' }, { boxShadow: 'inset 0 0 0 99px rgba(255,207,31,.75)', offset: 0.3 }, { boxShadow: 'inset 0 0 0 99px rgba(255,207,31,0)' }], { duration: 900, delay: delay + i * (still ? 0 : step) });
+      return el.getBoundingClientRect();
+    });
+    const a = rects[0], z = rects[rects.length - 1], x = (a.left + z.right) / 2, y = (a.top + z.bottom) / 2;
+    if (x < view.left || x > view.right || y < view.top || y > view.bottom) return; // scrolled out of sight
+    const end = delay + e.cells.length * step;
+    if (!still) for (const q of [a, z]) confetti(box, q.left + q.width / 2, q.top + q.height / 2, Math.min(14, 5 + e.cells.length), 46 + e.cells.length * 6, end - 60, tints);
+    const b = document.createElement('b'); b.textContent = (e.own ? '★ ' : '') + '+' + e.ans.length; b.style.background = col;
+    b.style.left = Math.max(40, Math.min(innerWidth - 40, x)) + 'px'; b.style.top = y + 'px'; box.appendChild(b);
+    b.animate([{ transform: 'translate(-50%,-50%) scale(.3)', opacity: 0 }, { transform: 'translate(-50%,-90%) scale(1.15)', opacity: 1, offset: 0.2 }, { transform: 'translate(-50%,-110%) scale(1)', opacity: 1, offset: 0.7 }, { transform: `translate(-50%,-${still ? 110 : 210}%) scale(1)`, opacity: 0 }], { duration: 1300, delay: end - 80, easing: 'ease-out', fill: 'both' });
+  });
+  if (big) {
+    const c = document.createElement('div'); c.className = 'ban';
+    c.innerHTML = `<small>${mine ? 'Motto odgadnięte!' : esc(nameOfP(r.p)) + ' zna motto!'}</small>„${esc(G.st.mo.text)}”<em>+${r.motto}</em>`;
+    box.appendChild(c);
+    c.animate([{ transform: 'translate(-50%,-50%) scale(.4) rotate(-5deg)', opacity: 0 }, { transform: 'translate(-50%,-50%) scale(1.06) rotate(1deg)', opacity: 1, offset: 0.12 }, { transform: 'translate(-50%,-50%) scale(1)', opacity: 1, offset: 0.2 }, { transform: 'translate(-50%,-50%) scale(1)', opacity: 1, offset: 0.86 }, { transform: 'translate(-50%,-60%) scale(.96)', opacity: 0 }], { duration: 2600, easing: 'ease-out', fill: 'both' });
+    if (!still) for (let i = 0; i < 5; i++) confetti(box, innerWidth * (0.1 + 0.2 * i), innerHeight * (0.3 + (i % 2) * 0.12), 16, 130, 80 + i * 130, CONF);
+  }
+  setTimeout(() => box.remove(), big ? 2900 : 2600 + r.words.length * 260);
+}
 // the motto strip under the board: the saying's letters fill in as their cells are filled; whole once guessed or at the end
 function paintMotto() {
   const m = $('motto'), mo = G.st ? G.st.mo : null;
@@ -48680,11 +48909,12 @@ function commit(mv) {
   flash(res.cells.concat(res.filled || []), res.missCells, []);
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
+  celebrate(res);
   toast((res.all ? 'KOMPLET! ' : '') + summary(res), 3600);
   if (res.zon) setTimeout(() => toast(ZM_TXT, 7000), 3700);
   const mine = G, n = G.moves.length;
   const same = () => G === mine && G.moves.length === n;
-  if (G.st.over) setTimeout(() => same() && showResults(), 1400);
+  if (G.st.over) setTimeout(() => same() && showResults(), res.motto != null ? 2700 : res.words.length ? 1900 : 1400);
   else if (G.st.np === 2 && myTurn()) setTimeout(() => same() && toast(`${rivalName()} nie ma już kafelków, grasz dalej.`, 3600), 3700);
 }
 /* ---------- together at the same time: every tile is a move of its own ---------- */
@@ -48707,7 +48937,8 @@ function commitSim(mv) {
   else if (!res && mv.t === 4) toast('Motto już odgadnięte.', 2000);
   if (G.sel) G.selCell = orv(G.puz.byId.get(G.sel).cells.find(isEmpty), null);
   paint();
-  if (G.st.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1200);
+  celebrate(res);
+  if (G.st.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), res && res.motto != null ? 2700 : 1900);
   return res;
 }
 function saveSim() {
@@ -48744,6 +48975,8 @@ function simMerge(moves, fromPoll) {
   paint();
   if (!fromPoll) {
     for (const r of fresh) if (r.p !== G.seat && r.t === 0) flyTile(r);
+    { const th = fresh.filter(r => r.p !== G.seat), m = th.find(r => r.motto != null), ws = [...new Set(th.flatMap(r => r.words))];
+      if (m || ws.length) celebrate({ p: 1 - G.seat, words: ws, motto: m ? m.motto : undefined }); }
     const theirs = fresh.filter(r => r.p !== G.seat && r.t === 0);
     if (theirs.length) moveAlert(`${rivalName()}: ${theirs.filter(r => r.tiles).length} ${plural(theirs.filter(r => r.tiles).length, 'kafelek', 'kafelki', 'kafelków')} na planszy`, false, true);
     const words = fresh.filter(r => r.p !== G.seat).flatMap(r => r.words);
@@ -48752,7 +48985,7 @@ function simMerge(moves, fromPoll) {
     else if (lost.length) toast(G.st.vs ? `${rivalName()} był(a) szybszy(-a) na tym polu.` : `Ten kafelek wziął już ${rivalName()}.`, 2200);
     else if (words.length) toast(`${rivalName()}: ${words.map(id => G.puz.byId.get(id).ans).join(', ')}!`, 2200);
   }
-  if (G.st.over && !oldSt.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 1400);
+  if (G.st.over && !oldSt.over) setTimeout(() => G && G.st && G.st.over && $('sheet').hidden && showResults(), 2000);
 }
 // the partner's tile flies from its place on the shared rack to the cell
 function flyTile(r) {
@@ -48849,7 +49082,7 @@ function paintSub() {
   if (!G) return;
   const sub = $('gSub');
   const so = G.kind === 'solo' ? store.solo() : null, rc = G.kind === 'room' ? (store.room(G.rid) || {}).c : so && so.c;
-  const lab = (rc ? ' · ' + esc(choiceLabel(rc)) : '') + (isCoop() && !(rc && (rc.rt != null || rc.tm != null)) ? ' · razem' : '') + (G.def && G.def.zm ? ' · zmyłki' : '');
+  const lab = (rc ? ' · ' + esc(choiceLabel(rc)) : '') + (isCoop() && !(rc && (rc.rt != null || rc.tm != null)) ? ' · razem' : '') + (G.def && G.def.zm ? ' · zmyłki' : '') + (G.def && G.def.lay.cw ? ` · własne: ${G.def.lay.cw.length}` : '');
   if (G.kind === 'solo') { sub.innerHTML = G.pk != null ? `Zeszyt · ${G.pk + 1} z ${PACK.length} · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}` : `Solo · ${G.puz ? SIZEL[K.sizeOf(G.def.lay)] : ''}${lab}`; return; }
   const n = NET;
   let dot = 'wait', txt = 'Łączenie…';
@@ -49062,6 +49295,7 @@ function newRoomSheet() {
       ${c.co ? `<div class="lbl">Poziom drużyny</div><div class="seg s5 lad" data-k="cl">${ladderButtons(c.cl, coTop(), capOf(c.th))}</div>${capNote(c.th) ? `<p class="tag">${esc(capNote(c.th))}</p>` : ''}` : ''}
       ${c.co ? (themeOf(c.th) ? '<p class="tag">W kategorii wszystkie hasła są na poziomie ultra.</p>' : '') : `<div class="lbl">${themeOf(c.th) ? 'Poziom (w kategorii zawsze ultra)' : 'Poziom'}</div><div class="seg s4" data-k="lv">${[1, 2, 3, 4].map(v => `<button type="button" data-v="${v}" aria-pressed="${themeOf(c.th) ? v === 4 : c.lv === v}"${themeOf(c.th) && v !== 4 ? ' class="dim"' : ''}>${LVL[v][0].toUpperCase() + LVL[v].slice(1)}<small>${LVAGE(v, !themeOf(c.th) && c.ad)}</small></button>`).join('')}</div>`}
       ${themeOf(c.th) ? '' : `<div class="lbl">Hasła dla dorosłych (18+)</div><div class="seg s2" data-k="ad"><button type="button" data-v="0" aria-pressed="${!c.ad}">Wyłączone<small>zwykłe hasła</small></button><button type="button" data-v="1" aria-pressed="${!!c.ad}">Włączone<small>flirt, seks, alkohol</small></button></div>`}
+      ${themeOf(c.th) || !ownList().length ? '' : `<div class="lbl">Twoje własne hasła</div><div class="seg s2" data-k="own"><button type="button" data-v="0" aria-pressed="${!me.own}">Bez nich<small>tylko hasła z gry</small></button><button type="button" data-v="1" aria-pressed="${!!me.own}">Dorzucaj<small>masz ${ownCount(ownList().length)}</small></button></div>`}
       <div class="lbl">Tempo</div><div class="seg s2" data-k="rt"><button type="button" data-v="0" aria-pressed="${!c.rt}">Turowe<small>na zmianę</small></button><button type="button" data-v="1" aria-pressed="${!!c.rt}">Na żywo<small>jednocześnie</small></button></div>
       <div class="lbl">Gra</div><div class="seg s2" data-k="tm"><button type="button" data-v="0" aria-pressed="${!c.tm}">Przeciwko sobie<small>wygrywa lepszy</small></button><button type="button" data-v="1" aria-pressed="${!!c.tm}">Razem<small>wspólny wynik</small></button></div>
       ${c.co ? '' : `<div class="lbl">Plansza</div><div class="seg s5" data-k="sz">${[['S', 'Mała', '7 × 8'], ['M', 'Średnia', '8 × 10'], ['L', 'Duża', '9 × 10'], ['G', 'Olbrz.', '13 × 14'], ['G2', '2× Olbrz.', '13 × 28']].map(([v, n, d]) => `<button type="button" data-v="${v}" aria-pressed="${c.sz === v && !(themeOf(c.th) && v[0] === 'G')}"${themeOf(c.th) && v[0] === 'G' ? ' class="dim"' : ''}>${n}<small>${d}</small></button>`).join('')}</div>`}
@@ -49079,7 +49313,8 @@ function newRoomSheet() {
     if (b.disabled) return;
     if (k === 'lv' && themeOf(c.th)) { if (+b.dataset.v === 4) return; c.th = ''; toast(ULTRA_MSG, 3500); }
     if (k === 'sz' && b.dataset.v[0] === 'G' && themeOf(c.th)) { c.th = ''; toast(G_MSG, 4000); }
-    if (k === 'th') { c.th = b.dataset.th; if (themeOf(c.th) && c.sz[0] === 'G') c.sz = 'L'; } else if (k === 'sz') c.sz = b.dataset.v; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'rt' || k === 'tm') { c[k] = +b.dataset.v ? 1 : 0; c.co = c.rt && c.tm ? 1 : 0; } else if (k === 'cl') c.cl = +b.dataset.v; else if (k === 'zm' || k === 'ad') c[k] = +b.dataset.v ? 1 : 0; else return;
+    if (k === 'own') setOwnOn(+b.dataset.v);
+    else if (k === 'th') { c.th = b.dataset.th; if (themeOf(c.th) && c.sz[0] === 'G') c.sz = 'L'; } else if (k === 'sz') c.sz = b.dataset.v; else if (k === 'lv') c.lv = +b.dataset.v; else if (k === 'tc') c.tc = +b.dataset.v; else if (k === 'rt' || k === 'tm') { c[k] = +b.dataset.v ? 1 : 0; c.co = c.rt && c.tm ? 1 : 0; } else if (k === 'cl') c.cl = +b.dataset.v; else if (k === 'zm' || k === 'ad') c[k] = +b.dataset.v ? 1 : 0; else return;
     draw();
   };
 }
@@ -49112,7 +49347,8 @@ $('menuBtn').onclick = () => {
     ${!room ? '<button class="btn" data-act="again" type="button">Nowa krzyżówka solo</button>' : ''}
     ${room && G.st ? '<button class="btn" data-act="seat" type="button">Zmień gracza na tym urządzeniu</button>' : ''}
     ${room && G.code ? '<button class="btn" data-act="sync" type="button">Wyślij stan gry linkiem (gdy się rozjechało)</button>' : ''}
-    ${room ? `<button class="btn" data-act="snd" type="button">Dźwięk ruchów: ${soundOn() ? 'włączony' : 'wyłączony'}</button>` : ''}
+    ${G.pk == null ? '<button class="btn" data-act="own" type="button">Własne hasła (do następnej gry)</button>' : ''}
+    <button class="btn" data-act="snd" type="button">Dźwięki: ${soundOn() ? 'włączone' : 'wyłączone'}</button>
     ${room ? `<button class="btn" data-act="ntf" type="button">${notifOn() ? 'Powiadomienia w tle: włączone' : 'Włącz powiadomienia w tle'}</button>` : ''}
     <button class="btn" data-act="rules" type="button">Zasady</button>
     <button class="btn" data-act="lobby" type="button">Do listy gier</button></div>`);
@@ -49130,8 +49366,9 @@ document.addEventListener('click', async e => {
   else if (act === 'next') { const rc = (store.room(G.rid) || {}).c || {}; closeSheet(); newRoomGame({ th: rc.th || '', lv: 0, tc: rc.tc || 0, co: 1, cl: +a.dataset.v, ad: rc.ad ? 1 : 0 }); }
   else if (act === 'quit') { closeSheet(); if (await ask('Zakończyć grę?', 'Oboje zobaczycie wynik drużyny.', 'Zakończ')) commitSim({ t: 3 }); }
   else if (act === 'res') showResults();
-  else if (act === 'snd') { LS.set('krzk3:snd', soundOn() ? '0' : '1'); closeSheet(); toast(soundOn() ? 'Dźwięk ruchów włączony.' : 'Dźwięk ruchów wyłączony.'); if (soundOn()) ding(true); }
+  else if (act === 'snd') { LS.set('krzk3:snd', soundOn() ? '0' : '1'); closeSheet(); toast(soundOn() ? 'Dźwięki włączone.' : 'Dźwięki wyłączone.'); if (soundOn()) ding(true); }
   else if (act === 'ntf') { closeSheet(); if (notifOn()) { LS.set('krzk3:ntf', '0'); toast('Powiadomienia w tle wyłączone.'); } else askNotify(); }
+  else if (act === 'own') ownSheet();
   else if (act === 'invite') inviteSheet(false);
   else if (act === 'sync') { closeSheet(); syncLink(); }
   else if (act === 'copy') copyLink();

@@ -189,3 +189,6 @@ Odpowiedzi EN: litery A–Z, do 9 liter na planszę. Hasła krótkie (do 24 znak
   Wycofane hasła idą na stronę jako poziom 0 w `META.lv` zamiast osobnej listy.
 - 2026-12-27 (4): przegląd B5 (pliki 22–25, 3727 par): 51 wycofanych, 26 poprawek w `44_poprawki3.txt`. Błędy m.in. DLAŃ|wnętrze ręki (to dłoń), TEMA|motyw muzyczny,
   LUX, OHM i NEWTON jako jednostki (po polsku luks, om, niuton), nieaktualne DRS (w F1 do 2025) i klasa A+++, reszta to przecieki (CUDO|cudeńko, SŁÓJ|duży słoik).
+- 2027-01-01: celebracja uzupełnionego hasła i odgadniętego motta (`celebrate` w `src/index.src.html`) oraz własne hasła gracza (`placeOwn`, `opts.own` i format 17 w `src/core.js`).
+  Własne odpowiedzi generator kładzie na pustej planszy i układa resztę dookoła: 1–4 na planszę, na Dużej łatwej tylko mniej więcej co drugi raz (za mało łatwych haseł dookoła),
+  na 3 × 3 prawie nigdy. Testy `test/own_test.py`, `test/own_engine_test.js`.

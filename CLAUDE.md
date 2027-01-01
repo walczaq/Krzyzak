@@ -25,7 +25,8 @@ node test/engine_test.js             # generator, zasady, kody gier (rtFail: 0, 
 # testy w przeglądarce: najpierw serwery
 python3 -m http.server 8765 --bind 127.0.0.1 &  python3 test/mock_ntfy.py &
 python3 test/live_test.py; python3 test/clock_test.py; python3 test/coop_test.py; python3 test/ladder_test.py
-python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py; python3 test/motto_test.py; python3 test/update_test.py; python3 test/sync_test.py; python3 test/race_test.py; python3 test/rtc_test.py; python3 test/pack_test.py; python3 test/adult_test.py
+python3 test/decoy_test.py; python3 test/hist_test.py; python3 test/restart_test.py; python3 test/motto_test.py; python3 test/update_test.py; python3 test/sync_test.py; python3 test/race_test.py; python3 test/rtc_test.py; python3 test/pack_test.py; python3 test/adult_test.py; python3 test/own_test.py
+node test/own_engine_test.js [S,M,L]  # własne hasła: ile wchodzi na planszę, czas układania, kod gry
 ```
 
 Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test.py` z flagą `--disable-features=WebRtcHideLocalIpsWithMdns`, żeby dwa konteksty połączyły się bezpośrednio). Błędy ładowania fontów Google (ERR_TUNNEL) są normalne w piaskownicy.
@@ -76,7 +77,7 @@ Testy w przeglądarce używają Playwright z `/usr/bin/google-chrome` (`rtc_test
 
 ## Kod gry (skrót)
 
-`src/core.js`: bank, generator, zasady, kody gier (formaty 3–11, opis przy `encodeGame`). Formaty: 3/4 zwykła/z zegarem (stare), 5/6 Razem na zmianę (stare), 7/8 Razem jednocześnie, 11 z bajtem flag (zegar, nowa wymiana, zmyłki, motto, 16: odgadnięte motto wykłada litery), 12/13 = 7/8 z mottem, 14/15 = 12/13 z wykładaniem liter, 16 = na żywo przeciwko sobie (wyścig, własne stojaki; bajt flag), flaga 32 w 11 = turowe razem. Zmiany zasad wprowadzaj tak, by stare kody grały po staremu (flaga albo nowy format).
+`src/core.js`: bank, generator, zasady, kody gier (formaty 3–11, opis przy `encodeGame`). Formaty: 3/4 zwykła/z zegarem (stare), 5/6 Razem na zmianę (stare), 7/8 Razem jednocześnie, 11 z bajtem flag (zegar, nowa wymiana, zmyłki, motto, 16: odgadnięte motto wykłada litery), 12/13 = 7/8 z mottem, 14/15 = 12/13 z wykładaniem liter, 16 = na żywo przeciwko sobie (wyścig, własne stojaki; bajt flag), flaga 32 w 11 = turowe razem, 17 = gra z własnymi hasłami gracza (najpierw te hasła, potem zwykły kod z własnym bajtem formatu; w układzie mają numery od `OWN` i siedzą w `lay.cw`). Zmiany zasad wprowadzaj tak, by stare kody grały po staremu (flaga albo nowy format).
 
 ## Serwer przekaźnika
 
